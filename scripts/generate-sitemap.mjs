@@ -27,8 +27,16 @@ const staticRoutes = [
 const bibleIndexPath = path.join(root, "src/data/bibleIndex.ts");
 const bibleSource = fs.readFileSync(bibleIndexPath, "utf8");
 const bibleBookRoutes = [];
-for (const match of bibleSource.matchAll(/"slug":\s*"([^"]+)"/g)) {
-  bibleBookRoutes.push(`/bible/${match[1]}`);
+const bibleChapterRoutes = [];
+const bookChapterPattern =
+  /"slug":\s*"([^"]+)",\s*\n\s*"name":\s*"[^"]+",\s*\n\s*"testament":\s*"[^"]+",\s*\n\s*"chapters":\s*(\d+)/g;
+for (const match of bibleSource.matchAll(bookChapterPattern)) {
+  const slug = match[1];
+  const chapterCount = Number(match[2]);
+  bibleBookRoutes.push(`/bible/${slug}`);
+  for (let chapter = 1; chapter <= chapterCount; chapter++) {
+    bibleChapterRoutes.push(`/bible/${slug}/${chapter}`);
+  }
 }
 
 const articleRoutes = [];
@@ -36,13 +44,18 @@ for (const match of articlesSource.matchAll(/pillar:\s*"([^"]+)",\s*\n\s*slug:\s
   articleRoutes.push(`/${match[1]}/${match[2]}`);
 }
 
-const routes = [...staticRoutes, ...bibleBookRoutes, ...articleRoutes].filter((r) => !exclude.has(r));
+const routes = [...staticRoutes, ...bibleBookRoutes, ...bibleChapterRoutes, ...articleRoutes].filter(
+  (r) => !exclude.has(r)
+);
 
 const lastmod = new Date().toISOString().slice(0, 10);
+
+const bibleChapterPattern = /^\/bible\/[^/]+\/\d+$/;
 
 const priority = (routePath) => {
   if (routePath === "/") return "1.0";
   if (routePath === "/bible") return "0.95";
+  if (bibleChapterPattern.test(routePath)) return "0.75";
   if (["/prayers", "/devotionals", "/bible-study", "/protestantism", "/christian-living"].includes(routePath))
     return "0.9";
   if (routePath === "/quiz") return "0.6";
