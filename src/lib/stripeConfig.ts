@@ -1,0 +1,31 @@
+/** Stripe catalog — Protestant Faith Assessment (SmartX Digital / Faith&Bible). */
+export const STRIPE_FAITH_QUIZ = {
+  productId: import.meta.env.VITE_STRIPE_PRODUCT_ID ?? "prod_VapkFGxZFkmlUp",
+  priceId: import.meta.env.VITE_STRIPE_PRICE_ID ?? "price_1UZe5EQVTLesvEF7JW1IJhlV",
+  publishableKey: import.meta.env.VITE_STRIPE_PUBLISHABLE_KEY ?? "",
+  amountUsd: 15.9,
+  currency: "usd" as const,
+  name: "Protestant Faith Assessment (Full Results)",
+  description:
+    "Personalized Protestant faith profile: biblical knowledge, Christian beliefs, and spiritual growth—with full quiz results and PDF guide.",
+};
+
+export const QUIZ_PRODUCT_KEY = "protestant_faith_test";
+export const QUIZ_TEST_TYPE = "protestant_faith";
+
+/** Stripe Payment Link — configure success URL → /payment-success and cancel → /checkout in the Dashboard. */
+export const STRIPE_PAYMENT_LINK_URL =
+  import.meta.env.VITE_STRIPE_PAYMENT_LINK_URL ?? "";
+
+export function buildStripePaymentLink(customerEmail?: string): string {
+  if (!STRIPE_PAYMENT_LINK_URL) {
+    throw new Error(
+      "Set VITE_STRIPE_PAYMENT_LINK_URL in .env (Stripe → Payment Links → your link URL)."
+    );
+  }
+  const url = new URL(STRIPE_PAYMENT_LINK_URL);
+  if (customerEmail) {
+    url.searchParams.set("prefilled_email", customerEmail);
+  }
+  return url.toString();
+}

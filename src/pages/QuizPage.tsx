@@ -1,114 +1,216 @@
 import { useState, useCallback, useEffect, useRef } from "react";
-import { useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import { QuizHeader } from "@/components/quiz/QuizHeader";
 import { ProgressBar } from "@/components/quiz/ProgressBar";
 import { QuestionCard } from "@/components/quiz/QuestionCard";
+import { QuizJourneyScreen } from "@/components/quiz/QuizJourneyScreen";
 import { questions } from "@/data/quizQuestions";
+import {
+  milestoneIdForQuestionIndex,
+  quizJourneyMilestones,
+  type QuizJourneyId,
+} from "@/data/quizJourneyMilestones";
 import { ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useQuizSession } from "@/hooks/useQuizSession";
-import { toast } from "sonner";
+import { readQuizSession, saveQuizAnswers } from "@/lib/quizStorage";
+import { PageSEO } from "@/components/seo/PageSEO";
+import { QUIZ_TEST_TYPE } from "@/lib/stripeConfig";
+
+const TOTAL = questions.length;
+
+function checkoutState(answers: number[]) {
+  return {
+    testType: QUIZ_TEST_TYPE,
+    answers,
+    score: answers.reduce((a, b) => a + (b || 0), 0),
+    maxScore: answers.length * 3,
+  };
+}
+
+type QuizLocationState = { startFresh?: boolean };
 
 const QuizPage = () => {
   const navigate = useNavigate();
-  const { sessionId, session, createSession, updateAnswers, clearSession } = useQuizSession();
+  const location = useLocation();
+  const startFresh = (location.state as QuizLocationState | null)?.startFresh === true;
+  const { createSession, clearSession } = useQuizSession();
   const [currentQuestion, setCurrentQuestion] = useState(0);
   const [answers, setAnswers] = useState<number[]>([]);
+  const [activeJourney, setActiveJourney] = useState<QuizJourneyId | null>(null);
+  const [showCompletedChoice, setShowCompletedChoice] = useState(false);
   const initRef = useRef(false);
 
-  // Initialize session in background - don't block UI
+  const beginFreshQuiz = useCallback(() => {
+    clearSession();
+    setAnswers([]);
+    setCurrentQuestion(0);
+    setActiveJourney(null);
+    setShowCompletedChoice(false);
+    void createSession();
+  }, [clearSession, createSession]);
+
   useEffect(() => {
-    const initSession = async () => {
-      if (initRef.current) return;
-      initRef.current = true;
+    if (initRef.current) return;
+    initRef.current = true;
 
-      if (!sessionId) {
-        // Create session in background
-        createSession();
-      } else if (session) {
-        // Restore progress from existing session
-        if (session.answers && session.answers.length > 0) {
-          if (session.completed_at) {
-            // Session was completed, start fresh
-            clearSession();
-            createSession();
+    if (startFresh) {
+      beginFreshQuiz();
+      return;
+    }
+
+    const stored = readQuizSession();
+    if (!stored) {
+      void createSession();
+      return;
+    }
+
+    if (stored.completed_at) {
+      beginFreshQuiz();
+      return;
+    }
+
+    if (stored.answers.length >= TOTAL) {
+      setAnswers(stored.answers);
+      setShowCompletedChoice(true);
+      return;
+    }
+
+    if (stored.answers.length > 0) {
+      setAnswers(stored.answers);
+      setCurrentQuestion(Math.min(stored.answers.length, TOTAL - 1));
+    }
+  }, [beginFreshQuiz, createSession, startFresh]);
+
+  const goToCheckout = useCallback(
+    (finalAnswers: number[]) => {
+      try {
+        saveQuizAnswers(finalAnswers);
+      } catch (err) {
+        console.error("Error saving answers:", err);
+      }
+      navigate("/checkout", { state: checkoutState(finalAnswers) });
+    },
+    [navigate]
+  );
+
+  const handleJourneyContinue = useCallback(() => {
+    setActiveJourney(null);
+    setCurrentQuestion((prev) => prev + 1);
+  }, []);
+
+  const handleSelectAnswer = useCallback(
+    (points: number) => {
+      const newAnswers = [...answers];
+      newAnswers[currentQuestion] = points;
+      setAnswers(newAnswers);
+
+      setTimeout(() => {
+        const milestoneId = milestoneIdForQuestionIndex(currentQuestion);
+
+        if (currentQuestion < TOTAL - 1) {
+          try {
+            saveQuizAnswers(newAnswers);
+          } catch (err) {
+            console.error("Error saving answers:", err);
+          }
+
+          if (milestoneId) {
+            setActiveJourney(milestoneId);
           } else {
-            setAnswers(session.answers);
-            setCurrentQuestion(session.answers.length);
+            setCurrentQuestion((prev) => prev + 1);
           }
+        } else {
+          goToCheckout(newAnswers);
         }
-      }
-    };
+      }, 300);
+    },
+    [answers, currentQuestion, goToCheckout]
+  );
 
-    initSession();
-  }, [session]); // React to session changes
-
-  const handleSelectAnswer = useCallback(async (points: number) => {
-    const newAnswers = [...answers];
-    newAnswers[currentQuestion] = points;
-    setAnswers(newAnswers);
-
-    // Save to Supabase in background (don't await)
-    updateAnswers(newAnswers).catch(err => {
-      console.error("Error saving answers:", err);
-    });
-
-    // Navigate after short delay for visual feedback
-    setTimeout(() => {
-      if (currentQuestion < questions.length - 1) {
-        setCurrentQuestion((prev) => prev + 1);
-      } else {
-        navigate("/checkout", {
-          state: {
-            testType: "spiritual_gifts",
-            answers: newAnswers,
-            score: newAnswers.reduce((a, b) => a + b, 0),
-            maxScore: newAnswers.length * 3,
-          }
-        });
-      }
-    }, 300);
-  }, [answers, currentQuestion, navigate, updateAnswers]);
+  const showJourney = activeJourney !== null;
+  const question = !showJourney ? questions[currentQuestion] : undefined;
 
   return (
-    <div className="min-h-screen bg-background">
-      <div className="fixed inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2" />
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl transform -translate-x-1/2 translate-y-1/2" />
-      </div>
-
-      <div className="relative min-h-screen flex flex-col">
-        <div className="absolute top-4 left-4 z-10">
-          <Button
-            variant="ghost"
-            size="sm"
-            onClick={() => navigate("/")}
-            className="text-text-muted hover:text-text"
-          >
-            <ArrowLeft className="w-4 h-4 mr-2" />
-            Voltar
-          </Button>
+    <>
+      <PageSEO
+        title="Christian Faith Quiz: Scripture & Practice | Faith&Bible"
+        description="Optional Protestant faith assessment—reflect on Bible reading, prayer, church life, and Christian growth. Free on Faith&Bible."
+        path="/quiz"
+        ogType="website"
+      />
+      <div className="min-h-screen bg-background">
+        <div className="fixed inset-0 overflow-hidden pointer-events-none">
+          <div className="absolute top-0 right-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2" />
+          <div className="absolute bottom-0 left-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl transform -translate-x-1/2 translate-y-1/2" />
         </div>
 
-        <QuizHeader />
+        <div className="relative min-h-screen flex flex-col">
+          <div className="absolute top-4 left-4 z-10">
+            <Button
+              variant="ghost"
+              size="sm"
+              onClick={() => navigate("/")}
+              className="text-text-muted hover:text-text"
+            >
+              <ArrowLeft className="w-4 h-4 mr-2" />
+              Back home
+            </Button>
+          </div>
 
-        <main className="flex-1 flex flex-col justify-center py-8">
-          <ProgressBar current={currentQuestion + 1} total={questions.length} />
-          <QuestionCard
-            key={currentQuestion}
-            question={questions[currentQuestion]}
-            selectedAnswer={answers[currentQuestion] ?? null}
-            onSelectAnswer={handleSelectAnswer}
-          />
-        </main>
+          <QuizHeader />
 
-        <footer className="py-6 text-center">
-          <p className="text-sm text-text-muted">
-            © 2024 Bom Católico · Todos os direitos reservados
-          </p>
-        </footer>
+          <main className="flex-1 flex flex-col justify-center py-8">
+            {showCompletedChoice ? (
+              <div className="w-full max-w-md mx-auto px-4 animate-slide-up">
+                <div className="bg-surface rounded-2xl shadow-soft border border-border/50 p-8 text-center">
+                  <h2 className="font-display text-2xl text-primary mb-3">You already finished this quiz</h2>
+                  <p className="text-text-muted text-sm mb-6">
+                    Continue to checkout for your full results, or start a new assessment.
+                  </p>
+                  <div className="flex flex-col gap-3">
+                    <Button
+                      className="w-full h-12 bg-gradient-accent text-accent-foreground font-semibold shadow-glow"
+                      onClick={() =>
+                        navigate("/checkout", { state: checkoutState(answers) })
+                      }
+                    >
+                      Go to checkout
+                    </Button>
+                    <Button variant="outline" className="w-full h-12" onClick={beginFreshQuiz}>
+                      Retake quiz
+                    </Button>
+                  </div>
+                </div>
+              </div>
+            ) : showJourney && activeJourney ? (
+              <QuizJourneyScreen
+                milestone={quizJourneyMilestones[activeJourney]}
+                questionsCompleted={activeJourney === 1 ? 10 : 20}
+                totalQuestions={TOTAL}
+                onContinue={handleJourneyContinue}
+              />
+            ) : question ? (
+              <>
+                <ProgressBar current={currentQuestion + 1} total={TOTAL} />
+                <QuestionCard
+                  key={currentQuestion}
+                  question={question}
+                  selectedAnswer={answers[currentQuestion] ?? null}
+                  onSelectAnswer={handleSelectAnswer}
+                />
+              </>
+            ) : null}
+          </main>
+
+          <footer className="py-6 text-center">
+            <p className="text-sm text-text-muted">
+              © {new Date().getFullYear()} Faith&Bible · faithandbible.com
+            </p>
+          </footer>
+        </div>
       </div>
-    </div>
+    </>
   );
 };
 

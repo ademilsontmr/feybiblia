@@ -1,95 +1,54 @@
 import { Link } from "react-router-dom";
-import { Button } from "@/components/ui/button";
-import { Cross, BookOpen, ChevronRight, Sparkles } from "lucide-react";
+import { BookOpen, ChevronRight, Cross } from "lucide-react";
+import { SITE_ROUTES } from "@/lib/siteNav";
+
 export function HeroSection() {
-  return <section className="relative min-h-screen flex items-center justify-center pt-16 overflow-hidden">
-      {/* Background Elements */}
-      <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-20 right-10 w-72 h-72 bg-accent/10 rounded-full blur-3xl animate-pulse-soft" />
-        <div className="absolute bottom-20 left-10 w-96 h-96 bg-primary/10 rounded-full blur-3xl animate-pulse-soft" style={{
-        animationDelay: "1s"
-      }} />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gradient-to-br from-accent/5 to-primary/5 rounded-full blur-3xl" />
-      </div>
+  return (
+    <section className="relative overflow-hidden px-4 pb-16 pt-14 md:pb-24 md:pt-20">
+      <div className="mx-auto max-w-3xl text-center">
+        <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-border bg-surface px-4 py-1.5 text-sm text-text-muted shadow-sm">
+          <BookOpen className="h-4 w-4 text-primary" />
+          Protestant Bible resources in English
+        </div>
 
-      <div className="container mx-auto px-4 relative z-10">
-        <div className="max-w-4xl mx-auto text-center">
-          {/* Badge */}
-          <div className="inline-flex items-center gap-2 bg-secondary/80 backdrop-blur-sm px-4 py-2 rounded-full mb-8 animate-fade-in">
-            <Sparkles className="w-4 h-4 text-accent" />
-            <span className="text-sm font-medium text-text">Quiz Católico</span>
+        <div className="mb-8 flex items-center justify-center gap-3">
+          <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-primary shadow-soft md:h-[4.5rem] md:w-[4.5rem]">
+            <Cross className="h-8 w-8 text-gold" strokeWidth={2.5} />
           </div>
-
-          {/* Icons */}
-          <div className="flex items-center justify-center gap-4 mb-8">
-            <div className="w-16 h-16 rounded-2xl bg-gradient-accent flex items-center justify-center shadow-glow animate-float">
-              <Cross className="w-8 h-8 text-accent-foreground" />
-            </div>
-            <div className="w-16 h-16 rounded-2xl bg-gradient-primary flex items-center justify-center shadow-soft animate-float" style={{
-            animationDelay: "0.5s"
-          }}>
-              <BookOpen className="w-8 h-8 text-button-text" />
-            </div>
+          <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gold shadow-soft md:h-[4.5rem] md:w-[4.5rem]">
+            <BookOpen className="h-8 w-8 text-primary" />
           </div>
+        </div>
 
-          {/* Headline */}
-          <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-primary mb-6 leading-tight animate-slide-up">
-            Descubra como está sua{" "}
-            <span className="text-gradient-accent">caminhada de fé</span>
-          </h1>
+        <h1 className="font-display text-4xl font-bold leading-tight text-primary md:text-5xl lg:text-[3.25rem]">
+          Know the Bible. Pray with confidence. Live the Protestant faith.
+        </h1>
 
-          {/* Subheadline */}
-          <p className="text-lg md:text-xl text-text-muted mb-10 max-w-2xl mx-auto animate-slide-up" style={{
-          animationDelay: "0.1s"
-        }}>
-            Faça o quiz e receba um diagnóstico completo da sua vivência católica. 
-            Mais de <strong className="text-text">10.000 católicos</strong> já descobriram seu nível de prática da fé.
-          </p>
+        <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-text-muted md:text-lg">
+          Faith&amp;Bible is built on six pillars—Holy Bible, prayers, devotionals, Bible study,
+          Protestantism, and Christian living—so you can grow in Scripture with clear, searchable
+          guides.
+        </p>
 
-          {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-slide-up" style={{
-          animationDelay: "0.2s"
-        }}>
-            <Link to="/quiz">
-              <Button size="lg" className="h-14 px-8 bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold text-lg shadow-glow transition-all duration-300 group">
-                Começar o Quiz Agora
-                <ChevronRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
-              </Button>
+        <div className="mt-9 flex flex-col items-center gap-4">
+          <Link
+            to={SITE_ROUTES.blog}
+            className="inline-flex h-12 min-w-[16rem] items-center justify-center gap-2 rounded-full bg-primary px-8 text-base font-semibold text-button-text shadow-soft transition hover:bg-button-hover"
+          >
+            Explore the Holy Bible
+            <ChevronRight className="h-5 w-5" />
+          </Link>
+
+          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-primary">
+            <Link to={SITE_ROUTES.dailyVerse} className="hover:underline">
+              Daily Bible verse
             </Link>
-            <button onClick={() => document.getElementById("como-funciona")?.scrollIntoView({
-            behavior: "smooth"
-          })} className="text-primary font-medium hover:underline flex items-center gap-2">
-              Como funciona?
-            </button>
-          </div>
-
-          {/* Trust Indicators */}
-          <div className="mt-12 flex flex-wrap items-center justify-center gap-8 text-sm text-text-muted animate-fade-in" style={{
-          animationDelay: "0.4s"
-        }}>
-            <div className="flex items-center gap-2">
-              <div className="w-2 h-2 rounded-full bg-green-500" />
-              <span>Rápido e Fácil</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <div className="w-2 h-2 rounded-full bg-accent" />
-              <span>5 minutos</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <div className="w-2 h-2 rounded-full bg-primary" />
-              <span>Resultado Imediato</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <div className="w-2 h-2 rounded-full bg-emerald-500" />
-              <span>Sem Cadastro</span>
-            </div>
+            <Link to="/bible-study/what-is-sola-scriptura" className="hover:underline">
+              What is Sola Scriptura?
+            </Link>
           </div>
         </div>
       </div>
-
-      {/* Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
-        
-      </div>
-    </section>;
+    </section>
+  );
 }

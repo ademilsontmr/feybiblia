@@ -1,86 +1,71 @@
 import { Link } from "react-router-dom";
-import { Button } from "@/components/ui/button";
-import { ClipboardList, UserCheck, Gift, ChevronRight } from "lucide-react";
+import { BookOpen, ChevronRight, Compass, Search } from "lucide-react";
 
 const steps = [
   {
     number: "01",
-    icon: ClipboardList,
-    title: "Responda 30 Perguntas",
-    description: "Perguntas simples sobre sua vida de oração, participação na Missa, sacramentos e devoções.",
+    icon: Compass,
+    title: "Pick a pillar",
+    description: "Start with the Holy Bible, prayer, devotionals, study, Protestantism, or Christian living.",
   },
   {
     number: "02",
-    icon: UserCheck,
-    title: "Receba Seu Diagnóstico",
-    description: "Descubra seu nível de vivência católica com base nas suas respostas sinceras.",
+    icon: BookOpen,
+    title: "Read Scripture-first guides",
+    description: "Every article uses Protestant theology and English keywords people actually search.",
   },
   {
     number: "03",
-    icon: Gift,
-    title: "Baixe Seu Guia",
-    description: "Receba um guia exclusivo com orações e dicas para fortalecer sua caminhada de fé.",
+    icon: Search,
+    title: "Go deeper daily",
+    description: "Follow internal links, reading plans, and optional faith quiz for personal reflection.",
   },
 ];
 
 export function HowItWorksSection() {
   return (
-    <section id="como-funciona" className="py-20 md:py-32">
-      <div className="container mx-auto px-4">
-        {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
-          <span className="text-accent font-semibold text-sm uppercase tracking-wider">
-            Simples e Rápido
-          </span>
-          <h2 className="font-display text-3xl md:text-4xl font-bold text-primary mt-3 mb-4">
-            Como Funciona?
+    <section id="how-it-works" className="border-y border-border/60 bg-secondary/25 px-4 py-16 md:py-24">
+      <div className="mx-auto max-w-6xl">
+        <div className="mx-auto mb-14 max-w-2xl text-center">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">
+            Simple path
+          </p>
+          <h2 className="mt-3 font-display text-3xl font-bold text-primary md:text-4xl">
+            How Faith&amp;Bible works
           </h2>
-          <p className="text-text-muted text-lg">
-            Em apenas 5 minutos você terá uma visão clara da sua vida espiritual.
+          <p className="mt-3 text-text-muted">
+            Built for discovery in Google and Bing—and for growing in Christ through the Bible.
           </p>
         </div>
 
-        {/* Steps */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-          {steps.map((step, index) => (
-            <div key={index} className="relative">
-              {/* Connector Line */}
-              {index < steps.length - 1 && (
-                <div className="hidden md:block absolute top-14 left-1/2 w-full h-0.5 bg-gradient-to-r from-accent/50 to-transparent" />
-              )}
-              
-              <div className="relative bg-surface rounded-2xl p-8 border border-border/50 text-center">
-                {/* Step Number */}
-                <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-button text-button-text px-4 py-1 rounded-full text-sm font-bold">
+        <div className="mb-12 grid gap-6 md:grid-cols-3">
+          {steps.map((step) => {
+            const Icon = step.icon;
+            return (
+              <div
+                key={step.number}
+                className="relative rounded-2xl border border-border bg-surface px-6 pb-8 pt-10 text-center shadow-sm"
+              >
+                <div className="absolute -top-4 left-1/2 flex h-8 w-8 -translate-x-1/2 items-center justify-center rounded-full bg-primary text-xs font-bold text-button-text">
                   {step.number}
                 </div>
-                
-                {/* Icon */}
-                <div className="w-20 h-20 rounded-full bg-secondary mx-auto mb-6 flex items-center justify-center">
-                  <step.icon className="w-10 h-10 text-primary" />
+                <div className="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-secondary text-primary">
+                  <Icon className="h-8 w-8" />
                 </div>
-                
-                <h3 className="font-display text-xl font-semibold text-text mb-3">
-                  {step.title}
-                </h3>
-                <p className="text-text-muted">
-                  {step.description}
-                </p>
+                <h3 className="font-display text-xl font-semibold text-primary">{step.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-text-muted">{step.description}</p>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
-        {/* CTA */}
         <div className="text-center">
-          <Link to="/quiz">
-            <Button
-              size="lg"
-              className="h-14 px-10 bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold text-lg shadow-glow transition-all duration-300 group"
-            >
-              Começar Agora
-              <ChevronRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
-            </Button>
+          <Link
+            to="/bible"
+            className="inline-flex h-12 items-center gap-2 rounded-full bg-primary px-8 text-base font-semibold text-button-text shadow-soft transition hover:bg-button-hover"
+          >
+            Start with Scripture
+            <ChevronRight className="h-5 w-5" />
           </Link>
         </div>
       </div>

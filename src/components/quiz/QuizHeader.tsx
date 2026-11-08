@@ -1,6 +1,11 @@
-import { Cross, BookOpen } from "lucide-react";
 export function QuizHeader() {
-  return <header className="text-center py-8 px-4 animate-fade-in">
-      <h1 className="sr-only">Quiz: Como é a sua vivência católica? | Bom Católico</h1>
-    </header>;
+  return (
+    <header className="text-center py-6 px-4 animate-fade-in">
+      <h1 className="sr-only">Christian faith walk quiz | Faith&amp;Bible</h1>
+      <p className="font-display text-lg font-semibold text-primary md:text-xl">
+        Protestant Christian walk assessment
+      </p>
+      <p className="mt-1 text-sm text-text-muted">30 questions · Scripture, prayer, church & witness</p>
+    </header>
+  );
 }

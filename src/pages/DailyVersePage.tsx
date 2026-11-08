@@ -1,0 +1,61 @@
+import { Link } from "react-router-dom";
+import { RefreshCw } from "lucide-react";
+import { Navbar } from "@/components/landing/Navbar";
+import { Footer } from "@/components/landing/Footer";
+import { PageSEO } from "@/components/seo/PageSEO";
+import { getDailyVerse } from "@/data/scriptureVerses";
+import { Button } from "@/components/ui/button";
+
+export default function DailyVersePage() {
+  const verse = getDailyVerse();
+  const today = new Date().toLocaleDateString("en-US", {
+    weekday: "long",
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+  });
+
+  return (
+    <>
+      <PageSEO
+        title="Daily Bible Verse | Faith&Bible"
+        description="Today's Scripture verse for prayer and meditation—Protestant Bible text in clear English."
+        path="/daily-verse"
+      />
+      <div className="min-h-screen bg-background">
+        <Navbar />
+        <main className="mx-auto max-w-2xl px-4 py-12 md:py-16 text-center">
+          <p className="text-xs font-semibold uppercase tracking-widest text-primary">Daily Verse</p>
+          <h1 className="font-display mt-2 text-3xl font-bold text-text">Today&apos;s Bible verse</h1>
+          <p className="mt-2 text-sm text-text-muted">{today}</p>
+
+          <blockquote className="mt-10 rounded-2xl border border-border bg-surface p-8 shadow-soft">
+            <p className="font-display text-xl leading-relaxed text-text md:text-2xl">&ldquo;{verse.text}&rdquo;</p>
+            <footer className="mt-6 text-base font-semibold text-accent">
+              {verse.reference} ({verse.translation})
+            </footer>
+          </blockquote>
+
+          <motionLinkRow />
+        </main>
+        <Footer />
+      </div>
+    </>
+  );
+}
+
+function motionLinkRow() {
+  return (
+    <div className="mt-10 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
+      <Button asChild variant="outline" className="rounded-full">
+        <Link to="/random-bible-verse">
+          <RefreshCw className="mr-2 h-4 w-4" />
+          Random verse
+        </Link>
+      </Button>
+      <Button asChild className="rounded-full">
+        <Link to="/bible">Read more in Holy Bible</Link>
+      </Button>
+    </div>
+  );
+}

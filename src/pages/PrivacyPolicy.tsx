@@ -1,137 +1,142 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
-import { Cross, ArrowLeft, ShieldCheck } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { ArrowLeft, ShieldCheck } from "lucide-react";
 import { Footer } from "@/components/landing/Footer";
+import { Navbar } from "@/components/landing/Navbar";
+import { SITE_EMAIL } from "@/lib/site";
 
 export default function PrivacyPolicy() {
-    return (
-        <>
-            <Helmet>
-                <title>Política de Privacidade | Bom Católico</title>
-                <meta name="description" content="Leia a política de privacidade do site Bom Católico. Saiba como coletamos, usamos e protegemos suas informações pessoais." />
-                <link rel="canonical" href="https://bomcatolico.com.br/privacidade" />
-            </Helmet>
+  return (
+    <>
+      <Helmet>
+        <title>Privacy Policy | Faith&Bible</title>
+        <meta
+          name="description"
+          content="Privacy policy for Faith&amp;Bible—how we collect, use, and protect personal data on our Protestant Bible site."
+        />
+        <meta property="og:description" content="Privacy policy for Faith&amp;Bible—how we collect, use, and protect personal data." />
+        <meta name="twitter:description" content="Privacy policy for Faith&amp;Bible—how we collect, use, and protect personal data." />
+        <link rel="canonical" href="https://faithandbible.com/privacy" />
+        <meta property="og:url" content="https://faithandbible.com/privacy" />
+      </Helmet>
 
-            <div className="min-h-screen bg-background">
-                <header className="bg-primary text-button-text py-4">
-                    <div className="container mx-auto px-4 flex items-center justify-between">
-                        <Link to="/" className="flex items-center gap-2">
-                            <div className="w-10 h-10 rounded-full bg-accent flex items-center justify-center">
-                                <Cross className="w-5 h-5 text-button-text" />
-                            </div>
-                            <span className="font-display text-xl font-bold">Bom Católico</span>
-                        </Link>
-                        <Link to="/quiz">
-                            <Button variant="secondary" size="sm">
-                                Fazer o Quiz
-                            </Button>
-                        </Link>
-                    </div>
-                </header>
+      <div className="min-h-screen bg-background">
+        <Navbar />
 
-                <div className="bg-background-muted/50 py-3">
-                    <div className="container mx-auto px-4">
-                        <nav className="flex items-center gap-2 text-sm text-text-muted">
-                            <Link to="/" className="hover:text-accent">Home</Link>
-                            <span>/</span>
-                            <span className="text-text">Política de Privacidade</span>
-                        </nav>
-                    </div>
-                </div>
+        <div className="bg-background-muted/50 py-3">
+          <div className="container mx-auto px-4">
+            <nav className="flex items-center gap-2 text-sm text-text-muted">
+              <Link to="/" className="hover:text-accent">
+                Home
+              </Link>
+              <span>/</span>
+              <span className="text-text">Privacy Policy</span>
+            </nav>
+          </div>
+        </div>
 
-                <article className="py-12">
-                    <div className="container mx-auto px-4 max-w-4xl">
-                        <Link to="/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
-                            <ArrowLeft className="w-4 h-4" />
-                            Voltar para Home
-                        </Link>
+        <article className="py-12">
+          <div className="container mx-auto px-4 max-w-4xl">
+            <Link to="/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
+              <ArrowLeft className="w-4 h-4" />
+              Back to home
+            </Link>
 
-                        <header className="mb-8">
-                            <div className="flex items-center gap-4 text-sm text-text-muted mb-4">
-                                <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">
-                                    Legal
-                                </span>
-                                <span className="flex items-center gap-1">
-                                    <ShieldCheck className="w-4 h-4" />
-                                    Atualizado em 29 de Dezembro, 2024
-                                </span>
-                            </div>
+            <header className="mb-8">
+              <div className="flex items-center gap-4 text-sm text-text-muted mb-4">
+                <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">Legal</span>
+                <span className="flex items-center gap-1">
+                  <ShieldCheck className="w-4 h-4" />
+                  Last updated: December 29, 2024
+                </span>
+              </div>
 
-                            <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">
-                                Política de Privacidade
-                            </h1>
-                        </header>
+              <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">
+                Privacy Policy
+              </h1>
+            </header>
 
-                        <div className="prose prose-lg max-w-none text-text">
-                            <p className="leading-relaxed mb-6">
-                                No Bom Católico, a sua privacidade é de extrema importância para nós. Esta Política de Privacidade descreve os tipos de informações pessoais que coletamos, como as utilizamos e as medidas que tomamos para protegê-las.
-                            </p>
+            <div className="prose prose-lg max-w-none text-text">
+              <p className="leading-relaxed mb-6">
+                At Faith&amp;Bible, your privacy matters. This Privacy Policy explains what personal information we
+                collect, how we use it, and how we protect it when you use faithandbible.com.
+              </p>
 
-                            <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">
-                                1. Coleta de Informações
-                            </h2>
-                            <p className="leading-relaxed mb-6">
-                                Coletamos informações que você nos fornece voluntariamente ao participar de nosso quiz, inscrever-se em nossa newsletter ou entrar em contato conosco. Isso pode incluir seu nome, endereço de e-mail e respostas fornecidas no quiz.
-                            </p>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">1. Information we collect</h2>
+              <p className="leading-relaxed mb-6">
+                We collect information you voluntarily provide when you take the faith quiz, contact us, or sign up for
+                updates. This may include your name, email address, quiz responses, and any message you send us.
+              </p>
+              <p className="leading-relaxed mb-6">
+                Quiz progress and results may be stored in your browser&apos;s local storage on your device so you can
+                continue or unlock paid results on the same browser. We do not use a user account database for quiz
+                sessions unless we clearly tell you otherwise on a specific form.
+              </p>
 
-                            <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">
-                                2. Uso das Informações
-                            </h2>
-                            <p className="leading-relaxed mb-6">
-                                As informações coletadas são utilizadas para:
-                            </p>
-                            <ul className="list-disc list-inside space-y-2 mb-6">
-                                <li>Fornecer resultados personalizados do quiz e orientações espirituais.</li>
-                                <li>Enviar conteúdos relevantes, atualizações e newsletters (caso você tenha optado por recebê-los).</li>
-                                <li>Responder a suas dúvidas e solicitações de contato.</li>
-                                <li>Melhorar a experiência do usuário e o conteúdo de nosso site.</li>
-                            </ul>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">2. How we use information</h2>
+              <p className="leading-relaxed mb-4">We use collected information to:</p>
+              <ul className="list-disc list-inside space-y-2 mb-6">
+                <li>Deliver quiz results and related spiritual growth resources.</li>
+                <li>Process payments through our payment partners (for example, Stripe).</li>
+                <li>Send updates or newsletters only if you opt in.</li>
+                <li>Respond to questions and support requests.</li>
+                <li>Improve site content, performance, and user experience.</li>
+              </ul>
 
-                            <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">
-                                3. Proteção de Dados
-                            </h2>
-                            <p className="leading-relaxed mb-6">
-                                Implementamos uma variedade de medidas de segurança para manter a segurança de suas informações pessoais. Seus dados são armazenados em ambientes seguros e o acesso é limitado a colaboradores autorizados que precisam dessas informações para realizar suas tarefas.
-                            </p>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">3. Data protection</h2>
+              <p className="leading-relaxed mb-6">
+                We use reasonable technical and organizational measures to protect personal information. Access is
+                limited to people who need it to operate Faith&amp;Bible. No method of transmission or storage is 100%
+                secure, but we work to safeguard your data.
+              </p>
 
-                            <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">
-                                4. Compartilhamento com Terceiros
-                            </h2>
-                            <p className="leading-relaxed mb-6">
-                                Não vendemos, trocamos ou transferimos suas informações de identificação pessoal para terceiros sem o seu consentimento, exceto quando necessário para cumprir a lei ou proteger nossos direitos. Podemos utilizar serviços de terceiros confiáveis para nos ajudar a operar nosso site ou conduzir nossos negócios, desde que essas partes concordem em manter essas informações confidenciais.
-                            </p>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">4. Third-party services</h2>
+              <p className="leading-relaxed mb-6">
+                We do not sell your personal information. We may share data with trusted service providers who help us run
+                the site (hosting, email, analytics, or payment processing) only as needed and under confidentiality
+                obligations. Payment details are handled by the payment provider; we do not store full card numbers on
+                our servers.
+              </p>
 
-                            <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">
-                                5. Cookies
-                            </h2>
-                            <p className="leading-relaxed mb-6">
-                                Podemos usar cookies para melhorar sua experiência de navegação. Cookies são pequenos arquivos que um site ou seu provedor de serviços transfere para o disco rígido do seu computador através do seu navegador (se você permitir) que permite que os sistemas do site ou do provedor de serviços reconheçam seu navegador e capturem e lembrem certas informações.
-                            </p>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">5. Cookies</h2>
+              <p className="leading-relaxed mb-6">
+                We may use cookies and similar technologies to remember preferences and understand how visitors use the
+                site. You can control cookies through your browser settings.
+              </p>
 
-                            <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">
-                                6. Seus Direitos
-                            </h2>
-                            <p className="leading-relaxed mb-6">
-                                Você tem o direito de acessar, corrigir ou excluir suas informações pessoais que temos em nosso poder. Se desejar exercer esses direitos, entre em contato conosco.
-                            </p>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">6. Your rights</h2>
+              <p className="leading-relaxed mb-6">
+                Depending on where you live, you may have the right to access, correct, or delete personal information we
+                hold about you. To make a request, email{" "}
+                <a href={`mailto:${SITE_EMAIL}`} className="text-accent hover:underline">
+                  {SITE_EMAIL}
+                </a>{" "}
+                or use our{" "}
+                <Link to="/contact" className="text-accent hover:underline">
+                  contact page
+                </Link>
+                .
+              </p>
 
-                            <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">
-                                7. Alterações nesta Política
-                            </h2>
-                            <p className="leading-relaxed mb-6">
-                                Reservamo-nos o direito de atualizar esta Política de Privacidade a qualquer momento. Quaisquer alterações serão publicadas nesta página com a data de atualização revisada.
-                            </p>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">7. Changes to this policy</h2>
+              <p className="leading-relaxed mb-6">
+                We may update this Privacy Policy from time to time. Changes will be posted on this page with a revised
+                &quot;Last updated&quot; date.
+              </p>
 
-                            <p className="mt-12 text-sm text-text-muted italic">
-                                Se você tiver alguma dúvida sobre nossa Política de Privacidade, entre em contato conosco através da nossa página de Contato.
-                            </p>
-                        </div>
-                    </div>
-                </article>
-
-                <Footer />
+              <p className="mt-12 text-sm text-text-muted italic">
+                Questions about privacy? Contact us at{" "}
+                <a href={`mailto:${SITE_EMAIL}`} className="text-accent hover:underline">
+                  {SITE_EMAIL}
+                </a>
+                .
+              </p>
             </div>
-        </>
-    );
+          </div>
+        </article>
+
+        <Footer />
+      </div>
+    </>
+  );
 }

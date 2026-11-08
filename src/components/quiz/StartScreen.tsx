@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Cross, BookOpen, Clock, Award, CheckCircle } from "lucide-react";
+import { BookOpen, Heart, Sparkles } from "lucide-react";
 
 interface StartScreenProps {
   onStart: () => void;
@@ -7,97 +7,56 @@ interface StartScreenProps {
 
 export function StartScreen({ onStart }: StartScreenProps) {
   return (
-    <div className="w-full max-w-lg mx-auto px-4 animate-fade-in">
-      {/* Hero Section */}
-      <div className="text-center py-8">
-        <div className="inline-flex items-center justify-center gap-2 mb-6">
-          <div className="w-12 h-12 rounded-full bg-gradient-accent flex items-center justify-center animate-float">
-            <Cross className="w-6 h-6 text-accent-foreground" />
-          </div>
-          <div className="w-12 h-12 rounded-full bg-gradient-primary flex items-center justify-center animate-float" style={{ animationDelay: "0.5s" }}>
-            <BookOpen className="w-6 h-6 text-button-text" />
-          </div>
-        </div>
-
-        <h1 className="font-display text-4xl md:text-5xl font-bold text-primary mb-4 leading-tight">
-          Como é a sua{" "}
-          <span className="text-gradient-accent">vivência católica</span>?
-        </h1>
-
-        <p className="text-lg text-text-muted mb-8 max-w-md mx-auto">
-          Descubra como está sua caminhada de fé através deste quiz simples e sincero.
-        </p>
+    <div className="max-w-2xl mx-auto text-center px-4 py-8">
+      <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-accent/10 mb-6">
+        <BookOpen className="w-8 h-8 text-accent" />
       </div>
 
-      {/* Info Card */}
-      <div className="bg-surface rounded-2xl shadow-soft p-6 md:p-8 border border-border/50 mb-8">
-        <h2 className="font-display text-xl text-center text-text mb-6">
-          O que você vai descobrir
-        </h2>
+      <h1 className="font-display text-3xl md:text-4xl font-bold text-text mb-4">
+        How is your{" "}
+        <span className="text-gradient-accent">Protestant faith walk</span>?
+      </h1>
 
-        <div className="space-y-4 mb-8">
-          <div className="flex items-start gap-4">
-            <div className="w-10 h-10 rounded-full bg-accent/20 flex items-center justify-center flex-shrink-0">
-              <CheckCircle className="w-5 h-5 text-accent" />
-            </div>
-            <div>
-              <h3 className="font-semibold text-text">Diagnóstico da sua Fé</h3>
-              <p className="text-sm text-text-muted">
-                Avalie sua participação na vida sacramental da Igreja
-              </p>
-            </div>
-          </div>
+      <p className="text-lg text-text-muted mb-10 leading-relaxed">
+        Discover where you stand in Scripture, prayer, and discipleship through this honest, Scripture-minded
+        assessment.
+      </p>
 
-          <div className="flex items-start gap-4">
-            <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
-              <Award className="w-5 h-5 text-primary" />
-            </div>
-            <div>
-              <h3 className="font-semibold text-text">Seu Nível de Praticante</h3>
-              <p className="text-sm text-text-muted">
-                Descubra onde você está na sua jornada espiritual
-              </p>
-            </div>
-          </div>
+      <h2 className="text-left text-sm font-semibold uppercase tracking-wide text-text-muted mb-4">
+        What you will discover
+      </h2>
 
-          <div className="flex items-start gap-4">
-            <div className="w-10 h-10 rounded-full bg-accent/20 flex items-center justify-center flex-shrink-0">
-              <BookOpen className="w-5 h-5 text-accent" />
-            </div>
-            <div>
-              <h3 className="font-semibold text-text">Guia Exclusivo</h3>
-              <p className="text-sm text-text-muted">
-                Receba dicas personalizadas para crescer na fé
-              </p>
-            </div>
+      <div className="grid gap-4 text-left mb-10">
+        <div className="flex gap-4 p-4 rounded-xl bg-surface border border-border/50">
+          <Heart className="w-6 h-6 text-accent shrink-0 mt-0.5" />
+          <div>
+            <h3 className="font-semibold text-text">Faith snapshot</h3>
+            <p className="text-sm text-text-muted">
+              See how you engage Scripture, prayer, and church community today.
+            </p>
           </div>
         </div>
-
-        {/* Quiz Info */}
-        <div className="flex items-center justify-center gap-6 py-4 border-y border-border mb-6">
-          <div className="flex items-center gap-2 text-text-muted">
-            <Clock className="w-4 h-4" />
-            <span className="text-sm">~5 minutos</span>
-          </div>
-          <div className="w-px h-4 bg-border" />
-          <div className="flex items-center gap-2 text-text-muted">
-            <CheckCircle className="w-4 h-4" />
-            <span className="text-sm">30 perguntas</span>
+        <div className="flex gap-4 p-4 rounded-xl bg-surface border border-border/50">
+          <Sparkles className="w-6 h-6 text-accent shrink-0 mt-0.5" />
+          <div>
+            <h3 className="font-semibold text-text">Growth level</h3>
+            <p className="text-sm text-text-muted">Find where you are on your spiritual journey.</p>
           </div>
         </div>
-
-        <Button
-          onClick={onStart}
-          size="lg"
-          className="w-full h-14 bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold text-lg shadow-glow transition-all duration-300"
-        >
-          Começar o Quiz
-        </Button>
-
-        <p className="text-xs text-center text-text-muted mt-4">
-          Suas respostas são confidenciais e não serão compartilhadas.
-        </p>
+        <div className="flex gap-4 p-4 rounded-xl bg-surface border border-border/50">
+          <BookOpen className="w-6 h-6 text-accent shrink-0 mt-0.5" />
+          <div>
+            <h3 className="font-semibold text-text">Next steps</h3>
+            <p className="text-sm text-text-muted">Get practical guidance to grow in Christ-centered living.</p>
+          </div>
+        </div>
       </div>
+
+      <Button onClick={onStart} size="lg" className="w-full sm:w-auto px-10 py-6 text-base font-semibold">
+        Start the quiz
+      </Button>
+
+      <p className="text-xs text-text-muted mt-6">Your answers stay private on this device and are never sold.</p>
     </div>
   );
 }

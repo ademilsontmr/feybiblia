@@ -1,6 +1,9 @@
 import { Helmet } from "react-helmet-async";
 import { Navbar } from "@/components/landing/Navbar";
 import { HeroSection } from "@/components/landing/HeroSection";
+import { PillarsSection } from "@/components/landing/PillarsSection";
+import { BlogPreviewSection } from "@/components/landing/BlogPreviewSection";
+import { FeaturedGuidesSection } from "@/components/landing/FeaturedGuidesSection";
 import { BenefitsSection } from "@/components/landing/BenefitsSection";
 import { HowItWorksSection } from "@/components/landing/HowItWorksSection";
 import { TestimonialsSection } from "@/components/landing/TestimonialsSection";
@@ -11,25 +14,40 @@ const Index = () => {
   return (
     <>
       <Helmet>
-        <title>Quiz: Como é a sua vivência católica? | Bom Católico</title>
-        <meta name="description" content="Descubra como está sua caminhada de fé através deste quiz simples e sincero. Avalie sua participação na vida sacramental da Igreja Católica." />
-        <meta name="keywords" content="quiz católico, fé católica, vida cristã, sacramentos, missa, oração, terço, confissão, teste de fé, avaliação espiritual" />
-        <link rel="canonical" href="https://bomcatolico.com.br/" />
-        <meta property="og:title" content="Quiz: Como é a sua vivência católica?" />
-        <meta property="og:description" content="Descubra como está sua caminhada de fé através deste quiz simples e sincero." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://bomcatolico.com.br/" />
+        <title>Faith&Bible | Protestant Bible, Prayers, Devotionals & Study Guides</title>
+        <meta
+          name="description"
+          content="English Protestant resources: the Holy Bible (66 books), Christian prayers, daily devotionals, Bible study, Reformation teaching, and Christian living—optimized for search and discipleship."
+        />
+        <meta
+          name="keywords"
+          content="Protestant Bible, Bible study online, Christian prayers, daily devotional English, Five Solas, Christian living"
+        />
+        <link rel="canonical" href="https://faithandbible.com/" />
+        <meta
+          property="og:title"
+          content="Faith&Bible | Protestant Bible, Prayers & Bible Study"
+        />
+        <meta
+          property="og:description"
+          content="Six pillars of Scripture-first Protestant faith: Bible, prayer, devotionals, study, Reformation beliefs, and everyday Christian life."
+        />
+        <meta property="og:url" content="https://faithandbible.com/" />
+        <meta name="twitter:card" content="summary_large_image" />
       </Helmet>
       <div className="min-h-screen bg-background">
-      <Navbar />
-      <main>
-        <HeroSection />
-        <BenefitsSection />
-        <HowItWorksSection />
-        <TestimonialsSection />
-        <FinalCTASection />
-      </main>
-      <Footer />
+        <Navbar />
+        <main>
+          <HeroSection />
+          <PillarsSection />
+          <BlogPreviewSection />
+          <FeaturedGuidesSection />
+          <BenefitsSection />
+          <HowItWorksSection />
+          <TestimonialsSection />
+          <FinalCTASection />
+        </main>
+        <Footer />
       </div>
     </>
   );

@@ -1,73 +1,69 @@
-import { Heart, Target, BookOpen, Users, Star, Trophy } from "lucide-react";
+import { BookOpen, Heart, Scroll, Search, Sparkles, Users } from "lucide-react";
 
 const benefits = [
   {
-    icon: Target,
-    title: "Diagnóstico Completo",
-    description: "Avalie sua participação na vida sacramental, oração e devoções da Igreja Católica.",
-  },
-  {
-    icon: Star,
-    title: "Classificação Personalizada",
-    description: "Descubra seu nível de praticante: de 'Início da Jornada' a 'Católico Exemplar'.",
-  },
-  {
     icon: BookOpen,
-    title: "Guia Exclusivo",
-    description: "Receba um PDF com orações, devoções e dicas práticas para crescer na fé.",
+    title: "Holy Bible first",
+    description:
+      "Every pillar points back to the 66-book Protestant canon and Christ-centered reading.",
+  },
+  {
+    icon: Search,
+    title: "SEO-friendly structure",
+    description:
+      "Clear URLs, titles, and meta descriptions aligned with how people search on Google and Bing.",
+  },
+  {
+    icon: Scroll,
+    title: "Bible study depth",
+    description: "Book guides, doctrines, and topical studies without Catholic sacramental framework.",
   },
   {
     icon: Heart,
-    title: "Reflexão Espiritual",
-    description: "30 perguntas que vão te fazer refletir sobre sua relação com Deus e a Igreja.",
+    title: "Prayer & devotionals",
+    description: "Daily habits and Scripture-based prayers for real life—not rote tradition alone.",
   },
   {
     icon: Users,
-    title: "Comunidade de Fé",
-    description: "Faça parte de milhares de católicos buscando viver melhor sua fé.",
+    title: "Protestant clarity",
+    description: "Reformation history, denominations, and beliefs explained in plain English.",
   },
   {
-    icon: Trophy,
-    title: "Acompanhamento",
-    description: "Receba conteúdos exclusivos para continuar sua jornada espiritual.",
+    icon: Sparkles,
+    title: "Christian living",
+    description: "Marriage, parenting, work, and mental health under biblical teaching.",
   },
 ];
 
 export function BenefitsSection() {
   return (
-    <section id="beneficios" className="py-20 md:py-32 bg-secondary/30">
-      <div className="container mx-auto px-4">
-        {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
-          <span className="text-accent font-semibold text-sm uppercase tracking-wider">
-            Por que fazer o quiz?
-          </span>
-          <h2 className="font-display text-3xl md:text-4xl font-bold text-primary mt-3 mb-4">
-            Conheça os Benefícios
+    <section id="benefits" className="px-4 py-16 md:py-24">
+      <div className="mx-auto max-w-6xl">
+        <div className="mx-auto mb-12 max-w-2xl text-center">
+          <h2 className="font-display text-3xl font-bold text-primary md:text-4xl">
+            Why Faith&amp;Bible?
           </h2>
-          <p className="text-text-muted text-lg">
-            Mais do que um quiz, uma oportunidade de refletir e crescer na sua vida cristã.
+          <p className="mt-4 text-text-muted">
+            A Protestant, English-first site organized for discovery, discipleship, and search visibility.
           </p>
         </div>
 
-        {/* Benefits Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {benefits.map((benefit, index) => (
-            <div
-              key={index}
-              className="bg-surface rounded-2xl p-6 border border-border/50 shadow-soft hover:shadow-lg transition-all duration-300 hover:-translate-y-1 group"
-            >
-              <div className="w-14 h-14 rounded-xl bg-gradient-accent flex items-center justify-center mb-5 group-hover:shadow-glow transition-shadow">
-                <benefit.icon className="w-7 h-7 text-accent-foreground" />
-              </div>
-              <h3 className="font-display text-xl font-semibold text-text mb-3">
-                {benefit.title}
-              </h3>
-              <p className="text-text-muted leading-relaxed">
-                {benefit.description}
-              </p>
-            </div>
-          ))}
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {benefits.map((benefit) => {
+            const Icon = benefit.icon;
+            return (
+              <article
+                key={benefit.title}
+                className="rounded-2xl border border-border bg-surface p-6 shadow-sm"
+              >
+                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                  <Icon className="h-5 w-5" />
+                </div>
+                <h3 className="mt-4 font-display text-lg font-semibold text-primary">{benefit.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-text-muted">{benefit.description}</p>
+              </article>
+            );
+          })}
         </div>
       </div>
     </section>

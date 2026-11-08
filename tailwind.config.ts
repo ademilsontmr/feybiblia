@@ -54,6 +54,7 @@ export default {
           muted: "hsl(var(--accent-muted))",
           foreground: "hsl(var(--accent-foreground))",
         },
+        gold: "hsl(var(--gold))",
         
         /* Status tokens */
         success: {

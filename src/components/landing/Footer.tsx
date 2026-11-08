@@ -1,99 +1,81 @@
+import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
-import { Cross, Instagram, Youtube, Mail } from "lucide-react";
+import { Heart } from "lucide-react";
+import { BrandLogo } from "@/components/BrandLogo";
+import { SITE_EMAIL, SITE_NAME } from "@/lib/site";
+import { FOOTER_LEGAL_LINKS, FOOTER_QUIZ_LINKS, FOOTER_TAGLINE } from "@/lib/siteNav";
+import { cn } from "@/lib/utils";
+
+function FooterLinkColumn({
+  title,
+  children,
+  className,
+}: {
+  title: string;
+  children: ReactNode;
+  className?: string;
+}) {
+  return (
+    <div className={cn("flex h-full min-w-[9.5rem] flex-col", className)}>
+      <h4 className="mb-4 min-h-[1.75rem] text-center font-display text-lg font-semibold leading-tight md:text-left">
+        {title}
+      </h4>
+      <ul className="space-y-2.5 text-left text-sm text-button-text/70">{children}</ul>
+    </div>
+  );
+}
 
 export function Footer() {
   return (
-    <footer className="bg-primary text-button-text py-12">
-      <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-          {/* Brand */}
-          <div className="md:col-span-2">
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 rounded-full bg-accent flex items-center justify-center">
-                <Cross className="w-5 h-5 text-button-text" />
-              </div>
-              <span className="font-display text-2xl font-bold">Bom Católico</span>
-            </div>
-            <p className="text-button-text/70 max-w-md mb-6">
-              Ajudando católicos a viverem sua fé de forma mais profunda e consciente.
-              Conteúdos, orações e ferramentas para sua caminhada espiritual.
+    <footer className="bg-primary px-4 py-14 text-button-text">
+      <div className="mx-auto max-w-6xl">
+        <div className="flex flex-col items-center gap-12 md:flex-row md:items-start md:justify-between md:gap-10">
+          <div className="flex w-full max-w-sm flex-col items-center text-center md:items-start md:text-left">
+            <BrandLogo variant="onDark" className="mb-4 self-center md:self-start" />
+            <p className="mb-3 text-sm leading-relaxed text-button-text/70">{FOOTER_TAGLINE}</p>
+            <p className="text-sm text-button-text/70">
+              <a href={`mailto:${SITE_EMAIL}`} className="hover:text-button-text break-all">
+                {SITE_EMAIL}
+              </a>
             </p>
-            <div className="flex gap-4">
-              <a
-                href="#"
-                className="w-10 h-10 rounded-full bg-button-text/10 flex items-center justify-center hover:bg-button-text/20 transition-colors"
-              >
-                <Instagram className="w-5 h-5" />
-              </a>
-              <a
-                href="#"
-                className="w-10 h-10 rounded-full bg-button-text/10 flex items-center justify-center hover:bg-button-text/20 transition-colors"
-              >
-                <Youtube className="w-5 h-5" />
-              </a>
-              <a
-                href="#"
-                className="w-10 h-10 rounded-full bg-button-text/10 flex items-center justify-center hover:bg-button-text/20 transition-colors"
-              >
-                <Mail className="w-5 h-5" />
-              </a>
-            </div>
           </div>
 
-          {/* Links */}
-          <div>
-            <h4 className="font-semibold mb-4">Quiz</h4>
-            <ul className="space-y-2 text-button-text/70">
-              <li>
-                <Link to="/quiz" className="hover:text-button-text transition-colors">
-                  Fazer o Quiz
-                </Link>
-              </li>
-              <li>
-                <a href="#como-funciona" className="hover:text-button-text transition-colors">
-                  Como Funciona
-                </a>
-              </li>
-              <li>
-                <a href="#depoimentos" className="hover:text-button-text transition-colors">
-                  Depoimentos
-                </a>
-              </li>
-              <li>
-                <Link to="/blog" className="hover:text-button-text transition-colors">
-                  Blog
-                </Link>
-              </li>
-            </ul>
-          </div>
+          <div className="grid w-full grid-cols-2 items-stretch gap-x-12 gap-y-10 sm:max-w-md sm:gap-x-16 md:ml-auto md:w-auto md:max-w-none md:gap-x-20 lg:gap-x-28 lg:pr-2">
+            <FooterLinkColumn title="Quiz">
+              {FOOTER_QUIZ_LINKS.map((item) => (
+                <li key={item.label}>
+                  <Link
+                    to={item.to}
+                    state={item.startFresh ? { startFresh: true } : undefined}
+                    className={cn(
+                      "hover:text-button-text",
+                      item.accent && "font-medium text-accent hover:text-accent/90"
+                    )}
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </FooterLinkColumn>
 
-          {/* Legal */}
-          <div>
-            <h4 className="font-semibold mb-4">Legal</h4>
-            <ul className="space-y-2 text-button-text/70">
-              <li>
-                <Link to="/termos" className="hover:text-button-text transition-colors">
-                  Termos de Uso
-                </Link>
-              </li>
-              <li>
-                <Link to="/privacidade" className="hover:text-button-text transition-colors">
-                  Política de Privacidade
-                </Link>
-              </li>
-              <li>
-                <Link to="/contato" className="hover:text-button-text transition-colors">
-                  Contato
-                </Link>
-              </li>
-            </ul>
+            <FooterLinkColumn title="Legal">
+              {FOOTER_LEGAL_LINKS.map((item) => (
+                <li key={item.label}>
+                  <Link to={item.to} className="hover:text-button-text">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </FooterLinkColumn>
           </div>
         </div>
 
-        <div className="border-t border-button-text/20 mt-12 pt-8 text-center text-sm text-button-text/60">
-          <p>© 2024 Bom Católico. Todos os direitos reservados.</p>
-          <p className="mt-2">
-            Feito com ❤️ para a glória de Deus
+        <div className="mt-12 border-t border-button-text/15 pt-8 text-center text-sm text-button-text/55">
+          <p>
+            © {new Date().getFullYear()} {SITE_NAME}. All rights reserved.
+          </p>
+          <p className="mt-2 inline-flex items-center justify-center gap-1.5">
+            Made with <Heart className="h-3.5 w-3.5 fill-accent text-accent" aria-hidden /> for the glory of God
           </p>
         </div>
       </div>

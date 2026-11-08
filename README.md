@@ -60,6 +60,16 @@ This project is built with:
 - shadcn-ui
 - Tailwind CSS
 
+## Faith&Bible — runtime architecture
+
+The public site is **English-only** and **does not use Supabase or a server database**.
+
+- **Quiz → checkout → results** runs entirely in the browser via `localStorage` (`src/lib/quizStorage.ts`).
+- **Paid unlock** uses a **Stripe Payment Link** (`VITE_STRIPE_PAYMENT_LINK_URL` in `.env`; see `.env.example`). After payment, Stripe redirects to `/payment-success`, which marks the session as paid and sends the user to `/quiz-results`.
+- **Donations** use configurable Stripe and PayPal links (`src/lib/donateConfig.ts`).
+
+There is no `supabase/` folder in this repo; legacy edge functions and migrations were removed. Contact: `smartxdigitalx@gmail.com` (`SITE_EMAIL` in `src/lib/site.ts`).
+
 ## How can I deploy this project?
 
 Simply open [Lovable](https://lovable.dev/projects/b6a1f5aa-391f-4e76-b973-d57710d35f5c) and click on Share -> Publish.

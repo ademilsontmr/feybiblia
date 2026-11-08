@@ -1,115 +1,104 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Cross, Menu, X } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { BrandLogo } from "@/components/BrandLogo";
+import { DONATE_NAV_LINK, MAIN_NAV_LINKS, QUIZ_CTA } from "@/lib/siteNav";
+import { cn } from "@/lib/utils";
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
-  const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
-    setIsOpen(false);
-  };
-
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-lg border-b border-border/50">
-      <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between h-16">
-          {/* Logo */}
-          <Link to="/" className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-full bg-gradient-accent flex items-center justify-center">
-              <Cross className="w-4 h-4 text-button-text" />
-            </div>
-            <span className="font-display text-xl font-bold text-accent">Bom Católico</span>
-          </Link>
-
-          {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-8">
-            <button
-              onClick={() => scrollToSection("beneficios")}
-              className="text-text-muted hover:text-text transition-colors"
-            >
-              Benefícios
-            </button>
-            <button
-              onClick={() => scrollToSection("como-funciona")}
-              className="text-text-muted hover:text-text transition-colors"
-            >
-              Como Funciona
-            </button>
-            <button
-              onClick={() => scrollToSection("depoimentos")}
-              className="text-text-muted hover:text-text transition-colors"
-            >
-              Depoimentos
-            </button>
-            <Link
-              to="/blog"
-              className="text-text-muted hover:text-text transition-colors"
-            >
-              Blog
-            </Link>
-            <Link to="/quiz">
-              <Button className="bg-gradient-accent hover:opacity-90 text-button-text font-semibold">
-                Fazer o Quiz
-              </Button>
-            </Link>
-          </div>
-
-          {/* Mobile Menu Button */}
-          <button
-            className="md:hidden p-2"
-            onClick={() => setIsOpen(!isOpen)}
-          >
-            {isOpen ? (
-              <X className="w-6 h-6 text-text" />
-            ) : (
-              <Menu className="w-6 h-6 text-text" />
-            )}
-          </button>
+    <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
+      <div className="mx-auto flex h-16 max-w-6xl items-center gap-4 px-4 lg:grid lg:grid-cols-[auto_1fr_auto] lg:gap-6">
+        <div className="shrink-0 justify-self-start">
+          <BrandLogo />
         </div>
 
-        {/* Mobile Navigation */}
-        {isOpen && (
-          <div className="md:hidden py-4 border-t border-border/50 animate-fade-in">
-            <div className="flex flex-col gap-4">
-              <button
-                onClick={() => scrollToSection("beneficios")}
-                className="text-left py-2 text-text-muted hover:text-text transition-colors"
-              >
-                Benefícios
-              </button>
-              <button
-                onClick={() => scrollToSection("como-funciona")}
-                className="text-left py-2 text-text-muted hover:text-text transition-colors"
-              >
-                Como Funciona
-              </button>
-              <button
-                onClick={() => scrollToSection("depoimentos")}
-                className="text-left py-2 text-text-muted hover:text-text transition-colors"
-              >
-                Depoimentos
-              </button>
+        <nav aria-label="Main" className="hidden lg:flex lg:justify-center">
+          <ul className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-sm font-medium">
+            {MAIN_NAV_LINKS.map((item) => (
+              <li key={item.to}>
+                <Link to={item.to} className="text-foreground/80 transition-colors hover:text-primary">
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+            <li>
               <Link
-                to="/blog"
-                className="text-left py-2 text-text-muted hover:text-text transition-colors"
+                to={DONATE_NAV_LINK.to}
+                className="font-medium text-accent transition-colors hover:text-accent/80"
+              >
+                {DONATE_NAV_LINK.label}
+              </Link>
+            </li>
+          </ul>
+        </nav>
+
+        <div className="ml-auto flex items-center justify-end gap-2 lg:ml-0">
+          <Link
+            to={QUIZ_CTA.to}
+            state={QUIZ_CTA.startFresh ? { startFresh: true } : undefined}
+            className={cn(
+              "hidden rounded-full bg-gradient-accent px-3.5 py-1.5 text-sm font-semibold text-accent-foreground shadow-sm transition hover:opacity-90 sm:inline-flex"
+            )}
+          >
+            {QUIZ_CTA.label}
+          </Link>
+          <Link
+            to={QUIZ_CTA.to}
+            state={{ startFresh: true }}
+            className="rounded-full bg-gradient-accent px-3 py-1.5 text-xs font-semibold text-accent-foreground sm:hidden"
+          >
+            Quiz
+          </Link>
+          <button
+            type="button"
+            className="min-h-11 min-w-11 rounded-md border border-border px-3 text-sm text-foreground lg:hidden"
+            aria-expanded={isOpen}
+            aria-controls="mobile-nav"
+            onClick={() => setIsOpen((open) => !open)}
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+
+      {isOpen && (
+        <nav id="mobile-nav" aria-label="Mobile" className="border-t border-border lg:hidden">
+          <ul className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-3 text-sm font-medium">
+            {MAIN_NAV_LINKS.map((item) => (
+              <li key={item.to}>
+                <Link
+                  to={item.to}
+                  className="block py-2.5 text-center text-foreground/80 transition-colors hover:text-primary"
+                  onClick={() => setIsOpen(false)}
+                >
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link
+                to={DONATE_NAV_LINK.to}
+                className="block py-2.5 text-center font-medium text-accent"
                 onClick={() => setIsOpen(false)}
               >
-                Blog
+                {DONATE_NAV_LINK.label}
               </Link>
-              <Link to="/quiz" onClick={() => setIsOpen(false)}>
-                <Button className="w-full bg-gradient-accent hover:opacity-90 text-button-text font-semibold">
-                  Fazer o Quiz
-                </Button>
+            </li>
+            <li>
+              <Link
+                to={QUIZ_CTA.to}
+                state={{ startFresh: true }}
+                className="block py-2.5 text-center font-semibold text-primary"
+                onClick={() => setIsOpen(false)}
+              >
+                {QUIZ_CTA.label}
               </Link>
-            </div>
-          </div>
-        )}
-      </div>
-    </nav>
+            </li>
+          </ul>
+        </nav>
+      )}
+    </header>
   );
 }

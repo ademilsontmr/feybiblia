@@ -1,161 +1,158 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
-import { Cross, ArrowLeft, Mail, Instagram, Youtube, Send } from "lucide-react";
+import { ArrowLeft, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/landing/Footer";
+import { Navbar } from "@/components/landing/Navbar";
+import { SITE_EMAIL } from "@/lib/site";
 
 export default function Contact() {
-    return (
-        <>
-            <Helmet>
-                <title>Contato | Bom Católico</title>
-                <meta name="description" content="Entre em contato com a equipe do Bom Católico. Estamos aqui para ouvir suas sugestões, dúvidas e partilhas sobre a fé." />
-                <link rel="canonical" href="https://bomcatolico.com.br/contato" />
-            </Helmet>
+  return (
+    <>
+      <Helmet>
+        <title>Contact | Faith&Bible</title>
+        <meta
+          name="description"
+          content="Contact the Faith&amp;Bible team—questions about Protestant Bible resources, prayers, devotionals, and study guides."
+        />
+        <meta
+          property="og:description"
+          content="Contact Faith&amp;Bible for Bible resources, prayer guides, and Protestant study content."
+        />
+        <meta
+          name="twitter:description"
+          content="Contact Faith&amp;Bible for Bible resources, prayer guides, and Protestant study content."
+        />
+        <link rel="canonical" href="https://faithandbible.com/contact" />
+        <meta property="og:url" content="https://faithandbible.com/contact" />
+      </Helmet>
 
-            <div className="min-h-screen bg-background">
-                <header className="bg-primary text-button-text py-4">
-                    <div className="container mx-auto px-4 flex items-center justify-between">
-                        <Link to="/" className="flex items-center gap-2">
-                            <div className="w-10 h-10 rounded-full bg-accent flex items-center justify-center">
-                                <Cross className="w-5 h-5 text-button-text" />
-                            </div>
-                            <span className="font-display text-xl font-bold">Bom Católico</span>
-                        </Link>
-                        <Link to="/quiz">
-                            <Button variant="secondary" size="sm">
-                                Fazer o Quiz
-                            </Button>
-                        </Link>
-                    </div>
-                </header>
+      <div className="min-h-screen bg-background">
+        <Navbar />
 
-                <div className="bg-background-muted/50 py-3">
-                    <div className="container mx-auto px-4">
-                        <nav className="flex items-center gap-2 text-sm text-text-muted">
-                            <Link to="/" className="hover:text-accent">Home</Link>
-                            <span>/</span>
-                            <span className="text-text">Contato</span>
-                        </nav>
-                    </div>
+        <div className="bg-background-muted/50 py-3">
+          <div className="container mx-auto px-4">
+            <nav className="flex items-center gap-2 text-sm text-text-muted">
+              <Link to="/" className="hover:text-accent">
+                Home
+              </Link>
+              <span>/</span>
+              <span className="text-text">Contact</span>
+            </nav>
+          </div>
+        </div>
+
+        <article className="py-12">
+          <div className="container mx-auto px-4 max-w-4xl">
+            <Link to="/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
+              <ArrowLeft className="w-4 h-4" />
+              Back to home
+            </Link>
+
+            <header className="mb-12">
+              <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">
+                Contact us
+              </h1>
+              <p className="text-xl text-text-muted leading-relaxed">
+                Questions, suggestions, or feedback about Faith&amp;Bible? We would love to hear from you.
+              </p>
+            </header>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+              <div className="space-y-6">
+                <div className="p-6 bg-surface rounded-2xl border border-border/50">
+                  <h2 className="font-display text-lg font-bold text-text mb-2">Email</h2>
+                  <p className="text-text-muted text-sm mb-3">
+                    Write to us directly—we read every message.
+                  </p>
+                  <a
+                    href={`mailto:${SITE_EMAIL}`}
+                    className="text-accent font-medium hover:underline break-all"
+                  >
+                    {SITE_EMAIL}
+                  </a>
                 </div>
+                <div className="p-6 bg-surface rounded-2xl border border-border/50">
+                  <h3 className="font-display text-lg font-bold text-text mb-2">Response times</h3>
+                  <p className="text-text-muted text-sm">
+                    We reply Monday through Friday. Most messages receive a reply within two business days.
+                  </p>
+                </div>
+              </div>
 
-                <article className="py-12">
-                    <div className="container mx-auto px-4 max-w-4xl">
-                        <Link to="/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
-                            <ArrowLeft className="w-4 h-4" />
-                            Voltar para Home
-                        </Link>
-
-                        <header className="mb-12">
-                            <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">
-                                Entre em Contato
-                            </h1>
-                            <p className="text-xl text-text-muted leading-relaxed">
-                                Tem alguma dúvida, sugestão ou gostaria de partilhar algo conosco?
-                                Estamos à disposição para ouvir você.
-                            </p>
-                        </header>
-
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-                            {/* Contact Info */}
-                            <div>
-                                <h2 className="font-display text-2xl font-bold text-text mb-6">Informações de Contato</h2>
-                                <div className="space-y-6">
-                                    <div className="flex items-start gap-4">
-                                        <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center shrink-0">
-                                            <Mail className="w-6 h-6 text-accent" />
-                                        </div>
-                                        <div>
-                                            <h3 className="font-semibold text-text">E-mail</h3>
-                                            <p className="text-text-muted">contato@bomcatolico.com.br</p>
-                                        </div>
-                                    </div>
-
-                                    <div className="flex items-start gap-4">
-                                        <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center shrink-0">
-                                            <Instagram className="w-6 h-6 text-accent" />
-                                        </div>
-                                        <div>
-                                            <h3 className="font-semibold text-text">Instagram</h3>
-                                            <p className="text-text-muted">@bomcatolico</p>
-                                        </div>
-                                    </div>
-
-                                    <div className="flex items-start gap-4">
-                                        <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center shrink-0">
-                                            <Youtube className="w-6 h-6 text-accent" />
-                                        </div>
-                                        <div>
-                                            <h3 className="font-semibold text-text">YouTube</h3>
-                                            <p className="text-text-muted">Bom Católico</p>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div className="mt-12 p-6 bg-surface rounded-2xl border border-border/50">
-                                    <h3 className="font-display text-lg font-bold text-text mb-2">Horário de Atendimento</h3>
-                                    <p className="text-text-muted text-sm">
-                                        Nossa equipe responde às mensagens de segunda a sexta-feira, das 09h às 18h.
-                                        Tentamos responder a todos em até 48 horas úteis.
-                                    </p>
-                                </div>
-                            </div>
-
-                            {/* Contact Form */}
-                            <div className="bg-surface p-8 rounded-2xl border border-border/50 shadow-sm">
-                                <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
-                                    <div>
-                                        <label htmlFor="name" className="block text-sm font-medium text-text mb-1">Nome Completo</label>
-                                        <input
-                                            type="text"
-                                            id="name"
-                                            className="w-full px-4 py-2 rounded-lg border border-border bg-background focus:ring-2 focus:ring-accent focus:border-transparent transition-all outline-none"
-                                            placeholder="Seu nome"
-                                        />
-                                    </div>
-                                    <div>
-                                        <label htmlFor="email" className="block text-sm font-medium text-text mb-1">E-mail</label>
-                                        <input
-                                            type="email"
-                                            id="email"
-                                            className="w-full px-4 py-2 rounded-lg border border-border bg-background focus:ring-2 focus:ring-accent focus:border-transparent transition-all outline-none"
-                                            placeholder="seu@email.com"
-                                        />
-                                    </div>
-                                    <div>
-                                        <label htmlFor="subject" className="block text-sm font-medium text-text mb-1">Assunto</label>
-                                        <select
-                                            id="subject"
-                                            className="w-full px-4 py-2 rounded-lg border border-border bg-background focus:ring-2 focus:ring-accent focus:border-transparent transition-all outline-none"
-                                        >
-                                            <option value="duvida">Dúvida</option>
-                                            <option value="sugestao">Sugestão</option>
-                                            <option value="parceria">Parceria</option>
-                                            <option value="outro">Outro</option>
-                                        </select>
-                                    </div>
-                                    <div>
-                                        <label htmlFor="message" className="block text-sm font-medium text-text mb-1">Mensagem</label>
-                                        <textarea
-                                            id="message"
-                                            rows={4}
-                                            className="w-full px-4 py-2 rounded-lg border border-border bg-background focus:ring-2 focus:ring-accent focus:border-transparent transition-all outline-none resize-none"
-                                            placeholder="Como podemos ajudar?"
-                                        ></textarea>
-                                    </div>
-                                    <Button className="w-full bg-accent hover:bg-accent/90 text-button-text font-semibold gap-2 py-6">
-                                        <Send className="w-4 h-4" />
-                                        Enviar Mensagem
-                                    </Button>
-                                </form>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <Footer />
+              <div className="bg-surface p-8 rounded-2xl border border-border/50 shadow-sm">
+                <form
+                  className="space-y-4"
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                  }}
+                >
+                  <div>
+                    <label htmlFor="name" className="block text-sm font-medium text-text mb-1">
+                      Full name
+                    </label>
+                    <input
+                      type="text"
+                      id="name"
+                      className="w-full px-4 py-2 rounded-lg border border-border bg-background focus:ring-2 focus:ring-accent focus:border-transparent transition-all outline-none"
+                      placeholder="Your name"
+                    />
+                  </div>
+                  <div>
+                    <label htmlFor="email" className="block text-sm font-medium text-text mb-1">
+                      Email
+                    </label>
+                    <input
+                      type="email"
+                      id="email"
+                      className="w-full px-4 py-2 rounded-lg border border-border bg-background focus:ring-2 focus:ring-accent focus:border-transparent transition-all outline-none"
+                      placeholder="you@email.com"
+                    />
+                  </div>
+                  <div>
+                    <label htmlFor="subject" className="block text-sm font-medium text-text mb-1">
+                      Subject
+                    </label>
+                    <select
+                      id="subject"
+                      className="w-full px-4 py-2 rounded-lg border border-border bg-background focus:ring-2 focus:ring-accent focus:border-transparent transition-all outline-none"
+                    >
+                      <option value="question">Question</option>
+                      <option value="suggestion">Suggestion</option>
+                      <option value="partnership">Partnership</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label htmlFor="message" className="block text-sm font-medium text-text mb-1">
+                      Message
+                    </label>
+                    <textarea
+                      id="message"
+                      rows={4}
+                      className="w-full px-4 py-2 rounded-lg border border-border bg-background focus:ring-2 focus:ring-accent focus:border-transparent transition-all outline-none resize-none"
+                      placeholder="How can we help?"
+                    />
+                  </div>
+                  <p className="text-xs text-text-muted">
+                    This form is for your convenience. For a faster reply, email us at{" "}
+                    <a href={`mailto:${SITE_EMAIL}`} className="text-accent hover:underline">
+                      {SITE_EMAIL}
+                    </a>
+                    .
+                  </p>
+                  <Button className="w-full bg-accent hover:bg-accent/90 text-button-text font-semibold gap-2 py-6">
+                    <Send className="w-4 h-4" />
+                    Send message
+                  </Button>
+                </form>
+              </div>
             </div>
-        </>
-    );
+          </div>
+        </article>
+
+        <Footer />
+      </div>
+    </>
+  );
 }

@@ -1,88 +1,75 @@
-import { Star, Quote } from "lucide-react";
-const testimonials = [{
-  name: "Maria Fernanda",
-  location: "São Paulo, SP",
-  rating: 5,
-  text: "O quiz me fez perceber que preciso voltar a rezar o terço diariamente. Muito edificante!",
-  level: "Católico em Crescimento"
-}, {
-  name: "José Roberto",
-  location: "Rio de Janeiro, RJ",
-  rating: 5,
-  text: "Excelente ferramenta para fazer um exame de consciência sobre nossa vida de fé. Recomendo!",
-  level: "Católico Comprometido"
-}, {
-  name: "Ana Carolina",
-  location: "Belo Horizonte, MG",
-  rating: 5,
-  text: "O guia que recebi está me ajudando muito a organizar minha vida de oração. Gratidão!",
-  level: "Católico Praticante Exemplar"
-}, {
-  name: "Pedro Henrique",
-  location: "Curitiba, PR",
-  rating: 5,
-  text: "Fiquei surpreso com o resultado! Me motivou a participar mais da vida da minha paróquia.",
-  level: "Católico em Busca"
-}, {
-  name: "Lucia Helena",
-  location: "Porto Alegre, RS",
-  rating: 5,
-  text: "As perguntas são muito bem elaboradas. Me fizeram refletir profundamente sobre minha fé.",
-  level: "Católico Comprometido"
-}, {
-  name: "Francisco Carlos",
-  location: "Fortaleza, CE",
-  rating: 5,
-  text: "Compartilhei com meu grupo de oração. Todos amaram e estão usando para crescer na fé!",
-  level: "Católico Praticante Exemplar"
-}];
+import { Quote, Star } from "lucide-react";
+
+const testimonials = [
+  {
+    name: "Rachel M.",
+    location: "Texas, USA",
+    text: "Finally a site that explains the Protestant Bible without extra books—clear and searchable.",
+  },
+  {
+    name: "David K.",
+    location: "Georgia, USA",
+    text: "The Lord's Prayer breakdown helped our small group. Great for newcomers.",
+  },
+  {
+    name: "Emily S.",
+    location: "Ohio, USA",
+    text: "Daily devotional articles are short enough for breakfast and still Scripture-heavy.",
+  },
+  {
+    name: "James T.",
+    location: "North Carolina, USA",
+    text: "Five Solas page answered what I was googling after visiting a Reformed church.",
+  },
+  {
+    name: "Michelle A.",
+    location: "Florida, USA",
+    text: "John study guide saved me hours prepping youth lesson outlines.",
+  },
+  {
+    name: "Brian L.",
+    location: "Tennessee, USA",
+    text: "Christian living section on anxiety felt honest—faith plus real life.",
+  },
+];
+
 export function TestimonialsSection() {
-  return <section id="depoimentos" className="py-20 md:py-32 bg-primary text-button-text">
-      <div className="container mx-auto px-4">
-        {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
-          <span className="text-accent font-semibold text-sm uppercase tracking-wider">
-            Depoimentos
-          </span>
-          <h2 className="font-display text-3xl md:text-4xl font-bold mt-3 mb-4">
-            O Que Dizem os Participantes
+  return (
+    <section id="testimonials" className="bg-primary px-4 py-16 text-button-text md:py-24">
+      <div className="mx-auto max-w-6xl">
+        <div className="mx-auto mb-14 max-w-2xl text-center">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">Readers</p>
+          <h2 className="mt-3 font-display text-3xl font-bold md:text-4xl">
+            What visitors are saying
           </h2>
-          <p className="text-button-text/80 text-lg">
-            Milhares de católicos já fizeram o quiz e estão crescendo na fé.
+          <p className="mt-3 text-button-text/75">
+            Protestant believers using Faith&amp;Bible for Bible search and daily growth.
           </p>
         </div>
 
-        {/* Testimonials Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {testimonials.map((testimonial, index) => <div key={index} className="bg-button-text/10 backdrop-blur-sm rounded-2xl p-6 border border-button-text/20">
-              {/* Quote Icon */}
-              <Quote className="w-8 h-8 text-accent mb-4" />
-              
-              {/* Rating */}
-              <div className="flex gap-1 mb-4">
-                {[...Array(testimonial.rating)].map((_, i) => <Star key={i} className="w-4 h-4 fill-accent text-accent" />)}
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {testimonials.map((item) => (
+            <figure
+              key={item.name}
+              className="rounded-2xl border border-button-text/15 bg-button-text/5 p-6"
+            >
+              <Quote className="mb-3 h-6 w-6 text-gold" />
+              <div className="mb-3 flex gap-0.5">
+                {Array.from({ length: 5 }).map((_, i) => (
+                  <Star key={i} className="h-3.5 w-3.5 fill-gold text-gold" />
+                ))}
               </div>
-              
-              {/* Text */}
-              <p className="text-button-text/90 mb-6 leading-relaxed">
-                "{testimonial.text}"
-              </p>
-              
-              {/* Author */}
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="font-semibold">{testimonial.name}</p>
-                  <p className="text-sm text-button-text/60">{testimonial.location}</p>
-                </div>
-                <span className="text-xs bg-accent/20 text-accent px-3 py-1 rounded-full">
-                  {testimonial.level.split(" ").slice(-1)}
+              <blockquote className="text-sm leading-relaxed text-button-text/90">{item.text}</blockquote>
+              <figcaption className="mt-4 text-sm font-semibold text-button-text">
+                {item.name}
+                <span className="mt-0.5 block text-xs font-normal text-button-text/60">
+                  {item.location}
                 </span>
-              </div>
-            </div>)}
+              </figcaption>
+            </figure>
+          ))}
         </div>
-
-        {/* Stats */}
-        
       </div>
-    </section>;
+    </section>
+  );
 }
