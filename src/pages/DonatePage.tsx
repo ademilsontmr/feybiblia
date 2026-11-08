@@ -156,7 +156,7 @@ export default function DonatePage() {
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Button asChild className="h-12 rounded-full px-8">
-                <Link to={SITE_ROUTES.blog}>
+                <Link to={SITE_ROUTES.bible}>
                   <BookOpen className="mr-2 h-4 w-4" />
                   Explore Holy Bible
                 </Link>

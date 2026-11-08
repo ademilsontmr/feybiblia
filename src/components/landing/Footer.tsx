@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { Heart } from "lucide-react";
 import { BrandLogo } from "@/components/BrandLogo";
 import { SITE_EMAIL, SITE_NAME } from "@/lib/site";
-import { FOOTER_LEGAL_LINKS, FOOTER_QUIZ_LINKS, FOOTER_TAGLINE } from "@/lib/siteNav";
+import { FOOTER_EXPLORE_LINKS, FOOTER_LEGAL_LINKS, FOOTER_QUIZ_LINKS, FOOTER_TAGLINE } from "@/lib/siteNav";
 import { cn } from "@/lib/utils";
 
 function FooterLinkColumn({
@@ -40,7 +40,17 @@ export function Footer() {
             </p>
           </div>
 
-          <div className="grid w-full grid-cols-2 items-stretch gap-x-12 gap-y-10 sm:max-w-md sm:gap-x-16 md:ml-auto md:w-auto md:max-w-none md:gap-x-20 lg:gap-x-28 lg:pr-2">
+          <div className="grid w-full grid-cols-2 items-stretch gap-x-12 gap-y-10 sm:max-w-2xl sm:gap-x-16 md:ml-auto md:w-auto md:max-w-none md:grid-cols-3 md:gap-x-12 lg:gap-x-16 lg:pr-2">
+            <FooterLinkColumn title="Explore">
+              {FOOTER_EXPLORE_LINKS.map((item) => (
+                <li key={item.label}>
+                  <Link to={item.to} className="hover:text-button-text">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </FooterLinkColumn>
+
             <FooterLinkColumn title="Quiz">
               {FOOTER_QUIZ_LINKS.map((item) => (
                 <li key={item.label}>

@@ -20,6 +20,9 @@ import DonatePage from "./pages/DonatePage";
 import AboutPage from "./pages/AboutPage";
 import DailyVersePage from "./pages/DailyVersePage";
 import RandomBibleVersePage from "./pages/RandomBibleVersePage";
+import BibleIndexPage from "./pages/bible/BibleIndexPage";
+import BibleChapterPage from "./pages/bible/BibleChapterPage";
+import BibleBookRoute from "./pages/bible/BibleBookRoute";
 import NotFound from "./pages/NotFound";
 import { PILLARS } from "@/lib/pillars";
 
@@ -41,10 +44,14 @@ const App = () => (
             <Route path="/quiz-results" element={<ResultadoPage />} />
             <Route path="/resultado" element={<Navigate to="/quiz-results" replace />} />
 
-            {PILLARS.map((pillar) => (
+            <Route path="/bible" element={<BibleIndexPage />} />
+            <Route path="/bible/:book/:chapter" element={<BibleChapterPage />} />
+            <Route path="/bible/:book" element={<BibleBookRoute />} />
+
+            {PILLARS.filter((p) => p.id !== "bible").map((pillar) => (
               <Route key={pillar.id} path={pillar.path} element={<PillarHubPage />} />
             ))}
-            {PILLARS.map((pillar) => (
+            {PILLARS.filter((p) => p.id !== "bible").map((pillar) => (
               <Route
                 key={`${pillar.id}-article`}
                 path={`${pillar.path}/:slug`}

@@ -24,12 +24,19 @@ const staticRoutes = [
   "/random-bible-verse",
 ];
 
+const bibleIndexPath = path.join(root, "src/data/bibleIndex.ts");
+const bibleSource = fs.readFileSync(bibleIndexPath, "utf8");
+const bibleBookRoutes = [];
+for (const match of bibleSource.matchAll(/"slug":\s*"([^"]+)"/g)) {
+  bibleBookRoutes.push(`/bible/${match[1]}`);
+}
+
 const articleRoutes = [];
 for (const match of articlesSource.matchAll(/pillar:\s*"([^"]+)",\s*\n\s*slug:\s*"([^"]+)"/g)) {
   articleRoutes.push(`/${match[1]}/${match[2]}`);
 }
 
-const routes = [...staticRoutes, ...articleRoutes].filter((r) => !exclude.has(r));
+const routes = [...staticRoutes, ...bibleBookRoutes, ...articleRoutes].filter((r) => !exclude.has(r));
 
 const lastmod = new Date().toISOString().slice(0, 10);
 

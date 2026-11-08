@@ -13,7 +13,11 @@ export const STRIPE_FAITH_QUIZ = {
 export const QUIZ_PRODUCT_KEY = "protestant_faith_test";
 export const QUIZ_TEST_TYPE = "protestant_faith";
 
-/** Stripe Payment Link — configure success URL → /payment-success and cancel → /checkout in the Dashboard. */
+/** Paths used in Stripe Payment Link after-completion and cancel URLs (Dashboard). */
+export const STRIPE_POST_PAYMENT_PATH = "/payment-success";
+export const STRIPE_CHECKOUT_CANCEL_PATH = "/checkout";
+
+/** Stripe Payment Link — set After payment → Redirect to absoluteUrl(STRIPE_POST_PAYMENT_PATH). */
 export const STRIPE_PAYMENT_LINK_URL =
   import.meta.env.VITE_STRIPE_PAYMENT_LINK_URL ?? "";
 

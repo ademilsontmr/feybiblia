@@ -21,7 +21,7 @@ export function FinalCTASection() {
 
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Link
-              to={SITE_ROUTES.blog}
+              to={SITE_ROUTES.bible}
               className="inline-flex h-14 items-center gap-2 rounded-full bg-primary px-10 text-lg font-semibold text-button-text shadow-soft transition hover:bg-button-hover"
             >
               <BookOpen className="h-5 w-5" />

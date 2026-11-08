@@ -5,7 +5,7 @@
 
 export const SITE_ROUTES = {
   home: "/",
-  blog: "/bible",
+  bible: "/bible",
   about: "/about",
   contact: "/contact",
   dailyVerse: "/daily-verse",
@@ -19,11 +19,10 @@ export const SITE_ROUTES = {
 } as const;
 
 export const MAIN_NAV_LINKS = [
-  { label: "Blog", to: SITE_ROUTES.blog },
+  { label: "Bible", to: SITE_ROUTES.bible },
+  { label: "Daily Verse", to: SITE_ROUTES.dailyVerse },
   { label: "About", to: SITE_ROUTES.about },
   { label: "Contact", to: SITE_ROUTES.contact },
-  { label: "Daily Verse", to: SITE_ROUTES.dailyVerse },
-  { label: "Random Bible Verse", to: SITE_ROUTES.randomVerse },
 ] as const;
 
 export const DONATE_NAV_LINK = {
@@ -45,13 +44,19 @@ export type FooterQuizLink = {
   accent?: boolean;
 };
 
+export const FOOTER_EXPLORE_LINKS = [
+  { label: "Holy Bible", to: SITE_ROUTES.bible },
+  { label: "Daily Verse", to: SITE_ROUTES.dailyVerse },
+  { label: "Random Bible Verse", to: SITE_ROUTES.randomVerse },
+  { label: "Bible Study", to: "/bible-study" },
+  { label: "Prayers", to: "/prayers" },
+  { label: "Devotionals", to: "/devotionals" },
+] as const;
+
 export const FOOTER_QUIZ_LINKS: FooterQuizLink[] = [
   { label: QUIZ_CTA.label, to: QUIZ_CTA.to, startFresh: true },
   { label: "How It Works", to: SITE_ROUTES.howItWorks },
   { label: "Testimonials", to: SITE_ROUTES.testimonials },
-  { label: "Blog", to: SITE_ROUTES.blog },
-  { label: "Daily Verse", to: SITE_ROUTES.dailyVerse },
-  { label: "Random Bible Verse", to: SITE_ROUTES.randomVerse },
   { label: DONATE_NAV_LINK.label, to: DONATE_NAV_LINK.to, accent: true },
 ];
 

@@ -2,7 +2,8 @@ import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { CreditCard, Loader2, ShieldCheck } from "lucide-react";
 import { toast } from "sonner";
-import { STRIPE_FAITH_QUIZ, buildStripePaymentLink } from "@/lib/stripeConfig";
+import { STRIPE_FAITH_QUIZ, STRIPE_POST_PAYMENT_PATH, buildStripePaymentLink } from "@/lib/stripeConfig";
+import { absoluteUrl } from "@/lib/site";
 import { CheckoutOfferPanel } from "@/components/checkout/CheckoutOfferPanel";
 
 export interface CheckoutStripeProps {
@@ -91,7 +92,19 @@ export function CheckoutStripe({ customerData, normalizedScore }: CheckoutStripe
             </div>
           )}
 
-          <p className="mt-6 inline-flex items-center justify-center gap-2 text-xs text-text-muted">
+          <p className="mt-6 text-xs text-text-muted leading-relaxed">
+            After payment you should return to Faith&amp;Bible automatically. If Stripe only shows a thank-you
+            page, open{" "}
+            <a
+              href={absoluteUrl(STRIPE_POST_PAYMENT_PATH)}
+              className="text-primary underline underline-offset-2 font-medium"
+            >
+              your results unlock page
+            </a>{" "}
+            in this same browser (do not clear site data).
+          </p>
+
+          <p className="mt-4 inline-flex items-center justify-center gap-2 text-xs text-text-muted">
             <ShieldCheck className="h-4 w-4" />
             {STRIPE_FAITH_QUIZ.name}
           </p>

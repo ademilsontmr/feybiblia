@@ -32,7 +32,7 @@ export function HeroSection() {
 
         <div className="mt-9 flex flex-col items-center gap-4">
           <Link
-            to={SITE_ROUTES.blog}
+            to={SITE_ROUTES.bible}
             className="inline-flex h-12 min-w-[16rem] items-center justify-center gap-2 rounded-full bg-primary px-8 text-base font-semibold text-button-text shadow-soft transition hover:bg-button-hover"
           >
             Explore the Holy Bible

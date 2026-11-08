@@ -1,0 +1,116 @@
+import { Link, useParams } from "react-router-dom";
+import { useQuery } from "@tanstack/react-query";
+import { ChevronLeft, ChevronRight, Loader2 } from "lucide-react";
+import { SiteShell } from "@/components/layout/SiteShell";
+import { PageSEO } from "@/components/seo/PageSEO";
+import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
+import { Button } from "@/components/ui/button";
+import { fetchBibleChapter } from "@/lib/bibleApi";
+import { getBibleBook, testamentLabel } from "@/lib/bibleBooks";
+import NotFound from "@/pages/NotFound";
+
+export default function BibleChapterPage() {
+  const { book: bookSlug, chapter: chapterParam } = useParams<{ book: string; chapter: string }>();
+  const book = bookSlug ? getBibleBook(bookSlug) : undefined;
+  const chapterNumber = chapterParam ? parseInt(chapterParam, 10) : NaN;
+
+  if (!book || !Number.isFinite(chapterNumber) || chapterNumber < 1 || chapterNumber > book.chapters) {
+    return <NotFound />;
+  }
+
+  const { data, isLoading, isError, refetch } = useQuery({
+    queryKey: ["bible-chapter", book.slug, chapterNumber],
+    queryFn: () => fetchBibleChapter(book.name, chapterNumber),
+    staleTime: 1000 * 60 * 60 * 24,
+  });
+
+  const hasPrev = chapterNumber > 1;
+  const hasNext = chapterNumber < book.chapters;
+  const testament = testamentLabel(book.testament);
+
+  return (
+    <>
+      <PageSEO
+        title={`${book.name} ${chapterNumber} — WEB | Faith&Bible`}
+        description={`Read ${book.name} chapter ${chapterNumber} online in the World English Bible (Protestant canon).`}
+        path={`/bible/${book.slug}/${chapterNumber}`}
+      />
+      <SiteShell mainClassName="mx-auto w-full max-w-3xl px-4 py-10 md:py-14">
+        <BibleBreadcrumbs
+          items={[
+            { label: "Home", to: "/" },
+            { label: "Bible", to: "/bible" },
+            { label: book.name, to: `/bible/${book.slug}` },
+            { label: `Chapter ${chapterNumber}` },
+          ]}
+        />
+
+        <header className="mb-8 text-center">
+          <h1 className="font-display text-2xl font-bold text-primary md:text-3xl">
+            {book.name} — Chapter {chapterNumber}
+          </h1>
+          <p className="mt-2 text-sm text-text-muted">
+            {testament}
+            {data ? ` · ${data.verses.length} verses · ${data.translation}` : ""}
+          </p>
+        </header>
+
+        {isLoading && (
+          <div className="flex flex-col items-center gap-3 py-16 text-text-muted">
+            <Loader2 className="h-10 w-10 animate-spin text-primary" aria-hidden />
+            <p>Loading Scripture…</p>
+          </div>
+        )}
+
+        {isError && (
+          <div className="rounded-xl border border-error/30 bg-error/5 p-6 text-center">
+            <p className="text-sm text-text">We couldn&apos;t load this chapter. Check your connection and try again.</p>
+            <Button type="button" variant="outline" className="mt-4 rounded-full" onClick={() => refetch()}>
+              Retry
+            </Button>
+          </div>
+        )}
+
+        {data && (
+          <article className="rounded-2xl border border-border bg-surface p-6 md:p-8 shadow-soft">
+            {data.verses.map((v) => (
+              <p key={v.verse} className="mb-4 text-base leading-relaxed text-text">
+                <sup className="mr-1.5 font-bold text-accent">{v.verse}</sup>
+                {v.text}
+              </p>
+            ))}
+          </article>
+        )}
+
+        <nav
+          aria-label="Chapter navigation"
+          className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-border pt-8"
+        >
+          {hasPrev ? (
+            <Button asChild variant="outline" className="rounded-full">
+              <Link to={`/bible/${book.slug}/${chapterNumber - 1}`}>
+                <ChevronLeft className="mr-1 h-4 w-4" />
+                Chapter {chapterNumber - 1}
+              </Link>
+            </Button>
+          ) : (
+            <span />
+          )}
+          <Button asChild variant="ghost" className="rounded-full">
+            <Link to={`/bible/${book.slug}`}>All chapters</Link>
+          </Button>
+          {hasNext ? (
+            <Button asChild className="rounded-full">
+              <Link to={`/bible/${book.slug}/${chapterNumber + 1}`}>
+                Chapter {chapterNumber + 1}
+                <ChevronRight className="ml-1 h-4 w-4" />
+              </Link>
+            </Button>
+          ) : (
+            <span />
+          )}
+        </nav>
+      </SiteShell>
+    </>
+  );
+}
