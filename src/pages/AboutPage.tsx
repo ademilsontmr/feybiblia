@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { PageSEO } from "@/components/seo/PageSEO";
+import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 import { PILLARS } from "@/lib/pillars";
 
 export default function AboutPage() {
@@ -11,6 +12,7 @@ export default function AboutPage() {
         title="About Faith&Bible | Protestant Scripture Resources"
         description="Faith&Bible helps English-speaking Protestants read Scripture, pray, study, and live as disciples—with free guides and tools."
         path="/about"
+        keywords={getStaticPageKeywords("/about")}
       />
       <div className="min-h-screen bg-background">
         <Navbar />

@@ -9,6 +9,7 @@ import { useQuizSession } from "@/hooks/useQuizSession";
 import { createQuizSession, patchQuizSession, readQuizSession, saveQuizAnswers } from "@/lib/quizStorage";
 import { Loader2 } from "lucide-react";
 import { PageSEO } from "@/components/seo/PageSEO";
+import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 
 type CheckoutStep = "form" | "payment";
 
@@ -87,6 +88,7 @@ const CheckoutPage = () => {
           description="Complete your Protestant faith quiz purchase on Faith&Bible."
           path="/checkout"
           noindex
+          keywords={getStaticPageKeywords("/checkout")}
         />
         <div className="min-h-screen bg-background flex items-center justify-center">
           <div className="text-center">
@@ -105,6 +107,7 @@ const CheckoutPage = () => {
         description="Complete your Protestant faith quiz purchase on Faith&Bible."
         path="/checkout"
         noindex
+        keywords={getStaticPageKeywords("/checkout")}
       />
       <div className="min-h-screen bg-background">
         <div className="fixed inset-0 overflow-hidden pointer-events-none">

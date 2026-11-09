@@ -20,9 +20,11 @@ import DonatePage from "./pages/DonatePage";
 import AboutPage from "./pages/AboutPage";
 import DailyVersePage from "./pages/DailyVersePage";
 import RandomBibleVersePage from "./pages/RandomBibleVersePage";
+import BibleVersesHubPage from "./pages/BibleVersesHubPage";
 import BibleIndexPage from "./pages/bible/BibleIndexPage";
 import BibleChapterPage from "./pages/bible/BibleChapterPage";
 import BibleBookRoute from "./pages/bible/BibleBookRoute";
+import BlogPage from "./pages/BlogPage";
 import NotFound from "./pages/NotFound";
 import { PILLARS } from "@/lib/pillars";
 
@@ -59,7 +61,7 @@ const App = () => (
               />
             ))}
 
-            <Route path="/blog" element={<Navigate to="/bible" replace />} />
+            <Route path="/blog" element={<BlogPage />} />
             <Route path="/blog/:slug" element={<LegacyBlogRedirect />} />
 
             <Route path="/terms" element={<TermsOfUse />} />
@@ -69,6 +71,7 @@ const App = () => (
             <Route path="/about" element={<AboutPage />} />
             <Route path="/daily-verse" element={<DailyVersePage />} />
             <Route path="/random-bible-verse" element={<RandomBibleVersePage />} />
+            <Route path="/bible-verses" element={<BibleVersesHubPage />} />
             <Route path="/termos" element={<Navigate to="/terms" replace />} />
             <Route path="/privacidade" element={<Navigate to="/privacy" replace />} />
             <Route path="/contato" element={<Navigate to="/contact" replace />} />

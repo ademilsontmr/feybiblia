@@ -6,6 +6,7 @@ import { useQuizSession } from "@/hooks/useQuizSession";
 import { Loader2, Lock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { PageSEO } from "@/components/seo/PageSEO";
+import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 
 const ResultadoPage = () => {
   const navigate = useNavigate();
@@ -22,6 +23,7 @@ const ResultadoPage = () => {
         description="View your full Protestant faith quiz results on Faith&Bible."
         path="/quiz-results"
         noindex
+        keywords={getStaticPageKeywords("/quiz-results")}
       />
       <h1 className="sr-only">Protestant faith quiz results | Faith&Bible</h1>
     </>

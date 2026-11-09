@@ -15,6 +15,7 @@ import { Button } from "@/components/ui/button";
 import { useQuizSession } from "@/hooks/useQuizSession";
 import { readQuizSession, saveQuizAnswers } from "@/lib/quizStorage";
 import { PageSEO } from "@/components/seo/PageSEO";
+import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 import { QUIZ_TEST_TYPE } from "@/lib/stripeConfig";
 
 const TOTAL = questions.length;
@@ -138,6 +139,7 @@ const QuizPage = () => {
         description="Optional Protestant faith assessment—reflect on Bible reading, prayer, church life, and Christian growth. Free on Faith&Bible."
         path="/quiz"
         ogType="website"
+        keywords={getStaticPageKeywords("/quiz")}
       />
       <div className="min-h-screen bg-background">
         <div className="fixed inset-0 overflow-hidden pointer-events-none">

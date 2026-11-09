@@ -3,27 +3,42 @@
  * Import from here instead of hardcoding paths in components.
  */
 
+import { PILLARS } from "@/lib/pillars";
+
 export const SITE_ROUTES = {
   home: "/",
+  blog: "/blog",
   bible: "/bible",
   about: "/about",
   contact: "/contact",
   dailyVerse: "/daily-verse",
   randomVerse: "/random-bible-verse",
+  bibleVerses: "/bible-verses",
   donate: "/donate",
   quiz: "/quiz",
   terms: "/terms",
   privacy: "/privacy",
   howItWorks: "/#how-it-works",
   testimonials: "/#testimonials",
+  prayers: "/prayers",
+  devotionals: "/devotionals",
+  bibleStudy: "/bible-study",
+  protestantism: "/protestantism",
+  christianLiving: "/christian-living",
 } as const;
 
-export const MAIN_NAV_LINKS = [
-  { label: "Bible", to: SITE_ROUTES.bible },
-  { label: "Daily Verse", to: SITE_ROUTES.dailyVerse },
-  { label: "About", to: SITE_ROUTES.about },
-  { label: "Contact", to: SITE_ROUTES.contact },
-] as const;
+/** Six content pillars — same order as homepage strategy. */
+export const PILLAR_NAV_LINKS = PILLARS.map((pillar) => ({
+  label: pillar.navLabel,
+  to: pillar.path,
+}));
+
+export const MAIN_NAV_LINKS = [...PILLAR_NAV_LINKS] as const;
+
+export const BLOG_NAV_LINK = {
+  label: "Blog",
+  to: SITE_ROUTES.blog,
+} as const;
 
 export const DONATE_NAV_LINK = {
   label: "Donate",
@@ -45,12 +60,8 @@ export type FooterQuizLink = {
 };
 
 export const FOOTER_EXPLORE_LINKS = [
-  { label: "Holy Bible", to: SITE_ROUTES.bible },
-  { label: "Daily Verse", to: SITE_ROUTES.dailyVerse },
-  { label: "Random Bible Verse", to: SITE_ROUTES.randomVerse },
-  { label: "Bible Study", to: "/bible-study" },
-  { label: "Prayers", to: "/prayers" },
-  { label: "Devotionals", to: "/devotionals" },
+  { label: "Blog", to: SITE_ROUTES.blog },
+  ...PILLAR_NAV_LINKS,
 ] as const;
 
 export const FOOTER_QUIZ_LINKS: FooterQuizLink[] = [

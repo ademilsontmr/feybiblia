@@ -1,30 +1,20 @@
-import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { ArrowLeft, FileText } from "lucide-react";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
+import { PageSEO } from "@/components/seo/PageSEO";
 import { SITE_EMAIL } from "@/lib/site";
+import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 
 export default function TermsOfUse() {
   return (
     <>
-      <Helmet>
-        <title>Terms of Use | Faith&Bible</title>
-        <meta
-          name="description"
-          content="Terms of use for Faith&amp;Bible Protestant Bible resources, quizzes, and editorial content."
-        />
-        <meta
-          property="og:description"
-          content="Terms of use for Faith&amp;Bible Protestant Bible resources, quizzes, and editorial content."
-        />
-        <meta
-          name="twitter:description"
-          content="Terms of use for Faith&amp;Bible Protestant Bible resources, quizzes, and editorial content."
-        />
-        <link rel="canonical" href="https://faithandbible.com/terms" />
-        <meta property="og:url" content="https://faithandbible.com/terms" />
-      </Helmet>
+      <PageSEO
+        title="Terms of Use | Faith&Bible"
+        description="Terms of use for Faith&Bible Protestant Bible resources, quizzes, and editorial content."
+        keywords={getStaticPageKeywords("/terms")}
+        path="/terms"
+      />
 
       <div className="min-h-screen bg-background">
         <Navbar />

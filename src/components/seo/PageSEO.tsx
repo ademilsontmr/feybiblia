@@ -5,6 +5,7 @@ type PageSEOProps = {
   title: string;
   description: string;
   path: string;
+  keywords?: string;
   noindex?: boolean;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
   ogType?: string;
@@ -14,6 +15,7 @@ export function PageSEO({
   title,
   description,
   path,
+  keywords,
   noindex = false,
   jsonLd,
   ogType = "website",
@@ -24,8 +26,18 @@ export function PageSEO({
     <Helmet>
       <title>{title}</title>
       <meta name="description" content={description} />
+      {keywords && <meta name="keywords" content={keywords} />}
       <link rel="canonical" href={url} />
-      {noindex && <meta name="robots" content="noindex, nofollow" />}
+      {noindex ? (
+        <meta name="robots" content="noindex, nofollow" />
+      ) : (
+        <meta
+          name="robots"
+          content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        />
+      )}
+      <meta name="publisher" content={SITE_NAME} />
+      <meta property="article:publisher" content={absoluteUrl("/")} />
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
       <meta property="og:url" content={url} />

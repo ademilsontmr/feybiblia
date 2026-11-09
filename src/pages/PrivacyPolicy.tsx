@@ -1,24 +1,20 @@
-import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { ArrowLeft, ShieldCheck } from "lucide-react";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
+import { PageSEO } from "@/components/seo/PageSEO";
 import { SITE_EMAIL } from "@/lib/site";
+import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 
 export default function PrivacyPolicy() {
   return (
     <>
-      <Helmet>
-        <title>Privacy Policy | Faith&Bible</title>
-        <meta
-          name="description"
-          content="Privacy policy for Faith&amp;Bible—how we collect, use, and protect personal data on our Protestant Bible site."
-        />
-        <meta property="og:description" content="Privacy policy for Faith&amp;Bible—how we collect, use, and protect personal data." />
-        <meta name="twitter:description" content="Privacy policy for Faith&amp;Bible—how we collect, use, and protect personal data." />
-        <link rel="canonical" href="https://faithandbible.com/privacy" />
-        <meta property="og:url" content="https://faithandbible.com/privacy" />
-      </Helmet>
+      <PageSEO
+        title="Privacy Policy | Faith&Bible"
+        description="Privacy policy for Faith&Bible—how we collect, use, and protect personal data on our Protestant Bible site."
+        keywords={getStaticPageKeywords("/privacy")}
+        path="/privacy"
+      />
 
       <div className="min-h-screen bg-background">
         <Navbar />

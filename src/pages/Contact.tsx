@@ -1,31 +1,21 @@
-import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { ArrowLeft, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/landing/Footer";
 import { Navbar } from "@/components/landing/Navbar";
+import { PageSEO } from "@/components/seo/PageSEO";
 import { SITE_EMAIL } from "@/lib/site";
+import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 
 export default function Contact() {
   return (
     <>
-      <Helmet>
-        <title>Contact | Faith&Bible</title>
-        <meta
-          name="description"
-          content="Contact the Faith&amp;Bible team—questions about Protestant Bible resources, prayers, devotionals, and study guides."
-        />
-        <meta
-          property="og:description"
-          content="Contact Faith&amp;Bible for Bible resources, prayer guides, and Protestant study content."
-        />
-        <meta
-          name="twitter:description"
-          content="Contact Faith&amp;Bible for Bible resources, prayer guides, and Protestant study content."
-        />
-        <link rel="canonical" href="https://faithandbible.com/contact" />
-        <meta property="og:url" content="https://faithandbible.com/contact" />
-      </Helmet>
+      <PageSEO
+        title="Contact | Faith&Bible"
+        description="Contact the Faith&Bible team—questions about Protestant Bible resources, prayers, devotionals, and study guides."
+        keywords={getStaticPageKeywords("/contact")}
+        path="/contact"
+      />
 
       <div className="min-h-screen bg-background">
         <Navbar />

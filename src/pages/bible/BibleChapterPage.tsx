@@ -7,6 +7,7 @@ import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
 import { Button } from "@/components/ui/button";
 import { fetchBibleChapter } from "@/lib/bibleApi";
 import { getBibleBook, testamentLabel } from "@/lib/bibleBooks";
+import { bibleChapterPageKeywords } from "@/lib/sitePageKeywords";
 import NotFound from "@/pages/NotFound";
 
 export default function BibleChapterPage() {
@@ -34,6 +35,7 @@ export default function BibleChapterPage() {
         title={`${book.name} ${chapterNumber} — WEB | Faith&Bible`}
         description={`Read ${book.name} chapter ${chapterNumber} online in the World English Bible (Protestant canon).`}
         path={`/bible/${book.slug}/${chapterNumber}`}
+        keywords={bibleChapterPageKeywords(book, chapterNumber)}
       />
       <SiteShell mainClassName="mx-auto w-full max-w-3xl px-4 py-10 md:py-14">
         <BibleBreadcrumbs
@@ -73,6 +75,7 @@ export default function BibleChapterPage() {
 
         {data && (
           <article className="rounded-2xl border border-border bg-surface p-6 md:p-8 shadow-soft">
+            <h2 className="sr-only">Scripture text (WEB)</h2>
             {data.verses.map((v) => (
               <p key={v.verse} className="mb-4 text-base leading-relaxed text-text">
                 <sup className="mr-1.5 font-bold text-accent">{v.verse}</sup>

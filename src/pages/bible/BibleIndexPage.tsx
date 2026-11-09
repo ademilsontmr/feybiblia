@@ -7,6 +7,7 @@ import { listBibleBooks, totalBibleChapters } from "@/lib/bibleBooks";
 import { BIBLE_TRANSLATION_LABEL } from "@/data/bibleIndex";
 import { getArticlesByPillar } from "@/data/protestantArticles";
 import { articlePath } from "@/data/articleTypes";
+import { bibleIndexPageKeywords } from "@/lib/sitePageKeywords";
 
 export default function BibleIndexPage() {
   const books = listBibleBooks();
@@ -20,6 +21,7 @@ export default function BibleIndexPage() {
         title="Holy Bible Online — 66 Books (WEB) | Faith&Bible"
         description={`Read the complete Protestant Bible online: ${books.length} books, chapter-by-chapter navigation, and ${BIBLE_TRANSLATION_LABEL} text for daily Scripture reading.`}
         path="/bible"
+        keywords={bibleIndexPageKeywords()}
       />
       <SiteShell mainClassName="mx-auto w-full max-w-6xl px-4 py-10 md:py-14">
         <div className="mb-12 rounded-2xl border border-border bg-gradient-to-br from-primary/5 via-accent/5 to-background p-8 text-center shadow-soft">

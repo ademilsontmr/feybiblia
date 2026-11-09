@@ -1,13 +1,16 @@
 import fs from "fs";
 import path from "path";
+import { PROTESTANT_ARTICLES } from "../src/data/protestantArticles.ts";
+import { articlePath } from "../src/data/articleTypes.ts";
+import { listBibleBooks } from "../src/lib/bibleBooks.ts";
 
 const root = path.resolve(process.cwd());
-const articlesPath = path.join(root, "src/data/protestantArticles.ts");
-const articlesSource = fs.readFileSync(articlesPath, "utf8");
 
-const exclude = new Set(["/checkout", "/payment-success", "/quiz-results", "/resultado"]);
+const exclude = new Set(["/checkout", "/payment-success", "/quiz-results", "/resultado", "/404"]);
+
 const staticRoutes = [
   "/",
+  "/blog",
   "/quiz",
   "/bible",
   "/prayers",
@@ -22,34 +25,30 @@ const staticRoutes = [
   "/about",
   "/daily-verse",
   "/random-bible-verse",
+  "/bible-verses",
 ];
 
-const bibleIndexPath = path.join(root, "src/data/bibleIndex.ts");
-const bibleSource = fs.readFileSync(bibleIndexPath, "utf8");
 const bibleBookRoutes = [];
 const bibleChapterRoutes = [];
-const bookChapterPattern =
-  /"slug":\s*"([^"]+)",\s*\n\s*"name":\s*"[^"]+",\s*\n\s*"testament":\s*"[^"]+",\s*\n\s*"chapters":\s*(\d+)/g;
-for (const match of bibleSource.matchAll(bookChapterPattern)) {
-  const slug = match[1];
-  const chapterCount = Number(match[2]);
-  bibleBookRoutes.push(`/bible/${slug}`);
-  for (let chapter = 1; chapter <= chapterCount; chapter++) {
-    bibleChapterRoutes.push(`/bible/${slug}/${chapter}`);
+for (const book of listBibleBooks()) {
+  bibleBookRoutes.push(`/bible/${book.slug}`);
+  for (let chapter = 1; chapter <= book.chapters; chapter++) {
+    bibleChapterRoutes.push(`/bible/${book.slug}/${chapter}`);
   }
 }
 
-const articleRoutes = [];
-for (const match of articlesSource.matchAll(/pillar:\s*"([^"]+)",\s*\n\s*slug:\s*"([^"]+)"/g)) {
-  articleRoutes.push(`/${match[1]}/${match[2]}`);
-}
+const articleLastmodByRoute = new Map();
+const articleRoutes = PROTESTANT_ARTICLES.map((article) => {
+  const route = articlePath(article);
+  articleLastmodByRoute.set(route, article.updated ?? article.published);
+  return route;
+});
 
 const routes = [...staticRoutes, ...bibleBookRoutes, ...bibleChapterRoutes, ...articleRoutes].filter(
   (r) => !exclude.has(r)
 );
 
-const lastmod = new Date().toISOString().slice(0, 10);
-
+const siteLastmod = new Date().toISOString().slice(0, 10);
 const bibleChapterPattern = /^\/bible\/[^/]+\/\d+$/;
 
 const priority = (routePath) => {
@@ -60,11 +59,21 @@ const priority = (routePath) => {
     return "0.9";
   if (routePath === "/quiz") return "0.6";
   if (
-    ["/terms", "/privacy", "/contact", "/donate", "/about", "/daily-verse", "/random-bible-verse"].includes(
+    [
+      "/terms",
+      "/privacy",
+      "/contact",
+      "/donate",
+      "/about",
+      "/daily-verse",
+      "/random-bible-verse",
+      "/bible-verses",
+      "/blog",
+    ].includes(
       routePath
     )
   )
-    return "0.4";
+    return "0.5";
   return "0.8";
 };
 
@@ -74,12 +83,14 @@ const changefreq = (routePath) => {
   return "monthly";
 };
 
-const urls = routes
+const lastmodForRoute = (routePath) => articleLastmodByRoute.get(routePath) ?? siteLastmod;
+
+const urls = [...new Set(routes)]
   .sort((a, b) => a.localeCompare(b))
   .map(
     (routePath) => `  <url>
     <loc>https://faithandbible.com${routePath}</loc>
-    <lastmod>${lastmod}</lastmod>
+    <lastmod>${lastmodForRoute(routePath)}</lastmod>
     <changefreq>${changefreq(routePath)}</changefreq>
     <priority>${priority(routePath)}</priority>
   </url>`
@@ -94,4 +105,4 @@ ${urls}
 
 const outPath = path.join(root, "public/sitemap.xml");
 fs.writeFileSync(outPath, xml);
-console.log(`Wrote ${routes.length} URLs to public/sitemap.xml`);
+console.log(`Wrote ${new Set(routes).size} URLs to public/sitemap.xml`);

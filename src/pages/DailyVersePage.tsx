@@ -3,11 +3,15 @@ import { RefreshCw } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { PageSEO } from "@/components/seo/PageSEO";
+import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 import { getDailyVerse } from "@/data/scriptureVerses";
 import { Button } from "@/components/ui/button";
+import { ReadScriptureChapterLink } from "@/components/scripture/ReadScriptureChapterLink";
+import { parseScriptureReference } from "@/lib/bibleReferenceLink";
 
 export default function DailyVersePage() {
   const verse = getDailyVerse();
+  const chapterLink = parseScriptureReference(verse.reference);
   const today = new Date().toLocaleDateString("en-US", {
     weekday: "long",
     year: "numeric",
@@ -21,6 +25,7 @@ export default function DailyVersePage() {
         title="Daily Bible Verse | Faith&Bible"
         description="Today's Scripture verse for prayer and meditation—Protestant Bible text in clear English."
         path="/daily-verse"
+        keywords={getStaticPageKeywords("/daily-verse")}
       />
       <div className="min-h-screen bg-background">
         <Navbar />
@@ -32,8 +37,18 @@ export default function DailyVersePage() {
           <blockquote className="mt-10 rounded-2xl border border-border bg-surface p-8 shadow-soft">
             <p className="font-display text-xl leading-relaxed text-text md:text-2xl">&ldquo;{verse.text}&rdquo;</p>
             <footer className="mt-6 text-base font-semibold text-accent">
-              {verse.reference} ({verse.translation})
+              {chapterLink ? (
+                <Link to={chapterLink.chapterPath} className="hover:underline">
+                  {verse.reference}
+                </Link>
+              ) : (
+                verse.reference
+              )}{" "}
+              ({verse.translation})
             </footer>
+            <div className="mt-4 flex justify-center">
+              <ReadScriptureChapterLink reference={verse.reference} variant="button" />
+            </div>
           </blockquote>
 
           <motionLinkRow />

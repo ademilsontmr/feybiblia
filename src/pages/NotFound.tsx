@@ -1,6 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import { PageSEO } from "@/components/seo/PageSEO";
+import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 
 const NotFound = () => {
   const location = useLocation();
@@ -16,6 +17,7 @@ const NotFound = () => {
         description="The page you are looking for does not exist or may have moved."
         path="/404"
         noindex
+        keywords={getStaticPageKeywords("/404")}
       />
       <div className="flex min-h-screen items-center justify-center bg-background-muted">
         <div className="text-center px-4">

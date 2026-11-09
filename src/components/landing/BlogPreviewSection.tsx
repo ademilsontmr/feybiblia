@@ -35,6 +35,15 @@ export function BlogPreviewSection() {
           </p>
         </div>
 
+        <div className="mb-10 text-center">
+          <Link
+            to="/blog"
+            className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-5 py-2.5 text-sm font-semibold text-primary hover:border-primary"
+          >
+            View all {PROTESTANT_ARTICLES.length} guides on the blog
+          </Link>
+        </div>
+
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {featured.map((post) => {
             if (!post) return null;

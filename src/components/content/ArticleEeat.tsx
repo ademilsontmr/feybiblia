@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
+import { ArticleRichText } from "@/components/content/ArticleRichText";
 import {
   EDITORIAL_MISSION,
   EDITORIAL_TEAM_NAME,
@@ -130,7 +131,9 @@ export function ArticleFaqSection({ items }: { items: ArticleFaqItem[] }) {
         {items.map((item) => (
           <div key={item.question}>
             <dt className="font-semibold text-text mb-2">{item.question}</dt>
-            <dd className="text-text-muted text-sm leading-relaxed">{item.answer}</dd>
+            <dd className="text-text-muted text-sm leading-relaxed">
+              <ArticleRichText text={item.answer} />
+            </dd>
           </div>
         ))}
       </dl>

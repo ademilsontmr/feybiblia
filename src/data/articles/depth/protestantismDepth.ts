@@ -1,0 +1,136 @@
+import type { ContentBlock } from "../../articleTypes";
+
+export const PROTESTANTISM_DEPTH: Record<string, ContentBlock[]> = {
+  "key-reformation-leaders-beyond-luther": [
+    { type: "h2", text: "Zwingli and the Swiss Reformation" },
+    {
+      type: "p",
+      text: "Ulrich Zwingli in Zurich attacked idolatrous worship and championed Scripture preaching. He clashed with Luther over the Lord's Supper—Protestants learn unity is not uniformity. His death on the battlefield reminds us Reformation intertwined with city politics.",
+    },
+    { type: "h2", text: "Calvin and Geneva's school" },
+    {
+      type: "p",
+      text: "John Calvin organized doctrine in the Institutes and discipline in Geneva. Presbyterian streams carry his emphasis on God's sovereignty and covenant. Read him pastorally, not as internet debate mascot.",
+    },
+    { type: "h2", text: "Knox, Cranmer, and English paths" },
+    {
+      type: "p",
+      text: "John Knox hardened Scotland; Thomas Cranmer lit English prayer books. Anglican and Puritan children trace roots here. Martyrs' stakes sober celebratory Reformation Sunday.",
+    },
+    { type: "h2", text: "Women and printers" },
+    {
+      type: "p",
+      text: "Katharina Zell, Argula von Grumbach, and merchant wives smuggled books. Reformation spread through households, not only lecture halls.",
+    },
+  ],
+  "core-protestant-doctrines": [
+    { type: "h2", text: "Justification and sanctification distinction" },
+    {
+      type: "p",
+      text: "Justification is once-for-all declaration; sanctification is lifelong war against sin. Confuse them and you get legalism or antinomianism. Protestants preach both because Paul does.",
+    },
+    { type: "h2", text: "Priesthood and ministry" },
+    {
+      type: "p",
+      text: "All believers pray and witness; some are ordained to equip (Ephesians 4). Anti-clerical pride is as toxic as clerical domination.",
+    },
+    { type: "h2", text: "Sacraments/signs" },
+    {
+      type: "p",
+      text: "Baptism and Lord's Supper vary between two-administration Protestants and broader evangelical views—know your church's confession.",
+    },
+    { type: "h2", text: "Gospel home" },
+    {
+      type: "p",
+      text: "Trace every doctrine back to [what is the gospel](/protestantism/what-is-the-gospel) so catechesis does not become hobby theology.",
+    },
+  ],
+  "five-solas-explained": [
+    { type: "h2", text: "Sola Fide and law" },
+    {
+      type: "p",
+      text: "Faith alone justifies, yet faith is never alone—works follow as fruit. James and Paul agree in God's storyline; proof-text wars help nobody seeking Christ.",
+    },
+    { type: "h2", text: "Solus Christus exclusivity" },
+    {
+      type: "p",
+      text: "No other name mediates (Acts 4). Protestants insist while dialoguing charitably with religious neighbors.",
+    },
+    { type: "h2", text: "Soli Deo Gloria worship" },
+    {
+      type: "p",
+      text: "Westminster shorter catechism opens with humanity's chief end—glorify and enjoy God. Soli Deo Gloria dethrones selfie religion.",
+    },
+    { type: "h2", text: "Study pair" },
+    {
+      type: "p",
+      text: "Memorize solas with [Sola Scriptura deep dive](/bible-study/what-is-sola-scriptura).",
+    },
+  ],
+  "counter-reformation-council-of-trent": [
+    { type: "h2", text: "Trent session highlights" },
+    {
+      type: "p",
+      text: "Sessions debated original sin, justification language, sacramental theology, and Bible translation controls. Protestant observers smuggled reports north while Catholic fathers sharpened dogma.",
+    },
+    { type: "h2", text: "Ignatius and Jesuit education" },
+    {
+      type: "p",
+      text: "Spiritual Exercises trained missionaries who contested Protestant universities. Intellectual riposte matched military and political pressure.",
+    },
+    { type: "h2", text: "Index and Inquisition realism" },
+    {
+      type: "p",
+      text: "Censorship targeted Protestant works; lament violence done in Christ's name on every side. Modern readers seek truth without romanticizing persecution.",
+    },
+    { type: "h2", text: "Ecumenical aftershocks" },
+    {
+      type: "p",
+      text: "Joint statements on justification still spark debate—read Trent canons beside confessional Protestant standards with pastors, not memes.",
+    },
+  ],
+  "martin-luther-reformation-timeline": [
+    { type: "h2", text: "Luther beyond 1517" },
+    {
+      type: "p",
+      text: "Diet of Augsburg, Lutheran confessions, and marriage to Katharina show Reformation as lived life, not meme. His table talks reveal pastoral humor and occasional bile—discern both.",
+    },
+    { type: "h2", text: "German identity and hymnody" },
+    {
+      type: "p",
+      text: "Translation united dialects; hymns carried doctrine into nurseries. Protestant worship owes Luther's musicianship daily.",
+    },
+    { type: "h2", text: "Modern Luther pilgrimage" },
+    {
+      type: "p",
+      text: "Visit Wittenberg virtually through histories, then read Romans afresh. Reformation tourism means little without repentance.",
+    },
+    { type: "h2", text: "Next read" },
+    {
+      type: "p",
+      text: "See [Counter-Reformation response](/protestantism/counter-reformation-council-of-trent) for Catholic parallel timeline.",
+    },
+  ],
+  "main-protestant-denominations-explained": [
+    { type: "h2", text: "Global South majority" },
+    {
+      type: "p",
+      text: "African Anglicans, Korean Presbyterians, Brazilian Pentecostals now define statistics textbooks—American categories are not universal.",
+    },
+    { type: "h2", text: "Church shopping wisely" },
+    {
+      type: "p",
+      text: "Ask gospel, Bible, baptism, membership, discipline, and mission before coffee quality. Denomination label matters less than faithfulness to text.",
+    },
+    { type: "h2", text: "Nondenominational caution" },
+    {
+      type: "p",
+      text: "Many are Baptist in governance without name—discover accountability structures and confession.",
+    },
+    { type: "h2", text: "Compare three" },
+    {
+      type: "p",
+      text: "Read [Baptist Methodist Lutheran differences](/protestantism/baptist-methodist-lutheran-differences) after this overview.",
+    },
+  ],
+};

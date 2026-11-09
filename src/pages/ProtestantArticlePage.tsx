@@ -4,7 +4,9 @@ import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { PageSEO, articleJsonLd, faqPageJsonLd } from "@/components/seo/PageSEO";
 import { PILLARS } from "@/lib/pillars";
-import { getArticle, getArticlesByPillar } from "@/data/protestantArticles";
+import { getArticle } from "@/data/protestantArticles";
+import { getRelatedArticles } from "@/lib/articleRelated";
+import { getCrossPillarSuggestion } from "@/lib/articleCrossPillar";
 import { articlePath } from "@/data/articleTypes";
 import { ArticleBody } from "@/components/content/ArticleBody";
 import {
@@ -25,9 +27,12 @@ import {
 } from "@/lib/articleEeat";
 import { Link } from "react-router-dom";
 import NotFound from "@/pages/NotFound";
+import { getArticleReadMinutes } from "@/lib/readMinutes";
 
 export default function ProtestantArticlePage() {
-  const { slug } = useParams<{ slug: string }>();
+  const { slug: slugParam, book: bookParam } = useParams<{ slug?: string; book?: string }>();
+  /** Bible pillar articles use `/bible/:book`; other pillars use `/:pillar/:slug`. */
+  const slug = slugParam ?? bookParam;
   const { pathname } = useLocation();
   const pillarMeta = PILLARS.find((p) => pathname.startsWith(`${p.path}/`));
   const pillar = pillarMeta?.id;
@@ -37,13 +42,15 @@ export default function ProtestantArticlePage() {
   if (!article || !pillarMeta) return <NotFound />;
 
   const path = articlePath(article);
-  const related = getArticlesByPillar(pillar).filter((a) => a.slug !== slug).slice(0, 3);
+  const related = getRelatedArticles(article, 5);
+  const crossPillar = getCrossPillarSuggestion(article);
   const updated = getArticleUpdated(article);
   const updateNote = getArticleUpdateNote(article);
   const toc = getTocFromArticle(article);
   const faq = getArticleFaq(article);
   const sources = getArticleSources(article);
   const breadcrumbs = articleBreadcrumbs(pillarMeta, article.title);
+  const readMinutes = getArticleReadMinutes(article);
 
   const jsonLd = [
     articleJsonLd({
@@ -61,6 +68,7 @@ export default function ProtestantArticlePage() {
       <PageSEO
         title={`${article.title} | Faith&Bible`}
         description={article.description}
+        keywords={article.keywords}
         path={path}
         ogType="article"
         jsonLd={jsonLd}
@@ -75,9 +83,10 @@ export default function ProtestantArticlePage() {
               <span className="rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent">
                 {pillarMeta.navLabel}
               </span>
-              <span className="flex items-center gap-1">
+              <span className="flex items-center gap-1" title={`Published ${article.published}`}>
                 <Calendar className="h-4 w-4" />
-                {new Date(article.published).toLocaleDateString("en-US", {
+                Updated{" "}
+                {new Date(updated).toLocaleDateString("en-US", {
                   year: "numeric",
                   month: "long",
                   day: "numeric",
@@ -85,7 +94,7 @@ export default function ProtestantArticlePage() {
               </span>
               <span className="flex items-center gap-1">
                 <Clock className="h-4 w-4" />
-                {article.readMinutes} min read
+                {readMinutes} min read
               </span>
             </div>
             <h1 className="font-display text-3xl font-bold text-text md:text-4xl mb-4">{article.title}</h1>
@@ -100,18 +109,44 @@ export default function ProtestantArticlePage() {
               <ArticleFaqSection items={faq} />
               <ArticleSourcesSection sources={sources} />
 
-              {related.length > 0 && (
-                <aside className="mt-14 border-t border-border pt-10">
-                  <h2 className="font-display text-xl font-bold text-primary mb-4">More in this section</h2>
-                  <ul className="space-y-2">
-                    {related.map((r) => (
-                      <li key={r.slug}>
-                        <Link to={articlePath(r)} className="text-accent hover:underline">
-                          {r.title}
+              {(related.length > 0 || crossPillar) && (
+                <aside className="mt-14 border-t border-border pt-10 space-y-10">
+                  {related.length > 0 && (
+                    <div>
+                      <h2 className="font-display text-xl font-bold text-primary mb-4">More in this section</h2>
+                      <ul className="space-y-2">
+                        {related.map((r) => (
+                          <li key={r.slug}>
+                            <Link to={articlePath(r)} className="text-accent hover:underline">
+                              {r.title}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  {crossPillar && (
+                    <div className="rounded-xl border border-primary/20 bg-primary/5 p-5">
+                      <p className="text-xs font-semibold uppercase tracking-wide text-primary mb-2">
+                        Continue across Faith&amp;Bible
+                      </p>
+                      <p className="text-sm text-text-muted mb-3">
+                        From{" "}
+                        <Link to={crossPillar.pillarPath} className="text-primary hover:underline">
+                          {crossPillar.pillarLabel}
                         </Link>
-                      </li>
-                    ))}
-                  </ul>
+                      </p>
+                      <Link
+                        to={articlePath(crossPillar.article)}
+                        className="font-display text-lg font-semibold text-accent hover:underline"
+                      >
+                        {crossPillar.article.title}
+                      </Link>
+                      <p className="mt-2 text-sm text-text-muted leading-relaxed">
+                        {crossPillar.article.description}
+                      </p>
+                    </div>
+                  )}
                 </aside>
               )}
             </div>

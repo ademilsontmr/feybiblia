@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { SITE_ROUTES, QUIZ_CTA } from "@/lib/siteNav";
 import { PageSEO } from "@/components/seo/PageSEO";
+import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 import { DONATE_PAYPAL_URL, DONATE_STRIPE_URL } from "@/lib/donateConfig";
 
 const FAQ = [
@@ -24,6 +25,7 @@ export default function DonatePage() {
         title="Support Faith&Bible | Donate"
         description="Help keep Protestant Bible resources, devotionals, and study guides free. Donate securely with Stripe or PayPal."
         path="/donate"
+        keywords={getStaticPageKeywords("/donate")}
       />
 
       <SiteShell mainClassName="mx-auto w-full max-w-4xl flex-1 px-4 py-0">

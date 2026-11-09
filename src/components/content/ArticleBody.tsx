@@ -1,4 +1,7 @@
 import type { ContentBlock } from "@/data/articleTypes";
+import { ArticleRichText } from "@/components/content/ArticleRichText";
+import { ReadScriptureChapterLink } from "@/components/scripture/ReadScriptureChapterLink";
+import { parseScriptureReference } from "@/lib/bibleReferenceLink";
 import { slugifyHeading } from "@/lib/headingSlug";
 
 export function ArticleBody({ blocks }: { blocks: ContentBlock[] }) {
@@ -8,7 +11,7 @@ export function ArticleBody({ blocks }: { blocks: ContentBlock[] }) {
         if (block.type === "p") {
           return (
             <p key={i} className="text-text leading-relaxed mb-6">
-              {block.text}
+              <ArticleRichText text={block.text} />
             </p>
           );
         }
@@ -37,10 +40,26 @@ export function ArticleBody({ blocks }: { blocks: ContentBlock[] }) {
           );
         }
         return (
-          <ul key={i} className="list-disc list-inside text-text space-y-2 mb-6">
-            {block.items.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
+          <ul key={i} className="list-disc list-inside text-text space-y-3 mb-6">
+            {block.items.map((item) => {
+              const chapter = parseScriptureReference(item);
+              return (
+                <li key={item} className={chapter ? "list-none ml-0" : undefined}>
+                  {chapter ? (
+                    <div className="rounded-xl border border-border/80 bg-surface/50 px-4 py-3 not-prose">
+                      <div className="text-text leading-relaxed">
+                        <ArticleRichText text={item} />
+                      </div>
+                      <div className="mt-2 border-t border-border/60 pt-2">
+                        <ReadScriptureChapterLink reference={item} />
+                      </div>
+                    </div>
+                  ) : (
+                    <ArticleRichText text={item} />
+                  )}
+                </li>
+              );
+            })}
           </ul>
         );
       })}

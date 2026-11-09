@@ -4,6 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, Loader2, XCircle } from "lucide-react";
 import { PageSEO } from "@/components/seo/PageSEO";
+import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 import { markQuizPaid, readQuizSession } from "@/lib/quizStorage";
 import { SITE_EMAIL } from "@/lib/site";
 
@@ -33,6 +34,7 @@ const PaymentSuccessPage = () => {
         description="Your payment was received. Access your full Protestant faith quiz results."
         path="/payment-success"
         noindex
+        keywords={getStaticPageKeywords("/payment-success")}
       />
       <h1 className="sr-only">Payment confirmation | Faith&Bible</h1>
       <div className="min-h-screen bg-background flex items-center justify-center p-4">

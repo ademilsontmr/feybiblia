@@ -4,6 +4,7 @@ import { PageSEO } from "@/components/seo/PageSEO";
 import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
 import { Button } from "@/components/ui/button";
 import { getBibleBook, testamentLabel } from "@/lib/bibleBooks";
+import { bibleBookPageKeywords } from "@/lib/sitePageKeywords";
 import NotFound from "@/pages/NotFound";
 
 export default function BibleBookPage() {
@@ -19,6 +20,7 @@ export default function BibleBookPage() {
         title={`${book.name} — All Chapters | Faith&Bible`}
         description={`Read the book of ${book.name} online. ${book.chapters} chapters in the Protestant Bible (WEB).`}
         path={`/bible/${book.slug}`}
+        keywords={bibleBookPageKeywords(book)}
       />
       <SiteShell mainClassName="mx-auto w-full max-w-4xl px-4 py-10 md:py-14">
         <BibleBreadcrumbs
@@ -32,7 +34,9 @@ export default function BibleBookPage() {
           </p>
         </header>
 
-        <h2 className="mb-6 text-center font-display text-xl font-semibold text-text">Chapters</h2>
+        <h2 className="mb-6 text-center font-display text-xl font-semibold text-text" id="chapters">
+          Chapters
+        </h2>
         <div className="grid grid-cols-3 gap-3 sm:grid-cols-4 md:grid-cols-6">
           {Array.from({ length: book.chapters }, (_, i) => i + 1).map((chapter) => (
             <Link

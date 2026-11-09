@@ -4,11 +4,16 @@ import { RefreshCw } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { PageSEO } from "@/components/seo/PageSEO";
+import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 import { getRandomVerse } from "@/data/scriptureVerses";
 import { Button } from "@/components/ui/button";
+import { ReadScriptureChapterLink } from "@/components/scripture/ReadScriptureChapterLink";
+import { parseScriptureReference } from "@/lib/bibleReferenceLink";
+import { SITE_ROUTES } from "@/lib/siteNav";
 
 export default function RandomBibleVersePage() {
   const [verse, setVerse] = useState(() => getRandomVerse());
+  const chapterLink = parseScriptureReference(verse.reference);
 
   const pickNew = useCallback(() => {
     setVerse(getRandomVerse());
@@ -20,6 +25,7 @@ export default function RandomBibleVersePage() {
         title="Random Bible Verse | Faith&Bible"
         description="Discover a random Scripture verse from the Protestant Bible for prayer, meditation, or memorization."
         path="/random-bible-verse"
+        keywords={getStaticPageKeywords("/random-bible-verse")}
       />
       <div className="min-h-screen bg-background">
         <Navbar />
@@ -31,8 +37,18 @@ export default function RandomBibleVersePage() {
           <blockquote className="mt-10 rounded-2xl border border-border bg-surface p-8 shadow-soft">
             <p className="font-display text-xl leading-relaxed text-text md:text-2xl">&ldquo;{verse.text}&rdquo;</p>
             <footer className="mt-6 text-base font-semibold text-accent">
-              {verse.reference} ({verse.translation})
+              {chapterLink ? (
+                <Link to={chapterLink.chapterPath} className="hover:underline">
+                  {verse.reference}
+                </Link>
+              ) : (
+                verse.reference
+              )}{" "}
+              ({verse.translation})
             </footer>
+            <div className="mt-4 flex justify-center">
+              <ReadScriptureChapterLink reference={verse.reference} variant="button" />
+            </div>
           </blockquote>
 
           <Button type="button" onClick={pickNew} className="mt-8 rounded-full">
@@ -40,11 +56,14 @@ export default function RandomBibleVersePage() {
             New random verse
           </Button>
 
-          <p className="mt-6">
-            <Link to="/daily-verse" className="text-sm text-accent hover:underline">
-              See today&apos;s daily verse →
-            </Link>
-          </p>
+          <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
+            <Button asChild variant="outline" className="rounded-full">
+              <Link to={SITE_ROUTES.dailyVerse}>Today&apos;s daily verse</Link>
+            </Button>
+            <Button asChild className="rounded-full">
+              <Link to={SITE_ROUTES.bible}>Holy Bible</Link>
+            </Button>
+          </div>
         </main>
         <Footer />
       </div>

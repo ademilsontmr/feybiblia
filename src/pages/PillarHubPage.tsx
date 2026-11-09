@@ -4,9 +4,13 @@ import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { PageSEO } from "@/components/seo/PageSEO";
 import { PILLARS, getPillarByPath, type PillarId } from "@/lib/pillars";
-import { getArticlesByPillar } from "@/data/protestantArticles";
+import { getArticlesByPillar, getArticle } from "@/data/protestantArticles";
 import { articlePath } from "@/data/articleTypes";
+import { PILLAR_TOPICS } from "@/data/pillarTopics";
+import { getArticleFaq } from "@/lib/articleEeat";
+import { ArticleFaqSection } from "@/components/content/ArticleEeat";
 import NotFound from "@/pages/NotFound";
+import { getArticleReadMinutes } from "@/lib/readMinutes";
 
 const ICONS: Record<PillarId, typeof BookOpen> = {
   bible: BookOpen,
@@ -23,22 +27,42 @@ export default function PillarHubPage() {
   if (!pillar) return <NotFound />;
 
   const articles = getArticlesByPillar(pillar.id);
+  const topics = PILLAR_TOPICS[pillar.id] ?? [];
   const Icon = ICONS[pillar.id];
+  const hubFaq = articles.length ? getArticleFaq(articles[0]) : [];
+
+  const itemListJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: `${pillar.h1} guides`,
+    numberOfItems: articles.length,
+    itemListElement: articles.map((article, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: article.title,
+      url: `https://faithandbible.com${articlePath(article)}`,
+    })),
+  };
 
   return (
     <>
       <PageSEO
         title={pillar.seoTitle}
         description={pillar.seoDescription}
+        keywords={pillar.keywords}
         path={pillar.path}
-        jsonLd={{
-          "@context": "https://schema.org",
-          "@type": "CollectionPage",
-          name: pillar.h1,
-          description: pillar.seoDescription,
-          url: `https://faithandbible.com${pillar.path}`,
-          inLanguage: "en-US",
-        }}
+        jsonLd={[
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            name: pillar.h1,
+            description: pillar.seoDescription,
+            url: `https://faithandbible.com${pillar.path}`,
+            inLanguage: "en-US",
+            keywords: pillar.keywords,
+          },
+          itemListJsonLd,
+        ]}
       />
       <div className="min-h-screen bg-background">
         <Navbar />
@@ -58,37 +82,58 @@ export default function PillarHubPage() {
               {pillar.h1}
             </h1>
             <p className="text-lg text-text-muted leading-relaxed">{pillar.intro}</p>
+            <p className="mt-4 text-sm text-text-muted leading-relaxed">{pillar.seoDescription}</p>
           </div>
         </section>
 
-        <section className="container mx-auto px-4 py-14 max-w-4xl">
-          <h2 className="font-display text-2xl font-bold text-primary mb-8">Guides & articles</h2>
-          <div className="grid gap-5 sm:grid-cols-2">
-            {articles.map((article) => (
-              <article
-                key={article.slug}
-                className="rounded-2xl border border-border bg-surface p-6 shadow-sm transition hover:shadow-soft"
-              >
-                <p className="text-xs font-semibold uppercase tracking-wide text-accent mb-2">
-                  {article.readMinutes} min read
-                </p>
-                <h3 className="font-display text-xl font-semibold text-primary mb-2">
-                  <Link to={articlePath(article)} className="hover:underline">
-                    {article.title}
-                  </Link>
-                </h3>
-                <p className="text-sm text-text-muted line-clamp-3 mb-4">{article.description}</p>
-                <Link
-                  to={articlePath(article)}
-                  className="inline-flex items-center gap-1 text-sm font-semibold text-accent hover:underline"
-                >
-                  Read article
-                  <ChevronRight className="h-4 w-4" />
-                </Link>
-              </article>
-            ))}
-          </div>
-        </section>
+        {topics.map((topic) => {
+          const topicArticles = topic.articleSlugs
+            .map((slug) => getArticle(pillar.id, slug))
+            .filter((a): a is NonNullable<typeof a> => Boolean(a));
+          if (!topicArticles.length) return null;
+          return (
+            <section
+              key={topic.id}
+              className="container mx-auto max-w-4xl border-b border-border px-4 py-12 last:border-b-0"
+            >
+              <header className="mb-8">
+                <h2 className="font-display text-2xl font-bold text-primary">{topic.title}</h2>
+                <p className="mt-2 text-text-muted leading-relaxed">{topic.description}</p>
+              </header>
+              <div className="grid gap-5 sm:grid-cols-2">
+                {topicArticles.map((article) => (
+                  <article
+                    key={article.slug}
+                    className="rounded-2xl border border-border bg-surface p-6 shadow-sm transition hover:shadow-soft"
+                  >
+                    <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-accent">
+                      {getArticleReadMinutes(article)} min read
+                    </p>
+                    <h3 className="font-display mb-2 text-xl font-semibold text-primary">
+                      <Link to={articlePath(article)} className="hover:underline">
+                        {article.title}
+                      </Link>
+                    </h3>
+                    <p className="mb-4 line-clamp-3 text-sm text-text-muted">{article.description}</p>
+                    <Link
+                      to={articlePath(article)}
+                      className="inline-flex items-center gap-1 text-sm font-semibold text-accent hover:underline"
+                    >
+                      Read guide
+                      <ChevronRight className="h-4 w-4" />
+                    </Link>
+                  </article>
+                ))}
+              </div>
+            </section>
+          );
+        })}
+
+        {hubFaq.length > 0 && (
+          <section className="container mx-auto max-w-3xl px-4 py-12">
+            <ArticleFaqSection items={hubFaq.slice(0, 4)} />
+          </section>
+        )}
 
         <section className="border-t border-border bg-background-muted/40 py-12">
           <div className="container mx-auto px-4 max-w-4xl">

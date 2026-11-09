@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { BrandLogo } from "@/components/BrandLogo";
-import { DONATE_NAV_LINK, MAIN_NAV_LINKS, QUIZ_CTA } from "@/lib/siteNav";
+import { BibleVersesNavMenuDesktop, BibleVersesNavMobile } from "@/components/nav/BibleVersesNavMenu";
+import { BLOG_NAV_LINK, DONATE_NAV_LINK, MAIN_NAV_LINKS, QUIZ_CTA } from "@/lib/siteNav";
 import { cn } from "@/lib/utils";
 
 export function Navbar() {
@@ -15,7 +16,7 @@ export function Navbar() {
         </div>
 
         <nav aria-label="Main" className="hidden lg:flex lg:justify-center">
-          <ul className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-sm font-medium">
+          <ul className="flex max-w-4xl flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-xs font-medium xl:gap-x-3 xl:text-sm">
             {MAIN_NAV_LINKS.map((item) => (
               <li key={item.to}>
                 <Link to={item.to} className="text-foreground/80 transition-colors hover:text-primary">
@@ -23,18 +24,26 @@ export function Navbar() {
                 </Link>
               </li>
             ))}
+            <li className="list-none">
+              <BibleVersesNavMenuDesktop />
+            </li>
             <li>
-              <Link
-                to={DONATE_NAV_LINK.to}
-                className="font-medium text-accent transition-colors hover:text-accent/80"
-              >
-                {DONATE_NAV_LINK.label}
+              <Link to={BLOG_NAV_LINK.to} className="text-foreground/80 transition-colors hover:text-primary">
+                {BLOG_NAV_LINK.label}
               </Link>
             </li>
           </ul>
         </nav>
 
         <div className="ml-auto flex items-center justify-end gap-2 lg:ml-0">
+          <Link
+            to={DONATE_NAV_LINK.to}
+            className={cn(
+              "hidden items-center rounded-full bg-primary px-3.5 py-1.5 text-sm font-semibold text-primary-foreground shadow-sm transition hover:bg-button-hover sm:inline-flex"
+            )}
+          >
+            {DONATE_NAV_LINK.label}
+          </Link>
           <Link
             to={QUIZ_CTA.to}
             state={QUIZ_CTA.startFresh ? { startFresh: true } : undefined}
@@ -45,9 +54,15 @@ export function Navbar() {
             {QUIZ_CTA.label}
           </Link>
           <Link
+            to={DONATE_NAV_LINK.to}
+            className="rounded-full bg-primary px-2.5 py-1.5 text-xs font-semibold text-primary-foreground shadow-sm transition hover:bg-button-hover sm:hidden"
+          >
+            Donate
+          </Link>
+          <Link
             to={QUIZ_CTA.to}
             state={{ startFresh: true }}
-            className="rounded-full bg-gradient-accent px-3 py-1.5 text-xs font-semibold text-accent-foreground sm:hidden"
+            className="rounded-full bg-gradient-accent px-2.5 py-1.5 text-xs font-semibold text-accent-foreground sm:hidden"
           >
             Quiz
           </Link>
@@ -79,18 +94,26 @@ export function Navbar() {
             ))}
             <li>
               <Link
+                to={BLOG_NAV_LINK.to}
+                className="block py-2.5 text-center text-foreground/80 transition-colors hover:text-primary"
+                onClick={() => setIsOpen(false)}
+              >
+                {BLOG_NAV_LINK.label}
+              </Link>
+            </li>
+            <BibleVersesNavMobile onNavigate={() => setIsOpen(false)} />
+            <li className="mt-2 flex flex-col gap-2 px-2">
+              <Link
                 to={DONATE_NAV_LINK.to}
-                className="block py-2.5 text-center font-medium text-accent"
+                className="block rounded-full bg-primary py-2.5 text-center text-sm font-semibold text-primary-foreground shadow-sm"
                 onClick={() => setIsOpen(false)}
               >
                 {DONATE_NAV_LINK.label}
               </Link>
-            </li>
-            <li>
               <Link
                 to={QUIZ_CTA.to}
                 state={{ startFresh: true }}
-                className="block py-2.5 text-center font-semibold text-primary"
+                className="block rounded-full bg-gradient-accent py-2.5 text-center text-sm font-semibold text-accent-foreground shadow-sm"
                 onClick={() => setIsOpen(false)}
               >
                 {QUIZ_CTA.label}

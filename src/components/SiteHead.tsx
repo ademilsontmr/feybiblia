@@ -9,7 +9,13 @@ export function SiteHead() {
     <Helmet>
       <html lang="en" />
       <meta name="author" content={SITE_NAME} />
+      <meta name="publisher" content={SITE_NAME} />
+      <meta
+        name="robots"
+        content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      />
       <meta property="og:site_name" content={SITE_NAME} />
+      <meta property="article:publisher" content={SITE_URL} />
       <meta property="og:locale" content="en_US" />
       <meta property="og:type" content="website" />
       <meta property="og:image" content={logoUrl} />

@@ -10,7 +10,7 @@ export const EDITORIAL_MISSION =
   "The Faith&Bible editorial team researches Protestant Bible teaching, prayer, devotion, and church life. Guides are reviewed for Scripture alignment, plain-language clarity, and usefulness for everyday discipleship before publication.";
 
 /** Default content review stamp when an article has no custom `updated` field. */
-export const DEFAULT_CONTENT_REVIEWED = "2026-11-08";
+export const DEFAULT_CONTENT_REVIEWED = "2026-11-09";
 
 export const DEFAULT_UPDATE_NOTE =
   "Reviewed for clarity, Scripture references, and alignment with historic Protestant doctrine.";

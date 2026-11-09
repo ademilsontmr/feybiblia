@@ -1,0 +1,158 @@
+import { Fragment, type ReactNode } from "react";
+import { Link } from "react-router-dom";
+import { cn } from "@/lib/utils";
+import {
+  SCRIPTURE_REFERENCE_REGEX,
+  isBiblePath,
+  scriptureReferenceToPath,
+} from "@/lib/bibleReferenceLink";
+import { getArticlePhraseLinks } from "@/lib/articleInternalLinks";
+
+const MARKDOWN_LINK = /\[([^\]]+)\]\(([^)]+)\)/g;
+
+const PHRASE_LINKS = getArticlePhraseLinks();
+
+function isSafePath(href: string): boolean {
+  if (href.startsWith("/") && !href.startsWith("//")) return true;
+  return href.startsWith("https://faithandbible.com/");
+}
+
+function normalizePath(href: string): string {
+  if (href.startsWith("https://faithandbible.com")) {
+    return href.replace("https://faithandbible.com", "");
+  }
+  return href;
+}
+
+function BibleTextLink({ to, children }: { to: string; children: string }) {
+  return (
+    <Link
+      to={to}
+      className="font-medium text-accent underline decoration-accent/50 underline-offset-2 hover:text-accent/90"
+    >
+      {children}
+    </Link>
+  );
+}
+
+function InternalTextLink({ to, children }: { to: string; children: string }) {
+  return (
+    <Link
+      to={to}
+      className={cn(
+        "font-medium text-primary underline-offset-2",
+        "rounded px-1 py-0.5",
+        "bg-primary/10 hover:bg-primary/15 hover:underline"
+      )}
+    >
+      {children}
+    </Link>
+  );
+}
+
+function linkForPath(path: string, label: string): ReactNode {
+  if (isBiblePath(path)) {
+    return <BibleTextLink to={path}>{label}</BibleTextLink>;
+  }
+  return <InternalTextLink to={path}>{label}</InternalTextLink>;
+}
+
+function applyPhraseLinks(text: string): ReactNode[] {
+  const nodes: ReactNode[] = [];
+  let cursor = 0;
+  const lower = text.toLowerCase();
+
+  while (cursor < text.length) {
+    let best: { index: number; phrase: string; path: string } | null = null;
+
+    for (const { phrase, path } of PHRASE_LINKS) {
+      const idx = lower.indexOf(phrase.toLowerCase(), cursor);
+      if (idx === -1) continue;
+      if (best === null || idx < best.index || (idx === best.index && phrase.length > best.phrase.length)) {
+        best = { index: idx, phrase, path };
+      }
+    }
+
+    if (!best) {
+      nodes.push(text.slice(cursor));
+      break;
+    }
+
+    if (best.index > cursor) {
+      nodes.push(text.slice(cursor, best.index));
+    }
+
+    const original = text.slice(best.index, best.index + best.phrase.length);
+    nodes.push(linkForPath(best.path, original));
+    cursor = best.index + best.phrase.length;
+  }
+
+  return nodes;
+}
+
+function applyScriptureLinks(text: string): ReactNode[] {
+  const nodes: ReactNode[] = [];
+  let last = 0;
+  SCRIPTURE_REFERENCE_REGEX.lastIndex = 0;
+  let match: RegExpExecArray | null;
+
+  while ((match = SCRIPTURE_REFERENCE_REGEX.exec(text)) !== null) {
+    const [full, bookPart, chapter] = match;
+    const start = match.index;
+    if (start > last) {
+      nodes.push(...applyPhraseLinks(text.slice(last, start)));
+    }
+    const path = scriptureReferenceToPath(bookPart, chapter);
+    if (path) {
+      nodes.push(<BibleTextLink to={path}>{full}</BibleTextLink>);
+    } else {
+      nodes.push(full);
+    }
+    last = start + full.length;
+  }
+
+  if (last < text.length) {
+    nodes.push(...applyPhraseLinks(text.slice(last)));
+  }
+
+  return nodes.length ? nodes : applyPhraseLinks(text);
+}
+
+function parseRichText(text: string): ReactNode[] {
+  const out: ReactNode[] = [];
+  let last = 0;
+  MARKDOWN_LINK.lastIndex = 0;
+  let match: RegExpExecArray | null;
+
+  while ((match = MARKDOWN_LINK.exec(text)) !== null) {
+    const [full, label, href] = match;
+    const start = match.index;
+    if (start > last) {
+      out.push(...applyScriptureLinks(text.slice(last, start)));
+    }
+    if (isSafePath(href)) {
+      const path = normalizePath(href);
+      out.push(linkForPath(path, label));
+    } else {
+      out.push(full);
+    }
+    last = start + full.length;
+  }
+
+  if (last < text.length) {
+    out.push(...applyScriptureLinks(text.slice(last)));
+  }
+
+  return out;
+}
+
+export function ArticleRichText({ text }: { text: string }) {
+  const parts = parseRichText(text);
+  return (
+    <>
+      {parts.map((part, i) => (
+        <Fragment key={i}>{part}</Fragment>
+      ))}
+    </>
+  );
+}

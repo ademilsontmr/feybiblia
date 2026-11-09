@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { Heart } from "lucide-react";
 import { BrandLogo } from "@/components/BrandLogo";
 import { SITE_EMAIL, SITE_NAME } from "@/lib/site";
+import { BIBLE_VERSES_FOOTER_LINKS, BIBLE_VERSES_NAV_LABEL } from "@/lib/bibleVersesNav";
 import { FOOTER_EXPLORE_LINKS, FOOTER_LEGAL_LINKS, FOOTER_QUIZ_LINKS, FOOTER_TAGLINE } from "@/lib/siteNav";
 import { cn } from "@/lib/utils";
 
@@ -40,10 +41,20 @@ export function Footer() {
             </p>
           </div>
 
-          <div className="grid w-full grid-cols-2 items-stretch gap-x-12 gap-y-10 sm:max-w-2xl sm:gap-x-16 md:ml-auto md:w-auto md:max-w-none md:grid-cols-3 md:gap-x-12 lg:gap-x-16 lg:pr-2">
+          <div className="grid w-full grid-cols-2 items-stretch gap-x-12 gap-y-10 sm:max-w-2xl sm:gap-x-16 md:ml-auto md:w-auto md:max-w-none md:grid-cols-2 lg:grid-cols-4 md:gap-x-10 lg:gap-x-12 lg:pr-2">
             <FooterLinkColumn title="Explore">
               {FOOTER_EXPLORE_LINKS.map((item) => (
                 <li key={item.label}>
+                  <Link to={item.to} className="hover:text-button-text">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </FooterLinkColumn>
+
+            <FooterLinkColumn title={BIBLE_VERSES_NAV_LABEL}>
+              {BIBLE_VERSES_FOOTER_LINKS.map((item) => (
+                <li key={item.to}>
                   <Link to={item.to} className="hover:text-button-text">
                     {item.label}
                   </Link>
