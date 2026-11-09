@@ -1,21 +1,57 @@
 import { Link } from "react-router-dom";
 import { BookOpen } from "lucide-react";
-import { PROTESTANT_ARTICLES } from "@/data/protestantArticles";
-import { articlePath } from "@/data/articleTypes";
-import { getPillar } from "@/lib/pillars";
 
-const featuredSlugs = [
-  "66-books-of-the-bible",
-  "lords-prayer-meaning",
-  "what-is-protestantism",
-  "one-year-bible-reading-plan",
-  "book-of-john-study-guide",
-  "faith-and-mental-health",
+/** Static cards so the homepage does not download the full article corpus. */
+const featured = [
+  {
+    slug: "66-books-of-the-bible",
+    pillar: "Holy Bible",
+    title: "66 Books of the Bible: Protestant Canon Explained",
+    description:
+      "Why Protestants confess 66 inspired books, how the Old and New Testaments fit together, and a practical reading map.",
+    to: "/bible/66-books-of-the-bible",
+  },
+  {
+    slug: "lords-prayer-meaning",
+    pillar: "Prayers",
+    title: "The Lord's Prayer: Meaning Line by Line",
+    description:
+      "Jesus' model prayer in Matthew 6—worship, submission, daily bread, forgiveness, and victory over evil.",
+    to: "/prayers/lords-prayer-meaning",
+  },
+  {
+    slug: "what-is-protestantism",
+    pillar: "Protestantism",
+    title: "What Is Protestantism? Beliefs and History",
+    description:
+      "The Reformation, core beliefs, and how Protestant teaching differs on authority and salvation.",
+    to: "/protestantism/what-is-protestantism",
+  },
+  {
+    slug: "one-year-bible-reading-plan",
+    pillar: "Devotionals",
+    title: "One-Year Bible Reading Plan (Protestant)",
+    description:
+      "A balanced 365-day plan through the Old and New Testaments, with Psalms and Proverbs each week.",
+    to: "/devotionals/one-year-bible-reading-plan",
+  },
+  {
+    slug: "book-of-john-study-guide",
+    pillar: "Bible Study",
+    title: "Gospel of John Study Guide",
+    description:
+      "Key themes, outline, and discussion questions for John—useful for small groups and new believers.",
+    to: "/bible-study/book-of-john-study-guide",
+  },
+  {
+    slug: "faith-and-mental-health",
+    pillar: "Christian Living",
+    title: "Faith and Mental Health: A Biblical Balance",
+    description:
+      "Hope for anxiety or depression—Spirit, community, prayer, and professional help without shame.",
+    to: "/christian-living/faith-and-mental-health",
+  },
 ];
-
-const featured = featuredSlugs
-  .map((slug) => PROTESTANT_ARTICLES.find((a) => a.slug === slug))
-  .filter(Boolean);
 
 export function BlogPreviewSection() {
   return (
@@ -40,44 +76,40 @@ export function BlogPreviewSection() {
             to="/blog"
             className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-5 py-2.5 text-sm font-semibold text-primary hover:border-primary"
           >
-            View all {PROTESTANT_ARTICLES.length} guides on the blog
+            View all guides on the blog
           </Link>
         </div>
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {featured.map((post) => {
-            if (!post) return null;
-            const pillar = getPillar(post.pillar);
-            return (
-              <article
-                key={post.slug}
-                className="overflow-hidden rounded-2xl border border-border bg-surface shadow-sm transition hover:-translate-y-0.5 hover:shadow-soft"
-              >
-                <div className="flex h-28 items-center justify-center border-b border-border bg-primary/5">
-                  <BookOpen className="h-9 w-9 text-primary" strokeWidth={1.5} />
-                </div>
-                <div className="p-5">
-                  <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-accent">
-                    {pillar?.navLabel}
-                  </p>
-                  <h3 className="font-display text-xl font-semibold leading-snug text-primary">
-                    <Link to={articlePath(post)} className="hover:underline">
-                      {post.title}
-                    </Link>
-                  </h3>
-                  <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-text-muted">
-                    {post.description}
-                  </p>
-                  <Link
-                    to={articlePath(post)}
-                    className="mt-4 inline-flex text-sm font-semibold text-accent hover:underline"
-                  >
-                    Read article →
+          {featured.map((post) => (
+            <article
+              key={post.slug}
+              className="overflow-hidden rounded-2xl border border-border bg-surface shadow-sm transition hover:-translate-y-0.5 hover:shadow-soft"
+            >
+              <div className="flex h-28 items-center justify-center border-b border-border bg-primary/5">
+                <BookOpen className="h-9 w-9 text-primary" strokeWidth={1.5} />
+              </div>
+              <div className="p-5">
+                <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-accent">
+                  {post.pillar}
+                </p>
+                <h3 className="font-display text-xl font-semibold leading-snug text-primary">
+                  <Link to={post.to} className="hover:underline">
+                    {post.title}
                   </Link>
-                </div>
-              </article>
-            );
-          })}
+                </h3>
+                <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-text-muted">
+                  {post.description}
+                </p>
+                <Link
+                  to={post.to}
+                  className="mt-4 inline-flex text-sm font-semibold text-accent hover:underline"
+                >
+                  Read article →
+                </Link>
+              </div>
+            </article>
+          ))}
         </div>
       </div>
     </section>

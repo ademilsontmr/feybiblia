@@ -9,7 +9,7 @@ import { HowItWorksSection } from "@/components/landing/HowItWorksSection";
 import { TestimonialsSection } from "@/components/landing/TestimonialsSection";
 import { FinalCTASection } from "@/components/landing/FinalCTASection";
 import { Footer } from "@/components/landing/Footer";
-import { HOME_PAGE_KEYWORDS } from "@/lib/sitePageKeywords";
+import { HOME_PAGE_KEYWORDS } from "@/lib/staticPageKeywords";
 
 const Index = () => {
   return (

@@ -5,6 +5,7 @@ import { BrandLogo } from "@/components/BrandLogo";
 import { SITE_EMAIL, SITE_NAME } from "@/lib/site";
 import { BIBLE_VERSES_FOOTER_LINKS, BIBLE_VERSES_NAV_LABEL } from "@/lib/bibleVersesNav";
 import { FOOTER_EXPLORE_LINKS, FOOTER_LEGAL_LINKS, FOOTER_QUIZ_LINKS, FOOTER_TAGLINE } from "@/lib/siteNav";
+import { DonateCta } from "@/components/landing/DonateCta";
 import { cn } from "@/lib/utils";
 
 function FooterLinkColumn({
@@ -28,6 +29,8 @@ function FooterLinkColumn({
 
 export function Footer() {
   return (
+    <>
+      <DonateCta />
     <footer className="bg-primary px-4 py-14 text-button-text">
       <div className="mx-auto max-w-6xl">
         <div className="flex flex-col items-center gap-12 md:flex-row md:items-start md:justify-between md:gap-10">
@@ -101,5 +104,6 @@ export function Footer() {
         </div>
       </div>
     </footer>
+    </>
   );
 }
