@@ -76,12 +76,12 @@ export function BibleVersesMegaPanel({ onNavigate }: { onNavigate?: () => void }
   );
 }
 
-/** Mobile accordion block inside navbar drawer. */
+/** Mobile accordion: one link per row, same stack as the rest of the drawer. */
 export function BibleVersesNavMobile({ onNavigate }: { onNavigate: () => void }) {
   const [open, setOpen] = useState(false);
 
   return (
-    <li className="border-t border-border/60 pt-2">
+    <li className="border-t border-border/60">
       <button
         type="button"
         className="flex w-full items-center justify-center gap-1 py-2.5 text-sm font-semibold text-primary"
@@ -92,14 +92,19 @@ export function BibleVersesNavMobile({ onNavigate }: { onNavigate: () => void })
         <ChevronDown className={cn("h-4 w-4 transition-transform", open && "rotate-180")} />
       </button>
       {open && (
-        <div className="pb-3 text-left">
-          <BibleVersesMegaPanel
-            onNavigate={() => {
-              onNavigate();
-              setOpen(false);
-            }}
-          />
-        </div>
+        <ul className="flex flex-col pb-1">
+          {BIBLE_VERSES_FEATURED.map((link) => (
+            <li key={link.to}>
+              <Link
+                to={link.to}
+                onClick={onNavigate}
+                className="block py-2.5 text-center text-sm font-medium text-foreground/80 transition-colors hover:text-primary"
+              >
+                {link.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
       )}
     </li>
   );

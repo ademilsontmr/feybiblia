@@ -79,7 +79,11 @@ export function Navbar() {
       </div>
 
       {isOpen && (
-        <nav id="mobile-nav" aria-label="Mobile" className="border-t border-border lg:hidden">
+        <nav
+          id="mobile-nav"
+          aria-label="Mobile"
+          className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border lg:hidden"
+        >
           <ul className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-3 text-sm font-medium">
             {MAIN_NAV_LINKS.map((item) => (
               <li key={item.to}>
