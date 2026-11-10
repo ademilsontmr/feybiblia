@@ -130,6 +130,29 @@ export function getArticleSources(article: ProtestantArticle): ArticleSource[] {
   return article.sources?.length ? article.sources : DEFAULT_SOURCES;
 }
 
+export const CATHOLIC_CONTEXT_PARAGRAPH =
+  "Faith&Bible explains this from a Protestant point of view. Catholic Christians answer the same questions in their own teaching: [Guide Catholic](https://guidecatholic.com/) walks through Catholic faith and practice, and [Catholic Bible Online](https://catholicbibleonline.com/) lets you read the Catholic Bible, including the books Protestant churches do not treat as doctrine.";
+
+/** Roman Catholic topics. The creed phrase "holy catholic" means universal, not Rome. */
+export function articleMentionsCatholicism(article: ProtestantArticle): boolean {
+  const chunks: string[] = [article.title, article.description, article.keywords];
+  for (const block of article.blocks) {
+    if (block.type === "ul") chunks.push(...block.items);
+    else chunks.push(block.text);
+  }
+  for (const item of article.faq ?? []) {
+    chunks.push(item.q, item.a);
+  }
+  const text = chunks.join(" ").toLowerCase().replace(/holy catholic/g, "");
+  return /\b(catholicism|catholics|catholic|counter-reformation|council of trent)\b/.test(text);
+}
+
+export function withCatholicContext(blocks: ProtestantArticle["blocks"], article: ProtestantArticle) {
+  if (!articleMentionsCatholicism(article)) return blocks;
+  if (blocks.some((block) => block.type !== "ul" && block.text.includes("guidecatholic.com"))) return blocks;
+  return [...blocks, { type: "p" as const, text: CATHOLIC_CONTEXT_PARAGRAPH }];
+}
+
 export function getArticleFaq(article: ProtestantArticle): ArticleFaqItem[] {
   const pillarFaqs = PILLAR_FAQ[article.pillar] ?? [];
   const custom = article.faq?.map((f) => ({ question: f.q, answer: f.a })) ?? [];
@@ -144,7 +167,11 @@ export function getTocFromArticle(article: ProtestantArticle): { id: string; lab
 }
 
 export function formatArticleDate(iso: string): string {
-  return new Date(iso).toLocaleDateString("en-US", {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
+  const date = match
+    ? new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3]))
+    : new Date(iso);
+  return date.toLocaleDateString("en-US", {
     year: "numeric",
     month: "long",
     day: "numeric",

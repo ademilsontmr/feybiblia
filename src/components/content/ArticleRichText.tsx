@@ -17,6 +17,10 @@ function isSafePath(href: string): boolean {
   return href.startsWith("https://faithandbible.com/");
 }
 
+function isCatholicContextLink(href: string): boolean {
+  return href.startsWith("https://guidecatholic.com") || href.startsWith("https://catholicbibleonline.com");
+}
+
 function normalizePath(href: string): string {
   if (href.startsWith("https://faithandbible.com")) {
     return href.replace("https://faithandbible.com", "");
@@ -47,6 +51,19 @@ function InternalTextLink({ to, children }: { to: string; children: string }) {
     >
       {children}
     </Link>
+  );
+}
+
+function ExternalTextLink({ href, children }: { href: string; children: string }) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="font-medium text-primary underline decoration-primary/40 underline-offset-2 hover:text-primary/80"
+    >
+      {children}
+    </a>
   );
 }
 
@@ -133,6 +150,8 @@ function parseRichText(text: string): ReactNode[] {
     if (isSafePath(href)) {
       const path = normalizePath(href);
       out.push(linkForPath(path, label));
+    } else if (isCatholicContextLink(href)) {
+      out.push(<ExternalTextLink href={href}>{label}</ExternalTextLink>);
     } else {
       out.push(full);
     }

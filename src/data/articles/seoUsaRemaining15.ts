@@ -11,7 +11,9 @@ export const seoUsaRemaining15: ProtestantArticle[] = [
     keywords:
       "protestant vs catholic, catholicism and protestantism, protestantism vs catholicism, catholic vs christian",
     published: "2026-11-09",
-    updated: "2026-11-09",
+    updated: "2026-11-10",
+    updateNote:
+      "Added a closing paragraph pointing readers to Guide Catholic and Catholic Bible Online for the Catholic account of these questions.",
     readMinutes: 22,
     faq: [
       {

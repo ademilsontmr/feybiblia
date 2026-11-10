@@ -5,12 +5,13 @@ import { Sparkles } from "lucide-react";
 interface QuizCTAProps {
   title?: string;
   description?: string;
+  buttonLabel?: string;
 }
 
 export function QuizCTA({
-  title = "How is your Christian walk?",
-  description =
-    "Reflect on Scripture, prayer, church life, and witness. Take our free Protestant faith quiz and get personalized next steps.",
+  title = "See where your own faith stands",
+  description = "Thirty honest questions turn what you are reading into a personal picture of your walk with Christ—Scripture, prayer, church, and witness—and a growth guide written from your answers.",
+  buttonLabel = "Start the faith quiz",
 }: QuizCTAProps) {
   return (
     <div className="my-12 p-8 bg-gradient-to-br from-accent/15 via-accent/5 to-primary/10 rounded-2xl border border-accent/20 shadow-sm relative overflow-hidden group">
@@ -23,7 +24,7 @@ export function QuizCTA({
             size="lg"
             className="bg-accent hover:bg-accent/90 text-button-text font-bold px-8 shadow-lg shadow-accent/20 transition-all hover:scale-105"
           >
-            Take the faith quiz
+            {buttonLabel}
           </Button>
         </Link>
       </div>

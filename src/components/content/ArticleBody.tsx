@@ -1,18 +1,27 @@
+import { Fragment } from "react";
 import type { ContentBlock } from "@/data/articleTypes";
 import { ArticleRichText } from "@/components/content/ArticleRichText";
 import { ReadScriptureChapterLink } from "@/components/scripture/ReadScriptureChapterLink";
+import { QuizCTA } from "@/components/quiz/QuizCTA";
 import { parseScriptureReference } from "@/lib/bibleReferenceLink";
 import { slugifyHeading } from "@/lib/headingSlug";
 
 export function ArticleBody({ blocks }: { blocks: ContentBlock[] }) {
+  let paragraphCount = 0;
+
   return (
     <div className="prose prose-lg max-w-none">
       {blocks.map((block, i) => {
         if (block.type === "p") {
+          paragraphCount += 1;
+          const showQuizCta = paragraphCount === 3;
           return (
-            <p key={i} className="text-text leading-relaxed mb-6">
-              <ArticleRichText text={block.text} />
-            </p>
+            <Fragment key={i}>
+              <p className="text-text leading-relaxed mb-6">
+                <ArticleRichText text={block.text} />
+              </p>
+              {showQuizCta && <QuizCTA />}
+            </Fragment>
           );
         }
         if (block.type === "h2") {
