@@ -2,8 +2,9 @@ import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { CreditCard, Loader2, ShieldCheck } from "lucide-react";
 import { toast } from "sonner";
-import { STRIPE_FAITH_QUIZ, STRIPE_POST_PAYMENT_PATH, buildStripePaymentLink } from "@/lib/stripeConfig";
+import { STRIPE_FAITH_QUIZ, STRIPE_POST_PAYMENT_PATH } from "@/lib/stripeConfig";
 import { absoluteUrl } from "@/lib/site";
+import { readQuizSession } from "@/lib/quizStorage";
 import { CheckoutOfferPanel } from "@/components/checkout/CheckoutOfferPanel";
 
 export interface CheckoutStripeProps {
@@ -23,8 +24,21 @@ export function CheckoutStripe({ customerData, normalizedScore }: CheckoutStripe
     setLoading(true);
     setError(null);
     try {
-      const checkoutUrl = buildStripePaymentLink(customerData.email);
-      window.location.href = checkoutUrl;
+      const quizSessionId = readQuizSession()?.id;
+      const res = await fetch("/api/create-checkout-session", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          email: customerData.email,
+          name: customerData.name,
+          quizSessionId,
+        }),
+      });
+      const data = (await res.json()) as { url?: string; error?: string };
+      if (!res.ok || !data.url) {
+        throw new Error(data.error || "Could not open Stripe checkout.");
+      }
+      window.location.href = data.url;
     } catch (e) {
       console.error(e);
       const msg = e instanceof Error ? e.message : "Checkout failed.";

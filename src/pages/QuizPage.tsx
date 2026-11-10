@@ -14,6 +14,7 @@ import { ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useQuizSession } from "@/hooks/useQuizSession";
 import { readQuizSession, saveQuizAnswers } from "@/lib/quizStorage";
+import { QuizFlowFooter } from "@/components/quiz/QuizFlowFooter";
 import { PageSEO } from "@/components/seo/PageSEO";
 import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 import { QUIZ_TEST_TYPE } from "@/lib/stripeConfig";
@@ -68,6 +69,11 @@ const QuizPage = () => {
 
     if (stored.completed_at) {
       beginFreshQuiz();
+      return;
+    }
+
+    if (stored.paid && stored.answers.length >= TOTAL) {
+      navigate("/quiz-results", { replace: true });
       return;
     }
 
@@ -205,11 +211,7 @@ const QuizPage = () => {
             ) : null}
           </main>
 
-          <footer className="py-6 text-center">
-            <p className="text-sm text-text-muted">
-              © {new Date().getFullYear()} Faith&Bible · faithandbible.com
-            </p>
-          </footer>
+          <QuizFlowFooter />
         </div>
       </div>
     </>

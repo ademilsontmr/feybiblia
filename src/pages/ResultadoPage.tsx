@@ -5,6 +5,7 @@ import { calculateNormalizedScore, getResultLevel } from "@/data/quizQuestions";
 import { useQuizSession } from "@/hooks/useQuizSession";
 import { Loader2, Lock } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { QuizFlowFooter } from "@/components/quiz/QuizFlowFooter";
 import { PageSEO } from "@/components/seo/PageSEO";
 import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 
@@ -120,11 +121,7 @@ const ResultadoPage = () => {
             />
           </main>
 
-          <footer className="py-6 text-center">
-            <p className="text-sm text-text-muted">
-              © {new Date().getFullYear()} Faith&Bible · faithandbible.com
-            </p>
-          </footer>
+          <QuizFlowFooter />
         </div>
       </div>
     </>

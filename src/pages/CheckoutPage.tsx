@@ -8,6 +8,7 @@ import { QUIZ_TEST_TYPE } from "@/lib/stripeConfig";
 import { useQuizSession } from "@/hooks/useQuizSession";
 import { createQuizSession, patchQuizSession, readQuizSession, saveQuizAnswers } from "@/lib/quizStorage";
 import { Loader2 } from "lucide-react";
+import { QuizFlowFooter } from "@/components/quiz/QuizFlowFooter";
 import { PageSEO } from "@/components/seo/PageSEO";
 import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 
@@ -62,10 +63,15 @@ const CheckoutPage = () => {
   }, [locationState, refreshSession]);
 
   useEffect(() => {
-    if (!loading && !quizComplete) {
+    if (loading) return;
+    if (session?.paid && quizComplete) {
+      navigate("/quiz-results", { replace: true });
+      return;
+    }
+    if (!quizComplete) {
       navigate("/quiz", { replace: true });
     }
-  }, [quizComplete, loading, navigate]);
+  }, [quizComplete, loading, navigate, session?.paid]);
 
   const handleLeadSubmit = async (data: CustomerData) => {
     setIsSubmitting(true);
@@ -140,11 +146,7 @@ const CheckoutPage = () => {
             )}
           </main>
 
-          <footer className="py-6 text-center">
-            <p className="text-sm text-text-muted">
-              © {new Date().getFullYear()} Faith&Bible · faithandbible.com
-            </p>
-          </footer>
+          <QuizFlowFooter />
         </div>
       </div>
     </>
