@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import { Link, useLocation, useParams } from "react-router-dom";
 import { Calendar, Clock } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
@@ -40,9 +39,6 @@ export default function ProtestantArticlePage() {
   const slug = slugParam ?? bookParam;
   const { pathname } = useLocation();
 
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [pathname]);
   const pillarMeta = PILLARS.find((p) => pathname.startsWith(`${p.path}/`));
   const pillar = pillarMeta?.id;
   if (!pillar || !slug) return <NotFound />;

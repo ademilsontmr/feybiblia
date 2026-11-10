@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { Calendar, Clock, ChevronRight } from "lucide-react";
@@ -25,10 +24,6 @@ export default function BlogPage() {
   const totalPages = getBlogTotalPages(sorted.length);
   const currentPage = parseBlogPageParam(searchParams.get("page"), totalPages);
   const pageArticles = sorted.slice((currentPage - 1) * BLOG_PAGE_SIZE, currentPage * BLOG_PAGE_SIZE);
-
-  useEffect(() => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }, [currentPage]);
 
   const seoTitle =
     currentPage > 1
