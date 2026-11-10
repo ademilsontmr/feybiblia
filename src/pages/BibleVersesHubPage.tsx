@@ -1,7 +1,9 @@
 import { Link } from "react-router-dom";
 import { Calendar, RefreshCw, Sparkles } from "lucide-react";
 import { SiteShell } from "@/components/layout/SiteShell";
-import { PageSEO } from "@/components/seo/PageSEO";
+import { PageSEO, faqPageJsonLd } from "@/components/seo/PageSEO";
+import { ArticleFaqSection } from "@/components/content/ArticleEeat";
+import { BIBLE_VERSES_HUB_FAQS } from "@/data/bibleVersePageFaqs";
 import { Button } from "@/components/ui/button";
 import {
   BIBLE_VERSES_HUB_PATH,
@@ -29,7 +31,7 @@ export default function BibleVersesHubPage() {
       description="Verse of the day, random Bible verse generator, and curated Protestant guides—hope, strength, anxiety, healing, promises, and Psalms."
       path={BIBLE_VERSES_HUB_PATH}
       keywords={getStaticPageKeywords(BIBLE_VERSES_HUB_PATH)}
-      jsonLd={jsonLd}
+      jsonLd={[jsonLd, faqPageJsonLd(BIBLE_VERSES_HUB_FAQS)]}
     />
     <SiteShell mainClassName="mx-auto w-full max-w-5xl px-4 py-10 md:py-14">
       <header className="mb-10 text-center">
@@ -121,6 +123,8 @@ export default function BibleVersesHubPage() {
           <Link to={SITE_ROUTES.bible}>Open Holy Bible</Link>
         </Button>
       </section>
+
+      <ArticleFaqSection items={BIBLE_VERSES_HUB_FAQS} />
     </SiteShell>
   </>
   );

@@ -17,6 +17,12 @@ import type { PrerenderHead } from "./head";
 import { richTextToHtml } from "./richText";
 import { escapeHtml } from "./escape";
 import { computeReadMinutes } from "@/lib/readMinutes";
+import {
+  BIBLE_VERSES_HUB_FAQS,
+  DAILY_VERSE_PAGE_FAQS,
+  RANDOM_VERSE_PAGE_FAQS,
+} from "@/data/bibleVersePageFaqs";
+import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 
 function faqToHtml(faq: { question: string; answer: string }[]): string {
   if (!faq.length) return "";
@@ -200,6 +206,73 @@ ${verses}
     },
     bodyHtml,
   };
+}
+
+export function prerenderBibleVerseDiscoveryPages(): { head: PrerenderHead; bodyHtml: string }[] {
+  const pages: {
+    path: string;
+    title: string;
+    description: string;
+    h1: string;
+    lead: string;
+    faqs: { question: string; answer: string }[];
+    extraJsonLd?: Record<string, unknown>;
+  }[] = [
+    {
+      path: "/daily-verse",
+      title: "Daily Bible Verse | Faith&Bible",
+      description:
+        "Today's daily Bible verse for prayer and meditation—Protestant Scripture (WEB) with guides on habits, meditation, and the Bible Verses hub.",
+      h1: "Today's Bible verse",
+      lead: "One Protestant passage for this calendar date, quoted in the World English Bible, with the chapter a click away.",
+      faqs: DAILY_VERSE_PAGE_FAQS,
+    },
+    {
+      path: "/random-bible-verse",
+      title: "Random Bible Verse | Faith&Bible",
+      description: "Discover a random Scripture verse from the Protestant Bible for prayer, meditation, or memorization.",
+      h1: "Random Bible verse",
+      lead: "Draw another passage from the Protestant canon when you want a fresh text for prayer or memorization.",
+      faqs: RANDOM_VERSE_PAGE_FAQS,
+    },
+    {
+      path: "/bible-verses",
+      title: "Bible Verses: Verse of the Day, Random Verse & Topics | Faith&Bible",
+      description:
+        "Verse of the day, random Bible verse generator, and curated Protestant guides—hope, strength, anxiety, healing, promises, and Psalms.",
+      h1: "Bible Verses",
+      lead: "Start with today's passage or a surprise verse, then open topical guides and Psalm studies rooted in the Protestant Bible.",
+      faqs: BIBLE_VERSES_HUB_FAQS,
+      extraJsonLd: {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        name: "Bible Verses",
+        description:
+          "Verse of the day, random Scripture, and topical Bible verse guides for hope, strength, anxiety, healing, and more.",
+        url: absoluteUrl("/bible-verses"),
+        inLanguage: "en-US",
+      },
+    },
+  ];
+
+  return pages.map((page) => ({
+    head: {
+      title: page.title,
+      description: page.description,
+      keywords: getStaticPageKeywords(page.path),
+      path: page.path,
+      jsonLd: [...(page.extraJsonLd ? [page.extraJsonLd] : []), faqPageJsonLd(page.faqs)],
+    },
+    bodyHtml: `<main class="prerender-main" data-prerender-route="${escapeHtml(page.path)}">
+<article>
+<header>
+<h1>${escapeHtml(page.h1)}</h1>
+<p class="lead">${escapeHtml(page.lead)}</p>
+</header>
+${faqToHtml(page.faqs)}
+</article>
+</main>`,
+  }));
 }
 
 /** Routes included in static prerender (revenue / index priority). */

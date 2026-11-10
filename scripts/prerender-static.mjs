@@ -12,6 +12,7 @@ import { applyHeadToTemplate } from "../src/prerender/head.ts";
 import {
   prerenderArticle,
   prerenderBibleChapter,
+  prerenderBibleVerseDiscoveryPages,
   prerenderPillarHub,
 } from "../src/prerender/pages.ts";
 
@@ -111,6 +112,11 @@ let written = 0;
 for (const article of PROTESTANT_ARTICLES) {
   const { head, bodyHtml } = prerenderArticle(article);
   writePrerendered(head.path, head, bodyHtml);
+  written++;
+}
+
+for (const page of prerenderBibleVerseDiscoveryPages()) {
+  writePrerendered(page.head.path, page.head, page.bodyHtml);
   written++;
 }
 

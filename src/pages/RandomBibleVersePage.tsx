@@ -3,7 +3,9 @@ import { Link } from "react-router-dom";
 import { RefreshCw } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
-import { PageSEO } from "@/components/seo/PageSEO";
+import { PageSEO, faqPageJsonLd } from "@/components/seo/PageSEO";
+import { ArticleFaqSection } from "@/components/content/ArticleEeat";
+import { RANDOM_VERSE_PAGE_FAQS } from "@/data/bibleVersePageFaqs";
 import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 import { getRandomVerse } from "@/data/scriptureVerses";
 import { Button } from "@/components/ui/button";
@@ -26,6 +28,7 @@ export default function RandomBibleVersePage() {
         description="Discover a random Scripture verse from the Protestant Bible for prayer, meditation, or memorization."
         path="/random-bible-verse"
         keywords={getStaticPageKeywords("/random-bible-verse")}
+        jsonLd={faqPageJsonLd(RANDOM_VERSE_PAGE_FAQS)}
       />
       <div className="min-h-screen bg-background">
         <Navbar />
@@ -74,6 +77,10 @@ export default function RandomBibleVersePage() {
               Bible Verses hub
             </Link>
           </p>
+
+          <div className="mt-14 text-left">
+            <ArticleFaqSection items={RANDOM_VERSE_PAGE_FAQS} />
+          </div>
         </main>
         <Footer />
       </div>

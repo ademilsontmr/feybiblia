@@ -2,7 +2,9 @@ import { Link } from "react-router-dom";
 import { RefreshCw } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
-import { PageSEO } from "@/components/seo/PageSEO";
+import { PageSEO, faqPageJsonLd } from "@/components/seo/PageSEO";
+import { ArticleFaqSection } from "@/components/content/ArticleEeat";
+import { DAILY_VERSE_PAGE_FAQS } from "@/data/bibleVersePageFaqs";
 import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 import { getDailyVerse } from "@/data/scriptureVerses";
 import { Button } from "@/components/ui/button";
@@ -26,6 +28,7 @@ export default function DailyVersePage() {
         description="Today's daily Bible verse for prayer and meditation—Protestant Scripture (WEB) with guides on habits, meditation, and the Bible Verses hub."
         path="/daily-verse"
         keywords={getStaticPageKeywords("/daily-verse")}
+        jsonLd={faqPageJsonLd(DAILY_VERSE_PAGE_FAQS)}
       />
       <div className="min-h-screen bg-background">
         <Navbar />
@@ -84,6 +87,10 @@ export default function DailyVersePage() {
               </li>
             </ul>
           </section>
+
+          <div className="mt-14 text-left">
+            <ArticleFaqSection items={DAILY_VERSE_PAGE_FAQS} />
+          </div>
         </main>
         <Footer />
       </div>
