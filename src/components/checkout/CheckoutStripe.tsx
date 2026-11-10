@@ -32,9 +32,17 @@ export function CheckoutStripe({ customerData, normalizedScore }: CheckoutStripe
           email: customerData.email,
           name: customerData.name,
           quizSessionId,
+          productId: STRIPE_FAITH_QUIZ.productId,
+          priceId: STRIPE_FAITH_QUIZ.priceId,
         }),
       });
-      const data = (await res.json()) as { url?: string; error?: string };
+      const raw = await res.text();
+      let data: { url?: string; error?: string } = {};
+      try {
+        data = raw ? (JSON.parse(raw) as { url?: string; error?: string }) : {};
+      } catch {
+        throw new Error(raw.trim().slice(0, 180) || `Checkout failed (${res.status}).`);
+      }
       if (!res.ok || !data.url) {
         throw new Error(data.error || "Could not open Stripe checkout.");
       }

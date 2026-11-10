@@ -1,7 +1,7 @@
 /** Stripe catalog — Protestant Faith Assessment (SmartX Digital / Faith&Bible). */
 export const STRIPE_FAITH_QUIZ = {
-  productId: import.meta.env.VITE_STRIPE_PRODUCT_ID ?? "prod_VapkFGxZFkmlUp",
-  priceId: import.meta.env.VITE_STRIPE_PRICE_ID ?? "price_1UZe5EQVTLesvEF7JW1IJhlV",
+  productId: import.meta.env.VITE_STRIPE_PRODUCT_ID ?? "prod_VblEn14tSrZoWi",
+  priceId: import.meta.env.VITE_STRIPE_PRICE_ID ?? "price_1Ua5e8QVTLesvEF7QS0hyY6x",
   publishableKey: import.meta.env.VITE_STRIPE_PUBLISHABLE_KEY ?? "",
   amountUsd: 15.9,
   currency: "usd" as const,
