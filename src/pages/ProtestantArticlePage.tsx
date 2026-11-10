@@ -1,4 +1,5 @@
-import { useLocation, useParams } from "react-router-dom";
+import { useEffect } from "react";
+import { Link, useLocation, useParams } from "react-router-dom";
 import { Calendar, Clock } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
@@ -25,7 +26,6 @@ import {
   formatArticleDate,
   withCatholicContext,
 } from "@/lib/articleEeat";
-import { Link } from "react-router-dom";
 import NotFound from "@/pages/NotFound";
 import { getArticleReadMinutes } from "@/lib/readMinutes";
 
@@ -34,6 +34,10 @@ export default function ProtestantArticlePage() {
   /** Bible pillar articles use `/bible/:book`; other pillars use `/:pillar/:slug`. */
   const slug = slugParam ?? bookParam;
   const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
   const pillarMeta = PILLARS.find((p) => pathname.startsWith(`${p.path}/`));
   const pillar = pillarMeta?.id;
   if (!pillar || !slug) return <NotFound />;
