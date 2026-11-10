@@ -12,6 +12,7 @@ bun.lockb
 
 node_modules
 dist
+scripts/.cache/
 dist-ssr
 *.local
 .env

@@ -1,0 +1,212 @@
+import type { ProtestantArticle } from "@/data/articleTypes";
+import { articlePath } from "@/data/articleTypes";
+import { PROTESTANT_ARTICLES, getArticlesByPillar, getArticle } from "@/data/protestantArticles";
+import type { Pillar } from "@/lib/pillars";
+import { PILLARS } from "@/lib/pillars";
+import { PILLAR_TOPICS } from "@/data/pillarTopics";
+import { getArticleFaq, withCatholicContext, getArticleUpdated } from "@/lib/articleEeat";
+import { articleJsonLd, faqPageJsonLd } from "@/lib/structuredData";
+import { PROTESTANT_DENOMINATIONS_HUB_SLUG } from "@/lib/protestantDenominationsNav";
+import { protestantDenominationsHubItemListJsonLd } from "@/lib/denominationsHubJsonLd";
+import type { BibleChapterResponse } from "@/lib/bibleApi";
+import type { BibleBookMeta } from "@/data/bibleIndex";
+import { testamentLabel } from "@/lib/bibleBooks";
+import { absoluteUrl, SITE_NAME } from "@/lib/site";
+import { blocksToHtml } from "./blocksToHtml";
+import type { PrerenderHead } from "./head";
+import { richTextToHtml } from "./richText";
+import { escapeHtml } from "./escape";
+import { computeReadMinutes } from "@/lib/readMinutes";
+
+function faqToHtml(faq: { question: string; answer: string }[]): string {
+  if (!faq.length) return "";
+  const items = faq
+    .map(
+      (f) =>
+        `<div><dt><strong>${escapeHtml(f.question)}</strong></dt><dd>${richTextToHtml(f.answer)}</dd></div>`
+    )
+    .join("\n");
+  return `<section id="article-faq"><h2>Frequently asked questions</h2><dl>${items}</dl></section>`;
+}
+
+export function prerenderArticle(article: ProtestantArticle): { head: PrerenderHead; bodyHtml: string } {
+  const path = articlePath(article);
+  const faq = getArticleFaq(article);
+  const blocks = withCatholicContext(article.blocks, article);
+  const updated = getArticleUpdated(article);
+  const isDenominationsHub =
+    article.pillar === "protestantism" && article.slug === PROTESTANT_DENOMINATIONS_HUB_SLUG;
+
+  const jsonLd: Record<string, unknown>[] = [
+    articleJsonLd({
+      headline: article.title,
+      description: article.description,
+      path,
+      datePublished: article.published,
+      dateModified: updated,
+    }),
+    faqPageJsonLd(faq),
+  ];
+  if (isDenominationsHub) {
+    jsonLd.push(
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        name: article.title,
+        description: article.description,
+        url: absoluteUrl(path),
+        inLanguage: "en-US",
+      },
+      protestantDenominationsHubItemListJsonLd()
+    );
+  }
+
+  const bodyHtml = `<main class="prerender-main" data-prerender-route="${escapeHtml(path)}">
+<article>
+<header>
+<h1>${escapeHtml(article.title)}</h1>
+<p class="lead">${escapeHtml(article.description)}</p>
+<p><small>${computeReadMinutes(blocks)} min read · ${SITE_NAME}</small></p>
+</header>
+${blocksToHtml(blocks)}
+${faqToHtml(faq)}
+</article>
+</main>`;
+
+  return {
+    head: {
+      title: `${article.title} | Faith&Bible`,
+      description: article.description,
+      keywords: article.keywords,
+      path,
+      ogType: "article",
+      jsonLd,
+    },
+    bodyHtml,
+  };
+}
+
+export function prerenderPillarHub(pillar: Pillar): { head: PrerenderHead; bodyHtml: string } {
+  const articles = getArticlesByPillar(pillar.id);
+  const topics = PILLAR_TOPICS[pillar.id] ?? [];
+  const hubFaq = articles.length ? getArticleFaq(articles[0]).slice(0, 4) : [];
+
+  const topicSections = topics
+    .map((topic) => {
+      const topicArticles = topic.articleSlugs
+        .map((slug) => getArticle(pillar.id, slug))
+        .filter((a): a is ProtestantArticle => Boolean(a));
+      if (!topicArticles.length) return "";
+      const cards = topicArticles
+        .map(
+          (a) =>
+            `<li><a href="${articlePath(a)}"><strong>${escapeHtml(a.title)}</strong></a><p>${escapeHtml(a.description)}</p></li>`
+        )
+        .join("\n");
+      return `<section><h2>${escapeHtml(topic.title)}</h2><p>${escapeHtml(topic.description)}</p><ul>${cards}</ul></section>`;
+    })
+    .join("\n");
+
+  const otherPillars = PILLARS.filter((p) => p.id !== pillar.id)
+    .map((p) => `<li><a href="${p.path}">${escapeHtml(p.navLabel)}</a></li>`)
+    .join("");
+
+  const itemListJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: `${pillar.h1} guides`,
+    numberOfItems: articles.length,
+    itemListElement: articles.map((article, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: article.title,
+      url: absoluteUrl(articlePath(article)),
+    })),
+  };
+
+  const bodyHtml = `<main class="prerender-main" data-prerender-route="${escapeHtml(pillar.path)}">
+<article>
+<header>
+<h1>${escapeHtml(pillar.h1)}</h1>
+<p class="lead">${escapeHtml(pillar.intro)}</p>
+<p>${escapeHtml(pillar.seoDescription)}</p>
+</header>
+${topicSections}
+${faqToHtml(hubFaq)}
+<nav aria-label="Other pillars"><h2>Explore all pillars</h2><ul>${otherPillars}</ul></nav>
+</article>
+</main>`;
+
+  return {
+    head: {
+      title: pillar.seoTitle,
+      description: pillar.seoDescription,
+      keywords: pillar.keywords,
+      path: pillar.path,
+      jsonLd: [
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          name: pillar.h1,
+          description: pillar.seoDescription,
+          url: absoluteUrl(pillar.path),
+          inLanguage: "en-US",
+          keywords: pillar.keywords,
+        },
+        itemListJsonLd,
+      ],
+    },
+    bodyHtml,
+  };
+}
+
+export function prerenderBibleChapter(
+  book: BibleBookMeta,
+  chapter: number,
+  data: BibleChapterResponse
+): { head: PrerenderHead; bodyHtml: string } {
+  const path = `/bible/${book.slug}/${chapter}`;
+  const description = `Read ${book.name} chapter ${chapter} online in the World English Bible (Protestant canon).`;
+  const verses = data.verses
+    .map((v) => `<p><sup>${v.verse}</sup> ${escapeHtml(v.text)}</p>`)
+    .join("\n");
+
+  const bodyHtml = `<main class="prerender-main" data-prerender-route="${path}">
+<article>
+<header>
+<h1>${escapeHtml(book.name)} — Chapter ${chapter}</h1>
+<p>${escapeHtml(testamentLabel(book.testament))} · ${data.verses.length} verses · ${escapeHtml(data.translation)}</p>
+</header>
+<div class="scripture-text">
+<h2 class="sr-only">Scripture text (WEB)</h2>
+${verses}
+</div>
+</article>
+</main>`;
+
+  return {
+    head: {
+      title: `${book.name} ${chapter} — WEB | Faith&Bible`,
+      description,
+      path,
+      jsonLd: {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        headline: `${book.name} ${chapter}`,
+        description,
+        mainEntityOfPage: { "@type": "WebPage", "@id": absoluteUrl(path) },
+        inLanguage: "en-US",
+      },
+    },
+    bodyHtml,
+  };
+}
+
+/** Routes included in static prerender (revenue / index priority). */
+export function listPrerenderArticlePaths(): string[] {
+  return PROTESTANT_ARTICLES.map(articlePath);
+}
+
+export function listPrerenderHubPaths(): string[] {
+  return PILLARS.filter((p) => p.id !== "bible").map((p) => p.path).concat(["/bible"]);
+}

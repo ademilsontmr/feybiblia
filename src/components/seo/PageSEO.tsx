@@ -1,5 +1,7 @@
 import { Helmet } from "react-helmet-async";
-import { SITE_EMAIL, SITE_NAME, absoluteUrl } from "@/lib/site";
+import { SITE_NAME, absoluteUrl } from "@/lib/site";
+
+export { organizationJsonLd, articleJsonLd, faqPageJsonLd } from "@/lib/structuredData";
 
 type PageSEOProps = {
   title: string;
@@ -55,86 +57,3 @@ export function PageSEO({
   );
 }
 
-export function organizationJsonLd() {
-  const logo = absoluteUrl("/favicon.svg");
-  return {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": `${absoluteUrl("/")}#organization`,
-        name: SITE_NAME,
-        url: absoluteUrl("/"),
-        logo: {
-          "@type": "ImageObject",
-          url: logo,
-        },
-        email: SITE_EMAIL,
-      },
-      {
-        "@type": "WebSite",
-        "@id": `${absoluteUrl("/")}#website`,
-        url: absoluteUrl("/"),
-        name: SITE_NAME,
-        publisher: { "@id": `${absoluteUrl("/")}#organization` },
-        inLanguage: "en-US",
-      },
-    ],
-  };
-}
-
-export function articleJsonLd({
-  headline,
-  description,
-  path,
-  datePublished,
-  dateModified,
-}: {
-  headline: string;
-  description: string;
-  path: string;
-  datePublished?: string;
-  dateModified?: string;
-}) {
-  const url = absoluteUrl(path);
-  return {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline,
-    description,
-    mainEntityOfPage: {
-      "@type": "WebPage",
-      "@id": url,
-    },
-    ...(datePublished && { datePublished }),
-    ...(dateModified && { dateModified }),
-    author: {
-      "@type": "Organization",
-      name: `${SITE_NAME} Editorial Team`,
-    },
-    publisher: {
-      "@type": "Organization",
-      name: SITE_NAME,
-      logo: {
-        "@type": "ImageObject",
-        url: absoluteUrl("/favicon.svg"),
-      },
-    },
-    inLanguage: "en-US",
-  };
-}
-
-export function faqPageJsonLd(items: { question: string; answer: string }[]) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: items.map((item) => ({
-      "@type": "Question",
-      name: item.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: item.answer,
-      },
-    })),
-  };
-}

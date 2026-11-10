@@ -132,18 +132,4 @@ export function ProtestantDenominationsHub() {
   );
 }
 
-/** ItemList JSON-LD for the denominations hub. */
-export function protestantDenominationsHubItemListJsonLd() {
-  return {
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    name: "Protestant denomination and movement guides",
-    numberOfItems: PROTESTANT_DENOMINATION_FAMILIES.length,
-    itemListElement: PROTESTANT_DENOMINATION_FAMILIES.map((family, index) => ({
-      "@type": "ListItem",
-      position: index + 1,
-      name: family.label,
-      url: `https://faithandbible.com${denominationFamilyArticlePath(family.slug)}`,
-    })),
-  };
-}
+export { protestantDenominationsHubItemListJsonLd } from "@/lib/denominationsHubJsonLd";
