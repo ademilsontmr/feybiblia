@@ -198,7 +198,11 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
       id: "reformation",
       title: "Reformation history",
       description: "From Wittenberg to the modern church—why Protestants still say Sola Scriptura.",
-      articleSlugs: ["martin-luther-reformation-timeline", "protestant-reformation-history-guide"],
+      articleSlugs: [
+        "who-founded-protestantism",
+        "martin-luther-reformation-timeline",
+        "protestant-reformation-history-guide",
+      ],
     },
     {
       id: "denominations",
@@ -222,7 +226,7 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
       id: "reformers",
       title: "Reformers & leaders",
       description: "Luther, Calvin, Zwingli, Knox, and the women and laypeople who spread Reformation fire.",
-      articleSlugs: ["key-reformation-leaders-beyond-luther"],
+      articleSlugs: ["who-founded-protestantism", "key-reformation-leaders-beyond-luther", "martin-luther-reformation-timeline"],
     },
   ],
   "christian-living": [

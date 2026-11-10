@@ -26,6 +26,20 @@ export const PROTESTANTISM_TRENDS_FAQ: Partial<
       a: "Church declarations about penalty relief after confession; abusive fundraising linked to them sparked Luther's protest.",
     },
   ],
+  "who-founded-protestantism": [
+    {
+      q: "Who is the founder of Protestant Christianity?",
+      a: "Historically, Martin Luther starts most timelines, but Zwingli, Calvin, Cranmer, Knox, and many lay believers co-founded national Protestant churches. Theologically, Protestants look to Christ and the apostles.",
+    },
+    {
+      q: "Did Henry VIII found Protestantism?",
+      a: "Henry broke with Rome for political and personal reasons, but English Protestant doctrine developed through Cranmer and later Reformers—not Henry's marital annulments alone.",
+    },
+    {
+      q: "What is the Protestantism definition in one sentence?",
+      a: "Western churches that root faith and practice in Scripture and the Reformation gospel of justification by grace through faith in Christ alone.",
+    },
+  ],
   "martin-luther-reformation-timeline": [
     {
       q: "What is the definition of the 95 Theses?",

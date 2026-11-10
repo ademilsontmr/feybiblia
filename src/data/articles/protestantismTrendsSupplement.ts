@@ -17,7 +17,7 @@ export const PROTESTANTISM_TRENDS_SUPPLEMENT: Partial<Record<string, ContentBloc
     },
     {
       type: "p",
-      text: "There is no single birthday. Historians often start the public crisis with Martin Luther's 95 Theses (1517), the 1529 protest at Speyer that gave the name \"Protestant,\" or regional breakaways in the 1520s–1530s. Spiritually, Protestants point to the apostolic gospel recovered—not a brand-new religion invented in Germany. For dates and figures, see the [Martin Luther timeline](/protestantism/martin-luther-reformation-timeline) and [Reformation history guide](/protestantism/protestant-reformation-history-guide).",
+      text: "There is no single birthday. Historians often start the public crisis with Martin Luther's 95 Theses (1517), the 1529 protest at Speyer that gave the name \"Protestant,\" or regional breakaways in the 1520s–1530s. Spiritually, Protestants point to the apostolic gospel recovered—not a brand-new religion invented in Germany. For the founder question in one article, read [Who Founded Protestantism?](/protestantism/who-founded-protestantism); for dates, see the [Martin Luther timeline](/protestantism/martin-luther-reformation-timeline) and [Reformation history guide](/protestantism/protestant-reformation-history-guide).",
     },
     {
       type: "h2",
@@ -114,6 +114,32 @@ export const PROTESTANTISM_TRENDS_SUPPLEMENT: Partial<Record<string, ContentBloc
     {
       type: "p",
       text: "\"Sola scriptura\" searches rose sharply—students and seekers want a phrase definition. It means Scripture alone is the supreme judge of doctrine and life, not Scripture alone as the only book Christians may read. Protestants use confessions, hymnody, and teachers, but submit them to biblical correction. Deeper study: [What is Sola Scriptura?](/bible-study/what-is-sola-scriptura) and [core Protestant doctrines](/protestantism/core-protestant-doctrines).",
+    },
+  ],
+  "who-founded-protestantism": [
+    {
+      type: "h2",
+      text: "Who founded Protestantism? (exam answer)",
+    },
+    {
+      type: "p",
+      text: "Standard essay format: (1) Luther triggers the public crisis in 1517; (2) other reformers adapt teaching in Switzerland, France, England, Scotland; (3) rulers and printers spread it; (4) Protestants confess Christ and Scripture as authority, not Luther's personality. Mention the 1529 Speyer protest for the name. Avoid saying Luther founded a denomination called Protestantism—that label came later.",
+    },
+    {
+      type: "h2",
+      text: "Martin Luther founder myth vs history",
+    },
+    {
+      type: "p",
+      text: "Luther biographies sometimes cast him as Protestant CEO. He was an Augustinian professor whose conscience would not bow to indulgence sales. Calvin never met Luther; Cranmer burned under Mary; global Pentecostalism arrived centuries later. Founder language helps beginners; nuance keeps scholarship honest.",
+    },
+    {
+      type: "h2",
+      text: "Protestantism founded and the American classroom",
+    },
+    {
+      type: "p",
+      text: "AP World and U.S. history units tie Reformation to exploration, pluralism, and literacy. Teachers ask who founded Protestantism to see if students can separate Luther from Henry VIII or Elizabeth I. Pair this article with the [Reformation history guide](/protestantism/protestant-reformation-history-guide) and [Catholic vs Protestant differences](/protestantism/protestant-vs-catholic-key-differences) for compare-contrast prompts.",
     },
   ],
   "protestant-vs-catholic-key-differences": [

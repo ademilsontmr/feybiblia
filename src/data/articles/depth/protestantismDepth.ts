@@ -89,6 +89,38 @@ export const PROTESTANTISM_DEPTH: Record<string, ContentBlock[]> = {
       text: "Joint statements on justification still spark debate—read Trent canons beside confessional Protestant standards with pastors, not memes.",
     },
   ],
+  "who-founded-protestantism": [
+    { type: "h2", text: "Wittenberg in one visit (mental map)" },
+    {
+      type: "p",
+      text: "Castle Church doors, Lutherhaus museum, university lecture halls—pilgrims walk where theses flew. Virtual travelers can pair photographs with primary sources at CCEL. Geography anchors memory better than slogan T-shirts.",
+    },
+    { type: "h2", text: "Women as theological publishers" },
+    {
+      type: "p",
+      text: "Argula von Grumbach's open letter to Nuremberg professors defended youth reading Scripture; Katharina von Bora managed household publishing schedules. Protestant founding was not all beards and pulpits.",
+    },
+    { type: "h2", text: "Anabaptist founders (radical cousins)" },
+    {
+      type: "p",
+      text: "Grebel, Manz, and Swiss brethren rebaptized believers, rejecting infant baptism tied to Christendom citizenship. Lutherans and Reformed often persecuted them—founding stories include martyrdom on every side. Modern Baptists are cousins, not clones.",
+    },
+    { type: "h2", text: "Printing economics" },
+    {
+      type: "p",
+      text: "Pamphlet price wars made Reformers solvent and dangerous. Thinkers who ignore economics rewrite history as pure doctrine. Merchants funded Greek New Testaments before kings did.",
+    },
+    { type: "h2", text: "Founders and missions today" },
+    {
+      type: "p",
+      text: "Korean Presbyterians and Nigerian Anglicans now plant churches Luther never imagined—same gospel, new founders on the ground. Global Protestants read Wittenberg through their own revivals.",
+    },
+    { type: "h2", text: "Bridge to daily Scripture" },
+    {
+      type: "p",
+      text: "Founders wanted plowboys to know [Romans](/bible/romans). Your [Verse of the Day](/daily-verse) continues their lobby. Do not divorce history from habit.",
+    },
+  ],
   "martin-luther-reformation-timeline": [
     { type: "h2", text: "Luther beyond 1517" },
     {

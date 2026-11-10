@@ -21,11 +21,19 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "what-is-protestantism",
   ],
   "protestantism/martin-luther-reformation-timeline": [
+    "who-founded-protestantism",
     "protestant-reformation-history-guide",
     "counter-reformation-council-of-trent",
     "key-reformation-leaders-beyond-luther",
     "five-solas-explained",
     "what-is-the-gospel",
+  ],
+  "protestantism/who-founded-protestantism": [
+    "martin-luther-reformation-timeline",
+    "what-is-protestantism",
+    "protestant-reformation-history-guide",
+    "key-reformation-leaders-beyond-luther",
+    "protestant-vs-catholic-key-differences",
   ],
   "protestantism/key-reformation-leaders-beyond-luther": [
     "martin-luther-reformation-timeline",
@@ -34,6 +42,7 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "five-solas-explained",
   ],
   "protestantism/what-is-protestantism": [
+    "who-founded-protestantism",
     "five-solas-explained",
     "what-is-the-gospel",
     "protestant-vs-catholic-key-differences",
@@ -201,7 +210,16 @@ const PILLAR_HUB_SLUGS: Record<PillarId, string[]> = {
     "psalm-23-meaning",
     "fruit-of-the-spirit-study",
   ],
-  protestantism: [],
+  protestantism: [
+    "who-founded-protestantism",
+    "what-is-protestantism",
+    "martin-luther-reformation-timeline",
+    "protestant-vs-catholic-key-differences",
+    "five-solas-explained",
+    "what-is-the-gospel",
+    "protestant-reformation-history-guide",
+    "core-protestant-doctrines",
+  ],
   "christian-living": [
     "christian-marriage-biblical-principles",
     "christian-family-life-biblical-guide",
