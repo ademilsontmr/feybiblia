@@ -28,6 +28,11 @@ import {
 } from "@/lib/articleEeat";
 import NotFound from "@/pages/NotFound";
 import { getArticleReadMinutes } from "@/lib/readMinutes";
+import { PROTESTANT_DENOMINATIONS_HUB_SLUG } from "@/lib/protestantDenominationsNav";
+import {
+  ProtestantDenominationsHub,
+  protestantDenominationsHubItemListJsonLd,
+} from "@/components/protestantism/ProtestantDenominationsHub";
 
 export default function ProtestantArticlePage() {
   const { slug: slugParam, book: bookParam } = useParams<{ slug?: string; book?: string }>();
@@ -55,6 +60,8 @@ export default function ProtestantArticlePage() {
   const breadcrumbs = articleBreadcrumbs(pillarMeta, article.title);
   const readMinutes = getArticleReadMinutes(article);
 
+  const isDenominationsHub = pillar === "protestantism" && slug === PROTESTANT_DENOMINATIONS_HUB_SLUG;
+
   const jsonLd = [
     articleJsonLd({
       headline: article.title,
@@ -64,6 +71,19 @@ export default function ProtestantArticlePage() {
       dateModified: updated,
     }),
     faqPageJsonLd(faq),
+    ...(isDenominationsHub
+      ? [
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            name: article.title,
+            description: article.description,
+            url: `https://faithandbible.com${path}`,
+            inLanguage: "en-US",
+          },
+          protestantDenominationsHubItemListJsonLd(),
+        ]
+      : []),
   ];
 
   return (
@@ -102,6 +122,7 @@ export default function ProtestantArticlePage() {
           <div className="min-w-0">
               <ArticleEditorialBox published={article.published} updated={updated} />
               <ArticleUpdateBanner updated={updated} note={updateNote} />
+              {isDenominationsHub && <ProtestantDenominationsHub />}
               <ArticleBody blocks={withCatholicContext(article.blocks, article)} />
               <ArticleFaqSection items={faq} />
               <ArticleSourcesSection sources={sources} />

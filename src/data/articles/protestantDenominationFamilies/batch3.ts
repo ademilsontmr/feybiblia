@@ -1,0 +1,112 @@
+import type { FamilySpec } from "./helpers";
+
+export const DENOM_BATCH_3: FamilySpec[] = [
+  {
+    slug: "moravian-church-unitas-fratrum",
+    title: "Moravian Church (Unitas Fratrum) Explained",
+    description:
+      "Herrnhut, Count Zinzendorf, missionary piety, love feast worship, and Moravian influence on John Wesley.",
+    keywords: "Moravian church explained, Unitas Fratrum, Zinzendorf Protestant, Herrnhut missions history",
+    readMinutes: 17,
+    faq: [
+      { q: "What is the Moravian Church?", a: "Unitas Fratrum—Bohemian Brethren renewed in 18th-century Herrnhut, emphasizing Christ-centered community, missions, and heart religion." },
+      { q: "Are Moravians Protestant?", a: "Yes—pre-Reformation Hussite roots refounded under Lutheran protection; profoundly missionary and ecumenical." },
+      { q: "What is a love feast?", a: "Moravian worship meal sharing bread and coffee or Moravian buns—fellowship sign, distinct from communion." },
+    ],
+    blocks: [
+      { type: "h2", text: "Jan Hus to Herrnhut" },
+      { type: "p", text: "Hussite \"Brethren\" preserved gospel in Czech lands after Hus's martyrdom (1415). Exiles found refuge on Count Zinzendorf's Saxon estate; village Herrnhut became prayer furnace." },
+      { type: "h2", text: "Heart religion and art" },
+      { type: "p", text: "Moravians sang of Christ's wounds with tender devotion—sometimes criticized as emotional, yet produced humble missionaries. Trumpeter calls and trombone choirs marked worship." },
+      { type: "h2", text: "Missionary explosion" },
+      { type: "p", text: "Moravians reached Caribbean slaves, Greenland, and American indigenous neighbors when larger churches hesitated. Personal sacrifice—literally selling oneself into labor—to fund mission." },
+      { type: "h2", text: "Influence on Wesley" },
+      { type: "p", text: "Wesley's Aldersgate witness intersected Moravian confidence in present assurance. Methodism borrowed warmth without copying all Moravian Christology language." },
+      { type: "h2", text: "United States today" },
+      { type: "p", text: "Moravian Church in America (Northern and Southern provinces) keeps love feasts, liturgical calendar, and congregational warmth. Bethlehem and Winston-Salem preserve historic culture." },
+    ],
+  },
+  {
+    slug: "quaker-friends-church-tradition",
+    title: "Quaker (Friends Church) Tradition Explained",
+    description:
+      "George Fox, inner light, peace testimony, unprogrammed vs pastoral Friends, and evangelical Quaker renewal.",
+    keywords: "Quaker beliefs explained, Society of Friends Protestant, unprogrammed Quaker worship, peace church tradition",
+    readMinutes: 18,
+    faq: [
+      { q: "What do Quakers believe?", a: "Friends seek direct experience of Christ's Spirit, simplicity, integrity, peace, and community—emphasis varies between liberal and evangelical branches." },
+      { q: "Do Quakers have pastors?", a: "Unprogrammed meetings wait in silence without clergy; pastoral Friends churches hire pastors and sing hymns." },
+      { q: "Are Quakers Protestants?", a: "Historically dissenting Protestants; some liberal meetings stress universal spirituality beyond classic Protestant labels." },
+    ],
+    blocks: [
+      { type: "h2", text: "George Fox and the Light" },
+      { type: "p", text: "17th-century Fox preached Christ speaks to conscience—no external sacraments needed for faithful Friends in classic testimony. Early Friends upset social order by refusing oaths and titles." },
+      { type: "h2", text: "Peace and justice testimony" },
+      { type: "p", text: "Friends opposed war, slavery, and prisons' cruelty. Underground railroad benefitted from Quaker houses. American Friends Service Committee continues global relief." },
+      { type: "h2", text: "Worship forms" },
+      { type: "ul", items: ["Unprogrammed — silence until Spirit moves someone to speak.", "Pastoral — programmed worship, evangelical Friends missions.", "Conservative — plain dress, separate holiness emphasis."] },
+      { type: "h2", text: "Theological spectrum" },
+      { type: "p", text: "Friends General Conference (FGC) networks yearly meetings—it is not one denomination with a single confession. Some FGC meetings trend universalist; Evangelical Friends Church International affirms Scripture and missions. Visitors must read local faith statements." },
+      { type: "h2", text: "Quaker practice today" },
+      { type: "p", text: "Business meetings decide by discernment, not majority vote. Integrity in speech, environmental care, and prison ministry continue distinctive witness." },
+    ],
+  },
+  {
+    slug: "restorationist-churches-of-christ",
+    title: "Restorationist Movement (Churches of Christ) Explained",
+    description:
+      "Stone-Campbell movement, restoring New Testament church patterns, a cappella worship, and Christian Church branches.",
+    keywords: "Restorationist movement explained, Churches of Christ beliefs, Campbell Stone Protestant, Disciples of Christ history",
+    readMinutes: 19,
+    faq: [
+      { q: "What is the Restoration Movement?", a: "19th-century American plea to unite Christians by returning to apostolic patterns in Scripture—rejecting denominational labels." },
+      { q: "Why a cappella?", a: "Many Churches of Christ forbid instruments as lacking explicit New Testament warrant—sing only." },
+      { q: "Are Churches of Christ Protestant?", a: "Yes—evangelical Protestants with distinctive restoration hermeneutics and baptism for remission emphasis in many congregations." },
+    ],
+    blocks: [
+      { type: "h2", text: "Barton Stone and Alexander Campbell" },
+      { type: "p", text: "Separately on the frontier, both preached Christian unity without creeds beyond Bible. Cane Ridge revival and Campbell's rational approach merged into movement of magazines, colleges, and evangelists." },
+      { type: "h2", text: "Restoration principle" },
+      { type: "p", text: "\"Where the Scriptures speak, we speak; where silent, we are silent.\" Scholars debate how Protestant to label Restorationists—they are unquestionably gospel-centered and Bible-determined. Churches of Christ, Christian Churches/Churches of Christ, and Disciples of Christ share origins, then split on instruments, missions societies, and liberal theology." },
+      { type: "h2", text: "Worship and practice" },
+      { type: "p", text: "Weekly Lord's Supper, believer's baptism by immersion, elder-led congregations, strong emphasis on biblical names and patterns. Sermons often focus on book studies and moral application." },
+      { type: "h2", text: "Three branches today" },
+      { type: "ul", items: ["Churches of Christ — non-instrumental, autonomous.", "Christian Churches — instrumental, evangelical missions.", "Disciples of Christ (DOCC) — mainline, open table theology."] },
+      { type: "h2", text: "Strengths and debates" },
+      { type: "p", text: "Restorationists excel at Bible memory and evangelistic appeals. Debates over patternism vs grace, and one-cup factions, show need for Christ-centered interpretation, not legal trivia." },
+    ],
+  },
+  {
+    slug: "seventh-day-adventist-tradition",
+    title: "Seventh-day Adventist Tradition Explained",
+    description:
+      "Sabbath observance, Advent hope, Ellen White's role, health ministry, and how Adventists relate to wider Protestantism.",
+    keywords: "Seventh-day Adventist beliefs explained, Adventist Protestant tradition, Sabbath church Saturday, Ellen White role",
+    readMinutes: 20,
+    faq: [
+      { q: "Are Seventh-day Adventists Protestant?", a: "Yes—Arminian evangelical Protestants with distinctive Sabbath and investigative judgment teaching; some scholars classify separately due to unique doctrines." },
+      { q: "Why Saturday worship?", a: "Adventists believe Sabbath rest on the seventh day remains a biblical commandment pointing to the Creator and the coming eternal rest—not a temporary Jewish ritual alone." },
+      { q: "Who was Ellen G. White?", a: "19th-century prophetic ministry shaping Adventist health, education, and doctrine—viewed as inspired counsel under Scripture, not replacing the Bible." },
+      { q: "What is the investigative judgment?", a: "Teaching that Christ began a heavenly pre-Advent judgment phase in 1844, vindicating the saints before His return—a distinct reading of Daniel and Hebrews." },
+      { q: "Do Adventists believe in hell?", a: "Most teach conditional immortality—the wicked are destroyed, not endlessly conscious in torment—debated with wider evangelicalism." },
+    ],
+    sources: [
+      { label: "Seventh-day Adventist Church 28 Fundamental Beliefs", url: "https://www.adventist.org/beliefs/" },
+      { label: "Pew Research Center — Religious Landscape (U.S.)", url: "https://www.pewresearch.org/religion/" },
+    ],
+    blocks: [
+      { type: "h2", text: "Millerite roots and Great Disappointment" },
+      { type: "p", text: "William Miller's apocalyptic charts fixed on 1844; when Christ did not return visibly, Advent believers faced ridicule and heartbreak. Hiram Edson's sanctuary insight and Joseph Bates's Sabbath pamphlets reoriented the movement from date-setting frenzy to Sabbath-keeping mission. Battle Creek, Michigan, became publishing headquarters; James and Ellen White shaped institutions despite fragile health." },
+      { type: "h2", text: "Theology highlights" },
+      { type: "ul", items: ["Christ's substitutionary death and resurrection as gospel center.", "Heavenly sanctuary ministry and pre-Advent investigative judgment.", "State of the dead as unconscious sleep until resurrection.", "Arminian freedom with disciplined obedience flowing from grace.", "Sabbath as creation memorial and mark of the remnant church.", "Second coming as literal hope driving education and health mission."] },
+      { type: "h2", text: "Remnant identity and mission" },
+      { type: "p", text: "Adventists read Revelation 12–14 as describing a last-day people keeping God's commandments and the faith of Jesus—language they apply to worldwide Sabbath churches, not ethnic pride. Revival and reformation campaigns urge members toward evangelism and lifestyle reform without surrendering Protestant Scripture principle." },
+      { type: "h2", text: "Health and education" },
+      { type: "p", text: "Adventists pioneered vegetarian hospitals, sanitariums, and global universities. Loma Linda anchors medical missions and longevity research; schools from elementary to graduate level integrate faith and science. Health principles grew from theology of the body as God's temple, not Victorian fads alone." },
+      { type: "h2", text: "Global mission" },
+      { type: "p", text: "Adventists operate publishing houses, Hope Channel media, and missionary colleges on every inhabited continent—often among the fastest-growing Christian bodies in developing nations. Sabbath schools disciple children in doctrine, service projects, and mission offering habits before main worship." },
+      { type: "h2", text: "Dialogue with other Protestants" },
+      { type: "p", text: "National Association of Evangelicals membership debates flare over Sabbath and sanctuary distinctives. Fair comparison notes shared evangelism, hospitals, and Scripture seriousness. Study justification and authority in [core Protestant doctrines](/protestantism/core-protestant-doctrines), then visit a local church with questions formed from the Bible, not stereotypes." },
+    ],
+  },
+];

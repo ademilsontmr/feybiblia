@@ -62,10 +62,13 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "main-protestant-denominations-explained",
   ],
   "protestantism/main-protestant-denominations-explained": [
+    "lutheran-church-tradition-explained",
+    "reformed-calvinist-tradition-explained",
+    "baptist-church-tradition-explained",
+    "pentecostal-church-tradition-explained",
+    "who-founded-protestantism",
     "baptist-methodist-lutheran-differences",
     "what-is-protestantism",
-    "core-protestant-doctrines",
-    "protestant-vs-catholic-key-differences",
   ],
   "protestantism/baptist-methodist-lutheran-differences": [
     "main-protestant-denominations-explained",

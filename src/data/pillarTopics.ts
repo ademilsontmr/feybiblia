@@ -208,7 +208,13 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
       id: "denominations",
       title: "Denominations",
       description: "Lutheran, Reformed, Baptist, Anglican, Pentecostal—family resemblances and distinctives.",
-      articleSlugs: ["main-protestant-denominations-explained", "baptist-methodist-lutheran-differences"],
+      articleSlugs: [
+        "main-protestant-denominations-explained",
+        "lutheran-church-tradition-explained",
+        "baptist-church-tradition-explained",
+        "pentecostal-church-tradition-explained",
+        "baptist-methodist-lutheran-differences",
+      ],
     },
     {
       id: "doctrine",

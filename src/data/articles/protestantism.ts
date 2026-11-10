@@ -166,14 +166,20 @@ export const protestantismArticles: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "main-protestant-denominations-explained",
-    title: "Main Protestant Denominations Explained",
+    title: "Main Protestant Denominations Explained: Hub & Family Guides",
     description:
-      "Lutheran, Reformed, Baptist, Anglican, Methodist, and Pentecostal churches—what unites and divides them. Read free on Faith&Bible.",
+      "Pew-style hub: 13 historical families, 4 renewal movements, Historically Black Protestant tradition, and independent churches—19 full guides for U.S. searchers.",
     keywords:
-      "types of Protestantism, types of Christianity Protestant, lutheranism Pentecostalism, Protestant denominations explained",
+      "types of Protestantism, Protestant denominations hub, Pew Protestant classification, main Protestant denominations explained",
     published: "2026-11-08",
-    updated: "2026-11-09",
-    readMinutes: 20,
+    updated: "2026-11-10",
+    updateNote: "Four-section hub: historical (incl. Pietist), movements, Black Protestant, independent; Pew-aligned examples.",
+    sources: [
+      { label: "Pew Research — Protestant classification", url: "https://www.pewresearch.org/religion/" },
+      { label: "Pew Research — Global Christianity", url: "https://www.pewresearch.org/religion/feature/global-christianity/" },
+      { label: "National Council of Churches (USA)", url: "https://nationalcouncilofchurches.us/" },
+    ],
+    readMinutes: 12,
     faq: [
       {
         q: "What do Protestants agree on?",
@@ -184,14 +190,22 @@ export const protestantismArticles: ProtestantArticle[] = [
         a: "Geography, disputes on baptism and church government, missions history, and revival movements created families that still share one gospel.",
       },
       {
-        q: "Is nondenominational the same as Baptist?",
-        a: "Often similar in governance, but labels vary. Ask what a church believes on gospel, Bible, and baptism.",
+        q: "How should I use this denominations hub?",
+        a: "Pick a family card above, read the full guide, then compare baptism and polity across families before visiting a local church.",
+      },
+      {
+        q: "Are Pentecostal and charismatic separate denominations?",
+        a: "Classical Pentecostalism is both a movement and a denominational family; charismatic renewal is transdenominational—see Section II guides.",
+      },
+      {
+        q: "What is the Historically Black Protestant tradition?",
+        a: "Pew's U.S. grouping for AME, National Baptist, COGIC, and related bodies—a cross-cutting tradition, not one denomination.",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Protestant is not one denomination—it is a family of churches confessing the triune God and justification by faith while ordering worship and church government differently.",
+        text: "Protestant Christianity is not one brand—it is a river of families united on the gospel yet divided on baptism, church government, and worship details. This hub follows Pew-style taxonomy: Section I (thirteen historical families, including Pietist), Section II (four renewal movements), Section III (Historically Black Protestant tradition in the United States), and Section IV (independent and nondenominational churches). None of the nineteen guides are mutually exclusive boxes—Presbyterians are Reformed; COGIC is Baptist-Methodist-Pentecostal heritage.",
       },
       {
         type: "h2",
@@ -203,55 +217,19 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Major families",
-      },
-      {
-        type: "h3",
-        text: "Lutheran",
+        text: "How this hub is organized",
       },
       {
         type: "p",
-        text: "Emphasizes justification, Word and sacrament, liturgical worship. The Book of Concord summarizes doctrine across Germany and Scandinavia.",
+        text: "Thirteen historical families include Pietist roots of evangelical piety. Four renewal entries clarify Pentecostal (family plus movement), historical holiness, transdenominational charismatic renewal, and contemporary neo-Pentecostal networks. Section III treats African-American Protestant institutions as one U.S. tradition spanning families. Section IV covers Bible churches and Plymouth Brethren. Read each full article before stereotyping a local congregation.",
       },
       {
-        type: "h3",
-        text: "Reformed / Presbyterian",
-      },
-      {
-        type: "p",
-        text: "Covenant theology, God's sovereignty, elder-led government. Heidelberg and Westminster catechisms teach children in Swiss, Dutch, Scottish, and Korean streams.",
-      },
-      {
-        type: "h3",
-        text: "Baptist",
+        type: "h2",
+        text: "Start with founders and doctrine",
       },
       {
         type: "p",
-        text: "Believer's baptism, congregational rule, strong missions. Diverse on Calvinism vs free will; united on evangelism and religious liberty in many nations.",
-      },
-      {
-        type: "h3",
-        text: "Anglican / Episcopal",
-      },
-      {
-        type: "p",
-        text: "Via media liturgy, global communion, range from evangelical to progressive. Book of Common Prayer shapes daily and Sunday worship.",
-      },
-      {
-        type: "h3",
-        text: "Methodist / Wesleyan",
-      },
-      {
-        type: "p",
-        text: "Arminian emphasis, holiness movements, social witness. Historic ties to Anglican roots through John and Charles Wesley.",
-      },
-      {
-        type: "h3",
-        text: "Pentecostal / charismatic",
-      },
-      {
-        type: "p",
-        text: "Stress Holy Spirit gifts, worship vitality, global growth in Africa, Latin America, and Asia—often within or alongside older traditions.",
+        text: "New to Protestantism? Pair this hub with [Who Founded Protestantism?](/protestantism/who-founded-protestantism), [What Is Protestantism?](/protestantism/what-is-protestantism), and [Core Protestant Doctrines](/protestantism/core-protestant-doctrines). Then return here to compare families.",
       },
       {
         type: "h2",
