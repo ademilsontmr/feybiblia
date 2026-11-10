@@ -35,6 +35,7 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 import { generateProtestantGuidePDF } from "@/utils/generateCatholicGuidePDF";
+import type { AreaKey } from "@/data/quizResultContent";
 import { Link } from "react-router-dom";
 
 interface ResultScreenProps {
@@ -56,10 +57,32 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
   const mentor = getReformerMentor(areaScores);
   const virtues = getVirtues(score, areaScores);
 
+  const diagnoses = {
+    worship: getDiagnostico("worship", areaScores.worship, userName),
+    prayer: getDiagnostico("prayer", areaScores.prayer, userName),
+    doctrine: getDiagnostico("doctrine", areaScores.doctrine, userName),
+    habits: getDiagnostico("habits", areaScores.habits, userName),
+    witness: getDiagnostico("witness", areaScores.witness, userName),
+  } satisfies Record<AreaKey, string>;
+
   const handleDownloadGuide = () => {
     try {
-      generateProtestantGuidePDF({ userName, score, levelTitle: level.title });
-      toast.success("PDF saved—check your downloads.");
+      generateProtestantGuidePDF({
+        userName,
+        score,
+        levelTitle: level.title,
+        levelDescription: level.description,
+        areaScores,
+        diagnoses,
+        verse,
+        mentor,
+        sevenDayPlan,
+        virtues,
+        recommendations: recomendacoes,
+        practices,
+        quote: reformerQuote,
+      });
+      toast.success("Your growth guide was saved. Check your downloads.");
     } catch (error) {
       console.error(error);
       toast.error("Could not generate PDF. Try again.");
@@ -155,6 +178,25 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
             <p className="font-semibold text-foreground">{Math.round(score * 0.9)}/90</p>
           </div>
         </div>
+      </div>
+
+      <div className="mb-6 rounded-2xl border border-accent/40 bg-card p-5 shadow-sacred md:p-6">
+        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">Included with your results</p>
+        <h3 className="mt-2 font-display text-xl text-primary md:text-2xl">
+          Your Protestant growth guide is waiting at the end of this page
+        </h3>
+        <p className="mt-3 leading-relaxed text-foreground/85">
+          {firstName}, keep reading your scores below. When you reach the bottom, download a personal PDF of at
+          least 15 pages, written from this {score}% result as a {level.title}. It opens the gospel, the Five
+          Solas, Scripture, the church, prayer, holiness, and witness, then gives you a plan for the pillar that
+          needs the most care.
+        </p>
+        <a
+          href="#download-guide"
+          className="mt-4 inline-flex text-sm font-semibold text-primary underline underline-offset-4"
+        >
+          Go to the PDF download
+        </a>
       </div>
 
       <div className="bg-gradient-to-br from-primary/10 via-accent/5 to-primary/10 rounded-2xl p-6 md:p-8 border border-primary/20 mb-6 relative overflow-hidden">
@@ -263,20 +305,36 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
 
       <GuideSection recomendacoes={recomendacoes} practices={practices} firstName={firstName} />
 
-      <div className="bg-gradient-to-br from-primary via-primary to-accent rounded-2xl p-6 md:p-8 mb-6 text-primary-foreground relative overflow-hidden">
-        <div className="relative z-10 text-center">
-          <Download className="w-8 h-8 mx-auto mb-4" />
-          <h4 className="font-display text-2xl mb-2">Download your Protestant growth guide (PDF)</h4>
-          <p className="text-primary-foreground/80 mb-6 max-w-lg mx-auto">
-            Prayers, Bible habits, and next steps aligned with Scripture—not tradition alone.
-          </p>
-          <Button
-            onClick={handleDownloadGuide}
-            className="h-12 px-10 bg-white text-primary hover:bg-white/90 font-semibold"
-          >
-            <Download className="w-5 h-5 mr-2" />
-            Download PDF
-          </Button>
+      <div
+        id="download-guide"
+        className="scroll-mt-6 bg-gradient-to-br from-primary via-primary to-accent rounded-2xl p-6 md:p-8 mb-6 text-primary-foreground relative overflow-hidden"
+      >
+        <div className="relative z-10">
+          <div className="text-center">
+            <Download className="w-8 h-8 mx-auto mb-4" />
+            <h4 className="font-display text-2xl mb-2">Your Protestant growth guide (PDF)</h4>
+            <p className="text-primary-foreground/85 mb-6 max-w-xl mx-auto">
+              At least 15 pages, written for {firstName} from this quiz: the gospel, the Five Solas, and a plan
+              aimed at the pillar that needs the most care.
+            </p>
+          </div>
+          <ul className="mx-auto mb-6 grid max-w-xl gap-2 text-sm text-primary-foreground/90 sm:grid-cols-2">
+            <li>Your five pillar scores, explained</li>
+            <li>Justification, grace, and faith</li>
+            <li>How Protestants read the Bible</li>
+            <li>Church, baptism, and the Supper</li>
+            <li>Prayer, holiness, and witness</li>
+            <li>Your reformer, plus 7 and 30 days</li>
+          </ul>
+          <div className="text-center">
+            <Button
+              onClick={handleDownloadGuide}
+              className="h-12 px-10 bg-white text-primary hover:bg-white/90 font-semibold"
+            >
+              <Download className="w-5 h-5 mr-2" />
+              Download PDF
+            </Button>
+          </div>
         </div>
       </div>
 
