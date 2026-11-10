@@ -74,6 +74,31 @@ export default function BibleVersesHubPage() {
       </section>
 
       <section className="mb-12">
+        <h2 className="font-display mb-4 text-xl font-semibold text-text">Daily Bible verse guides</h2>
+        <p className="mb-4 max-w-2xl text-sm text-text-muted leading-relaxed">
+          Long-form articles for searchers and new believers—pair today&apos;s verse with prayer, habits, and the random
+          verse tool.
+        </p>
+        <ul className="grid gap-2 sm:grid-cols-2">
+          {[
+            { to: "/devotionals/daily-bible-verse-guide", label: "Daily Bible Verse: complete guide" },
+            { to: "/devotionals/bible-verse-of-the-day", label: "Bible Verse of the Day: pray & meditate" },
+            { to: "/devotionals/random-vs-daily-bible-verse", label: "Random vs daily verse" },
+            { to: "/devotionals/daily-bible-verse-habit", label: "Build a daily verse habit" },
+          ].map((item) => (
+            <li key={item.to}>
+              <Link
+                to={item.to}
+                className="block rounded-xl border border-border bg-surface px-4 py-3 text-sm font-medium text-foreground shadow-soft transition hover:border-accent/40 hover:text-primary"
+              >
+                {item.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="mb-12">
         <h2 className="font-display mb-4 text-xl font-semibold text-text">Psalm guides</h2>
         <ul className="space-y-2">
           {BIBLE_VERSES_PSALM_LINKS.map((item) => (

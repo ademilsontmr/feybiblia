@@ -38,7 +38,7 @@ export const DEVOTIONALS_DEPTH: Record<string, ContentBlock[]> = {
     },
     {
       type: "p",
-      text: "Use [daily verse](/daily-verse) for refreshers, then open the full chapter in the [WEB reader](/bible). Link to [one-year reading plan](/devotionals/one-year-bible-reading-plan) when you outgrow snippets.",
+      text: "Use [daily verse](/daily-verse) for refreshers, then open the full chapter in the [Holy Bible](/bible). Read the [daily Bible verse guide](/devotionals/daily-bible-verse-guide) when teaching newcomers, and link to [one-year reading plan](/devotionals/one-year-bible-reading-plan) when you outgrow snippets.",
     },
   ],
   "90-day-new-testament-devotional": [
@@ -225,6 +225,66 @@ export const DEVOTIONALS_DEPTH: Record<string, ContentBlock[]> = {
     {
       type: "p",
       text: "Sunday sermon notes belong in the journal. Connect private reflection to congregational songs and sacraments—Protestant piety is ecclesial, not solo mysticism.",
+    },
+  ],
+  "daily-bible-verse-guide": [
+    {
+      type: "h2",
+      text: "Historical roots of verse-a-day piety",
+    },
+    {
+      type: "p",
+      text: "Genevan homes used weekly catechism; Victorian Sunday schools printed verse cards. Digital verse-of-the-day pages continue that democratization—Scripture in every pocket. The habit succeeds when it feeds congregational life, not when it replaces exposition.",
+    },
+    {
+      type: "h2",
+      text: "From snippet to chapter",
+    },
+    {
+      type: "p",
+      text: "After a month on [Verse of the Day](/daily-verse), pick one book (Mark, Philippians, Psalms) and read sequentially in the [Holy Bible](/bible). Use [chapter-by-chapter Bible study](/bible-study/chapter-by-chapter-bible-study-method) questions on Saturdays.",
+    },
+  ],
+  "bible-verse-of-the-day": [
+    {
+      type: "h2",
+      text: "Journaling prompts",
+    },
+    {
+      type: "ul",
+      items: [
+        "Phrase I cannot forget today is…",
+        "God is teaching me that He is…",
+        "I will repent of…",
+        "I will thank God for…",
+        "I will serve…",
+      ],
+    },
+    {
+      type: "h2",
+      text: "Group meditation",
+    },
+    {
+      type: "p",
+      text: "Open a group chat with the [daily verse](/daily-verse) link each morning; one member paraphrases, another prays, a third names application. Point newcomers to the [Bible Verses](/bible-verses) hub when they ask for hope or anxiety passages.",
+    },
+  ],
+  "random-vs-daily-bible-verse": [
+    {
+      type: "h2",
+      text: "Counseling and pastoral care",
+    },
+    {
+      type: "p",
+      text: "Therapists and pastors sometimes invite a client to spin [random verse](/random-bible-verse) once, then walk through context together. Daily verses help accountability partners check in on the same text. Document insights in [evening devotional reflection](/devotionals/evening-devotional-reflection).",
+    },
+    {
+      type: "h2",
+      text: "Memorization ladder",
+    },
+    {
+      type: "p",
+      text: "Memorize Monday–Friday's [Verse of the Day](/daily-verse) lines; Saturday review; Sunday recite to family. Add a [Psalm 91](/bible/psalm-91-meaning) or [Psalm 121](/bible/psalm-121-meaning) monthly for variety.",
     },
   ],
 };

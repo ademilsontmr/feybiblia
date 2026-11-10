@@ -110,6 +110,9 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
       title: "Daily reflections",
       description: "Short, repeatable rhythms: one passage, one prayer, one step of obedience.",
       articleSlugs: [
+        "daily-bible-verse-guide",
+        "bible-verse-of-the-day",
+        "random-vs-daily-bible-verse",
         "daily-bible-verse-habit",
         "evening-devotional-reflection",
         "daily-reflection-messages-scripture",

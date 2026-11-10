@@ -23,7 +23,7 @@ export default function DailyVersePage() {
     <>
       <PageSEO
         title="Daily Bible Verse | Faith&Bible"
-        description="Today's Scripture verse for prayer and meditation—Protestant Bible text in clear English."
+        description="Today's daily Bible verse for prayer and meditation—Protestant Scripture (WEB) with guides on habits, meditation, and the Bible Verses hub."
         path="/daily-verse"
         keywords={getStaticPageKeywords("/daily-verse")}
       />
@@ -52,6 +52,38 @@ export default function DailyVersePage() {
           </blockquote>
 
           <motionLinkRow />
+
+          <section className="mt-14 text-left" aria-labelledby="daily-verse-guides">
+            <h2 id="daily-verse-guides" className="font-display text-lg font-semibold text-text">
+              Go deeper with daily Bible verse guides
+            </h2>
+            <ul className="mt-4 space-y-2 text-sm text-text-muted">
+              <li>
+                <Link to="/devotionals/daily-bible-verse-guide" className="text-accent hover:underline">
+                  Daily Bible Verse: complete guide
+                </Link>
+                {" — meaning, rhythm, and topical verses."}
+              </li>
+              <li>
+                <Link to="/devotionals/bible-verse-of-the-day" className="text-accent hover:underline">
+                  Bible Verse of the Day: prayer &amp; meditation
+                </Link>
+                {" — four-step Lectio-style workflow."}
+              </li>
+              <li>
+                <Link to="/devotionals/random-vs-daily-bible-verse" className="text-accent hover:underline">
+                  Random vs daily verse
+                </Link>
+                {" — when to use each tool."}
+              </li>
+              <li>
+                <Link to="/bible-verses" className="text-accent hover:underline">
+                  Bible Verses hub
+                </Link>
+                {" — topics, Psalms, and more discovery."}
+              </li>
+            </ul>
+          </section>
         </main>
         <Footer />
       </div>

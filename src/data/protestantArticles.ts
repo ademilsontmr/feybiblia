@@ -14,6 +14,7 @@ import { CHRISTIAN_LIVING_CLOSING_EXTRA } from "./articles/christianLivingClosin
 import { PROTESTANTISM_TRENDS_SUPPLEMENT } from "./articles/protestantismTrendsSupplement";
 import { PROTESTANTISM_TRENDS_FAQ } from "./articles/protestantismTrendsFaq";
 import { ARTICLE_DEPTH_SUPPLEMENT } from "./articles/depth/index";
+import { dailyBibleVerseClusterArticles } from "./articles/dailyBibleVerseCluster";
 import { assertNoDuplicateBodies } from "../lib/assertUniqueArticleBodies";
 import { assertUniqueArticleKeywords } from "../lib/assertUniqueArticleKeywords";
 
@@ -63,6 +64,7 @@ const BASE_ARTICLES: ProtestantArticle[] = [
   ...bibleArticles,
   ...prayersArticles,
   ...devotionalsArticles,
+  ...dailyBibleVerseClusterArticles,
   ...bibleStudyArticles,
   ...protestantismArticles,
   ...christianLivingArticles,

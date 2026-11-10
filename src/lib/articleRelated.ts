@@ -104,9 +104,34 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
   ],
   "devotionals/one-year-bible-reading-plan": [
     "daily-bible-verse-habit",
+    "daily-bible-verse-guide",
     "90-day-new-testament-devotional",
     "evening-devotional-reflection",
     "weekly-biblical-messages-for-life",
+  ],
+  "devotionals/daily-bible-verse-guide": [
+    "bible-verse-of-the-day",
+    "random-vs-daily-bible-verse",
+    "daily-bible-verse-habit",
+    "morning-prayer-to-start-the-day",
+  ],
+  "devotionals/bible-verse-of-the-day": [
+    "daily-bible-verse-guide",
+    "random-vs-daily-bible-verse",
+    "daily-bible-verse-habit",
+    "evening-devotional-reflection",
+  ],
+  "devotionals/random-vs-daily-bible-verse": [
+    "daily-bible-verse-guide",
+    "bible-verse-of-the-day",
+    "daily-bible-verse-habit",
+    "one-year-bible-reading-plan",
+  ],
+  "devotionals/daily-bible-verse-habit": [
+    "daily-bible-verse-guide",
+    "bible-verse-of-the-day",
+    "random-vs-daily-bible-verse",
+    "one-year-bible-reading-plan",
   ],
   "bible-study/how-to-study-bible-by-book": [
     "chapter-by-chapter-bible-study-method",
@@ -157,6 +182,9 @@ const PILLAR_HUB_SLUGS: Record<PillarId, string[]> = {
     "prayer-for-peace-and-sleep",
   ],
   devotionals: [
+    "daily-bible-verse-guide",
+    "bible-verse-of-the-day",
+    "random-vs-daily-bible-verse",
     "one-year-bible-reading-plan",
     "daily-bible-verse-habit",
     "90-day-new-testament-devotional",

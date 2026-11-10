@@ -17,7 +17,7 @@ import {
   parseBlogPageParam,
 } from "@/lib/blogPagination";
 import { getArticleReadMinutes } from "@/lib/readMinutes";
-import { getArticleUpdated } from "@/lib/articleEeat";
+import { formatArticleDate, getArticleUpdated } from "@/lib/articleEeat";
 
 export default function BlogPage() {
   const [searchParams] = useSearchParams();
@@ -159,11 +159,7 @@ function ArticleCard({
         <span className="inline-flex items-center gap-1" title={showUpdated ? `Published ${article.published}` : undefined}>
           <Calendar className="h-3.5 w-3.5" />
           {showUpdated ? "Updated " : ""}
-          {new Date(lastUpdated).toLocaleDateString("en-US", {
-            month: "short",
-            day: "numeric",
-            year: "numeric",
-          })}
+          {formatArticleDate(lastUpdated)}
         </span>
         <span className="inline-flex items-center gap-1">
           <Clock className="h-3.5 w-3.5" />
