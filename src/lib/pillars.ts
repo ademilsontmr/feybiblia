@@ -100,6 +100,8 @@ export function getPillar(id: PillarId): Pillar | undefined {
   return PILLARS.find((p) => p.id === id);
 }
 
-export function getPillarByPath(path: string): Pillar | undefined {
-  return PILLARS.find((p) => p.path === path);
+/** React Router paths from Cloudflare often end with `/`; pillar.path does not. */
+export function getPillarByPath(pathname: string): Pillar | undefined {
+  const normalized = pathname.length > 1 ? pathname.replace(/\/+$/, "") : pathname;
+  return PILLARS.find((p) => p.path === normalized);
 }

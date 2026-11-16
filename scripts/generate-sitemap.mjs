@@ -51,6 +51,15 @@ const routes = [...staticRoutes, ...bibleBookRoutes, ...bibleChapterRoutes, ...a
 const siteLastmod = new Date().toISOString().slice(0, 10);
 const bibleChapterPattern = /^\/bible\/[^/]+\/\d+$/;
 
+const pathLooksLikeFile = (pathname) => /\.[a-zA-Z0-9]+$/.test(pathname);
+
+/** Match Cloudflare canonical URLs (trailing slash on routes). */
+const sitemapLocPath = (routePath) => {
+  if (routePath === "/") return "/";
+  if (pathLooksLikeFile(routePath) || routePath.endsWith("/")) return routePath;
+  return `${routePath}/`;
+};
+
 const priority = (routePath) => {
   if (routePath === "/") return "1.0";
   if (routePath === "/bible") return "0.95";
@@ -89,7 +98,7 @@ const urls = [...new Set(routes)]
   .sort((a, b) => a.localeCompare(b))
   .map(
     (routePath) => `  <url>
-    <loc>https://faithandbible.com${routePath}</loc>
+    <loc>https://faithandbible.com${sitemapLocPath(routePath)}</loc>
     <lastmod>${lastmodForRoute(routePath)}</lastmod>
     <changefreq>${changefreq(routePath)}</changefreq>
     <priority>${priority(routePath)}</priority>

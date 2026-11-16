@@ -27,6 +27,7 @@ import {
 } from "@/lib/articleEeat";
 import NotFound from "@/pages/NotFound";
 import { getArticleReadMinutes } from "@/lib/readMinutes";
+import { absoluteUrl } from "@/lib/site";
 import { PROTESTANT_DENOMINATIONS_HUB_SLUG } from "@/lib/protestantDenominationsNav";
 import {
   ProtestantDenominationsHub,
@@ -74,7 +75,7 @@ export default function ProtestantArticlePage() {
             "@type": "CollectionPage",
             name: article.title,
             description: article.description,
-            url: `https://faithandbible.com${path}`,
+            url: absoluteUrl(path),
             inLanguage: "en-US",
           },
           protestantDenominationsHubItemListJsonLd(),

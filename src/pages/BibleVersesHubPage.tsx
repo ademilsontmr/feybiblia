@@ -12,6 +12,7 @@ import {
 } from "@/lib/bibleVersesNav";
 import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 import { SITE_ROUTES } from "@/lib/siteNav";
+import { absoluteUrl } from "@/lib/site";
 
 export default function BibleVersesHubPage() {
   const jsonLd = {
@@ -20,7 +21,7 @@ export default function BibleVersesHubPage() {
     name: "Bible Verses",
     description:
       "Verse of the day, random Scripture, and topical Bible verse guides for hope, strength, anxiety, healing, and more.",
-    url: `https://faithandbible.com${BIBLE_VERSES_HUB_PATH}`,
+    url: absoluteUrl(BIBLE_VERSES_HUB_PATH),
     inLanguage: "en-US",
   };
 

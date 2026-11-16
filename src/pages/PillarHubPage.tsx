@@ -11,6 +11,7 @@ import { getArticleFaq } from "@/lib/articleEeat";
 import { ArticleFaqSection } from "@/components/content/ArticleEeat";
 import NotFound from "@/pages/NotFound";
 import { getArticleReadMinutes } from "@/lib/readMinutes";
+import { absoluteUrl } from "@/lib/site";
 
 const ICONS: Record<PillarId, typeof BookOpen> = {
   bible: BookOpen,
@@ -40,7 +41,7 @@ export default function PillarHubPage() {
       "@type": "ListItem",
       position: index + 1,
       name: article.title,
-      url: `https://faithandbible.com${articlePath(article)}`,
+      url: absoluteUrl(articlePath(article)),
     })),
   };
 
@@ -57,7 +58,7 @@ export default function PillarHubPage() {
             "@type": "CollectionPage",
             name: pillar.h1,
             description: pillar.seoDescription,
-            url: `https://faithandbible.com${pillar.path}`,
+            url: absoluteUrl(pillar.path),
             inLanguage: "en-US",
             keywords: pillar.keywords,
           },

@@ -15,8 +15,14 @@ const robots = fs.readFileSync(path.join(root, "public/robots.txt"), "utf8");
 
 const locs = new Set([...xml.matchAll(/<loc>https:\/\/faithandbible\.com([^<]+)<\/loc>/g)].map((m) => m[1]));
 
+const sitemapPath = (p) => {
+  if (p === "/") return "/";
+  if (p.endsWith("/") || /\.[a-zA-Z0-9]+$/.test(p)) return p;
+  return `${p}/`;
+};
+
 const articlePaths = PROTESTANT_ARTICLES.map(articlePath);
-const missingArticles = articlePaths.filter((p) => !locs.has(p));
+const missingArticles = articlePaths.filter((p) => !locs.has(sitemapPath(p)));
 
 const staticExpect = [
   "/",
@@ -37,7 +43,7 @@ const staticExpect = [
   "/random-bible-verse",
   "/bible-verses",
 ];
-const missingStatic = staticExpect.filter((p) => !locs.has(p));
+const missingStatic = staticExpect.filter((p) => !locs.has(sitemapPath(p)));
 
 const noindexShouldOmit = ["/checkout", "/payment-success", "/quiz-results", "/404"];
 const wronglyIndexed = noindexShouldOmit.filter((p) => locs.has(p));
@@ -47,13 +53,13 @@ let chapters = 0;
 for (const book of listBibleBooks()) {
   const bookPath = `/bible/${book.slug}`;
   books++;
-  if (!locs.has(bookPath)) {
+  if (!locs.has(sitemapPath(bookPath))) {
     console.error("Missing bible book in sitemap:", bookPath);
   }
   for (let c = 1; c <= book.chapters; c++) {
     chapters++;
     const chPath = `/bible/${book.slug}/${c}`;
-    if (!locs.has(chPath)) {
+    if (!locs.has(sitemapPath(chPath))) {
       console.error("Missing chapter:", chPath);
     }
   }
@@ -73,7 +79,7 @@ for (const a of PROTESTANT_ARTICLES) {
 const keywordEntries = collectAllPageKeywordEntries();
 const indexableKeywordPages = keywordEntries.filter((e) => !noindexShouldOmit.includes(e.path));
 const keywordNotInSitemap = indexableKeywordPages
-  .filter((e) => e.path !== "/404" && !locs.has(e.path))
+  .filter((e) => e.path !== "/404" && !locs.has(sitemapPath(e.path)))
   .map((e) => e.path);
 
 const report = {

@@ -38,7 +38,7 @@ export default function BlogPage() {
     name: "Faith&Bible Guides & Articles",
     description:
       "All Protestant Bible guides: prayers, devotionals, Bible study, Reformation teaching, and Christian living.",
-    url: "https://faithandbible.com/blog",
+    url: absoluteUrl("/blog"),
     inLanguage: "en-US",
     blogPost: pageArticles.map((article) => ({
       "@type": "BlogPosting",
@@ -46,7 +46,7 @@ export default function BlogPage() {
       description: article.description,
       datePublished: article.published,
       dateModified: getArticleUpdated(article),
-      url: `https://faithandbible.com${articlePath(article)}`,
+      url: absoluteUrl(articlePath(article)),
     })),
   };
 
