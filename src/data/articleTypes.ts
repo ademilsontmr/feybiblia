@@ -1,4 +1,5 @@
 import type { PillarId } from "@/lib/pillars";
+import { linkTo } from "@/lib/site";
 
 export type ContentBlock =
   | { type: "p"; text: string }
@@ -24,5 +25,5 @@ export type ProtestantArticle = {
 };
 
 export function articlePath(article: ProtestantArticle): string {
-  return `/${article.pillar}/${article.slug}`;
+  return linkTo(`/${article.pillar}/${article.slug}`);
 }

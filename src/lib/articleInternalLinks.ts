@@ -1,6 +1,7 @@
 import { PROTESTANT_ARTICLES } from "@/data/protestantArticles";
 import { articlePath } from "@/data/articleTypes";
 import { PILLARS } from "@/lib/pillars";
+import { linkTo } from "@/lib/site";
 
 export type PhraseLink = {
   phrase: string;
@@ -138,8 +139,8 @@ function articleTitleLinks(): PhraseLink[] {
 
 function pillarLinks(): PhraseLink[] {
   return PILLARS.flatMap((p) => [
-    { phrase: p.navLabel, path: p.path },
-    { phrase: p.h1, path: p.path },
+    { phrase: p.navLabel, path: linkTo(p.path) },
+    { phrase: p.h1, path: linkTo(p.path) },
   ]);
 }
 
@@ -152,7 +153,7 @@ export function getArticlePhraseLinks(): PhraseLink[] {
     const key = `${entry.phrase.toLowerCase()}|${entry.path}`;
     if (seen.has(key)) continue;
     seen.add(key);
-    unique.push(entry);
+    unique.push({ ...entry, path: linkTo(entry.path) });
   }
   return unique;
 }

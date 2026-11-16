@@ -165,4 +165,26 @@ export const PROTESTANTISM_DEPTH: Record<string, ContentBlock[]> = {
       text: "Read [Baptist Methodist Lutheran differences](/protestantism/baptist-methodist-lutheran-differences) after this overview.",
     },
   ],
+  "sabbath-importance-protestant-traditions-guide": [
+    { type: "h2", text: "Colossians 2:16 in classroom debate" },
+    {
+      type: "p",
+      text: "Paul warns against judging others over festivals, new moons, or Sabbaths—Lord's Day advocates cite release; Sabbatarians reply Paul still assumes Sabbath exists while forbidding weaponized judgment. Commentaries from N.T. Wright and Douglas Moo disagree on whether Mosaic calendar binds Gentiles. Protestant undergraduates should read the verse in Greek (\u03b2\u03c1\u03ce\u03c3\u03b9\u03c2, \u03c0\u03cc\u03c3\u03b9\u03c2, \u03c3\u03ac\u03b2\u03b2\u03b1\u03c4\u03bf\u03bd) with a concordance before posting threads.",
+    },
+    { type: "h2", text: "Constantine and the market myth" },
+    {
+      type: "p",
+      text: "Internet polemics blame Constantine for inventing Sunday worship; patristic evidence shows first-day assembly decades earlier. Sabbatarian pamphlets still use the emperor story—fair historians cite Justin Martyr and the Didache while admitting civil law later privileged Sunday commerce. Distinguishing history from conspiracy equips honest evangelism toward [Anabaptist](/protestantism/anabaptist-mennonite-tradition-explained) neighbors skeptical of empire.",
+    },
+    { type: "h2", text: "Women, lay ministry, and Sabbath hospitality" },
+    {
+      type: "p",
+      text: "Saturday congregations rely on lay Sabbath school teachers, potluck queens, and deaconess teams feeding members after communion. Immigrant Adventist women routinely preach in Spanish-English dual services while juggling hotel housekeeping shifts absent on holy time. Recognizing their labor prevents tourists from treating Sabbath churches as museum exhibits.",
+    },
+    { type: "h2", text: "Global South momentum" },
+    {
+      type: "p",
+      text: "East-Central Africa, Philippines, and Brazil host the fastest-growing Seventh-day Adventist unions—Sabbath schools meet under tin roofs with SMS reminders when power fails. Western decline debates miss Global South vigor. Compare statistics in Pew's Christianity reports before claiming Saturday worship is fading.",
+    },
+  ],
 };

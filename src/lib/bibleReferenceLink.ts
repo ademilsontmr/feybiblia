@@ -1,4 +1,5 @@
 import { BIBLE_BOOKS, BIBLE_BOOK_ORDER } from "@/data/bibleIndex";
+import { linkTo } from "@/lib/site";
 
 const BOOK_NAME_TO_SLUG: Map<string, string> = new Map();
 
@@ -35,7 +36,7 @@ export function scriptureReferenceToPath(bookPart: string, chapter: string): str
   if (!slug || !Number.isFinite(chapterNum)) return null;
   const max = BIBLE_BOOKS[slug]?.chapters;
   if (!max || chapterNum < 1 || chapterNum > max) return null;
-  return `/bible/${slug}/${chapterNum}`;
+  return linkTo(`/bible/${slug}/${chapterNum}`);
 }
 
 export type ParsedScriptureReference = {
@@ -62,6 +63,14 @@ export function parseScriptureReference(reference: string): ParsedScriptureRefer
     bookName: BIBLE_BOOKS[slug].name,
     chapter,
   };
+}
+
+export function bibleBookPath(bookSlug: string): string {
+  return linkTo(`/bible/${bookSlug}`);
+}
+
+export function bibleChapterPath(bookSlug: string, chapter: number): string {
+  return linkTo(`/bible/${bookSlug}/${chapter}`);
 }
 
 export function isBiblePath(path: string): boolean {

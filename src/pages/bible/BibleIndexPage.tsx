@@ -8,6 +8,8 @@ import { BIBLE_TRANSLATION_LABEL } from "@/data/bibleIndex";
 import { getArticlesByPillar } from "@/data/protestantArticles";
 import { articlePath } from "@/data/articleTypes";
 import { bibleIndexPageKeywords } from "@/lib/sitePageKeywords";
+import { bibleBookPath } from "@/lib/bibleReferenceLink";
+import { SITE_ROUTES } from "@/lib/siteNav";
 
 export default function BibleIndexPage() {
   const books = listBibleBooks();
@@ -20,7 +22,7 @@ export default function BibleIndexPage() {
       <PageSEO
         title="Holy Bible Online — 66 Books (WEB) | Faith&Bible"
         description={`Read the complete Protestant Bible online: ${books.length} books, chapter-by-chapter navigation, and ${BIBLE_TRANSLATION_LABEL} text for daily Scripture reading.`}
-        path="/bible"
+        path={SITE_ROUTES.bible}
         keywords={bibleIndexPageKeywords()}
       />
       <SiteShell mainClassName="mx-auto w-full max-w-6xl px-4 py-10 md:py-14">
@@ -100,7 +102,7 @@ function BookGrid({
         {books.map((book) => (
           <Link
             key={book.slug}
-            to={`/bible/${book.slug}`}
+            to={bibleBookPath(book.slug)}
             className="rounded-xl border border-border bg-surface p-4 text-center shadow-sm transition hover:border-primary/30 hover:shadow-md"
           >
             <h3 className="font-semibold text-text">{book.name}</h3>

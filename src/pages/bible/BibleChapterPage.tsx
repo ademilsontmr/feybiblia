@@ -8,6 +8,8 @@ import { Button } from "@/components/ui/button";
 import { fetchBibleChapter } from "@/lib/bibleApi";
 import { getBibleBook, testamentLabel } from "@/lib/bibleBooks";
 import { bibleChapterPageKeywords } from "@/lib/sitePageKeywords";
+import { bibleBookPath, bibleChapterPath } from "@/lib/bibleReferenceLink";
+import { SITE_ROUTES } from "@/lib/siteNav";
 import NotFound from "@/pages/NotFound";
 
 export default function BibleChapterPage() {
@@ -34,15 +36,15 @@ export default function BibleChapterPage() {
       <PageSEO
         title={`${book.name} ${chapterNumber} — WEB | Faith&Bible`}
         description={`Read ${book.name} chapter ${chapterNumber} online in the World English Bible (Protestant canon).`}
-        path={`/bible/${book.slug}/${chapterNumber}`}
+        path={bibleChapterPath(book.slug, chapterNumber)}
         keywords={bibleChapterPageKeywords(book, chapterNumber)}
       />
       <SiteShell mainClassName="mx-auto w-full max-w-3xl px-4 py-10 md:py-14">
         <BibleBreadcrumbs
           items={[
             { label: "Home", to: "/" },
-            { label: "Bible", to: "/bible" },
-            { label: book.name, to: `/bible/${book.slug}` },
+            { label: "Bible", to: SITE_ROUTES.bible },
+            { label: book.name, to: bibleBookPath(book.slug) },
             { label: `Chapter ${chapterNumber}` },
           ]}
         />
@@ -91,7 +93,7 @@ export default function BibleChapterPage() {
         >
           {hasPrev ? (
             <Button asChild variant="outline" className="rounded-full">
-              <Link to={`/bible/${book.slug}/${chapterNumber - 1}`}>
+              <Link to={bibleChapterPath(book.slug, chapterNumber - 1)}>
                 <ChevronLeft className="mr-1 h-4 w-4" />
                 Chapter {chapterNumber - 1}
               </Link>
@@ -100,11 +102,11 @@ export default function BibleChapterPage() {
             <span />
           )}
           <Button asChild variant="ghost" className="rounded-full">
-            <Link to={`/bible/${book.slug}`}>All chapters</Link>
+            <Link to={bibleBookPath(book.slug)}>All chapters</Link>
           </Button>
           {hasNext ? (
             <Button asChild className="rounded-full">
-              <Link to={`/bible/${book.slug}/${chapterNumber + 1}`}>
+              <Link to={bibleChapterPath(book.slug, chapterNumber + 1)}>
                 Chapter {chapterNumber + 1}
                 <ChevronRight className="ml-1 h-4 w-4" />
               </Link>

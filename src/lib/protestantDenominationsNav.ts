@@ -2,9 +2,12 @@
  * Protestant denominations hub — Pew-style taxonomy (historical families, movements, U.S. traditions).
  * @see main-protestant-denominations-explained
  */
+import { linkTo } from "@/lib/site";
+
 export const PROTESTANT_DENOMINATIONS_HUB_SLUG = "main-protestant-denominations-explained" as const;
-export const PROTESTANT_DENOMINATIONS_HUB_PATH =
-  `/protestantism/${PROTESTANT_DENOMINATIONS_HUB_SLUG}` as const;
+export const PROTESTANT_DENOMINATIONS_HUB_PATH = linkTo(
+  `/protestantism/${PROTESTANT_DENOMINATIONS_HUB_SLUG}`
+);
 
 export type DenominationFamilyCategory = "historical" | "movement" | "black-protestant" | "independent";
 
@@ -185,7 +188,7 @@ export const PROTESTANT_DENOMINATION_FAMILIES: DenominationFamilyLink[] = [
 ];
 
 export function denominationFamilyArticlePath(slug: string): string {
-  return `/protestantism/${slug}`;
+  return linkTo(`/protestantism/${slug}`);
 }
 
 export const PROTESTANT_DENOMINATIONS_HISTORICAL = PROTESTANT_DENOMINATION_FAMILIES.filter(

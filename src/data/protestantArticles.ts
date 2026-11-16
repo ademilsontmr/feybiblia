@@ -41,7 +41,7 @@ function attachArticleDepth(articles: ProtestantArticle[]): ProtestantArticle[] 
     return {
       ...article,
       blocks: [...article.blocks, ...extra],
-      updated: "2026-11-10",
+      updated: article.updated ?? "2026-11-10",
       updateNote: article.updateNote ?? "Expanded with additional study and application sections.",
     };
   });

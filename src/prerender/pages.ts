@@ -12,6 +12,7 @@ import type { BibleChapterResponse } from "@/lib/bibleApi";
 import type { BibleBookMeta } from "@/data/bibleIndex";
 import { testamentLabel } from "@/lib/bibleBooks";
 import { absoluteUrl, SITE_NAME } from "@/lib/site";
+import { bibleChapterPath } from "@/lib/bibleReferenceLink";
 import { blocksToHtml } from "./blocksToHtml";
 import type { PrerenderHead } from "./head";
 import { richTextToHtml } from "./richText";
@@ -171,7 +172,7 @@ export function prerenderBibleChapter(
   chapter: number,
   data: BibleChapterResponse
 ): { head: PrerenderHead; bodyHtml: string } {
-  const path = `/bible/${book.slug}/${chapter}`;
+  const path = bibleChapterPath(book.slug, chapter);
   const description = `Read ${book.name} chapter ${chapter} online in the World English Bible (Protestant canon).`;
   const verses = data.verses
     .map((v) => `<p><sup>${v.verse}</sup> ${escapeHtml(v.text)}</p>`)

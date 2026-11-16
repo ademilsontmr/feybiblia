@@ -7,8 +7,10 @@ import {
   scriptureReferenceToPath,
 } from "@/lib/bibleReferenceLink";
 import { getArticlePhraseLinks } from "@/lib/articleInternalLinks";
+import { linkTo } from "@/lib/site";
 
 const MARKDOWN_LINK = /\[([^\]]+)\]\(([^)]+)\)/g;
+const MARKDOWN_BOLD = /\*\*([^*]+)\*\*/g;
 
 const PHRASE_LINKS = getArticlePhraseLinks();
 
@@ -23,7 +25,10 @@ function isCatholicContextLink(href: string): boolean {
 
 function normalizePath(href: string): string {
   if (href.startsWith("https://faithandbible.com")) {
-    return href.replace("https://faithandbible.com", "");
+    href = href.replace("https://faithandbible.com", "");
+  }
+  if (href.startsWith("/") && !href.startsWith("//")) {
+    return linkTo(href);
   }
   return href;
 }
@@ -107,6 +112,32 @@ function applyPhraseLinks(text: string): ReactNode[] {
   return nodes;
 }
 
+function applyBold(text: string): ReactNode[] {
+  const nodes: ReactNode[] = [];
+  let last = 0;
+  MARKDOWN_BOLD.lastIndex = 0;
+  let match: RegExpExecArray | null;
+
+  while ((match = MARKDOWN_BOLD.exec(text)) !== null) {
+    const start = match.index;
+    if (start > last) {
+      nodes.push(...applyScriptureLinks(text.slice(last, start)));
+    }
+    nodes.push(
+      <strong key={`b-${start}`} className="font-semibold text-foreground">
+        {match[1]}
+      </strong>
+    );
+    last = start + match[0].length;
+  }
+
+  if (last < text.length) {
+    nodes.push(...applyScriptureLinks(text.slice(last)));
+  }
+
+  return nodes.length ? nodes : applyScriptureLinks(text);
+}
+
 function applyScriptureLinks(text: string): ReactNode[] {
   const nodes: ReactNode[] = [];
   let last = 0;
@@ -145,7 +176,7 @@ function parseRichText(text: string): ReactNode[] {
     const [full, label, href] = match;
     const start = match.index;
     if (start > last) {
-      out.push(...applyScriptureLinks(text.slice(last, start)));
+      out.push(...applyBold(text.slice(last, start)));
     }
     if (isSafePath(href)) {
       const path = normalizePath(href);
@@ -159,7 +190,7 @@ function parseRichText(text: string): ReactNode[] {
   }
 
   if (last < text.length) {
-    out.push(...applyScriptureLinks(text.slice(last)));
+    out.push(...applyBold(text.slice(last)));
   }
 
   return out;

@@ -1,4 +1,5 @@
 import type { ProtestantArticle } from "../articleTypes";
+import { sabbathProtestantTraditionsArticle } from "./sabbathProtestantTraditions";
 
 export const protestantismArticles: ProtestantArticle[] = [
   {
@@ -1132,4 +1133,5 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
     ],
   },
+  sabbathProtestantTraditionsArticle,
 ];

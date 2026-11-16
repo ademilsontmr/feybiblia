@@ -4,33 +4,34 @@
  */
 
 import { PILLARS } from "@/lib/pillars";
+import { linkTo } from "@/lib/site";
 
 export const SITE_ROUTES = {
   home: "/",
-  blog: "/blog",
-  bible: "/bible",
-  about: "/about",
-  contact: "/contact",
-  dailyVerse: "/daily-verse",
-  randomVerse: "/random-bible-verse",
-  bibleVerses: "/bible-verses",
-  donate: "/donate",
-  quiz: "/quiz",
-  terms: "/terms",
-  privacy: "/privacy",
+  blog: linkTo("/blog"),
+  bible: linkTo("/bible"),
+  about: linkTo("/about"),
+  contact: linkTo("/contact"),
+  dailyVerse: linkTo("/daily-verse"),
+  randomVerse: linkTo("/random-bible-verse"),
+  bibleVerses: linkTo("/bible-verses"),
+  donate: linkTo("/donate"),
+  quiz: linkTo("/quiz"),
+  terms: linkTo("/terms"),
+  privacy: linkTo("/privacy"),
   howItWorks: "/#how-it-works",
   testimonials: "/#testimonials",
-  prayers: "/prayers",
-  devotionals: "/devotionals",
-  bibleStudy: "/bible-study",
-  protestantism: "/protestantism",
-  christianLiving: "/christian-living",
+  prayers: linkTo("/prayers"),
+  devotionals: linkTo("/devotionals"),
+  bibleStudy: linkTo("/bible-study"),
+  protestantism: linkTo("/protestantism"),
+  christianLiving: linkTo("/christian-living"),
 } as const;
 
 /** Six content pillars — same order as homepage strategy. */
 export const PILLAR_NAV_LINKS = PILLARS.map((pillar) => ({
   label: pillar.navLabel,
-  to: pillar.path,
+  to: linkTo(pillar.path),
 }));
 
 export const MAIN_NAV_LINKS = [...PILLAR_NAV_LINKS] as const;

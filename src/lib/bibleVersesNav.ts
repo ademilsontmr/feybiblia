@@ -2,8 +2,9 @@
  * Bible Verses IA — inspired by daily verse / random verse hubs (DailyVerses, Verse of the Day).
  */
 import { SITE_ROUTES } from "@/lib/siteNav";
+import { linkTo } from "@/lib/site";
 
-export const BIBLE_VERSES_HUB_PATH = "/bible-verses" as const;
+export const BIBLE_VERSES_HUB_PATH = SITE_ROUTES.bibleVerses;
 
 export type BibleVersesNavLink = {
   label: string;
@@ -36,20 +37,20 @@ export const BIBLE_VERSES_FEATURED: BibleVersesNavLink[] = [
 ];
 
 export const BIBLE_VERSES_TOPIC_LINKS: BibleVersesNavLink[] = [
-  { label: "Hope", to: "/bible/bible-verses-about-hope" },
-  { label: "Strength", to: "/bible/bible-verses-about-strength" },
-  { label: "Anxiety & worry", to: "/bible/bible-verses-about-anxiety-and-worry" },
-  { label: "Healing", to: "/bible/bible-verses-for-healing" },
-  { label: "God's promises", to: "/bible/bible-verses-about-gods-promises" },
-  { label: "Forgiveness", to: "/bible/bible-verses-about-forgiveness" },
-  { label: "Grief & loss", to: "/bible/bible-verses-for-grief" },
-  { label: "Love & marriage", to: "/christian-living/bible-verses-about-marriage-and-love" },
+  { label: "Hope", to: linkTo("/bible/bible-verses-about-hope") },
+  { label: "Strength", to: linkTo("/bible/bible-verses-about-strength") },
+  { label: "Anxiety & worry", to: linkTo("/bible/bible-verses-about-anxiety-and-worry") },
+  { label: "Healing", to: linkTo("/bible/bible-verses-for-healing") },
+  { label: "God's promises", to: linkTo("/bible/bible-verses-about-gods-promises") },
+  { label: "Forgiveness", to: linkTo("/bible/bible-verses-about-forgiveness") },
+  { label: "Grief & loss", to: linkTo("/bible/bible-verses-for-grief") },
+  { label: "Love & marriage", to: linkTo("/christian-living/bible-verses-about-marriage-and-love") },
 ];
 
 export const BIBLE_VERSES_PSALM_LINKS: BibleVersesNavLink[] = [
-  { label: "Psalm 91 — protection", to: "/bible/psalm-91-meaning" },
-  { label: "Psalm 121 — travel & help", to: "/bible/psalm-121-meaning" },
-  { label: "Psalm 23 — study guide", to: "/bible-study/psalm-23-meaning" },
+  { label: "Psalm 91 — protection", to: linkTo("/bible/psalm-91-meaning") },
+  { label: "Psalm 121 — travel & help", to: linkTo("/bible/psalm-121-meaning") },
+  { label: "Psalm 23 — study guide", to: linkTo("/bible-study/psalm-23-meaning") },
 ];
 
 export const BIBLE_VERSES_NAV_GROUPS: BibleVersesNavGroup[] = [

@@ -23,11 +23,27 @@ export function absoluteUrl(path = "/") {
   return `${SITE_URL}${pathnameOut}${search}`;
 }
 
+/** Router pathname and sitemap loc path — trailing slash on HTML routes. */
+export function canonicalPathname(pathname: string): string {
+  if (!pathname || pathname === "/") return "/";
+  if (pathLooksLikeFile(pathname) || pathname.endsWith("/")) return pathname;
+  return `${pathname}/`;
+}
+
 /** Sitemap & audits: compare router paths to `<loc>` path segments. */
 export function sitemapPath(path = "/") {
   if (!path || path === "/") return "/";
   const full = path.startsWith("/") ? path : `/${path}`;
   const pathname = full.split("?")[0]!;
-  if (pathLooksLikeFile(pathname) || pathname.endsWith("/")) return pathname;
-  return `${pathname}/`;
+  return canonicalPathname(pathname);
+}
+
+/** React Router `to` — same shape as canonical path (slash before query in URLs). */
+export function linkTo(path: string): string {
+  if (!path || path === "/") return "/";
+  const full = path.startsWith("/") ? path : `/${path}`;
+  const q = full.indexOf("?");
+  const pathname = q >= 0 ? full.slice(0, q) : full;
+  const search = q >= 0 ? full.slice(q) : "";
+  return `${canonicalPathname(pathname)}${search}`;
 }

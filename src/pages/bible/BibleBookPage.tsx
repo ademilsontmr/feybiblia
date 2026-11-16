@@ -5,6 +5,8 @@ import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
 import { Button } from "@/components/ui/button";
 import { getBibleBook, testamentLabel } from "@/lib/bibleBooks";
 import { bibleBookPageKeywords } from "@/lib/sitePageKeywords";
+import { bibleBookPath, bibleChapterPath } from "@/lib/bibleReferenceLink";
+import { SITE_ROUTES } from "@/lib/siteNav";
 import NotFound from "@/pages/NotFound";
 
 export default function BibleBookPage() {
@@ -19,12 +21,12 @@ export default function BibleBookPage() {
       <PageSEO
         title={`${book.name} — All Chapters | Faith&Bible`}
         description={`Read the book of ${book.name} online. ${book.chapters} chapters in the Protestant Bible (WEB).`}
-        path={`/bible/${book.slug}`}
+        path={bibleBookPath(book.slug)}
         keywords={bibleBookPageKeywords(book)}
       />
       <SiteShell mainClassName="mx-auto w-full max-w-4xl px-4 py-10 md:py-14">
         <BibleBreadcrumbs
-          items={[{ label: "Home", to: "/" }, { label: "Bible", to: "/bible" }, { label: book.name }]}
+          items={[{ label: "Home", to: "/" }, { label: "Bible", to: SITE_ROUTES.bible }, { label: book.name }]}
         />
 
         <header className="mb-10 text-center">
@@ -41,7 +43,7 @@ export default function BibleBookPage() {
           {Array.from({ length: book.chapters }, (_, i) => i + 1).map((chapter) => (
             <Link
               key={chapter}
-              to={`/bible/${book.slug}/${chapter}`}
+              to={bibleChapterPath(book.slug, chapter)}
               className="rounded-lg border border-border bg-surface px-3 py-3 text-center text-sm font-semibold text-text transition hover:border-primary/40 hover:bg-primary/5"
             >
               {chapter}
@@ -51,10 +53,10 @@ export default function BibleBookPage() {
 
         <div className="mt-10 flex flex-wrap justify-center gap-3">
           <Button asChild variant="outline" className="rounded-full">
-            <Link to="/bible">← Bible index</Link>
+            <Link to={SITE_ROUTES.bible}>← Bible index</Link>
           </Button>
           <Button asChild className="rounded-full">
-            <Link to={`/bible/${book.slug}/1`}>Read chapter 1 →</Link>
+            <Link to={bibleChapterPath(book.slug, 1)}>Read chapter 1 →</Link>
           </Button>
         </div>
       </SiteShell>
