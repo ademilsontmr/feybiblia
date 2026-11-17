@@ -1,5 +1,6 @@
 /**
- * Post-build static HTML for crawlers: articles, pillar hubs, Bible chapters.
+ * Post-build static HTML for crawlers: articles, pillar hubs, Bible chapters,
+ * plus React-rendered pages (home, static pages, Bible books) via dist-ssr/entry-server.mjs.
  * Writes dist/<route>/index.html with meta + visible body inside #root.
  */
 import fs from "fs";
@@ -8,7 +9,7 @@ import { PROTESTANT_ARTICLES } from "../src/data/protestantArticles.ts";
 import { listBibleBooks } from "../src/lib/bibleBooks.ts";
 import { BIBLE_TRANSLATION_LABEL } from "../src/data/bibleIndex.ts";
 import { PILLARS } from "../src/lib/pillars.ts";
-import { applyHeadToTemplate } from "../src/prerender/head.ts";
+import { applyHeadToTemplate, applyHelmetHeadToTemplate } from "../src/prerender/head.ts";
 import {
   prerenderArticle,
   prerenderBibleChapter,
@@ -18,7 +19,11 @@ import {
 
 const root = process.cwd();
 const distDir = path.join(root, "dist");
-const templatePath = path.join(distDir, "index.html");
+const indexPath = path.join(distDir, "index.html");
+/** Clean SPA shell for non-prerendered routes (public/_redirects rewrites to it); dist/index.html becomes the home page. */
+const shellPath = path.join(distDir, "spa-shell", "index.html");
+const templatePath = fs.existsSync(shellPath) ? shellPath : indexPath;
+const ssrEntryPath = path.join(root, "dist-ssr", "entry-server.mjs");
 const cacheDir = path.join(root, "scripts/.cache/bible-chapters");
 
 const CONCURRENCY = 16;
@@ -53,23 +58,28 @@ if (!fs.existsSync(templatePath)) {
 }
 
 const template = fs.readFileSync(templatePath, "utf8");
+if (!template.includes('<div id="root"></div>')) {
+  console.error(`Template ${templatePath} is not a clean SPA shell — run vite build first.`);
+  process.exit(1);
+}
+fs.mkdirSync(path.dirname(shellPath), { recursive: true });
+fs.writeFileSync(shellPath, template, "utf8");
 
 function routeToFile(routePath) {
-  if (routePath === "/") return path.join(distDir, "index.html");
+  if (routePath === "/") return indexPath;
   const clean = routePath.replace(/^\//, "").replace(/\/$/, "");
   return path.join(distDir, clean, "index.html");
 }
 
-function writePrerendered(routePath, head, bodyHtml) {
-  let html = applyHeadToTemplate(template, head);
-  if (!html.includes('<div id="root"></div>') && html.includes('<div id="root">')) {
-    html = html.replace(/<div id="root">[\s\S]*?<\/div>\s*<script/, `<div id="root">${bodyHtml}</div>\n    <script`);
-  } else {
-    html = html.replace('<div id="root"></div>', `<div id="root">${bodyHtml}</div>`);
-  }
+function writeHtml(routePath, headApplied, bodyHtml) {
+  const html = headApplied.replace('<div id="root"></div>', `<div id="root">${bodyHtml}</div>`);
   const out = routeToFile(routePath);
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, html, "utf8");
+}
+
+function writePrerendered(routePath, head, bodyHtml) {
+  writeHtml(routePath, applyHeadToTemplate(template, head), bodyHtml);
 }
 
 async function loadChapterCached(book, chapter) {
@@ -125,6 +135,22 @@ for (const pillar of PILLARS) {
   writePrerendered(head.path, head, bodyHtml);
   written++;
 }
+
+if (!fs.existsSync(ssrEntryPath)) {
+  console.error(`Missing ${ssrEntryPath} — run: vite build --config vite.ssr.config.ts`);
+  process.exit(1);
+}
+const { renderSsrPages } = await import(ssrEntryPath);
+const ssr = renderSsrPages();
+if (ssr.failures.length) {
+  for (const f of ssr.failures) console.error(`SSR failed ${f.path}: ${f.error}`);
+  process.exit(1);
+}
+for (const page of ssr.pages) {
+  writeHtml(page.path, applyHelmetHeadToTemplate(template, page.headHtml), page.bodyHtml);
+  written++;
+}
+console.log(`SSR prerendered ${ssr.pages.length} React pages (home, static pages, Bible books).`);
 
 const chapterJobs = [];
 for (const book of listBibleBooks()) {

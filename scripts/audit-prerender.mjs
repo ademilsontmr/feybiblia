@@ -33,10 +33,24 @@ function checkFile(routePath, minTextLen) {
   if (!html.includes('rel="canonical"')) {
     return { routePath, ok: false, issue: "no_canonical" };
   }
-  if (!html.includes('data-prerender-route')) {
+  if (!html.includes("data-prerender-route") && !html.includes("static prerender (ssr)")) {
     return { routePath, ok: false, issue: "no_prerender_marker" };
   }
+  for (const tag of ['name="robots"', 'property="og:url"', 'property="og:title"', 'rel="canonical"']) {
+    const count = html.split(tag).length - 1;
+    if (count !== 1) return { routePath, ok: false, issue: `duplicate_or_missing:${tag}:${count}` };
+  }
   return { routePath, ok: true, textLen: text.length };
+}
+
+function checkShell() {
+  const fp = path.join(dist, "spa-shell", "index.html");
+  if (!fs.existsSync(fp)) return { routePath: "/spa-shell/", ok: false, issue: "missing_file" };
+  const html = fs.readFileSync(fp, "utf8");
+  if (!html.includes('<div id="root"></div>')) {
+    return { routePath: "/spa-shell/", ok: false, issue: "shell_not_empty" };
+  }
+  return { routePath: "/spa-shell/", ok: true };
 }
 
 const samples = [
@@ -47,6 +61,15 @@ const samples = [
   "/daily-verse",
   "/random-bible-verse",
   "/bible-verses",
+  "/",
+  "/blog",
+  "/about",
+  "/terms",
+  "/privacy",
+  "/contact",
+  "/donate",
+  "/bible/genesis",
+  "/bible/revelation",
   "/bible/genesis/1",
   "/bible/john/3",
   "/bible/revelation/22",
@@ -59,6 +82,8 @@ for (const route of samples) {
   const r = checkFile(route, min);
   if (!r.ok) missing.push(r);
 }
+const shell = checkShell();
+if (!shell.ok) missing.push(shell);
 
 const report = {
   ok: missing.length === 0,

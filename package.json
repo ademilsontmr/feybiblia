@@ -18,7 +18,7 @@
     "audit:keywords": "npx tsx scripts/audit-page-keywords.mjs",
     "generate:scripture-pool": "npx tsx scripts/generate-scripture-pool.mjs",
     "prebuild": "npm run sitemap && npm run audit:articles && npm run audit:keywords && npm run audit:seo",
-    "postbuild": "npx tsx scripts/prerender-static.mjs",
+    "postbuild": "vite build --config vite.ssr.config.ts && npx tsx scripts/prerender-static.mjs",
     "audit:prerender": "npx tsx scripts/audit-prerender.mjs"
   },
   "dependencies": {
