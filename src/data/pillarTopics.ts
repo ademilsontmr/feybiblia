@@ -21,6 +21,7 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
         "psalm-91-meaning",
         "psalm-121-meaning",
         "bible-verses-about-gods-promises",
+        "bible-verses-about-love",
         "bible-verses-about-hope",
         "bible-verses-about-anxiety-and-worry",
         "bible-verses-for-healing",

@@ -37,6 +37,7 @@ export const BIBLE_VERSES_FEATURED: BibleVersesNavLink[] = [
 ];
 
 export const BIBLE_VERSES_TOPIC_LINKS: BibleVersesNavLink[] = [
+  { label: "Love", to: linkTo("/bible/bible-verses-about-love") },
   { label: "Hope", to: linkTo("/bible/bible-verses-about-hope") },
   { label: "Strength", to: linkTo("/bible/bible-verses-about-strength") },
   { label: "Anxiety & worry", to: linkTo("/bible/bible-verses-about-anxiety-and-worry") },

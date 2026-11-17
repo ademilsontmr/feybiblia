@@ -11,6 +11,7 @@ const EXPLICIT: Partial<Record<string, CrossRef>> = {
   "bible/bible-verses-about-anxiety-and-worry": { pillar: "prayers", slug: "prayer-for-anxiety-and-peace" },
   "bible/bible-verses-for-healing": { pillar: "prayers", slug: "prayer-for-healing-and-strength" },
   "bible/bible-verses-about-hope": { pillar: "devotionals", slug: "weekly-biblical-messages-for-life" },
+  "bible/bible-verses-about-love": { pillar: "christian-living", slug: "bible-verses-about-marriage-and-love" },
   "bible/bible-verses-about-strength": { pillar: "prayers", slug: "prayers-to-strengthen-faith" },
   "bible/bible-verses-about-gods-promises": { pillar: "protestantism", slug: "what-is-the-gospel" },
   "bible/psalm-91-meaning": { pillar: "prayers", slug: "prayer-for-protection-and-safety" },

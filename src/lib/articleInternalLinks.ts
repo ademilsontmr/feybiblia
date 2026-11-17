@@ -100,6 +100,8 @@ const CURATED: PhraseLink[] = [
   { phrase: "Bible verses for healing", path: "/bible/bible-verses-for-healing" },
   { phrase: "Bible verses about anxiety", path: "/bible/bible-verses-about-anxiety-and-worry" },
   { phrase: "Bible verses about hope", path: "/bible/bible-verses-about-hope" },
+  { phrase: "Bible verses about love", path: "/bible/bible-verses-about-love" },
+  { phrase: "John 3:16", path: "/bible/bible-verses-about-love" },
   { phrase: "God's promises", path: "/bible/bible-verses-about-gods-promises" },
   { phrase: "Psalm 121", path: "/bible/psalm-121-meaning" },
   { phrase: "Psalm 91 meaning", path: "/bible/psalm-91-meaning" },

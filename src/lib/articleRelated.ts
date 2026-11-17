@@ -96,6 +96,12 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "psalm-23-meaning",
     "bible-verses-about-strength",
   ],
+  "bible/bible-verses-about-love": [
+    "bible-verses-about-gods-promises",
+    "bible-verses-about-hope",
+    "psalm-91-meaning",
+    "bible-verses-about-anxiety-and-worry",
+  ],
   "bible/how-to-read-the-bible-for-beginners": [
     "66-books-of-the-bible",
     "bible-verses-about-hope",
@@ -177,6 +183,7 @@ const PILLAR_HUB_SLUGS: Record<PillarId, string[]> = {
     "66-books-of-the-bible",
     "how-to-read-the-bible-for-beginners",
     "bible-verses-about-anxiety-and-worry",
+    "bible-verses-about-love",
     "bible-verses-for-healing",
     "bible-verses-about-hope",
     "psalm-91-meaning",
