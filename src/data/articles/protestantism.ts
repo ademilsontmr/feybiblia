@@ -843,7 +843,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Medieval merit systems haunted peasants. Grace alone means from election to glorification God initiates (Ephesians 1; Romans 8). Arminians and Calvinists debate extent of grace yet agree salvation is not salary.",
+        text: "Medieval merit systems haunted peasants. Grace alone means from election to glorification God initiates (Ephesians 1; Romans 8). Arminians and Calvinists debate extent of grace yet agree salvation is not salary; see [Calvinism vs Arminianism](/protestantism/calvinism-vs-arminianism) for the five points side by side.",
       },
       {
         type: "h2",

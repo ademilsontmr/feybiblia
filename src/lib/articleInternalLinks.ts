@@ -66,6 +66,8 @@ const CURATED: PhraseLink[] = [
   { phrase: "What Is Protestantism?", path: "/protestantism/what-is-protestantism" },
   { phrase: "what is Protestantism", path: "/protestantism/what-is-protestantism" },
   { phrase: "who founded protestantism", path: "/protestantism/who-founded-protestantism", ignoreCase: true },
+  { phrase: "Calvinism vs Arminianism", path: "/protestantism/calvinism-vs-arminianism", ignoreCase: true },
+  { phrase: "Arminianism", path: "/protestantism/calvinism-vs-arminianism" },
   { phrase: "Who Founded Protestantism", path: "/protestantism/who-founded-protestantism" },
   { phrase: "protestantism definition", path: "/protestantism/what-is-protestantism", ignoreCase: true },
   { phrase: "The Five Solas Explained for Today", path: "/protestantism/five-solas-explained" },

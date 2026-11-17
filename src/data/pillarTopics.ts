@@ -226,6 +226,7 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
         "core-protestant-doctrines",
         "what-is-protestantism",
         "what-is-the-gospel",
+        "calvinism-vs-arminianism",
         "protestant-vs-catholic-key-differences",
       ],
     },

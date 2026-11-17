@@ -55,6 +55,25 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "protestant-vs-catholic-key-differences",
     "what-is-protestantism",
   ],
+  "protestantism/calvinism-vs-arminianism": [
+    "reformed-calvinist-tradition-explained",
+    "methodist-wesleyan-tradition-explained",
+    "five-solas-explained",
+    "what-is-the-gospel",
+    "baptist-methodist-lutheran-differences",
+  ],
+  "protestantism/reformed-calvinist-tradition-explained": [
+    "calvinism-vs-arminianism",
+    "presbyterian-church-tradition-explained",
+    "key-reformation-leaders-beyond-luther",
+    "five-solas-explained",
+  ],
+  "protestantism/methodist-wesleyan-tradition-explained": [
+    "calvinism-vs-arminianism",
+    "holiness-movement-nazarene-wesleyan",
+    "baptist-methodist-lutheran-differences",
+    "main-protestant-denominations-explained",
+  ],
   "protestantism/core-protestant-doctrines": [
     "what-is-the-gospel",
     "five-solas-explained",
@@ -71,6 +90,7 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "what-is-protestantism",
   ],
   "protestantism/baptist-methodist-lutheran-differences": [
+    "calvinism-vs-arminianism",
     "main-protestant-denominations-explained",
     "what-is-protestantism",
     "what-is-the-gospel",
@@ -227,6 +247,7 @@ const PILLAR_HUB_SLUGS: Record<PillarId, string[]> = {
     "protestant-vs-catholic-key-differences",
     "five-solas-explained",
     "what-is-the-gospel",
+    "calvinism-vs-arminianism",
     "protestant-reformation-history-guide",
     "core-protestant-doctrines",
   ],

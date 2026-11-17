@@ -53,6 +53,7 @@ const EXPLICIT: Partial<Record<string, CrossRef>> = {
   // Protestantism ↔ study & gospel life
   "protestantism/what-is-the-gospel": { pillar: "bible", slug: "how-to-read-the-bible-for-beginners" },
   "protestantism/five-solas-explained": { pillar: "bible-study", slug: "what-is-sola-scriptura" },
+  "protestantism/calvinism-vs-arminianism": { pillar: "bible-study", slug: "how-to-study-a-bible-passage" },
   "protestantism/what-is-protestantism": { pillar: "bible", slug: "66-books-of-the-bible" },
   "protestantism/protestant-vs-catholic-key-differences": { pillar: "bible-study", slug: "what-is-sola-scriptura" },
   "protestantism/protestant-reformation-history-guide": { pillar: "bible-study", slug: "what-is-sola-scriptura" },
