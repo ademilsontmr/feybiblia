@@ -43,14 +43,16 @@ function checkFile(routePath, minTextLen) {
   return { routePath, ok: true, textLen: text.length };
 }
 
-function checkShell() {
-  const fp = path.join(dist, "spa-shell", "index.html");
-  if (!fs.existsSync(fp)) return { routePath: "/spa-shell/", ok: false, issue: "missing_file" };
-  const html = fs.readFileSync(fp, "utf8");
-  if (!html.includes('<div id="root"></div>')) {
-    return { routePath: "/spa-shell/", ok: false, issue: "shell_not_empty" };
-  }
-  return { routePath: "/spa-shell/", ok: true };
+/** 404.html and client-only routes must be the empty SPA shell, never the prerendered home. */
+function checkShells() {
+  const files = ["404.html", "checkout/index.html", "payment-success/index.html", "quiz-results/index.html"];
+  return files.map((rel) => {
+    const fp = path.join(dist, rel);
+    if (!fs.existsSync(fp)) return { routePath: rel, ok: false, issue: "missing_file" };
+    const html = fs.readFileSync(fp, "utf8");
+    if (!html.includes('<div id="root"></div>')) return { routePath: rel, ok: false, issue: "shell_not_empty" };
+    return { routePath: rel, ok: true };
+  });
 }
 
 const samples = [
@@ -82,8 +84,9 @@ for (const route of samples) {
   const r = checkFile(route, min);
   if (!r.ok) missing.push(r);
 }
-const shell = checkShell();
-if (!shell.ok) missing.push(shell);
+for (const shell of checkShells()) {
+  if (!shell.ok) missing.push(shell);
+}
 
 const report = {
   ok: missing.length === 0,

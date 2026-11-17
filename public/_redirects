@@ -1,3 +1,34 @@
-/sitemap.xml 200
-/robots.txt 200
-/*    /spa-shell/index.html   200
+/termos /terms/ 301
+/termos/ /terms/ 301
+/privacidade /privacy/ 301
+/privacidade/ /privacy/ 301
+/contato /contact/ 301
+/contato/ /contact/ 301
+/resultado /quiz-results/ 301
+/resultado/ /quiz-results/ 301
+/blog/como-rezar-rosario /prayers/lords-prayer-meaning/ 301
+/blog/como-rezar-rosario/ /prayers/lords-prayer-meaning/ 301
+/blog/oracao-pai-nosso /prayers/lords-prayer-meaning/ 301
+/blog/oracao-pai-nosso/ /prayers/lords-prayer-meaning/ 301
+/blog/plano-leitura-biblia-2026 /devotionals/one-year-bible-reading-plan/ 301
+/blog/plano-leitura-biblia-2026/ /devotionals/one-year-bible-reading-plan/ 301
+/blog/como-ler-biblia-em-um-ano-plano-2026 /devotionals/one-year-bible-reading-plan/ 301
+/blog/como-ler-biblia-em-um-ano-plano-2026/ /devotionals/one-year-bible-reading-plan/ 301
+/blog/lectio-divina /bible-study/what-is-sola-scriptura/ 301
+/blog/lectio-divina/ /bible-study/what-is-sola-scriptura/ 301
+/blog/lectio-divina-guia-passo-a-passo /bible-study/what-is-sola-scriptura/ 301
+/blog/lectio-divina-guia-passo-a-passo/ /bible-study/what-is-sola-scriptura/ 301
+/blog/os-quatro-evangelhos-diferencas-riquezas /bible-study/book-of-john-study-guide/ 301
+/blog/os-quatro-evangelhos-diferencas-riquezas/ /bible-study/book-of-john-study-guide/ 301
+/blog/diferenca-catolicos-evangelicos /protestantism/what-is-protestantism/ 301
+/blog/diferenca-catolicos-evangelicos/ /protestantism/what-is-protestantism/ 301
+/blog/o-que-e-graca-santificante-amizade-de-deus /bible-study/fruit-of-the-spirit-study/ 301
+/blog/o-que-e-graca-santificante-amizade-de-deus/ /bible-study/fruit-of-the-spirit-study/ 301
+/blog/sete-dons-espirito-santo-como-usar /bible-study/fruit-of-the-spirit-study/ 301
+/blog/sete-dons-espirito-santo-como-usar/ /bible-study/fruit-of-the-spirit-study/ 301
+/blog/fe-e-saude-mental-ansiedade /christian-living/faith-and-mental-health/ 301
+/blog/fe-e-saude-mental-ansiedade/ /christian-living/faith-and-mental-health/ 301
+/blog/como-transmitir-fe-filhos-era-digital /christian-living/teaching-kids-the-bible-at-home/ 301
+/blog/como-transmitir-fe-filhos-era-digital/ /christian-living/teaching-kids-the-bible-at-home/ 301
+/blog/namoro-santo-castidade-2026 /christian-living/christian-marriage-biblical-principles/ 301
+/blog/namoro-santo-castidade-2026/ /christian-living/christian-marriage-biblical-principles/ 301

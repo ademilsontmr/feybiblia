@@ -5,6 +5,5 @@ Disallow: /checkout
 Disallow: /payment-success
 Disallow: /quiz-results
 Disallow: /resultado
-Disallow: /spa-shell/
 
 Sitemap: https://faithandbible.com/sitemap.xml

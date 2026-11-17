@@ -21,8 +21,13 @@ import {
 const root = process.cwd();
 const distDir = path.join(root, "dist");
 const indexPath = path.join(distDir, "index.html");
-/** Clean SPA shell for non-prerendered routes (public/_redirects rewrites to it); dist/index.html becomes the home page. */
-const shellPath = path.join(distDir, "spa-shell", "index.html");
+/**
+ * Clean SPA shell. As 404.html, Cloudflare Pages serves it with a real 404 status for unmatched paths
+ * (and stops falling back to dist/index.html, which becomes the prerendered home page).
+ */
+const shellPath = path.join(distDir, "404.html");
+/** Client-only routes that must return 200 (Stripe return/cancel URLs land here directly). */
+const CLIENT_ONLY_ROUTES = ["/checkout/", "/payment-success/", "/quiz-results/"];
 const templatePath = fs.existsSync(shellPath) ? shellPath : indexPath;
 const ssrEntryPath = path.join(root, "dist-ssr", "entry-server.mjs");
 const cacheDir = path.join(root, "scripts/.cache/bible-chapters");
@@ -113,13 +118,18 @@ if (!template.includes('<div id="root"></div>')) {
   console.error(`Template ${templatePath} is not a clean SPA shell — run vite build first.`);
   process.exit(1);
 }
-fs.mkdirSync(path.dirname(shellPath), { recursive: true });
 fs.writeFileSync(shellPath, template, "utf8");
 
 function routeToFile(routePath) {
   if (routePath === "/") return indexPath;
   const clean = routePath.replace(/^\//, "").replace(/\/$/, "");
   return path.join(distDir, clean, "index.html");
+}
+
+for (const route of CLIENT_ONLY_ROUTES) {
+  const out = routeToFile(route);
+  fs.mkdirSync(path.dirname(out), { recursive: true });
+  fs.writeFileSync(out, template, "utf8");
 }
 
 function writeHtml(routePath, headApplied, bodyHtml) {
