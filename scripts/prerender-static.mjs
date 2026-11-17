@@ -5,6 +5,7 @@
  */
 import fs from "fs";
 import path from "path";
+import zlib from "zlib";
 import { PROTESTANT_ARTICLES } from "../src/data/protestantArticles.ts";
 import { listBibleBooks } from "../src/lib/bibleBooks.ts";
 import { BIBLE_TRANSLATION_LABEL } from "../src/data/bibleIndex.ts";
@@ -25,31 +26,81 @@ const shellPath = path.join(distDir, "spa-shell", "index.html");
 const templatePath = fs.existsSync(shellPath) ? shellPath : indexPath;
 const ssrEntryPath = path.join(root, "dist-ssr", "entry-server.mjs");
 const cacheDir = path.join(root, "scripts/.cache/bible-chapters");
+const localBiblePath = path.join(root, "data/web-bible-chapters.json.gz");
+const localBiblePlainPath = path.join(root, "data/web-bible-chapters.json");
 
-const CONCURRENCY = 16;
-const FETCH_RETRIES = 4;
-const RETRY_BASE_MS = 400;
+const CONCURRENCY = 8;
+const FETCH_RETRIES = 5;
+const RETRY_BASE_MS = 600;
 
 function cdnBookId(slug) {
   return slug.replace(/-/g, "");
 }
 
-async function fetchChapterFromCdn(book, chapter) {
-  const id = cdnBookId(book.slug);
-  const url = `https://cdn.jsdelivr.net/gh/wldeh/bible-api@main/bibles/en-web/books/${id}/chapters/${chapter}.json`;
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`CDN ${res.status} ${book.name} ${chapter}`);
-  const json = await res.json();
-  const verses = (json.data ?? []).map((v) => ({
+function sleep(ms) {
+  return new Promise((r) => setTimeout(r, ms));
+}
+
+function parseChapterPayload(json, book, chapter) {
+  const verses = (json.data ?? json.verses ?? []).map((v) => ({
     verse: Number(v.verse),
     text: String(v.text).trim(),
   }));
   if (!verses.length) throw new Error(`Empty chapter ${book.name} ${chapter}`);
   return {
-    reference: `${book.name} ${chapter}`,
+    reference: json.reference || `${book.name} ${chapter}`,
     verses,
     translation: BIBLE_TRANSLATION_LABEL,
   };
+}
+
+function loadLocalWebBible() {
+  try {
+    if (fs.existsSync(localBiblePath)) {
+      return JSON.parse(zlib.gunzipSync(fs.readFileSync(localBiblePath)).toString("utf8"));
+    }
+    if (fs.existsSync(localBiblePlainPath)) {
+      return JSON.parse(fs.readFileSync(localBiblePlainPath, "utf8"));
+    }
+  } catch (e) {
+    console.error(`Could not read local WEB Bible:`, e.message);
+  }
+  return {};
+}
+
+const localWebBible = loadLocalWebBible();
+const localChapterCount = Object.keys(localWebBible).length;
+if (localChapterCount) {
+  console.log(`Loaded ${localChapterCount} WEB chapters from ${path.relative(root, localBiblePath)}`);
+}
+
+async function fetchChapterFromNetwork(book, chapter) {
+  const id = cdnBookId(book.slug);
+  const urls = [
+    `https://raw.githubusercontent.com/wldeh/bible-api/main/bibles/en-web/books/${id}/chapters/${chapter}.json`,
+    `https://bible-api.com/${encodeURIComponent(`${book.name} ${chapter}`)}?translation=web`,
+  ];
+  let lastErr;
+  for (const url of urls) {
+    for (let attempt = 0; attempt < FETCH_RETRIES; attempt++) {
+      try {
+        if (attempt > 0) await sleep(RETRY_BASE_MS * 2 ** (attempt - 1));
+        const res = await fetch(url, {
+          headers: { "User-Agent": "FaithAndBiblePrerender/1.0 (WEB public domain)" },
+        });
+        if (res.status === 403 || res.status === 429) {
+          lastErr = new Error(`HTTP ${res.status} ${book.name} ${chapter}`);
+          await sleep(1500 * (attempt + 1));
+          continue;
+        }
+        if (!res.ok) throw new Error(`HTTP ${res.status} ${book.name} ${chapter}`);
+        return parseChapterPayload(await res.json(), book, chapter);
+      } catch (e) {
+        lastErr = e;
+      }
+    }
+  }
+  throw lastErr;
 }
 
 if (!fs.existsSync(templatePath)) {
@@ -83,25 +134,18 @@ function writePrerendered(routePath, head, bodyHtml) {
 }
 
 async function loadChapterCached(book, chapter) {
+  const key = `${book.slug}/${chapter}`;
+  if (localWebBible[key]?.verses?.length) {
+    return localWebBible[key];
+  }
   const cacheFile = path.join(cacheDir, `${book.slug}-${chapter}.json`);
   if (fs.existsSync(cacheFile)) {
     return JSON.parse(fs.readFileSync(cacheFile, "utf8"));
   }
-  let lastErr;
-  for (let attempt = 0; attempt < FETCH_RETRIES; attempt++) {
-    try {
-      if (attempt > 0) {
-        await new Promise((r) => setTimeout(r, RETRY_BASE_MS * attempt));
-      }
-      const data = await fetchChapterFromCdn(book, chapter);
-      fs.mkdirSync(cacheDir, { recursive: true });
-      fs.writeFileSync(cacheFile, JSON.stringify(data), "utf8");
-      return data;
-    } catch (e) {
-      lastErr = e;
-    }
-  }
-  throw lastErr;
+  const data = await fetchChapterFromNetwork(book, chapter);
+  fs.mkdirSync(cacheDir, { recursive: true });
+  fs.writeFileSync(cacheFile, JSON.stringify(data), "utf8");
+  return data;
 }
 
 async function mapPool(items, fn, limit) {
@@ -160,7 +204,9 @@ for (const book of listBibleBooks()) {
 }
 
 console.log(`Prerendering ${written} editorial/hub pages…`);
-console.log(`Fetching ${chapterJobs.length} Bible chapters (cache: ${cacheDir})…`);
+console.log(
+  `Rendering ${chapterJobs.length} Bible chapters (local: ${localChapterCount}, cache: ${cacheDir})…`
+);
 
 let chaptersDone = 0;
 const chapterFailures = [];
