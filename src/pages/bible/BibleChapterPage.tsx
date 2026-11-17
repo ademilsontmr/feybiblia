@@ -23,7 +23,7 @@ export default function BibleChapterPage() {
 
   const { data, isLoading, isError, refetch } = useQuery({
     queryKey: ["bible-chapter", book.slug, chapterNumber],
-    queryFn: () => fetchBibleChapter(book.name, chapterNumber),
+    queryFn: () => fetchBibleChapter(book, chapterNumber),
     staleTime: 1000 * 60 * 60 * 24,
   });
 
@@ -79,7 +79,7 @@ export default function BibleChapterPage() {
           <article className="rounded-2xl border border-border bg-surface p-6 md:p-8 shadow-soft">
             <h2 className="sr-only">Scripture text (WEB)</h2>
             {data.verses.map((v) => (
-              <p key={v.verse} className="mb-4 text-base leading-relaxed text-text">
+              <p key={v.verse} className="mb-4 whitespace-pre-line text-base leading-relaxed text-text">
                 <sup className="mr-1.5 font-bold text-accent">{v.verse}</sup>
                 {v.text}
               </p>

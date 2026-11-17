@@ -15,7 +15,7 @@ export const bibleVersesAboutLoveArticle: ProtestantArticle = {
   faq: [
     {
       q: "What is the most famous Bible verse about love?",
-      a: "John 3:16 is the most searched and most quoted: \"For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.\" It defines love by what God gave, not by a feeling.",
+      a: "John 3:16 is the most searched and most quoted: \"For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life.\" It defines love by what God gave, not by a feeling.",
     },
     {
       q: "What does \"God is love\" mean in 1 John 4:8?",
@@ -76,7 +76,7 @@ export const bibleVersesAboutLoveArticle: ProtestantArticle = {
     {
       type: "ul",
       items: [
-        "John 3:16 — \"For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.\"",
+        "John 3:16 — \"For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life.\"",
         "Romans 5:8 — \"But God commends his own love toward us, in that while we were yet sinners, Christ died for us.\"",
         "1 John 4:8 — \"He who doesn't love doesn't know God, for God is love.\"",
         "1 John 4:19 — \"We love him, because he first loved us.\"",

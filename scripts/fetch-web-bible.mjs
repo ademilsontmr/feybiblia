@@ -1,133 +1,103 @@
 /**
- * Downloads the public-domain World English Bible (WEB) into data/web-bible-chapters.json
- * so Cloudflare Pages prerender does not depend on jsDelivr (which returns 403 in CI).
+ * Builds data/web-bible-chapters.json.gz — the single source of WEB Scripture text for
+ * prerendered chapter HTML and the /bible-data/ JSON the chapter page reads in the browser.
  *
- * Source: https://github.com/wldeh/bible-api (en-web)
- * Run: npx tsx scripts/fetch-web-bible.mjs
+ * Source: https://github.com/TehShrike/world-english-bible (public-domain WEB, poetry lines intact).
+ * Run: npm run fetch:web-bible
  */
 import fs from "fs";
 import path from "path";
 import zlib from "zlib";
 import { listBibleBooks } from "../src/lib/bibleBooks.ts";
 import { BIBLE_TRANSLATION_LABEL } from "../src/data/bibleIndex.ts";
+import { validateWebBible } from "./lib/validate-web-bible.mjs";
 
 const root = process.cwd();
 const outPath = path.join(root, "data/web-bible-chapters.json");
 const outGzPath = `${outPath}.gz`;
-const CONCURRENCY = 6;
-const FETCH_RETRIES = 6;
-const RETRY_BASE_MS = 500;
+const SOURCE_BASE = "https://raw.githubusercontent.com/TehShrike/world-english-bible/master/json";
+const FETCH_RETRIES = 4;
 
-function cdnBookId(slug) {
+function sourceFileId(slug) {
   return slug.replace(/-/g, "");
 }
 
-function sleep(ms) {
-  return new Promise((r) => setTimeout(r, ms));
-}
-
-function parseChapter(json, book, chapter) {
-  const verses = (json.data ?? json.verses ?? []).map((v) => ({
-    verse: Number(v.verse),
-    text: String(v.text).trim(),
-  }));
-  if (!verses.length) throw new Error(`Empty chapter ${book.name} ${chapter}`);
-  return {
-    reference: json.reference || `${book.name} ${chapter}`,
-    verses,
-    translation: BIBLE_TRANSLATION_LABEL,
-  };
-}
-
-async function fetchChapter(book, chapter) {
-  const id = cdnBookId(book.slug);
-  const urls = [
-    `https://raw.githubusercontent.com/wldeh/bible-api/main/bibles/en-web/books/${id}/chapters/${chapter}.json`,
-    `https://bible-api.com/${encodeURIComponent(`${book.name} ${chapter}`)}?translation=web`,
-  ];
+async function fetchBook(book) {
+  const url = `${SOURCE_BASE}/${sourceFileId(book.slug)}.json`;
   let lastErr;
-  for (const url of urls) {
-    for (let attempt = 0; attempt < FETCH_RETRIES; attempt++) {
-      try {
-        if (attempt > 0) await sleep(RETRY_BASE_MS * 2 ** (attempt - 1));
-        const res = await fetch(url, {
-          headers: { "User-Agent": "FaithAndBiblePrerender/1.0 (WEB public domain)" },
-        });
-        if (res.status === 403 || res.status === 429) {
-          lastErr = new Error(`${url} ${res.status}`);
-          await sleep(1500 * (attempt + 1));
-          continue;
-        }
-        if (!res.ok) throw new Error(`${url} ${res.status}`);
-        return parseChapter(await res.json(), book, chapter);
-      } catch (e) {
-        lastErr = e;
-      }
+  for (let attempt = 0; attempt < FETCH_RETRIES; attempt++) {
+    try {
+      if (attempt > 0) await new Promise((r) => setTimeout(r, 800 * attempt));
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`HTTP ${res.status} ${url}`);
+      return await res.json();
+    } catch (e) {
+      lastErr = e;
     }
   }
   throw lastErr;
 }
 
-async function mapPool(items, fn, limit) {
-  const results = [];
-  let i = 0;
-  async function worker() {
-    while (i < items.length) {
-      const idx = i++;
-      results[idx] = await fn(items[idx]);
+/**
+ * Poetry keeps one line per `line text` segment; prose segments join with a space.
+ * Verses the WEB omits on textual grounds (e.g. Acts 8:37) arrive as blank segments and are recorded in `omitted`.
+ */
+function bookToChapters(book, items, omitted) {
+  const segments = new Map();
+  for (const item of items) {
+    if (item.type !== "paragraph text" && item.type !== "line text") continue;
+    const value = String(item.value).replace(/\s+/g, " ").trim();
+    if (!value) {
+      omitted.add(`${book.slug}/${item.chapterNumber}:${item.verseNumber}`);
+      continue;
     }
+    const key = `${item.chapterNumber}:${item.verseNumber}`;
+    if (!segments.has(key)) segments.set(key, []);
+    segments.get(key).push({ poetry: item.type === "line text", value });
   }
-  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, () => worker()));
-  return results;
+
+  const chapters = {};
+  for (const [key, parts] of segments) {
+    const [chapter, verse] = key.split(":").map(Number);
+    let text = parts[0].value;
+    for (let i = 1; i < parts.length; i++) {
+      const lineBreak = parts[i].poetry || parts[i - 1].poetry;
+      text += (lineBreak ? "\n" : " ") + parts[i].value;
+    }
+    const chapterKey = `${book.slug}/${chapter}`;
+    chapters[chapterKey] ??= { reference: `${book.name} ${chapter}`, verses: [], translation: BIBLE_TRANSLATION_LABEL };
+    chapters[chapterKey].verses.push({ verse, text });
+  }
+  for (const chapter of Object.values(chapters)) {
+    chapter.verses.sort((a, b) => a.verse - b.verse);
+  }
+  return chapters;
 }
 
-const jobs = [];
-for (const book of listBibleBooks()) {
-  for (let c = 1; c <= book.chapters; c++) {
-    jobs.push({ book, chapter: c });
-  }
-}
-
-console.log(`Fetching ${jobs.length} WEB chapters…`);
 const bible = {};
-let done = 0;
-const failures = [];
-
-await mapPool(
-  jobs,
-  async ({ book, chapter }) => {
-    const key = `${book.slug}/${chapter}`;
-    try {
-      bible[key] = await fetchChapter(book, chapter);
-      done++;
-      if (done % 100 === 0) console.log(`  …${done}/${jobs.length}`);
-    } catch (e) {
-      failures.push({ key, error: e.message });
-      console.error(`Failed ${key}:`, e.message);
-    }
-  },
-  CONCURRENCY
-);
-
-if (failures.length) {
-  console.log(`Retrying ${failures.length} failed chapters serially…`);
-  for (const { key } of failures) {
-    const [slug, ch] = key.split("/");
-    const book = listBibleBooks().find((b) => b.slug === slug);
-    const chapter = Number(ch);
-    bible[key] = await fetchChapter(book, chapter);
-    done++;
-  }
+const omitted = new Set();
+for (const book of listBibleBooks()) {
+  const items = await fetchBook(book);
+  Object.assign(bible, bookToChapters(book, items, omitted));
+  process.stdout.write(".");
 }
+process.stdout.write("\n");
 
-if (done !== jobs.length) {
-  console.error(`Incomplete: ${done}/${jobs.length}`);
-  process.exit(1);
+for (const key of omitted) {
+  const [chapterKey, verse] = key.split(":");
+  if (bible[chapterKey]?.verses.some((v) => v.verse === Number(verse))) omitted.delete(key);
 }
+for (const key of omitted) {
+  const [chapterKey, verse] = key.split(":");
+  bible[chapterKey].omittedVerses = [...(bible[chapterKey].omittedVerses ?? []), Number(verse)].sort((a, b) => a - b);
+}
+console.log(`Textual omissions kept as gaps: ${[...omitted].sort().join(", ") || "none"}`);
+
+const { chapters, verses } = validateWebBible(bible);
 
 fs.mkdirSync(path.dirname(outPath), { recursive: true });
 const payload = JSON.stringify(bible);
 fs.writeFileSync(outPath, payload);
 fs.writeFileSync(outGzPath, zlib.gzipSync(payload));
 const mb = (fs.statSync(outGzPath).size / (1024 * 1024)).toFixed(2);
-console.log(`Wrote ${outGzPath} (${done} chapters, ${mb} MB gzipped)`);
+console.log(`Wrote ${path.relative(root, outGzPath)} (${chapters} chapters, ${verses} verses, ${mb} MB gzipped)`);

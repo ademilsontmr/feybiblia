@@ -175,7 +175,7 @@ export function prerenderBibleChapter(
   const path = bibleChapterPath(book.slug, chapter);
   const description = `Read ${book.name} chapter ${chapter} online in the World English Bible (Protestant canon).`;
   const verses = data.verses
-    .map((v) => `<p><sup>${v.verse}</sup> ${escapeHtml(v.text)}</p>`)
+    .map((v) => `<p><sup>${v.verse}</sup> ${escapeHtml(v.text).replace(/\n/g, "<br>")}</p>`)
     .join("\n");
 
   const bodyHtml = `<main class="prerender-main" data-prerender-route="${path}">
