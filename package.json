@@ -20,7 +20,8 @@
     "fetch:web-bible": "npx tsx scripts/fetch-web-bible.mjs",
     "prebuild": "npm run sitemap && npm run audit:articles && npm run audit:keywords && npm run audit:seo",
     "postbuild": "vite build --config vite.ssr.config.ts && npx tsx scripts/emit-bible-json.mjs && npx tsx scripts/prerender-static.mjs",
-    "audit:prerender": "npx tsx scripts/audit-prerender.mjs"
+    "audit:prerender": "npx tsx scripts/audit-prerender.mjs",
+    "indexnow": "node scripts/submit-indexnow.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",
