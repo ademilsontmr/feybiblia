@@ -118,11 +118,11 @@ const GLOBAL_FAQ: ArticleFaqItem[] = [
   },
 ];
 
-export function getArticleUpdated(article: ProtestantArticle): string {
+export function getArticleUpdated(article: Pick<ProtestantArticle, "updated">): string {
   return article.updated ?? DEFAULT_CONTENT_REVIEWED;
 }
 
-export function getArticleUpdateNote(article: ProtestantArticle): string {
+export function getArticleUpdateNote(article: Pick<ProtestantArticle, "updateNote">): string {
   return article.updateNote ?? DEFAULT_UPDATE_NOTE;
 }
 

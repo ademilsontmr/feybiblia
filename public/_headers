@@ -1,0 +1,5 @@
+# Cloudflare Pages headers. Data files feed the app; keep them out of search results.
+/article-data/*
+  X-Robots-Tag: noindex
+/bible-data/*
+  X-Robots-Tag: noindex

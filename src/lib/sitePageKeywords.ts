@@ -1,5 +1,5 @@
 import type { BibleBookMeta } from "@/data/bibleIndex";
-import { PROTESTANT_ARTICLES } from "@/data/protestantArticles";
+import { ARTICLE_CATALOG } from "@/data/articleCatalog";
 import { articlePath } from "@/data/articleTypes";
 import { listBibleBooks, testamentLabel } from "@/lib/bibleBooks";
 import { PILLARS } from "@/lib/pillars";
@@ -51,7 +51,7 @@ export function collectAllPageKeywordEntries(): PageKeywordEntry[] {
     }
   }
 
-  for (const article of PROTESTANT_ARTICLES) {
+  for (const article of ARTICLE_CATALOG) {
     entries.push({ path: articlePath(article), keywords: article.keywords });
   }
 

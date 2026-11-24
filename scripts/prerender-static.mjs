@@ -11,6 +11,7 @@ import { listBibleBooks } from "../src/lib/bibleBooks.ts";
 import { BIBLE_TRANSLATION_LABEL } from "../src/data/bibleIndex.ts";
 import { PILLARS } from "../src/lib/pillars.ts";
 import { applyHeadToTemplate, applyHelmetHeadToTemplate } from "../src/prerender/head.ts";
+import { siteFooterHtml, siteHeaderHtml } from "../src/prerender/siteChrome.ts";
 import {
   prerenderArticle,
   prerenderBibleChapter,
@@ -139,8 +140,16 @@ function writeHtml(routePath, headApplied, bodyHtml) {
   fs.writeFileSync(out, html, "utf8");
 }
 
-function writePrerendered(routePath, head, bodyHtml) {
-  writeHtml(routePath, applyHeadToTemplate(template, head), bodyHtml);
+function writePrerendered(routePath, head, bodyHtml, afterRoot = "") {
+  let headApplied = applyHeadToTemplate(template, head);
+  if (afterRoot) headApplied = headApplied.replace('<div id="root"></div>', `<div id="root"></div>${afterRoot}`);
+  writeHtml(routePath, headApplied, `${siteHeaderHtml()}\n${bodyHtml}\n${siteFooterHtml()}`);
+}
+
+/** Inline article JSON (outside #root) so the client renders the body without a second request. */
+function articleDataScript(article) {
+  const json = JSON.stringify(article).replace(/</g, "\\u003c").replace(/\u2028/g, "\\u2028").replace(/\u2029/g, "\\u2029");
+  return `<script type="application/json" id="article-data">${json}</script>`;
 }
 
 async function loadChapterCached(book, chapter) {
@@ -175,7 +184,7 @@ let written = 0;
 
 for (const article of PROTESTANT_ARTICLES) {
   const { head, bodyHtml } = prerenderArticle(article);
-  writePrerendered(head.path, head, bodyHtml);
+  writePrerendered(head.path, head, bodyHtml, articleDataScript(article));
   written++;
 }
 

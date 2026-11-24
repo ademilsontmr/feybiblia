@@ -167,7 +167,7 @@ export const protestantismArticles: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "main-protestant-denominations-explained",
-    title: "Main Protestant Denominations Explained: Hub & Family Guides",
+    title: "Main Protestant Denominations Explained",
     description:
       "Pew-style hub: 13 historical families, 4 renewal movements, Historically Black Protestant tradition, and independent churches—19 full guides for U.S. searchers.",
     keywords:

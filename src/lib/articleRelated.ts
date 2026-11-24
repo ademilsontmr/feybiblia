@@ -1,5 +1,5 @@
-import type { ProtestantArticle } from "@/data/articleTypes";
-import { getArticle, getArticlesByPillar } from "@/data/protestantArticles";
+import type { ArticleMeta } from "@/data/articleTypes";
+import { getArticleMeta as getArticle, getArticleMetasByPillar as getArticlesByPillar } from "@/data/articleCatalog";
 import { PILLAR_TOPICS } from "@/data/pillarTopics";
 import type { PillarId } from "@/lib/pillars";
 
@@ -116,6 +116,84 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "psalm-23-meaning",
     "bible-verses-about-strength",
   ],
+  "bible/christmas-bible-verses": [
+    "john-3-16-meaning",
+    "isaiah-41-10-meaning",
+    "bible-verses-about-love",
+    "bible-verses-about-hope",
+  ],
+  "devotionals/advent-bible-reading-plan": [
+    "bible-reading-plan-2027",
+    "daily-bible-verse-habit",
+    "one-year-bible-reading-plan",
+    "evening-devotional-reflection",
+  ],
+  "devotionals/bible-reading-plan-2027": [
+    "one-year-bible-reading-plan",
+    "90-day-new-testament-devotional",
+    "daily-bible-verse-habit",
+    "advent-bible-reading-plan",
+  ],
+  "bible/what-is-the-bible": [
+    "66-books-of-the-bible",
+    "is-the-bible-reliable",
+    "how-to-read-the-bible-for-beginners",
+    "john-3-16-meaning",
+  ],
+  "bible/is-the-bible-reliable": [
+    "what-is-the-bible",
+    "66-books-of-the-bible",
+    "how-to-read-the-bible-for-beginners",
+    "john-3-16-meaning",
+  ],
+  "bible-study/does-god-exist": [
+    "is-jesus-god",
+    "what-is-sola-scriptura",
+    "book-of-john-study-guide",
+    "psalm-23-meaning",
+  ],
+  "bible-study/is-jesus-god": [
+    "does-god-exist",
+    "book-of-john-study-guide",
+    "what-is-sola-scriptura",
+    "how-to-study-a-bible-passage",
+  ],
+  "christian-living/why-does-god-allow-suffering": [
+    "growing-faith-in-hard-seasons",
+    "faith-and-mental-health",
+    "everyday-discipleship-christian-life",
+    "biblical-wisdom-for-relationships",
+  ],
+  "bible/john-3-16-meaning": [
+    "bible-verses-about-love",
+    "john-10-10-meaning",
+    "bible-verses-about-gods-promises",
+    "jeremiah-29-11-meaning",
+  ],
+  "bible/jeremiah-29-11-meaning": [
+    "bible-verses-about-hope",
+    "bible-verses-about-gods-promises",
+    "isaiah-41-10-meaning",
+    "john-3-16-meaning",
+  ],
+  "bible/isaiah-41-10-meaning": [
+    "bible-verses-about-anxiety-and-worry",
+    "philippians-4-6-7-meaning",
+    "psalm-91-meaning",
+    "bible-verses-about-strength",
+  ],
+  "bible/philippians-4-6-7-meaning": [
+    "bible-verses-about-anxiety-and-worry",
+    "isaiah-41-10-meaning",
+    "psalm-121-meaning",
+    "jeremiah-29-11-meaning",
+  ],
+  "bible/john-10-10-meaning": [
+    "john-3-16-meaning",
+    "psalm-91-meaning",
+    "bible-verses-about-gods-promises",
+    "bible-verses-about-hope",
+  ],
   "bible/bible-verses-about-love": [
     "bible-verses-about-gods-promises",
     "bible-verses-about-hope",
@@ -200,10 +278,21 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
 /** Flagship slugs when topic clusters are thin (same pillar only). */
 const PILLAR_HUB_SLUGS: Record<PillarId, string[]> = {
   bible: [
+    "christmas-bible-verses",
+    "short-bible-verses",
+    "1-corinthians-13-meaning",
+    "psalm-139-meaning",
+    "bible-verses-for-encouragement",
+    "proverbs-3-5-6-meaning",
+    "what-is-the-bible",
+    "is-the-bible-reliable",
     "66-books-of-the-bible",
     "how-to-read-the-bible-for-beginners",
     "bible-verses-about-anxiety-and-worry",
     "bible-verses-about-love",
+    "john-3-16-meaning",
+    "jeremiah-29-11-meaning",
+    "isaiah-41-10-meaning",
     "bible-verses-for-healing",
     "bible-verses-about-hope",
     "psalm-91-meaning",
@@ -211,6 +300,8 @@ const PILLAR_HUB_SLUGS: Record<PillarId, string[]> = {
     "bible-verses-about-gods-promises",
   ],
   prayers: [
+    "how-to-pray",
+    "serenity-prayer",
     "lords-prayer-meaning",
     "morning-prayer-to-start-the-day",
     "prayer-for-anxiety-and-peace",
@@ -221,6 +312,8 @@ const PILLAR_HUB_SLUGS: Record<PillarId, string[]> = {
     "prayer-for-peace-and-sleep",
   ],
   devotionals: [
+    "advent-bible-reading-plan",
+    "bible-reading-plan-2027",
     "daily-bible-verse-guide",
     "bible-verse-of-the-day",
     "random-vs-daily-bible-verse",
@@ -232,6 +325,10 @@ const PILLAR_HUB_SLUGS: Record<PillarId, string[]> = {
     "weekly-biblical-messages-for-life",
   ],
   "bible-study": [
+    "ten-commandments",
+    "the-beatitudes",
+    "does-god-exist",
+    "is-jesus-god",
     "how-to-study-bible-by-book",
     "book-of-john-study-guide",
     "what-is-sola-scriptura",
@@ -241,6 +338,9 @@ const PILLAR_HUB_SLUGS: Record<PillarId, string[]> = {
     "fruit-of-the-spirit-study",
   ],
   protestantism: [
+    "romans-road-to-salvation",
+    "what-is-the-trinity",
+    "what-is-baptism",
     "who-founded-protestantism",
     "what-is-protestantism",
     "martin-luther-reformation-timeline",
@@ -252,6 +352,8 @@ const PILLAR_HUB_SLUGS: Record<PillarId, string[]> = {
     "core-protestant-doctrines",
   ],
   "christian-living": [
+    "why-does-god-allow-suffering",
+    "what-does-the-bible-say-about-divorce",
     "christian-marriage-biblical-principles",
     "christian-family-life-biblical-guide",
     "faith-and-mental-health",
@@ -262,18 +364,18 @@ const PILLAR_HUB_SLUGS: Record<PillarId, string[]> = {
   ],
 };
 
-function slugListToArticles(pillar: string, slugs: string[], excludeSlug: string): ProtestantArticle[] {
+function slugListToArticles(pillar: string, slugs: string[], excludeSlug: string): ArticleMeta[] {
   return slugs
     .filter((s) => s !== excludeSlug)
     .map((s) => getArticle(pillar, s))
-    .filter((a): a is ProtestantArticle => Boolean(a));
+    .filter((a): a is ArticleMeta => Boolean(a));
 }
 
 function mergeArticles(
-  target: ProtestantArticle[],
-  incoming: ProtestantArticle[],
+  target: ArticleMeta[],
+  incoming: ArticleMeta[],
   limit: number
-): ProtestantArticle[] {
+): ArticleMeta[] {
   const seen = new Set(target.map((a) => a.slug));
   for (const a of incoming) {
     if (target.length >= limit) break;
@@ -284,22 +386,22 @@ function mergeArticles(
   return target;
 }
 
-function relatedFromPillarTopic(article: ProtestantArticle, limit: number): ProtestantArticle[] {
+function relatedFromPillarTopic(article: Pick<ArticleMeta, "pillar" | "slug">, limit: number): ArticleMeta[] {
   const topics = PILLAR_TOPICS[article.pillar as PillarId] ?? [];
   const topic = topics.find((t) => t.articleSlugs.includes(article.slug));
   if (!topic) return [];
   return slugListToArticles(article.pillar, topic.articleSlugs, article.slug).slice(0, limit);
 }
 
-function relatedFromPillarHub(article: ProtestantArticle, limit: number): ProtestantArticle[] {
+function relatedFromPillarHub(article: Pick<ArticleMeta, "pillar" | "slug">, limit: number): ArticleMeta[] {
   const hubs = PILLAR_HUB_SLUGS[article.pillar as PillarId] ?? [];
   if (!hubs.length) return [];
   return slugListToArticles(article.pillar, hubs, article.slug).slice(0, limit);
 }
 
-export function getRelatedArticles(article: ProtestantArticle, limit = 5): ProtestantArticle[] {
+export function getRelatedArticles(article: Pick<ArticleMeta, "pillar" | "slug">, limit = 5): ArticleMeta[] {
   const key = `${article.pillar}/${article.slug}`;
-  let related: ProtestantArticle[] = [];
+  let related: ArticleMeta[] = [];
 
   const curated = RELATED_SLUGS[key];
   if (curated?.length) {

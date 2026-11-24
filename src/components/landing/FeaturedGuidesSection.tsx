@@ -5,19 +5,19 @@ const guides = [
   {
     title: "66 Books of the Bible",
     description: "Protestant canon overview—Old and New Testaments with a reading roadmap.",
-    to: "/bible/66-books-of-the-bible",
+    to: "/bible/66-books-of-the-bible/",
     icon: BookOpen,
   },
   {
     title: "The Five Solas",
     description: "Core Reformation truths every Protestant searcher should know.",
-    to: "/protestantism/five-solas-explained",
+    to: "/protestantism/five-solas-explained/",
     icon: Church,
   },
   {
     title: "Gospel of John Study",
     description: "Outline, themes, and group questions for one of the most searched Bible books.",
-    to: "/bible-study/book-of-john-study-guide",
+    to: "/bible-study/book-of-john-study-guide/",
     icon: Scroll,
   },
 ];
@@ -35,11 +35,11 @@ export function FeaturedGuidesSection() {
           </h2>
           <p className="mt-4 text-text-muted leading-relaxed">
             Start with the{" "}
-            <Link to="/bible" className="font-medium text-primary underline-offset-2 hover:underline">
+            <Link to="/bible/" className="font-medium text-primary underline-offset-2 hover:underline">
               Holy Bible hub
             </Link>{" "}
             or browse{" "}
-            <Link to="/bible-study" className="font-medium text-primary underline-offset-2 hover:underline">
+            <Link to="/bible-study/" className="font-medium text-primary underline-offset-2 hover:underline">
               Bible study
             </Link>{" "}
             for book-by-book help.

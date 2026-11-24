@@ -9,7 +9,7 @@ const featured = [
     title: "66 Books of the Bible: Protestant Canon Explained",
     description:
       "Why Protestants confess 66 inspired books, how the Old and New Testaments fit together, and a practical reading map.",
-    to: "/bible/66-books-of-the-bible",
+    to: "/bible/66-books-of-the-bible/",
   },
   {
     slug: "lords-prayer-meaning",
@@ -17,7 +17,7 @@ const featured = [
     title: "The Lord's Prayer: Meaning Line by Line",
     description:
       "Jesus' model prayer in Matthew 6—worship, submission, daily bread, forgiveness, and victory over evil.",
-    to: "/prayers/lords-prayer-meaning",
+    to: "/prayers/lords-prayer-meaning/",
   },
   {
     slug: "what-is-protestantism",
@@ -25,7 +25,7 @@ const featured = [
     title: "What Is Protestantism? Beliefs and History",
     description:
       "The Reformation, core beliefs, and how Protestant teaching differs on authority and salvation.",
-    to: "/protestantism/what-is-protestantism",
+    to: "/protestantism/what-is-protestantism/",
   },
   {
     slug: "one-year-bible-reading-plan",
@@ -33,7 +33,7 @@ const featured = [
     title: "One-Year Bible Reading Plan (Protestant)",
     description:
       "A balanced 365-day plan through the Old and New Testaments, with Psalms and Proverbs each week.",
-    to: "/devotionals/one-year-bible-reading-plan",
+    to: "/devotionals/one-year-bible-reading-plan/",
   },
   {
     slug: "book-of-john-study-guide",
@@ -41,7 +41,7 @@ const featured = [
     title: "Gospel of John Study Guide",
     description:
       "Key themes, outline, and discussion questions for John—useful for small groups and new believers.",
-    to: "/bible-study/book-of-john-study-guide",
+    to: "/bible-study/book-of-john-study-guide/",
   },
   {
     slug: "faith-and-mental-health",
@@ -49,7 +49,7 @@ const featured = [
     title: "Faith and Mental Health: A Biblical Balance",
     description:
       "Hope for anxiety or depression—Spirit, community, prayer, and professional help without shame.",
-    to: "/christian-living/faith-and-mental-health",
+    to: "/christian-living/faith-and-mental-health/",
   },
 ];
 
@@ -73,7 +73,7 @@ export function BlogPreviewSection() {
 
         <div className="mb-10 text-center">
           <Link
-            to="/blog"
+            to="/blog/"
             className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-5 py-2.5 text-sm font-semibold text-primary hover:border-primary"
           >
             View all guides on the blog

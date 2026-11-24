@@ -24,6 +24,12 @@ export type ProtestantArticle = {
   faq?: { q: string; a: string }[];
 };
 
-export function articlePath(article: ProtestantArticle): string {
+/** Light article record shipped to every page (no body, FAQ, or sources). `readMinutes` is computed from the body. */
+export type ArticleMeta = Pick<
+  ProtestantArticle,
+  "pillar" | "slug" | "title" | "description" | "keywords" | "published" | "updated" | "updateNote" | "readMinutes"
+>;
+
+export function articlePath(article: Pick<ProtestantArticle, "pillar" | "slug">): string {
   return linkTo(`/${article.pillar}/${article.slug}`);
 }

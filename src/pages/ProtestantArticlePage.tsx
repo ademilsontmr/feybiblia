@@ -4,7 +4,8 @@ import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { PageSEO, articleJsonLd, faqPageJsonLd } from "@/components/seo/PageSEO";
 import { PILLARS } from "@/lib/pillars";
-import { getArticle } from "@/data/protestantArticles";
+import { getArticleMeta } from "@/data/articleCatalog";
+import { useArticleBody } from "@/lib/articleBody";
 import { getRelatedArticles } from "@/lib/articleRelated";
 import { getCrossPillarSuggestion } from "@/lib/articleCrossPillar";
 import { articlePath } from "@/data/articleTypes";
@@ -26,7 +27,6 @@ import {
   withCatholicContext,
 } from "@/lib/articleEeat";
 import NotFound from "@/pages/NotFound";
-import { getArticleReadMinutes } from "@/lib/readMinutes";
 import { absoluteUrl } from "@/lib/site";
 import { PROTESTANT_DENOMINATIONS_HUB_SLUG } from "@/lib/protestantDenominationsNav";
 import {
@@ -42,20 +42,20 @@ export default function ProtestantArticlePage() {
 
   const pillarMeta = PILLARS.find((p) => pathname.startsWith(`${p.path}/`));
   const pillar = pillarMeta?.id;
-  if (!pillar || !slug) return <NotFound />;
+  const article = pillar && slug ? getArticleMeta(pillar, slug) : undefined;
+  const body = useArticleBody(article?.pillar, article?.slug);
+  if (!article || !pillarMeta || !pillar || !slug) return <NotFound />;
 
-  const article = getArticle(pillar, slug);
-  if (!article || !pillarMeta) return <NotFound />;
-
+  const full = body.data;
   const path = articlePath(article);
   const related = getRelatedArticles(article, 3);
   const crossPillar = getCrossPillarSuggestion(article);
   const updated = getArticleUpdated(article);
   const updateNote = getArticleUpdateNote(article);
-  const faq = getArticleFaq(article);
-  const sources = getArticleSources(article);
+  const faq = full ? getArticleFaq(full) : [];
+  const sources = full ? getArticleSources(full) : [];
   const breadcrumbs = articleBreadcrumbs(pillarMeta, article.title);
-  const readMinutes = getArticleReadMinutes(article);
+  const readMinutes = article.readMinutes;
 
   const isDenominationsHub = pillar === "protestantism" && slug === PROTESTANT_DENOMINATIONS_HUB_SLUG;
 
@@ -67,7 +67,7 @@ export default function ProtestantArticlePage() {
       datePublished: article.published,
       dateModified: updated,
     }),
-    faqPageJsonLd(faq),
+    ...(faq.length ? [faqPageJsonLd(faq)] : []),
     ...(isDenominationsHub
       ? [
           {
@@ -120,9 +120,27 @@ export default function ProtestantArticlePage() {
               <ArticleEditorialBox published={article.published} updated={updated} />
               <ArticleUpdateBanner updated={updated} note={updateNote} />
               {isDenominationsHub && <ProtestantDenominationsHub />}
-              <ArticleBody blocks={withCatholicContext(article.blocks, article)} />
-              <ArticleFaqSection items={faq} />
-              <ArticleSourcesSection sources={sources} />
+              {full ? (
+                <>
+                  <ArticleBody blocks={withCatholicContext(full.blocks, full)} />
+                  <ArticleFaqSection items={faq} />
+                  <ArticleSourcesSection sources={sources} />
+                </>
+              ) : body.isError ? (
+                <p className="my-10 text-text-muted">
+                  This article could not be loaded.{" "}
+                  <a href={path} className="text-primary underline">
+                    Reload the page
+                  </a>
+                  .
+                </p>
+              ) : (
+                <div className="my-10 space-y-4" aria-busy="true" aria-label="Loading article">
+                  {Array.from({ length: 8 }, (_, i) => (
+                    <div key={i} className="h-4 animate-pulse rounded bg-muted" style={{ width: `${90 - (i % 3) * 12}%` }} />
+                  ))}
+                </div>
+              )}
 
               {(related.length > 0 || crossPillar) && (
                 <aside className="mt-14 border-t border-border pt-10 space-y-10">

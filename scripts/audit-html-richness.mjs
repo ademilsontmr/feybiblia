@@ -110,7 +110,7 @@ for (const e of keywordEntries) {
 const pillarHubs = PILLARS.map((p) => ({
   path: p.path,
   hasSeoTitle: Boolean(p.seoTitle),
-  hasDescription: Boolean(p.description),
+  hasDescription: Boolean(p.seoDescription),
   hasH1: Boolean(p.h1),
   keywordsLen: p.keywords?.length ?? 0,
 }));
@@ -160,7 +160,6 @@ const report = {
   notes: [
     "1189 Bible chapter URLs are Scripture text (rich per chapter, not long-form articles).",
     "Home H1 lives in HeroSection; quiz uses sr-only H1 on QuizHeader.",
-    "og:image is favicon.svg site-wide—consider a 1200×630 social image for richer shares.",
     "Legacy blog Novena (PT) is not in sitemap; intentional for Protestant EN focus.",
   ],
 };

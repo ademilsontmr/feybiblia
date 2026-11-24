@@ -1,5 +1,5 @@
-import type { ProtestantArticle } from "@/data/articleTypes";
-import { getArticle } from "@/data/protestantArticles";
+import type { ArticleMeta } from "@/data/articleTypes";
+import { getArticleMeta } from "@/data/articleCatalog";
 import { getPillar, type PillarId } from "@/lib/pillars";
 
 type CrossRef = { pillar: PillarId; slug: string };
@@ -16,6 +16,19 @@ const EXPLICIT: Partial<Record<string, CrossRef>> = {
   "bible/bible-verses-about-gods-promises": { pillar: "protestantism", slug: "what-is-the-gospel" },
   "bible/psalm-91-meaning": { pillar: "prayers", slug: "prayer-for-protection-and-safety" },
   "bible/psalm-121-meaning": { pillar: "prayers", slug: "prayer-for-protection-and-safety" },
+  "bible/what-is-the-bible": { pillar: "bible-study", slug: "what-is-sola-scriptura" },
+  "bible/is-the-bible-reliable": { pillar: "bible-study", slug: "what-is-sola-scriptura" },
+  "bible-study/does-god-exist": { pillar: "christian-living", slug: "why-does-god-allow-suffering" },
+  "bible-study/is-jesus-god": { pillar: "protestantism", slug: "what-is-the-gospel" },
+  "christian-living/why-does-god-allow-suffering": { pillar: "bible", slug: "bible-verses-about-hope" },
+  "bible/christmas-bible-verses": { pillar: "devotionals", slug: "advent-bible-reading-plan" },
+  "devotionals/advent-bible-reading-plan": { pillar: "bible", slug: "christmas-bible-verses" },
+  "devotionals/bible-reading-plan-2027": { pillar: "bible", slug: "how-to-read-the-bible-for-beginners" },
+  "bible/john-3-16-meaning": { pillar: "protestantism", slug: "what-is-the-gospel" },
+  "bible/jeremiah-29-11-meaning": { pillar: "christian-living", slug: "growing-faith-in-hard-seasons" },
+  "bible/isaiah-41-10-meaning": { pillar: "prayers", slug: "prayer-for-anxiety-and-peace" },
+  "bible/philippians-4-6-7-meaning": { pillar: "prayers", slug: "prayer-for-anxiety-and-peace" },
+  "bible/john-10-10-meaning": { pillar: "bible-study", slug: "psalm-23-meaning" },
   // Prayers ↔ Bible & living
   "prayers/prayer-for-anxiety-and-peace": { pillar: "bible", slug: "bible-verses-about-anxiety-and-worry" },
   "prayers/prayer-for-peace-and-sleep": { pillar: "bible", slug: "bible-verses-about-anxiety-and-worry" },
@@ -89,12 +102,12 @@ const PILLAR_DEFAULT: Record<PillarId, CrossRef> = {
 };
 
 export type CrossPillarSuggestion = {
-  article: ProtestantArticle;
+  article: ArticleMeta;
   pillarLabel: string;
   pillarPath: string;
 };
 
-export function getCrossPillarSuggestion(article: ProtestantArticle): CrossPillarSuggestion | undefined {
+export function getCrossPillarSuggestion(article: Pick<ArticleMeta, "pillar" | "slug">): CrossPillarSuggestion | undefined {
   const key = `${article.pillar}/${article.slug}`;
   let ref: CrossRef | undefined = EXPLICIT[key];
   if (!ref || ref.pillar === article.pillar) {
@@ -103,7 +116,7 @@ export function getCrossPillarSuggestion(article: ProtestantArticle): CrossPilla
   if (!ref || ref.pillar === article.pillar) return undefined;
   if (ref.slug === article.slug) return undefined;
 
-  const cross = getArticle(ref.pillar, ref.slug);
+  const cross = getArticleMeta(ref.pillar, ref.slug);
   if (!cross) return undefined;
   const pillarMeta = getPillar(ref.pillar);
   return {

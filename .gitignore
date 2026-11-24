@@ -14,6 +14,8 @@ node_modules
 dist
 scripts/.cache/
 dist-ssr
+src/data/generated/
+public/article-data/
 data/web-bible-chapters.json
 *.local
 .env

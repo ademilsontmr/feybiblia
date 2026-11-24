@@ -43,7 +43,7 @@ export function HeroSection() {
             <Link to={SITE_ROUTES.dailyVerse} className="hover:underline">
               Daily Bible verse
             </Link>
-            <Link to="/bible-study/what-is-sola-scriptura" className="hover:underline">
+            <Link to="/bible-study/what-is-sola-scriptura/" className="hover:underline">
               What is Sola Scriptura?
             </Link>
           </div>

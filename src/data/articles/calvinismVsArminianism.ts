@@ -3,9 +3,9 @@ import type { ProtestantArticle } from "../articleTypes";
 export const calvinismVsArminianismArticle: ProtestantArticle = {
   pillar: "protestantism",
   slug: "calvinism-vs-arminianism",
-  title: "Calvinism vs Arminianism: The 5 Points Compared Fairly",
+  title: "Calvinism vs Arminianism: The 5 Points Compared",
   description:
-    "Calvinism vs Arminianism explained side by side: TULIP and the five Remonstrant articles, the Synod of Dort, key Bible verses, which churches hold each view, and where Protestants agree.",
+    "Calvinism vs Arminianism side by side: TULIP vs the five Remonstrant articles, the Synod of Dort, key verses, which churches hold each, and common ground.",
   keywords:
     "calvinism vs arminianism, calvinism and arminianism differences, what is arminianism, five points of calvinism, TULIP calvinism",
   published: "2026-11-17",

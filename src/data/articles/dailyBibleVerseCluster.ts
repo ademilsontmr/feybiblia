@@ -5,7 +5,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
   {
     pillar: "devotionals",
     slug: "daily-bible-verse-guide",
-    title: "Daily Bible Verse: A Complete Guide for Today's Scripture",
+    title: "Daily Bible Verse: A Guide to Today's Scripture",
     description:
       "What a daily Bible verse is, why Protestants treasure it, and how to open today's passage on Faith&Bible for prayer, journaling, and family worship.",
     keywords:
@@ -131,7 +131,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
   {
     pillar: "devotionals",
     slug: "bible-verse-of-the-day",
-    title: "Bible Verse of the Day: How to Pray and Meditate on Scripture",
+    title: "Bible Verse of the Day: How to Pray and Meditate",
     description:
       "Turn the verse of the day into real prayer—Lectio Divina lite, Protestant-style: observation, confession, thanksgiving, and sending for your morning or lunch break.",
     keywords:
@@ -242,6 +242,23 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
+        text: "A five-minute walkthrough with Philippians 4:6–7",
+      },
+      {
+        type: "p",
+        text: "Suppose today's text is Paul's command not to be anxious about anything. Read the sentence twice, then open Philippians 4 and notice that Paul wrote it from prison, which keeps the promise from sounding naive. In reflection, the phrase “with thanksgiving” might stand out, exposing how often your requests arrive without gratitude attached. Respond by naming three specific worries aloud and pairing each with one concrete thing you can thank God for this week. Rest by picturing the peace of God standing guard over your heart and mind, the military image Paul chose on purpose. Before you stand up, write the single worry you will hand back to God whenever it resurfaces before noon.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Minute one: read the verse slowly, then skim its surrounding paragraph.",
+          "Minutes two and three: answer the reflection questions on paper, not just in your head.",
+          "Minute four: pray the verse back to God using your own circumstances.",
+          "Minute five: sit quietly, then record one action step and one name to pray for.",
+        ],
+      },
+      {
+        type: "h2",
         text: "Keep exploring",
       },
       {
@@ -258,7 +275,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
   {
     pillar: "devotionals",
     slug: "random-vs-daily-bible-verse",
-    title: "Random Bible Verse vs Daily Verse: Which Helps Your Faith More?",
+    title: "Random vs Daily Bible Verse: Which Helps More?",
     description:
       "Compare the random Bible verse generator and calendar verse of the day—when to use each, pitfalls of cherry-picking, and how both fit Protestant Scripture habits.",
     keywords:
@@ -344,6 +361,23 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       {
         type: "p",
         text: 'If you arrived hunting "random bible verse" or "daily bible verse," start with the tool, then read the matching guide: [complete daily Bible verse guide](/devotionals/daily-bible-verse-guide) or [verse of the day meditation](/devotionals/bible-verse-of-the-day). Internal links exist to help you move from snippet to discipleship—not to trap you on one page.',
+      },
+      {
+        type: "h2",
+        text: "Mistakes to avoid with either approach",
+      },
+      {
+        type: "p",
+        text: "Both tools can quietly drift from discipleship into habit without engagement. The most common error is collecting verses instead of obeying them: screenshots pile up in a camera roll while nothing changes at work or at home. A second error is reading a lone sentence as if it were a personal text message, ignoring who first heard it and why. Words spoken to Israel at the Exodus, or to a single church in Corinth, still teach us, but only after we understand their original setting. A third mistake is comparing streaks with friends until Scripture becomes a scoreboard.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Spinning the random tool repeatedly until a comforting line appears.",
+          "Skipping the surrounding chapter because the single verse feels sufficient.",
+          "Treating a missed calendar day as failure rather than an invitation to return.",
+          "Sharing a verse online before letting it shape your own conduct first.",
+        ],
       },
       {
         type: "h2",

@@ -5,7 +5,7 @@ import { PageSEO } from "@/components/seo/PageSEO";
 import { Button } from "@/components/ui/button";
 import { listBibleBooks, totalBibleChapters } from "@/lib/bibleBooks";
 import { BIBLE_TRANSLATION_LABEL } from "@/data/bibleIndex";
-import { getArticlesByPillar } from "@/data/protestantArticles";
+import { getArticleMetasByPillar as getArticlesByPillar } from "@/data/articleCatalog";
 import { articlePath } from "@/data/articleTypes";
 import { bibleIndexPageKeywords } from "@/lib/sitePageKeywords";
 import { bibleBookPath } from "@/lib/bibleReferenceLink";

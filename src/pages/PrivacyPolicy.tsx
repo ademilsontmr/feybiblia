@@ -108,7 +108,7 @@ export default function PrivacyPolicy() {
                   {SITE_EMAIL}
                 </a>{" "}
                 or use our{" "}
-                <Link to="/contact" className="text-accent hover:underline">
+                <Link to="/contact/" className="text-accent hover:underline">
                   contact page
                 </Link>
                 .

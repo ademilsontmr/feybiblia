@@ -68,6 +68,8 @@ The public site is **English-only** and **does not use Supabase or a server data
 - **Paid unlock** uses a **Stripe Payment Link** (`VITE_STRIPE_PAYMENT_LINK_URL` in `.env`; see `.env.example`). After payment, Stripe redirects to `/payment-success`, which marks the session as paid and sends the user to `/quiz-results`.
 - **Donations** use configurable Stripe and PayPal links (`src/lib/donateConfig.ts`).
 
+**Articles:** editorial content lives in `src/data/articles/*.ts` and is collected in `src/data/protestantArticles.ts` (build-time only). `npm run catalog` (run automatically by `predev` and `prebuild`) emits a light metadata catalog to `src/data/generated/` for the browser and one JSON file per article to `public/article-data/`. Prerendered article pages embed their JSON inline, so the browser never downloads every article body.
+
 There is no `supabase/` folder in this repo; legacy edge functions and migrations were removed. Contact: `smartxdigitalx@gmail.com` (`SITE_EMAIL` in `src/lib/site.ts`).
 
 ## How can I deploy this project?

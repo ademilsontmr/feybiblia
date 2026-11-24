@@ -1,4 +1,4 @@
-import { SITE_EMAIL, SITE_NAME, absoluteUrl } from "@/lib/site";
+import { SITE_EMAIL, SITE_NAME, absoluteUrl, linkTo } from "@/lib/site";
 
 export function organizationJsonLd() {
   const logo = absoluteUrl("/favicon.svg");
@@ -80,6 +80,19 @@ export function faqPageJsonLd(items: { question: string; answer: string }[]) {
         "@type": "Answer",
         text: item.answer,
       },
+    })),
+  };
+}
+
+export function breadcrumbJsonLd(crumbs: { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: crumbs.map((c, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: c.name,
+      item: absoluteUrl(linkTo(c.path)),
     })),
   };
 }

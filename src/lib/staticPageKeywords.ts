@@ -34,7 +34,9 @@ export const STATIC_PAGE_KEYWORDS: Record<string, string> = {
 };
 
 export function getStaticPageKeywords(path: string): string {
-  const keywords = STATIC_PAGE_KEYWORDS[path];
+  /** Routes use trailing slashes (`/bible-verses/`); the registry is keyed without them. */
+  const key = path.length > 1 ? path.replace(/\/+$/, "") : path;
+  const keywords = STATIC_PAGE_KEYWORDS[key];
   if (!keywords) {
     throw new Error(`Missing static page keywords for path: ${path}`);
   }

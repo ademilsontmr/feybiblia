@@ -1,5 +1,5 @@
 import { Navbar } from "@/components/landing/Navbar";
-import { PageSEO } from "@/components/seo/PageSEO";
+import { PageSEO, organizationJsonLd } from "@/components/seo/PageSEO";
 import { HeroSection } from "@/components/landing/HeroSection";
 import { PillarsSection } from "@/components/landing/PillarsSection";
 import { BlogPreviewSection } from "@/components/landing/BlogPreviewSection";
@@ -19,6 +19,7 @@ const Index = () => {
         description="English Protestant resources: the Holy Bible (66 books), Christian prayers, daily devotionals, Bible study, Reformation teaching, and Christian living."
         keywords={HOME_PAGE_KEYWORDS}
         path="/"
+        jsonLd={organizationJsonLd()}
       />
       <div className="min-h-screen bg-background">
         <Navbar />

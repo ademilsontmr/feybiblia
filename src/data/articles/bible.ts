@@ -1,5 +1,6 @@
 import type { ProtestantArticle } from "../articleTypes";
 import { bibleVersesAboutLoveArticle } from "./bibleVersesAboutLove";
+import { famousVerseArticles } from "./famousVerseGuides";
 
 export const bibleArticles: ProtestantArticle[] = [
   {
@@ -313,4 +314,5 @@ export const bibleArticles: ProtestantArticle[] = [
     ],
   },
   bibleVersesAboutLoveArticle,
+  ...famousVerseArticles,
 ];

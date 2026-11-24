@@ -4,14 +4,12 @@ import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { PageSEO } from "@/components/seo/PageSEO";
 import { PILLARS, getPillarByPath, type PillarId } from "@/lib/pillars";
-import { getArticlesByPillar, getArticle } from "@/data/protestantArticles";
+import { getArticleMetasByPillar as getArticlesByPillar, getArticleMeta as getArticle, PILLAR_HUB_FAQ } from "@/data/articleCatalog";
 import { articlePath } from "@/data/articleTypes";
 import { PILLAR_TOPICS } from "@/data/pillarTopics";
-import { getArticleFaq } from "@/lib/articleEeat";
 import { ArticleFaqSection } from "@/components/content/ArticleEeat";
 import NotFound from "@/pages/NotFound";
-import { getArticleReadMinutes } from "@/lib/readMinutes";
-import { absoluteUrl } from "@/lib/site";
+import { absoluteUrl, linkTo } from "@/lib/site";
 
 const ICONS: Record<PillarId, typeof BookOpen> = {
   bible: BookOpen,
@@ -30,7 +28,7 @@ export default function PillarHubPage() {
   const articles = getArticlesByPillar(pillar.id);
   const topics = PILLAR_TOPICS[pillar.id] ?? [];
   const Icon = ICONS[pillar.id];
-  const hubFaq = articles.length ? getArticleFaq(articles[0]) : [];
+  const hubFaq = PILLAR_HUB_FAQ[pillar.id] ?? [];
 
   const itemListJsonLd = {
     "@context": "https://schema.org",
@@ -108,7 +106,7 @@ export default function PillarHubPage() {
                     className="rounded-2xl border border-border bg-surface p-6 shadow-sm transition hover:shadow-soft"
                   >
                     <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-accent">
-                      {getArticleReadMinutes(article)} min read
+                      {article.readMinutes} min read
                     </p>
                     <h3 className="font-display mb-2 text-xl font-semibold text-primary">
                       <Link to={articlePath(article)} className="hover:underline">
@@ -143,7 +141,7 @@ export default function PillarHubPage() {
               {PILLARS.filter((p) => p.id !== pillar.id).map((p) => (
                 <li key={p.id}>
                   <Link
-                    to={p.path}
+                    to={linkTo(p.path)}
                     className="rounded-full border border-border bg-surface px-4 py-2 text-sm font-medium text-foreground/80 hover:border-primary hover:text-primary"
                   >
                     {p.navLabel}

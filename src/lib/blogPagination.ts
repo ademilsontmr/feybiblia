@@ -12,8 +12,8 @@ export function parseBlogPageParam(raw: string | null, totalPages: number): numb
 }
 
 export function blogPageUrl(page: number): string {
-  if (page <= 1) return "/blog";
-  return `/blog?page=${page}`;
+  if (page <= 1) return "/blog/";
+  return `/blog/?page=${page}`;
 }
 
 /** Up to 7 page buttons with ellipsis for large page counts. */

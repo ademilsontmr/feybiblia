@@ -5,7 +5,7 @@ export const DENOM_BATCH_5: FamilySpec[] = [
     slug: "pietist-tradition-evangelical-protestantism",
     title: "Pietist Tradition and Evangelical Protestantism",
     description:
-      "Spener, Francke, small groups, and how Pietism shaped Moravian, Methodist, and modern evangelical Bible piety.",
+      "Spener, Francke, small groups, and how German Pietism shaped Moravian, Methodist, and modern evangelical Bible reading, prayer, and heart religion.",
     keywords: "Pietist tradition Protestant, Pietism history evangelical, German Pietism Spener, heart religion Reformation",
     readMinutes: 19,
     faq: [
@@ -58,7 +58,7 @@ export const DENOM_BATCH_5: FamilySpec[] = [
   },
   {
     slug: "historically-black-protestant-tradition",
-    title: "Historically Black Protestant Tradition (United States)",
+    title: "Historically Black Protestant Churches in the U.S.",
     description:
       "AME, AME Zion, CME, National Baptist bodies, and COGIC—Pew's cross-cutting U.S. tradition across Methodist, Baptist, and Pentecostal DNA.",
     keywords: "Historically Black Protestant churches, AME church explained, National Baptist Convention, COGIC Protestant tradition",
@@ -124,7 +124,7 @@ export const DENOM_BATCH_5: FamilySpec[] = [
   },
   {
     slug: "independent-nondenominational-churches",
-    title: "Independent and Nondenominational Churches Explained",
+    title: "Independent & Nondenominational Churches",
     description:
       "Bible churches, Plymouth Brethren, and nondenominational evangelicals—polity, doctrine checks, and when labels hide Baptist DNA.",
     keywords: "nondenominational church explained, independent Bible church Protestant, Plymouth Brethren overview, evangelical church no denomination",

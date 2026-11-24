@@ -18,6 +18,20 @@ import { dailyBibleVerseClusterArticles } from "./articles/dailyBibleVerseCluste
 import { whoFoundedProtestantismArticles } from "./articles/whoFoundedProtestantism";
 import { protestantDenominationFamilyArticles } from "./articles/protestantDenominationFamilies";
 import { calvinismVsArminianismArticle } from "./articles/calvinismVsArminianism";
+import { apologeticsQuestionArticles } from "./articles/apologeticsQuestions";
+import { christmasSeasonArticles } from "./articles/christmasSeason";
+import { famousVerseArticles2 } from "./articles/famousVerseGuides2";
+import { keyPassageArticles } from "./articles/keyPassages";
+import { topicalVerseArticles2 } from "./articles/topicalVerses2";
+import { topicalVerseArticles3 } from "./articles/topicalVerses3";
+import { whatTheBibleSaysArticles } from "./articles/whatTheBibleSays";
+import { prayerGuideArticles2 } from "./articles/prayerGuides2";
+import { coreDoctrineArticles } from "./articles/coreDoctrineQuestions";
+import { greatChapterArticles } from "./articles/greatChapters";
+import { famousVerseArticles3 } from "./articles/famousVerseGuides3";
+import { occasionVerseArticles } from "./articles/occasionVerses";
+import { gospelPassageArticles } from "./articles/gospelPassages";
+import { topicalVerseArticles4 } from "./articles/topicalVerses4";
 import { assertNoDuplicateBodies } from "../lib/assertUniqueArticleBodies";
 import { assertUniqueArticleKeywords } from "../lib/assertUniqueArticleKeywords";
 
@@ -76,6 +90,20 @@ const BASE_ARTICLES: ProtestantArticle[] = [
   ...christianLivingArticles,
   ...seoUsaArticles,
   ...seoUsaRemaining15,
+  ...apologeticsQuestionArticles,
+  ...christmasSeasonArticles,
+  ...famousVerseArticles2,
+  ...keyPassageArticles,
+  ...topicalVerseArticles2,
+  ...topicalVerseArticles3,
+  ...whatTheBibleSaysArticles,
+  ...prayerGuideArticles2,
+  ...coreDoctrineArticles,
+  ...greatChapterArticles,
+  ...famousVerseArticles3,
+  ...occasionVerseArticles,
+  ...gospelPassageArticles,
+  ...topicalVerseArticles4,
 ];
 
 export const PROTESTANT_ARTICLES: ProtestantArticle[] = attachArticleDepth(

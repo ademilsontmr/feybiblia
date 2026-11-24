@@ -1,7 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import { SITE_NAME, absoluteUrl } from "@/lib/site";
 
-export { organizationJsonLd, articleJsonLd, faqPageJsonLd } from "@/lib/structuredData";
+export { organizationJsonLd, articleJsonLd, faqPageJsonLd, breadcrumbJsonLd } from "@/lib/structuredData";
 
 type PageSEOProps = {
   title: string;

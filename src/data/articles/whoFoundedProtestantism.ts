@@ -5,9 +5,9 @@ export const whoFoundedProtestantismArticles: ProtestantArticle[] = [
   {
     pillar: "protestantism",
     slug: "who-founded-protestantism",
-    title: "Who Founded Protestantism? Luther, the Reformers, and the Gospel",
+    title: "Who Founded Protestantism? Luther & the Reformers",
     description:
-      "Who founded Protestantism—Martin Luther alone or many? Dates, debates, indulgences, and how the Reformation still shapes Protestant faith, Scripture, and church life today.",
+      "Who founded Protestantism—Martin Luther alone or many? Dates, indulgences, the other Reformers, and how the Reformation still shapes Protestant faith today.",
     keywords:
       "who founded protestantism, who started Protestantism, Martin Luther founder, Protestant Reformation origin, protestantism founded",
     published: "2026-11-10",

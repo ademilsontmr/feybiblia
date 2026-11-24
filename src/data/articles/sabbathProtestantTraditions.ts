@@ -3,7 +3,7 @@ import type { ProtestantArticle } from "../articleTypes";
 export const sabbathProtestantTraditionsArticle: ProtestantArticle = {
   pillar: "protestantism",
   slug: "sabbath-importance-protestant-traditions-guide",
-  title: "Why the Sabbath Still Matters in Parts of Protestantism",
+  title: "Why the Sabbath Matters in Protestantism",
   description:
     "Creation rest, the Ten Commandments, Lord's Day, and Saturday worship—how Seventh-day Adventists, Seventh Day Baptists, and other Protestants honor holy time.",
   keywords:

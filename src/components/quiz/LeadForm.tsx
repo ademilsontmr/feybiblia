@@ -194,7 +194,7 @@ export function LeadForm({ onSubmit, isSubmitting = false, normalizedScore }: Le
               Terms
             </a>{" "}
             and{" "}
-            <a href="/privacy" className="underline hover:text-primary">
+            <a href="/privacy/" className="underline hover:text-primary">
               Privacy Policy
             </a>
             .

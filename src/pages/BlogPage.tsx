@@ -4,10 +4,10 @@ import { Calendar, Clock, ChevronRight } from "lucide-react";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { PageSEO } from "@/components/seo/PageSEO";
 import { BlogPagination } from "@/components/blog/BlogPagination";
-import { PROTESTANT_ARTICLES, getArticlesSorted } from "@/data/protestantArticles";
+import { ARTICLE_CATALOG as PROTESTANT_ARTICLES, getArticleMetasSorted as getArticlesSorted } from "@/data/articleCatalog";
 import { articlePath } from "@/data/articleTypes";
 import { PILLARS, getPillar } from "@/lib/pillars";
-import { absoluteUrl } from "@/lib/site";
+import { absoluteUrl, linkTo } from "@/lib/site";
 import { BLOG_PAGE_KEYWORDS } from "@/lib/sitePageKeywords";
 import {
   BLOG_PAGE_SIZE,
@@ -15,7 +15,6 @@ import {
   getBlogTotalPages,
   parseBlogPageParam,
 } from "@/lib/blogPagination";
-import { getArticleReadMinutes } from "@/lib/readMinutes";
 import { formatArticleDate, getArticleUpdated } from "@/lib/articleEeat";
 
 export default function BlogPage() {
@@ -114,7 +113,7 @@ export default function BlogPage() {
               {PILLARS.map((pillar) => (
                 <li key={pillar.id}>
                   <Link
-                    to={pillar.path}
+                    to={linkTo(pillar.path)}
                     className="rounded-full border border-border bg-surface px-4 py-2 text-sm font-medium text-foreground/80 hover:border-primary hover:text-primary"
                   >
                     {pillar.navLabel}
@@ -158,7 +157,7 @@ function ArticleCard({
         </span>
         <span className="inline-flex items-center gap-1">
           <Clock className="h-3.5 w-3.5" />
-          {getArticleReadMinutes(article)} min
+          {article.readMinutes} min
         </span>
       </div>
       <Link

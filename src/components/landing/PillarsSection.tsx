@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { linkTo } from "@/lib/site";
 import { BookOpen, ChevronRight, Church, Heart, Scroll, Sun } from "lucide-react";
 import { PILLARS } from "@/lib/pillars";
 import type { PillarId } from "@/lib/pillars";
@@ -47,7 +48,7 @@ export function PillarsSection() {
                 <h3 className="font-display text-xl font-semibold text-primary">{pillar.h1}</h3>
                 <p className="mt-2 flex-1 text-sm leading-relaxed text-text-muted">{pillar.intro}</p>
                 <Link
-                  to={pillar.path}
+                  to={linkTo(pillar.path)}
                   className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-accent hover:underline"
                 >
                   Open {pillar.navLabel}

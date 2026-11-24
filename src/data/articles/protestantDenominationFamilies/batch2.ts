@@ -5,7 +5,7 @@ export const DENOM_BATCH_2: FamilySpec[] = [
     slug: "anabaptist-mennonite-tradition-explained",
     title: "Anabaptist / Mennonite Tradition Explained",
     description:
-      "Radical Reformation origins, believer's baptism, peace churches, Amish and Mennonite ethics, and discipleship theology.",
+      "Radical Reformation origins, believer's baptism, peace churches, Amish and Mennonite ethics, and the Anabaptist theology of costly discipleship.",
     keywords: "Anabaptist tradition explained, Mennonite beliefs, Amish Protestant peace church, believer baptism radical Reformation",
     readMinutes: 20,
     faq: [
@@ -30,7 +30,7 @@ export const DENOM_BATCH_2: FamilySpec[] = [
     slug: "anglican-episcopal-tradition-explained",
     title: "Anglican / Episcopal Tradition Explained",
     description:
-      "Henry VIII break, Book of Common Prayer, via media theology, and how global Anglicans worship from Sydney to Nigeria.",
+      "Henry VIII's break with Rome, the Book of Common Prayer, via media theology, and how global Anglicans worship from Sydney to Nigeria.",
     keywords: "Anglican church explained, Episcopal beliefs, Book of Common Prayer Protestant, Anglican communion overview",
     readMinutes: 20,
     faq: [
@@ -55,7 +55,7 @@ export const DENOM_BATCH_2: FamilySpec[] = [
     slug: "methodist-wesleyan-tradition-explained",
     title: "Methodist / Wesleyan Tradition Explained",
     description:
-      "John Wesley, Aldersgate, Arminian grace, connectional conferences, and Methodist social holiness in the United States.",
+      "John Wesley, Aldersgate, Arminian grace, connectional conferences, and the Methodist vision of social holiness across the United States today.",
     keywords: "Methodist church explained, Wesleyan beliefs, John Wesley Protestant, United Methodist Church overview",
     readMinutes: 20,
     faq: [
@@ -80,7 +80,7 @@ export const DENOM_BATCH_2: FamilySpec[] = [
     slug: "congregational-church-tradition-explained",
     title: "Congregational Church Tradition Explained",
     description:
-      "Pilgrim and Puritan autonomy, congregational covenants, UCC heritage, and evangelical Congregational missions.",
+      "Pilgrim and Puritan autonomy, congregational church covenants, UCC heritage, and the evangelical Congregational missions that continue today.",
     keywords: "Congregational church explained, Congregationalism Protestant, Pilgrim church polity, local church autonomy",
     readMinutes: 18,
     faq: [

@@ -61,7 +61,7 @@ export function HowItWorksSection() {
 
         <div className="text-center">
           <Link
-            to="/bible"
+            to="/bible/"
             className="inline-flex h-12 items-center gap-2 rounded-full bg-primary px-8 text-base font-semibold text-button-text shadow-soft transition hover:bg-button-hover"
           >
             Start with Scripture

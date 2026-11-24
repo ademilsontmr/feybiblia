@@ -1,6 +1,6 @@
 import { Link, useParams } from "react-router-dom";
 import { SiteShell } from "@/components/layout/SiteShell";
-import { PageSEO } from "@/components/seo/PageSEO";
+import { PageSEO, breadcrumbJsonLd } from "@/components/seo/PageSEO";
 import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
 import { Button } from "@/components/ui/button";
 import { getBibleBook, testamentLabel } from "@/lib/bibleBooks";
@@ -23,6 +23,11 @@ export default function BibleBookPage() {
         description={`Read the book of ${book.name} online. ${book.chapters} chapters in the Protestant Bible (WEB).`}
         path={bibleBookPath(book.slug)}
         keywords={bibleBookPageKeywords(book)}
+        jsonLd={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Holy Bible", path: SITE_ROUTES.bible },
+          { name: book.name, path: bibleBookPath(book.slug) },
+        ])}
       />
       <SiteShell mainClassName="mx-auto w-full max-w-4xl px-4 py-10 md:py-14">
         <BibleBreadcrumbs

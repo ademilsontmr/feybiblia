@@ -93,7 +93,7 @@ export default function TermsOfUse() {
               <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">6. Privacy</h2>
               <p className="leading-relaxed mb-6">
                 Use of the site is also governed by our{" "}
-                <Link to="/privacy" className="text-accent hover:underline">
+                <Link to="/privacy/" className="text-accent hover:underline">
                   Privacy Policy
                 </Link>
                 , which explains how we collect and protect personal information.
@@ -121,7 +121,7 @@ export default function TermsOfUse() {
                   {SITE_EMAIL}
                 </a>{" "}
                 or visit our{" "}
-                <Link to="/contact" className="text-accent hover:underline">
+                <Link to="/contact/" className="text-accent hover:underline">
                   contact page
                 </Link>
                 .

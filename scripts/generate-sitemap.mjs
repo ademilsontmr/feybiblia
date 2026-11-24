@@ -48,7 +48,21 @@ const routes = [...staticRoutes, ...bibleBookRoutes, ...bibleChapterRoutes, ...a
   (r) => !exclude.has(r)
 );
 
-const siteLastmod = new Date().toISOString().slice(0, 10);
+/**
+ * lastmod must reflect real content changes, not the build date: search engines stop trusting a sitemap
+ * whose dates all move on every deploy. Bump these constants when that content actually changes.
+ */
+const BIBLE_TEXT_LASTMOD = "2026-11-16"; // vendored WEB chapter text
+const STATIC_PAGES_LASTMOD = "2026-11-16"; // about, terms, privacy, contact, donate, quiz
+const VERSE_TOOLS_LASTMOD = "2026-11-10"; // daily verse and random verse tools
+
+const maxDate = (dates) => dates.reduce((a, b) => (b > a ? b : a), "2026-01-01");
+const articleDate = (a) => a.updated ?? a.published;
+const newestArticle = maxDate(PROTESTANT_ARTICLES.map(articleDate));
+const newestByPillar = new Map();
+for (const a of PROTESTANT_ARTICLES) {
+  newestByPillar.set(a.pillar, maxDate([newestByPillar.get(a.pillar) ?? "2026-01-01", articleDate(a)]));
+}
 const bibleChapterPattern = /^\/bible\/[^/]+\/\d+$/;
 
 const pathLooksLikeFile = (pathname) => /\.[a-zA-Z0-9]+$/.test(pathname);
@@ -92,7 +106,17 @@ const changefreq = (routePath) => {
   return "monthly";
 };
 
-const lastmodForRoute = (routePath) => articleLastmodByRoute.get(routePath) ?? siteLastmod;
+const lastmodForRoute = (routePath) => {
+  const article = articleLastmodByRoute.get(routePath);
+  if (article) return article;
+  if (["/", "/blog", "/bible-verses"].includes(routePath)) return newestArticle;
+  if (routePath === "/bible") return maxDate([BIBLE_TEXT_LASTMOD, newestByPillar.get("bible") ?? BIBLE_TEXT_LASTMOD]);
+  if (routePath.startsWith("/bible/")) return BIBLE_TEXT_LASTMOD;
+  const pillar = routePath.slice(1);
+  if (newestByPillar.has(pillar)) return newestByPillar.get(pillar);
+  if (["/daily-verse", "/random-bible-verse"].includes(routePath)) return VERSE_TOOLS_LASTMOD;
+  return STATIC_PAGES_LASTMOD;
+};
 
 const urls = [...new Set(routes)]
   .sort((a, b) => a.localeCompare(b))

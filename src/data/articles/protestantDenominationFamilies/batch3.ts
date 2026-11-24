@@ -5,7 +5,7 @@ export const DENOM_BATCH_3: FamilySpec[] = [
     slug: "moravian-church-unitas-fratrum",
     title: "Moravian Church (Unitas Fratrum) Explained",
     description:
-      "Herrnhut, Count Zinzendorf, missionary piety, love feast worship, and Moravian influence on John Wesley.",
+      "Herrnhut, Count Zinzendorf, missionary piety, love feast worship, the daily Watchwords, and the Moravian influence on John Wesley's conversion.",
     keywords: "Moravian church explained, Unitas Fratrum, Zinzendorf Protestant, Herrnhut missions history",
     readMinutes: 17,
     faq: [
@@ -30,7 +30,7 @@ export const DENOM_BATCH_3: FamilySpec[] = [
     slug: "quaker-friends-church-tradition",
     title: "Quaker (Friends Church) Tradition Explained",
     description:
-      "George Fox, inner light, peace testimony, unprogrammed vs pastoral Friends, and evangelical Quaker renewal.",
+      "George Fox, the inner light, the peace testimony, unprogrammed vs pastoral Friends meetings, and the evangelical Quaker renewal movement worldwide.",
     keywords: "Quaker beliefs explained, Society of Friends Protestant, unprogrammed Quaker worship, peace church tradition",
     readMinutes: 18,
     faq: [
@@ -53,9 +53,9 @@ export const DENOM_BATCH_3: FamilySpec[] = [
   },
   {
     slug: "restorationist-churches-of-christ",
-    title: "Restorationist Movement (Churches of Christ) Explained",
+    title: "Restorationist Churches of Christ Explained",
     description:
-      "Stone-Campbell movement, restoring New Testament church patterns, a cappella worship, and Christian Church branches.",
+      "The Stone-Campbell movement, restoring New Testament church patterns, a cappella worship, and how Churches of Christ and Christian Churches differ.",
     keywords: "Restorationist movement explained, Churches of Christ beliefs, Campbell Stone Protestant, Disciples of Christ history",
     readMinutes: 19,
     faq: [
@@ -80,7 +80,7 @@ export const DENOM_BATCH_3: FamilySpec[] = [
     slug: "seventh-day-adventist-tradition",
     title: "Seventh-day Adventist Tradition Explained",
     description:
-      "Sabbath observance, Advent hope, Ellen White's role, health ministry, and how Adventists relate to wider Protestantism.",
+      "Sabbath observance, Advent hope, Ellen White's role, health ministry, and how Seventh-day Adventists relate to the wider Protestant family today.",
     keywords: "Seventh-day Adventist beliefs explained, Adventist Protestant tradition, Sabbath church Saturday, Ellen White role",
     readMinutes: 20,
     faq: [
