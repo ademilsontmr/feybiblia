@@ -2,7 +2,7 @@ import { Link, useLocation, useParams } from "react-router-dom";
 import { Calendar, Clock } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
-import { PageSEO, articleJsonLd, faqPageJsonLd } from "@/components/seo/PageSEO";
+import { PageSEO, articleJsonLd, breadcrumbJsonLd, faqPageJsonLd } from "@/components/seo/PageSEO";
 import { PILLARS } from "@/lib/pillars";
 import { getArticleMeta } from "@/data/articleCatalog";
 import { useArticleBody } from "@/lib/articleBody";
@@ -66,7 +66,14 @@ export default function ProtestantArticlePage() {
       path,
       datePublished: article.published,
       dateModified: updated,
+      section: pillarMeta.navLabel,
+      keywords: article.keywords,
     }),
+    breadcrumbJsonLd([
+      { name: "Inicio", path: "/" },
+      { name: pillarMeta.navLabel, path: pillarMeta.path },
+      { name: article.title, path },
+    ]),
     ...(faq.length ? [faqPageJsonLd(faq)] : []),
     ...(isDenominationsHub
       ? [
@@ -91,10 +98,12 @@ export default function ProtestantArticlePage() {
         keywords={article.keywords}
         path={path}
         ogType="article"
+        article={{ publishedTime: article.published, modifiedTime: updated, section: pillarMeta.navLabel }}
         jsonLd={jsonLd}
       />
       <div className="min-h-screen bg-background">
         <Navbar />
+        <main id="contenido">
         <article className="mx-auto max-w-3xl px-4 py-10">
           <ArticleBreadcrumbs items={breadcrumbs} />
 
@@ -190,6 +199,7 @@ export default function ProtestantArticlePage() {
               )}
             </div>
         </article>
+        </main>
         <Footer />
       </div>
     </>

@@ -5,7 +5,7 @@ import type { Pillar } from "@/lib/pillars";
 import { PILLARS } from "@/lib/pillars";
 import { PILLAR_TOPICS } from "@/data/pillarTopics";
 import { getArticleFaq, withCatholicContext, getArticleUpdated, formatArticleDate } from "@/lib/articleEeat";
-import { articleJsonLd, faqPageJsonLd } from "@/lib/structuredData";
+import { articleJsonLd, bibleChapterDescription, bibleChapterJsonLd, faqPageJsonLd } from "@/lib/structuredData";
 import { PROTESTANT_DENOMINATIONS_HUB_SLUG } from "@/lib/protestantDenominationsNav";
 import { protestantDenominationsHubItemListJsonLd } from "@/lib/denominationsHubJsonLd";
 import type { BibleChapterResponse } from "@/lib/bibleApi";
@@ -87,6 +87,8 @@ export function prerenderArticle(article: ProtestantArticle): { head: PrerenderH
       path,
       datePublished: article.published,
       dateModified: updated,
+      section: pillar?.navLabel,
+      keywords: article.keywords,
     }),
     faqPageJsonLd(faq),
   ];
@@ -104,7 +106,7 @@ export function prerenderArticle(article: ProtestantArticle): { head: PrerenderH
     );
   }
 
-  const bodyHtml = `<main class="prerender-main" data-prerender-route="${escapeHtml(path)}">
+  const bodyHtml = `<main id="contenido" class="prerender-main" data-prerender-route="${escapeHtml(path)}">
 ${breadcrumbsHtml(crumbs)}
 <article>
 <header>
@@ -126,6 +128,7 @@ ${crossHtml}
       keywords: article.keywords,
       path,
       ogType: "article",
+      article: { publishedTime: article.published, modifiedTime: updated, section: pillar?.navLabel },
       jsonLd,
     },
     bodyHtml,
@@ -170,7 +173,7 @@ export function prerenderPillarHub(pillar: Pillar): { head: PrerenderHead; bodyH
     })),
   };
 
-  const bodyHtml = `<main class="prerender-main" data-prerender-route="${escapeHtml(pillar.path)}">
+  const bodyHtml = `<main id="contenido" class="prerender-main" data-prerender-route="${escapeHtml(pillar.path)}">
 ${breadcrumbsHtml([{ name: "Inicio", path: "/" }, { name: pillar.navLabel, path: pillar.path }])}
 <article>
 <header>
@@ -214,7 +217,7 @@ export function prerenderBibleChapter(
   data: BibleChapterResponse
 ): { head: PrerenderHead; bodyHtml: string } {
   const path = bibleChapterPath(book.slug, chapter);
-  const description = `Lee ${book.name} capítulo ${chapter} en línea en la Biblia Reina-Valera 1909 (canon protestante).`;
+  const description = bibleChapterDescription(book.name, chapter, data.verses[0]?.text, data.verses.length);
   const books = listBibleBooks();
   const bookIndex = books.findIndex((b) => b.slug === book.slug);
   const prev =
@@ -247,7 +250,7 @@ export function prerenderBibleChapter(
     .map((v) => `<p><sup>${v.verse}</sup> ${escapeHtml(v.text).replace(/\n/g, "<br>")}</p>`)
     .join("\n");
 
-  const bodyHtml = `<main class="prerender-main" data-prerender-route="${path}">
+  const bodyHtml = `<main id="contenido" class="prerender-main" data-prerender-route="${path}">
 ${breadcrumbsHtml(crumbs)}
 <article>
 <header>
@@ -268,14 +271,12 @@ ${chapterNav}
       description,
       path,
       jsonLd: [
-        {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          headline: `${book.name} ${chapter}`,
+        bibleChapterJsonLd(book, chapter, {
+          path,
+          bookPath: bibleBookPath(book.slug),
           description,
-          mainEntityOfPage: { "@type": "WebPage", "@id": absoluteUrl(path) },
-          inLanguage: "es",
-        },
+          verseCount: data.verses.length,
+        }),
         breadcrumbJsonLd(crumbs),
       ],
     },
@@ -338,7 +339,7 @@ export function prerenderBibleVerseDiscoveryPages(): { head: PrerenderHead; body
       path: page.path,
       jsonLd: [...(page.extraJsonLd ? [page.extraJsonLd] : []), faqPageJsonLd(page.faqs)],
     },
-    bodyHtml: `<main class="prerender-main" data-prerender-route="${escapeHtml(page.path)}">
+    bodyHtml: `<main id="contenido" class="prerender-main" data-prerender-route="${escapeHtml(page.path)}">
 <article>
 <header>
 <h1>${escapeHtml(page.h1)}</h1>

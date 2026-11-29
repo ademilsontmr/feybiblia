@@ -32,7 +32,7 @@ function linkList(items: Crumb[]): string {
 }
 
 export function siteHeaderHtml(): string {
-  return `<header class="prerender-site-header"><nav aria-label="Principal"><ul>${linkList(NAV_LINKS)}</ul></nav></header>`;
+  return `<a class="sr-only" href="#contenido">Saltar al contenido</a><header class="prerender-site-header"><nav aria-label="Principal"><ul>${linkList(NAV_LINKS)}</ul></nav></header>`;
 }
 
 export function siteFooterHtml(): string {

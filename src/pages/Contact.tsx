@@ -19,6 +19,7 @@ export default function Contact() {
 
       <div className="min-h-screen bg-background">
         <Navbar />
+        <main id="contenido">
 
         <div className="bg-background-muted/50 py-3">
           <div className="container mx-auto px-4">
@@ -140,6 +141,8 @@ export default function Contact() {
             </div>
           </div>
         </article>
+
+        </main>
 
         <Footer />
       </div>

@@ -19,7 +19,7 @@ const NotFound = () => {
         noindex
         keywords={getStaticPageKeywords("/404")}
       />
-      <div className="flex min-h-screen items-center justify-center bg-background-muted">
+      <main id="contenido" className="flex min-h-screen items-center justify-center bg-background-muted">
         <div className="text-center px-4">
           <h1 className="mb-4 text-4xl font-bold">404</h1>
           <p className="mb-4 text-xl text-text-muted">Página no encontrada</p>
@@ -27,7 +27,7 @@ const NotFound = () => {
             Volver al inicio
           </Link>
         </div>
-      </div>
+      </main>
     </>
   );
 };

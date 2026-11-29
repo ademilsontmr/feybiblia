@@ -17,7 +17,7 @@ export function SiteShell({
   return (
     <div className="flex min-h-screen flex-col bg-background">
       <Navbar />
-      <main className={mainClassName}>{children}</main>
+      <main id="contenido" className={mainClassName}>{children}</main>
       {!hideFooter && <Footer />}
     </div>
   );

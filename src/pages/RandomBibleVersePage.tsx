@@ -32,7 +32,7 @@ export default function RandomBibleVersePage() {
       />
       <div className="min-h-screen bg-background">
         <Navbar />
-        <main className="mx-auto max-w-2xl px-4 py-12 md:py-16 text-center">
+        <main id="contenido" className="mx-auto max-w-2xl px-4 py-12 md:py-16 text-center">
           <p className="text-xs font-semibold uppercase tracking-widest text-primary">Escrituras</p>
           <h1 className="font-display mt-2 text-3xl font-bold text-text">Versículo bíblico aleatorio</h1>
           <p className="mt-2 text-sm text-text-muted">Toca el botón de abajo para ver otro pasaje de la Palabra de Dios.</p>

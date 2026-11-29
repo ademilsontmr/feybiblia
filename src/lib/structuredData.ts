@@ -1,7 +1,7 @@
 import { SITE_EMAIL, SITE_NAME, absoluteUrl, linkTo } from "@/lib/site";
 
 export function organizationJsonLd() {
-  const logo = absoluteUrl("/apple-touch-icon.png");
+  const logo = absoluteUrl("/logo-512.png");
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -13,8 +13,15 @@ export function organizationJsonLd() {
         logo: {
           "@type": "ImageObject",
           url: logo,
+          width: 512,
+          height: 512,
         },
+        image: defaultImageObject(),
+        description:
+          "Recursos protestantes gratuitos en español: la Biblia Reina-Valera 1909, oraciones, devocionales y estudio bíblico.",
         email: SITE_EMAIL,
+        areaServed: ["Latinoamérica", "Estados Unidos"],
+        knowsLanguage: "es",
       },
       {
         "@type": "WebSite",
@@ -28,45 +35,145 @@ export function organizationJsonLd() {
   };
 }
 
+const ORG_ID = () => `${absoluteUrl("/")}#organization`;
+const WEBSITE_ID = () => `${absoluteUrl("/")}#website`;
+
+/** Default social/schema image (1200×630). */
+export function defaultImageObject() {
+  return {
+    "@type": "ImageObject",
+    url: absoluteUrl("/og-image.png"),
+    width: 1200,
+    height: 630,
+  };
+}
+
+function publisherRef() {
+  return {
+    "@type": "Organization",
+    "@id": ORG_ID(),
+    name: SITE_NAME,
+    url: absoluteUrl("/"),
+    logo: { "@type": "ImageObject", url: absoluteUrl("/logo-512.png"), width: 512, height: 512 },
+  };
+}
+
 export function articleJsonLd({
   headline,
   description,
   path,
   datePublished,
   dateModified,
+  section,
+  keywords,
 }: {
   headline: string;
   description: string;
   path: string;
   datePublished?: string;
   dateModified?: string;
+  section?: string;
+  keywords?: string;
 }) {
   const url = absoluteUrl(path);
   return {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline,
+    "@id": `${url}#article`,
+    headline: headline.slice(0, 110),
     description,
-    mainEntityOfPage: {
-      "@type": "WebPage",
-      "@id": url,
-    },
+    url,
+    mainEntityOfPage: { "@type": "WebPage", "@id": url },
+    image: defaultImageObject(),
     ...(datePublished && { datePublished }),
-    ...(dateModified && { dateModified }),
+    ...((dateModified || datePublished) && { dateModified: dateModified || datePublished }),
     author: {
       "@type": "Organization",
       name: `Equipo editorial de ${SITE_NAME}`,
+      url: absoluteUrl("/acerca-de/"),
     },
-    publisher: {
-      "@type": "Organization",
-      name: SITE_NAME,
-      logo: {
-        "@type": "ImageObject",
-        url: absoluteUrl("/apple-touch-icon.png"),
-      },
-    },
+    publisher: publisherRef(),
+    isPartOf: { "@id": WEBSITE_ID() },
+    ...(section && { articleSection: section }),
+    ...(keywords && { keywords }),
     inLanguage: "es",
+    isAccessibleForFree: true,
   };
+}
+
+const RV1909_BIBLE = {
+  "@type": "Book",
+  name: "La Santa Biblia — Reina-Valera 1909",
+  alternateName: "RV1909",
+  inLanguage: "es",
+  datePublished: "1909",
+  copyrightNotice: "Dominio público",
+  url: absoluteUrl("/biblia/"),
+};
+
+type BookLike = { slug: string; name: string; chapters: number; testament: "old" | "new" };
+
+/** Book page (e.g. /biblia/genesis/): the book as part of the RV1909 Bible, with its chapters. */
+export function bibleBookJsonLd(book: BookLike, chapterPath: (n: number) => string, bookPath: string) {
+  const url = absoluteUrl(bookPath);
+  return {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "@id": `${url}#book`,
+    name: book.name,
+    url,
+    inLanguage: "es",
+    genre: book.testament === "old" ? "Antiguo Testamento" : "Nuevo Testamento",
+    isPartOf: RV1909_BIBLE,
+    publisher: { "@id": ORG_ID() },
+    hasPart: Array.from({ length: book.chapters }, (_, i) => ({
+      "@type": "Chapter",
+      name: `${book.name} ${i + 1}`,
+      position: i + 1,
+      url: absoluteUrl(chapterPath(i + 1)),
+    })),
+  };
+}
+
+/** Chapter page: a Chapter of the book, with the chapter text described by its first verse. */
+export function bibleChapterJsonLd(
+  book: BookLike,
+  chapter: number,
+  opts: { path: string; bookPath: string; description: string; verseCount?: number }
+) {
+  const url = absoluteUrl(opts.path);
+  return {
+    "@context": "https://schema.org",
+    "@type": "Chapter",
+    "@id": `${url}#chapter`,
+    name: `${book.name} ${chapter} — Reina-Valera 1909`,
+    headline: `${book.name} ${chapter}`,
+    description: opts.description,
+    url,
+    position: chapter,
+    inLanguage: "es",
+    image: defaultImageObject(),
+    isAccessibleForFree: true,
+    ...(opts.verseCount && { pagination: `1-${opts.verseCount}` }),
+    isPartOf: { "@type": "Book", "@id": `${absoluteUrl(opts.bookPath)}#book`, name: book.name, isPartOf: RV1909_BIBLE },
+    publisher: { "@id": ORG_ID() },
+  };
+}
+
+/** Meta description for a chapter, led by its first verse when the text is available. */
+export function bibleChapterDescription(bookName: string, chapter: number, firstVerse?: string, verseCount?: number) {
+  const tail = verseCount
+    ? ` Lee los ${verseCount} versículos de ${bookName} ${chapter} en la Reina-Valera 1909.`
+    : ` Lee ${bookName} ${chapter} completo en la Reina-Valera 1909.`;
+  if (!firstVerse) return `${bookName} capítulo ${chapter} en línea.${tail}`;
+  const room = 158 - tail.length - `${bookName} ${chapter}:1: «».`.length;
+  const clean = firstVerse.replace(/\s+/g, " ").trim().replace(/[.,;:]+$/, "");
+  let quote = clean;
+  if (quote.length > room) {
+    quote = quote.slice(0, room);
+    quote = quote.slice(0, Math.max(quote.lastIndexOf(" "), 20)).replace(/[,;:.\s]+$/, "") + "…";
+  }
+  return `${bookName} ${chapter}:1: «${quote}».${tail}`;
 }
 
 export function faqPageJsonLd(items: { question: string; answer: string }[]) {

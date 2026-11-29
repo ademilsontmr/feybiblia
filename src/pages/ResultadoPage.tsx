@@ -111,7 +111,7 @@ const ResultadoPage = () => {
         </div>
 
         <div className="relative min-h-screen flex flex-col">
-          <main className="flex-1 flex flex-col justify-center py-8">
+          <main id="contenido" className="flex-1 flex flex-col justify-center py-8">
             <ResultScreen
               score={normalizedScore}
               level={resultLevel}

@@ -23,7 +23,7 @@ const Index = () => {
       />
       <div className="min-h-screen bg-background">
         <Navbar />
-        <main>
+        <main id="contenido">
           <HeroSection />
           <PillarsSection />
           <BlogPreviewSection />

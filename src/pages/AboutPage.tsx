@@ -17,7 +17,7 @@ export default function AboutPage() {
       />
       <div className="min-h-screen bg-background">
         <Navbar />
-        <main className="mx-auto max-w-3xl px-4 py-12 md:py-16">
+        <main id="contenido" className="mx-auto max-w-3xl px-4 py-12 md:py-16">
           <p className="text-xs font-semibold uppercase tracking-widest text-primary">Quiénes somos</p>
           <h1 className="font-display mt-2 text-3xl font-bold text-text md:text-4xl">Acerca de Fe y Biblia</h1>
           <p className="mt-6 text-lg leading-relaxed text-text-muted">

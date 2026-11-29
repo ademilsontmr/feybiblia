@@ -65,6 +65,7 @@ export default function PillarHubPage() {
       />
       <div className="min-h-screen bg-background">
         <Navbar />
+        <main id="contenido">
         <section className="bg-gradient-to-b from-accent/10 to-background py-16">
           <div className="container mx-auto px-4 max-w-3xl text-center">
             {pillar.badge && (
@@ -151,6 +152,8 @@ export default function PillarHubPage() {
             </ul>
           </div>
         </section>
+
+        </main>
 
         <Footer />
       </div>

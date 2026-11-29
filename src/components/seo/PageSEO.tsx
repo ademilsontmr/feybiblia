@@ -12,6 +12,7 @@ type PageSEOProps = {
   noindex?: boolean;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
   ogType?: string;
+  article?: { publishedTime?: string; modifiedTime?: string; section?: string };
 };
 
 export function PageSEO({
@@ -22,6 +23,7 @@ export function PageSEO({
   noindex = false,
   jsonLd,
   ogType = "website",
+  article,
 }: PageSEOProps) {
   const url = absoluteUrl(path);
   const schema = jsonLd ?? (noindex ? undefined : webPageJsonLd({ title, description, path }));
@@ -32,6 +34,8 @@ export function PageSEO({
       <meta name="description" content={description} />
       {keywords && <meta name="keywords" content={keywords} />}
       <link rel="canonical" href={url} />
+      <link rel="alternate" hrefLang="es" href={url} />
+      <link rel="alternate" hrefLang="x-default" href={url} />
       {noindex ? (
         <meta name="robots" content="noindex, nofollow" />
       ) : (
@@ -46,7 +50,10 @@ export function PageSEO({
       <meta property="og:description" content={description} />
       <meta property="og:url" content={url} />
       <meta property="og:type" content={ogType} />
-      <meta name="twitter:card" content="summary" />
+      {article?.publishedTime && <meta property="article:published_time" content={article.publishedTime} />}
+      {article?.modifiedTime && <meta property="article:modified_time" content={article.modifiedTime} />}
+      {article?.section && <meta property="article:section" content={article.section} />}
+      <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
       {schema &&

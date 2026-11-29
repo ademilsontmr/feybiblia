@@ -168,7 +168,7 @@ const QuizPage = () => {
 
           <QuizHeader />
 
-          <main className="flex-1 flex flex-col justify-center py-8">
+          <main id="contenido" className="flex-1 flex flex-col justify-center py-8">
             {showCompletedChoice ? (
               <div className="w-full max-w-md mx-auto px-4 animate-slide-up">
                 <div className="bg-surface rounded-2xl shadow-soft border border-border/50 p-8 text-center">

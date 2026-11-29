@@ -7,6 +7,8 @@ export type PrerenderHead = {
   keywords?: string;
   path: string;
   ogType?: string;
+  /** article:published_time / modified_time / section (Open Graph article). */
+  article?: { publishedTime?: string; modifiedTime?: string; section?: string };
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 };
 
@@ -20,6 +22,8 @@ export function buildHeadInjection(head: PrerenderHead): string {
     "<!-- static prerender -->",
     `<link rel="canonical" href="${escapeAttr(url)}" ${rh} />`,
     `<meta name="robots" content="${robots}" ${rh} />`,
+    `<link rel="alternate" hreflang="es" href="${escapeAttr(url)}" ${rh} />`,
+    `<link rel="alternate" hreflang="x-default" href="${escapeAttr(url)}" ${rh} />`,
   ];
   if (head.keywords) {
     lines.push(`<meta name="keywords" content="${escapeAttr(head.keywords)}" ${rh} />`);
@@ -28,6 +32,12 @@ export function buildHeadInjection(head: PrerenderHead): string {
   lines.push(`<meta property="og:description" content="${escapeAttr(head.description)}" ${rh} />`);
   lines.push(`<meta property="og:url" content="${escapeAttr(url)}" ${rh} />`);
   lines.push(`<meta property="og:type" content="${escapeAttr(head.ogType ?? "website")}" ${rh} />`);
+  if (head.article?.publishedTime)
+    lines.push(`<meta property="article:published_time" content="${escapeAttr(head.article.publishedTime)}" ${rh} />`);
+  if (head.article?.modifiedTime)
+    lines.push(`<meta property="article:modified_time" content="${escapeAttr(head.article.modifiedTime)}" ${rh} />`);
+  if (head.article?.section)
+    lines.push(`<meta property="article:section" content="${escapeAttr(head.article.section)}" ${rh} />`);
   lines.push(`<meta name="twitter:title" content="${escapeAttr(head.title)}" ${rh} />`);
   lines.push(`<meta name="twitter:description" content="${escapeAttr(head.description)}" ${rh} />`);
 
@@ -38,7 +48,7 @@ export function buildHeadInjection(head: PrerenderHead): string {
     : [];
   for (const item of ld) {
     lines.push(
-      `<script type="application/ld+json">${JSON.stringify(item).replace(/</g, "\\u003c")}</script>`
+      `<script type="application/ld+json" ${rh}>${JSON.stringify(item).replace(/</g, "\\u003c")}</script>`
     );
   }
   return lines.join("\n");
@@ -46,9 +56,9 @@ export function buildHeadInjection(head: PrerenderHead): string {
 
 /** Template meta that buildHeadInjection re-emits per page; leaving them causes duplicates (first one wins for social crawlers). */
 const TEMPLATE_META_REPLACED = [
-  /<meta\s+name="robots"\s+content="[^"]*"\s*\/?>\s*/g,
-  /<meta\s+property="og:(?:title|description|url|type)"\s+content="[^"]*"\s*\/?>\s*/g,
-  /<meta\s+name="twitter:(?:title|description)"\s+content="[^"]*"\s*\/?>\s*/g,
+  /<meta\s+name="robots"\s+content="[^"]*"(?:\s+data-rh="true")?\s*\/?>\s*/g,
+  /<meta\s+property="og:(?:title|description|url|type)"\s+content="[^"]*"(?:\s+data-rh="true")?\s*\/?>\s*/g,
+  /<meta\s+name="twitter:(?:title|description)"\s+content="[^"]*"(?:\s+data-rh="true")?\s*\/?>\s*/g,
 ];
 
 function escapeRegExp(s: string): string {
@@ -63,7 +73,7 @@ export function applyHelmetHeadToTemplate(html: string, headHtml: string): strin
   );
   for (const key of keys) {
     const re = new RegExp(
-      `<meta\\s+(?:name|property)="${escapeRegExp(key)}"\\s+content="[^"]*"\\s*\\/?>\\s*`,
+      `<meta\\s+(?:name|property)="${escapeRegExp(key)}"\\s+content="[^"]*"(?:\\s+data-rh="true")?\\s*\\/?>\\s*`,
       "g"
     );
     out = out.replace(re, "");
@@ -78,8 +88,13 @@ export function applyHeadToTemplate(html: string, head: PrerenderHead): string {
   }
   out = out.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(head.title)}</title>`);
   out = out.replace(
-    /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/,
-    `<meta name="description" content="${escapeAttr(head.description)}" />`
+    /<meta\s+name="description"\s+content="[^"]*"(?:\s+data-rh="true")?\s*\/?>/,
+    `<meta name="description" content="${escapeAttr(head.description)}" data-rh="true" />`
+  );
+  // Tags PageSEO also renders: mark them so react-helmet replaces them on hydration instead of duplicating.
+  out = out.replace(
+    /<meta\s+(name|property)="(publisher|article:publisher|twitter:card)"\s+content="([^"]*)"\s*\/?>/g,
+    '<meta $1="$2" content="$3" data-rh="true" />'
   );
   out = out.replace("</head>", `${buildHeadInjection(head)}\n</head>`);
   return out;

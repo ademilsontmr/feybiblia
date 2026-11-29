@@ -1,6 +1,7 @@
 import { Link, useParams } from "react-router-dom";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { PageSEO, breadcrumbJsonLd } from "@/components/seo/PageSEO";
+import { bibleBookJsonLd } from "@/lib/structuredData";
 import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
 import { Button } from "@/components/ui/button";
 import { getBibleBook, testamentLabel } from "@/lib/bibleBooks";
@@ -23,11 +24,14 @@ export default function BibleBookPage() {
         description={`Lee el libro de ${book.name} en línea. ${book.chapters} ${book.chapters === 1 ? "capítulo" : "capítulos"} en la Biblia Reina-Valera 1909 (RV1909).`}
         path={bibleBookPath(book.slug)}
         keywords={bibleBookPageKeywords(book)}
-        jsonLd={breadcrumbJsonLd([
-          { name: "Inicio", path: "/" },
-          { name: "Santa Biblia", path: SITE_ROUTES.bible },
-          { name: book.name, path: bibleBookPath(book.slug) },
-        ])}
+        jsonLd={[
+          bibleBookJsonLd(book, (n) => bibleChapterPath(book.slug, n), bibleBookPath(book.slug)),
+          breadcrumbJsonLd([
+            { name: "Inicio", path: "/" },
+            { name: "Santa Biblia", path: SITE_ROUTES.bible },
+            { name: book.name, path: bibleBookPath(book.slug) },
+          ]),
+        ]}
       />
       <SiteShell mainClassName="mx-auto w-full max-w-4xl px-4 py-10 md:py-14">
         <BibleBreadcrumbs

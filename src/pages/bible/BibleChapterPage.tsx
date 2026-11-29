@@ -2,7 +2,8 @@ import { Link, useParams } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { ChevronLeft, ChevronRight, Loader2 } from "lucide-react";
 import { SiteShell } from "@/components/layout/SiteShell";
-import { PageSEO } from "@/components/seo/PageSEO";
+import { PageSEO, breadcrumbJsonLd } from "@/components/seo/PageSEO";
+import { bibleChapterDescription, bibleChapterJsonLd } from "@/lib/structuredData";
 import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
 import { Button } from "@/components/ui/button";
 import { fetchBibleChapter } from "@/lib/bibleApi";
@@ -30,14 +31,31 @@ export default function BibleChapterPage() {
   const hasPrev = chapterNumber > 1;
   const hasNext = chapterNumber < book.chapters;
   const testament = testamentLabel(book.testament);
+  const path = bibleChapterPath(book.slug, chapterNumber);
+  const description = bibleChapterDescription(book.name, chapterNumber, data?.verses[0]?.text, data?.verses.length);
 
   return (
     <>
       <PageSEO
         title={`${book.name} ${chapterNumber} — Reina-Valera 1909 | Fe y Biblia`}
-        description={`Lee ${book.name} capítulo ${chapterNumber} en línea en la Reina-Valera 1909 (canon protestante).`}
-        path={bibleChapterPath(book.slug, chapterNumber)}
+        description={description}
+        path={path}
         keywords={bibleChapterPageKeywords(book, chapterNumber)}
+        ogType="article"
+        jsonLd={[
+          bibleChapterJsonLd(book, chapterNumber, {
+            path,
+            bookPath: bibleBookPath(book.slug),
+            description,
+            verseCount: data?.verses.length,
+          }),
+          breadcrumbJsonLd([
+            { name: "Inicio", path: "/" },
+            { name: "Santa Biblia", path: "/biblia" },
+            { name: book.name, path: bibleBookPath(book.slug) },
+            { name: `Capítulo ${chapterNumber}`, path },
+          ]),
+        ]}
       />
       <SiteShell mainClassName="mx-auto w-full max-w-3xl px-4 py-10 md:py-14">
         <BibleBreadcrumbs

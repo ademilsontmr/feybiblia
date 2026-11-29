@@ -129,7 +129,7 @@ const CheckoutPage = () => {
             </h1>
           </header>
 
-          <main className="flex-1 py-8 md:py-12">
+          <main id="contenido" className="flex-1 py-8 md:py-12">
             {step === "form" && (
               <div className="w-full max-w-5xl mx-auto px-4 grid md:grid-cols-2 gap-8 md:gap-12 items-start">
                 <CheckoutOfferPanel normalizedScore={normalizedScore} />
