@@ -29,7 +29,12 @@ export default function AboutPage() {
           <p className="mt-4 leading-relaxed text-text-muted">
             Sostenemos la autoridad de los 66 libros del canon protestante, la salvación solo por gracia, solo
             por medio de la fe, solo en Cristo, y la importancia de la comunión en la iglesia local. Nuestros
-            editores revisan cada contenido para asegurar su fidelidad bíblica antes de publicarlo.
+            editores revisan cada contenido para asegurar su fidelidad bíblica antes de publicarlo. Conoce cómo
+            trabajamos en la página del{" "}
+            <Link to={linkTo("/equipo-editorial")} className="text-accent hover:underline">
+              equipo editorial
+            </Link>
+            .
           </p>
           <h2 className="font-display mt-10 text-2xl font-bold text-primary">Lo que encontrarás</h2>
           <ul className="mt-4 list-disc space-y-2 pl-5 text-text-muted">

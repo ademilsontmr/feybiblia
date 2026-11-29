@@ -143,6 +143,7 @@ const cards = [
   { route: "/versiculo-aleatorio", kicker: "Versículo aleatorio", title: "Recibe un versículo bíblico al azar" },
   { route: "/donar", kicker: "Donar", title: "Apoya a Fe y Biblia", subtitle: "Ayúdanos a mantener gratuitos los recursos cristianos." },
   { route: "/acerca-de", kicker: "Acerca de", title: "Recursos bíblicos protestantes, gratis y en español" },
+  { route: "/equipo-editorial", kicker: "Equipo editorial", title: "Quién escribe Fe y Biblia y cómo revisamos cada guía" },
   { route: "/contacto", kicker: "Contacto", title: "Escríbenos tus preguntas" },
   { route: "/terminos", kicker: "Legal", title: "Términos de uso" },
   { route: "/privacidad", kicker: "Legal", title: "Política de privacidad" },

@@ -21,6 +21,7 @@ const FOOTER_LINKS: Crumb[] = [
   { name: "Versículo del día", path: "/versiculo-del-dia" },
   { name: "Versículo bíblico aleatorio", path: "/versiculo-aleatorio" },
   { name: "Acerca de", path: "/acerca-de" },
+  { name: "Equipo editorial", path: "/equipo-editorial" },
   { name: "Contacto", path: "/contacto" },
   { name: "Donar", path: "/donar" },
   { name: "Privacidad", path: "/privacidad" },

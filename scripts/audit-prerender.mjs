@@ -75,6 +75,7 @@ const samples = [
   "/",
   "/blog",
   "/acerca-de",
+  "/equipo-editorial",
   "/terminos",
   "/privacidad",
   "/contacto",

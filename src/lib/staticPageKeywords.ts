@@ -7,6 +7,8 @@ export const BLOG_PAGE_KEYWORDS =
 export const STATIC_PAGE_KEYWORDS: Record<string, string> = {
   "/acerca-de":
     "acerca de Fe y Biblia, misión editorial protestante, equipo de recursos bíblicos gratuitos",
+  "/equipo-editorial":
+    "equipo editorial Fe y Biblia, quién escribe Fe y Biblia, proceso de revisión bíblica y fuentes, política de correcciones",
   "/donar":
     "apoyar a Fe y Biblia, donar recursos bíblicos protestantes, ofrenda ministerio Stripe PayPal",
   "/contacto":

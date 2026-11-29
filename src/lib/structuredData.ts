@@ -94,11 +94,7 @@ export function articleJsonLd({
     image: pageImageObject(path, headline),
     ...(datePublished && { datePublished }),
     ...((dateModified || datePublished) && { dateModified: dateModified || datePublished }),
-    author: {
-      "@type": "Organization",
-      name: `Equipo editorial de ${SITE_NAME}`,
-      url: absoluteUrl("/acerca-de/"),
-    },
+    author: editorialTeamRef(),
     publisher: publisherRef(),
     isPartOf: { "@id": WEBSITE_ID() },
     ...(section && { articleSection: section }),
@@ -209,6 +205,41 @@ export function breadcrumbJsonLd(crumbs: { name: string; path: string }[]) {
       name: c.name,
       item: absoluteUrl(linkTo(c.path)),
     })),
+  };
+}
+
+/** The editorial team that signs every article; described on /equipo-editorial/. */
+export function editorialTeamRef() {
+  return {
+    "@type": "Organization",
+    "@id": `${absoluteUrl("/equipo-editorial/")}#equipo`,
+    name: `Equipo editorial de ${SITE_NAME}`,
+    url: absoluteUrl("/equipo-editorial/"),
+  };
+}
+
+export function editorialTeamJsonLd({ title, description, path }: { title: string; description: string; path: string }) {
+  const url = absoluteUrl(linkTo(path));
+  return {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "@id": `${url}#webpage`,
+    url,
+    name: title,
+    description,
+    inLanguage: "es",
+    image: pageImageObject(path, title),
+    primaryImageOfPage: pageImageObject(path, title),
+    isPartOf: { "@id": `${absoluteUrl("/")}#website` },
+    publisher: { "@id": `${absoluteUrl("/")}#organization` },
+    mainEntity: {
+      ...editorialTeamRef(),
+      description:
+        "Equipo de creyentes protestantes que escribe y revisa las guías bíblicas, oraciones y devocionales de Fe y Biblia.",
+      parentOrganization: { "@id": `${absoluteUrl("/")}#organization` },
+      knowsLanguage: "es",
+      knowsAbout: ["Biblia", "Reina-Valera 1909", "Protestantismo", "Reforma protestante", "Oración", "Vida cristiana"],
+    },
   };
 }
 

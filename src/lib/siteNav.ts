@@ -11,6 +11,7 @@ export const SITE_ROUTES = {
   blog: linkTo("/blog"),
   bible: linkTo("/biblia"),
   about: linkTo("/acerca-de"),
+  editorialTeam: linkTo("/equipo-editorial"),
   contact: linkTo("/contacto"),
   dailyVerse: linkTo("/versiculo-del-dia"),
   randomVerse: linkTo("/versiculo-aleatorio"),
@@ -78,6 +79,7 @@ export const FOOTER_LEGAL_LINKS = [
   { label: "Política de privacidad", to: SITE_ROUTES.privacy },
   { label: "Contacto", to: SITE_ROUTES.contact },
   { label: "Acerca de", to: SITE_ROUTES.about },
+  { label: "Equipo editorial", to: SITE_ROUTES.editorialTeam },
 ] as const;
 
 export const FOOTER_TAGLINE =

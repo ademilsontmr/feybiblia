@@ -39,6 +39,7 @@ const staticExpect = [
   "/contacto",
   "/donar",
   "/acerca-de",
+  "/equipo-editorial",
   "/versiculo-del-dia",
   "/versiculo-aleatorio",
   "/versiculos-biblicos",

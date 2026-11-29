@@ -11,6 +11,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import Index from "@/pages/Index";
 import AboutPage from "@/pages/AboutPage";
+import EditorialTeamPage from "@/pages/EditorialTeamPage";
 import TermsOfUse from "@/pages/TermsOfUse";
 import PrivacyPolicy from "@/pages/PrivacyPolicy";
 import Contact from "@/pages/Contact";
@@ -33,6 +34,7 @@ function staticRoutes(): [string, ReactElement][] {
   return [
     ["/", <Index />],
     [SITE_ROUTES.about, <AboutPage />],
+    [SITE_ROUTES.editorialTeam, <EditorialTeamPage />],
     [SITE_ROUTES.terms, <TermsOfUse />],
     [SITE_ROUTES.privacy, <PrivacyPolicy />],
     [SITE_ROUTES.contact, <Contact />],

@@ -29,6 +29,7 @@ const loaders = {
   contact: () => import("./pages/Contact"),
   donate: () => import("./pages/DonatePage"),
   about: () => import("./pages/AboutPage"),
+  editorialTeam: () => import("./pages/EditorialTeamPage"),
   dailyVerse: () => import("./pages/DailyVersePage"),
   randomVerse: () => import("./pages/RandomBibleVersePage"),
   versesHub: () => import("./pages/BibleVersesHubPage"),
@@ -51,6 +52,7 @@ const STATIC_ROUTE_LOADERS: Record<string, keyof typeof loaders> = {
   "/contacto": "contact",
   "/donar": "donate",
   "/acerca-de": "about",
+  "/equipo-editorial": "editorialTeam",
   "/versiculo-del-dia": "dailyVerse",
   "/versiculo-aleatorio": "randomVerse",
   "/versiculos-biblicos": "versesHub",
@@ -85,6 +87,7 @@ const PrivacyPolicy = lazy(loaders.privacy);
 const Contact = lazy(loaders.contact);
 const DonatePage = lazy(loaders.donate);
 const AboutPage = lazy(loaders.about);
+const EditorialTeamPage = lazy(loaders.editorialTeam);
 const DailyVersePage = lazy(loaders.dailyVerse);
 const RandomBibleVersePage = lazy(loaders.randomVerse);
 const BibleVersesHubPage = lazy(loaders.versesHub);
@@ -162,6 +165,7 @@ const App = () => (
             <Route path="/contacto" element={<Contact />} />
             <Route path="/donar" element={<DonatePage />} />
             <Route path="/acerca-de" element={<AboutPage />} />
+            <Route path="/equipo-editorial" element={<EditorialTeamPage />} />
             <Route path="/versiculo-del-dia" element={<DailyVersePage />} />
             <Route path="/versiculo-aleatorio" element={<RandomBibleVersePage />} />
             <Route path="/versiculos-biblicos" element={<BibleVersesHubPage />} />
