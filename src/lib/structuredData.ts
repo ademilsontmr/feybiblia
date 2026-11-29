@@ -1,7 +1,7 @@
 import { SITE_EMAIL, SITE_NAME, absoluteUrl, linkTo } from "@/lib/site";
 
 export function organizationJsonLd() {
-  const logo = absoluteUrl("/favicon.svg");
+  const logo = absoluteUrl("/apple-touch-icon.png");
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -62,7 +62,7 @@ export function articleJsonLd({
       name: SITE_NAME,
       logo: {
         "@type": "ImageObject",
-        url: absoluteUrl("/favicon.svg"),
+        url: absoluteUrl("/apple-touch-icon.png"),
       },
     },
     inLanguage: "es",
