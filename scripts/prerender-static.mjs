@@ -117,6 +117,13 @@ function writePrerendered(routePath, head, bodyHtml, afterRoot = "") {
 }
 
 /** Inline article JSON (outside #root) so the client renders the body without a second request. */
+/** Inline chapter JSON so the client shows the text immediately instead of a loader after the swap. */
+function chapterDataScript(book, chapter, data) {
+  const json = JSON.stringify({ book: book.slug, chapter, data })
+    .replace(/</g, "\\u003c").replace(/\u2028/g, "\\u2028").replace(/\u2029/g, "\\u2029");
+  return `<script type="application/json" id="chapter-data">${json}</script>`;
+}
+
 function articleDataScript(article) {
   const json = JSON.stringify(article).replace(/</g, "\\u003c").replace(/\u2028/g, "\\u2028").replace(/\u2029/g, "\\u2029");
   return `<script type="application/json" id="article-data">${json}</script>`;
@@ -205,7 +212,7 @@ await mapPool(
     try {
       const data = await loadChapterCached(book, chapter);
       const { head, bodyHtml } = prerenderBibleChapter(book, chapter, data);
-      writePrerendered(head.path, head, bodyHtml);
+      writePrerendered(head.path, head, bodyHtml, chapterDataScript(book, chapter, data));
       chaptersDone++;
       if (chaptersDone % 100 === 0) {
         console.log(`  …${chaptersDone}/${chapterJobs.length} chapters`);
@@ -231,7 +238,7 @@ if (chapterFailures.length) {
     try {
       const data = await loadChapterCached(book, chapter);
       const { head, bodyHtml } = prerenderBibleChapter(book, chapter, data);
-      writePrerendered(head.path, head, bodyHtml);
+      writePrerendered(head.path, head, bodyHtml, chapterDataScript(book, chapter, data));
       chaptersDone++;
     } catch (e) {
       console.error(`Still failed ${key}:`, e.message);

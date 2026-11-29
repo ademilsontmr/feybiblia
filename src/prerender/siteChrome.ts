@@ -32,7 +32,7 @@ function linkList(items: Crumb[]): string {
 }
 
 export function siteHeaderHtml(): string {
-  return `<a class="sr-only" href="#contenido">Saltar al contenido</a><header class="prerender-site-header"><nav aria-label="Principal"><ul>${linkList(NAV_LINKS)}</ul></nav></header>`;
+  return `<a class="sr-only" href="#contenido">Saltar al contenido</a><header class="prerender-site-header"><div class="prerender-bar"><a class="prerender-brand" href="/" aria-label="Fe y Biblia, inicio"><span class="prerender-logo" aria-hidden="true"></span>Fe y Biblia</a><nav aria-label="Principal"><ul>${linkList(NAV_LINKS.slice(1))}</ul></nav></div></header>`;
 }
 
 export function siteFooterHtml(): string {

@@ -248,3 +248,174 @@
 ::-webkit-scrollbar-thumb:hover {
   background: hsl(var(--primary) / 0.5);
 }
+
+/*
+ * Prerendered markup (scripts/prerender-static.mjs → src/prerender/*) is what readers see until React
+ * takes over. Style it like the app (sticky header, centered column, same type scale) so the swap is
+ * nearly invisible instead of a flash of plain lists and text.
+ */
+@layer components {
+  .prerender-site-header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    height: 4rem;
+    border-bottom: 1px solid hsl(var(--border));
+    background: hsl(var(--background) / 0.95);
+    overflow: hidden;
+  }
+  .prerender-bar {
+    display: flex;
+    max-width: 80rem;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 1rem;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  .prerender-brand {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: "Playfair Display", serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: hsl(var(--primary));
+  }
+  .prerender-logo {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    background: hsl(var(--primary)) url("/favicon.svg") center / cover no-repeat;
+  }
+  .prerender-site-header nav {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+  }
+  .prerender-site-header ul {
+    display: flex;
+    height: 100%;
+    align-items: center;
+    gap: 0.25rem;
+    overflow: hidden;
+    white-space: nowrap;
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
+  .prerender-site-header li a {
+    display: block;
+    padding: 0.5rem 0.625rem;
+    color: hsl(var(--foreground) / 0.8);
+  }
+  .prerender-site-header ul {
+    justify-content: center;
+  }
+  @media (max-width: 1279px) {
+    .prerender-site-header nav {
+      display: none;
+    }
+  }
+
+  .prerender-main {
+    display: block;
+    max-width: 48rem;
+    margin: 0 auto;
+    padding: 2.5rem 1rem;
+    color: hsl(var(--text));
+  }
+  .prerender-main > nav:first-child ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.875rem;
+    color: hsl(var(--text-muted));
+  }
+  .prerender-main > nav:first-child li + li::before {
+    content: "/";
+    margin-right: 0.5rem;
+  }
+  .prerender-main h1 {
+    margin-bottom: 1rem;
+    font-size: 1.875rem;
+    line-height: 1.2;
+    font-weight: 700;
+    color: hsl(var(--text));
+  }
+  @media (min-width: 768px) {
+    .prerender-main h1 {
+      font-size: 2.25rem;
+    }
+  }
+  .prerender-main .lead {
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+    line-height: 1.625;
+    color: hsl(var(--text-muted));
+  }
+  .prerender-main header small {
+    font-size: 0.875rem;
+    color: hsl(var(--text-muted));
+  }
+  .prerender-main p {
+    margin-bottom: 1.5rem;
+    font-size: 1.125rem;
+    line-height: 1.75;
+  }
+  .prerender-main h2 {
+    margin: 2.5rem 0 1rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+  .prerender-main h3 {
+    margin: 2rem 0 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+  }
+  .prerender-main article ul,
+  .prerender-main section ul {
+    margin-bottom: 1.5rem;
+    padding-left: 1.25rem;
+    list-style: disc;
+    font-size: 1.125rem;
+    line-height: 1.75;
+  }
+  .prerender-main a {
+    color: hsl(var(--primary));
+  }
+  .prerender-main dl > div {
+    margin-bottom: 1rem;
+  }
+  .prerender-main dd {
+    margin-top: 0.5rem;
+  }
+  .prerender-main sup {
+    margin-right: 0.25rem;
+    font-weight: 600;
+    color: hsl(var(--primary));
+  }
+  .prerender-main .scripture-text p {
+    margin-bottom: 0.75rem;
+  }
+
+  .prerender-site-footer {
+    margin-top: 4rem;
+    padding: 3rem 1rem;
+    border-top: 1px solid hsl(var(--border));
+    font-size: 0.875rem;
+    color: hsl(var(--text-muted));
+  }
+  .prerender-site-footer nav,
+  .prerender-site-footer p {
+    max-width: 80rem;
+    margin: 0 auto;
+  }
+  .prerender-site-footer ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin-bottom: 1rem;
+  }
+}

@@ -12,21 +12,40 @@ import { bibleChapterPageKeywords } from "@/lib/sitePageKeywords";
 import { bibleBookPath, bibleChapterPath } from "@/lib/bibleReferenceLink";
 import { SITE_ROUTES } from "@/lib/siteNav";
 import NotFound from "@/pages/NotFound";
+import type { BibleChapterResponse } from "@/lib/bibleApi";
+
+/** Chapter text embedded in the prerendered HTML (#chapter-data), when it matches this page. */
+function readEmbeddedChapter(bookSlug: string, chapter: number): BibleChapterResponse | undefined {
+  if (typeof document === "undefined") return undefined;
+  const el = document.getElementById("chapter-data");
+  if (!el?.textContent) return undefined;
+  try {
+    const parsed = JSON.parse(el.textContent) as { book: string; chapter: number; data: BibleChapterResponse };
+    return parsed.book === bookSlug && parsed.chapter === chapter ? parsed.data : undefined;
+  } catch {
+    return undefined;
+  }
+}
 
 export default function BibleChapterPage() {
   const { book: bookSlug, chapter: chapterParam } = useParams<{ book: string; chapter: string }>();
   const book = bookSlug ? getBibleBook(bookSlug) : undefined;
   const chapterNumber = chapterParam ? parseInt(chapterParam, 10) : NaN;
 
-  if (!book || !Number.isFinite(chapterNumber) || chapterNumber < 1 || chapterNumber > book.chapters) {
+  const valid = Boolean(book) && Number.isFinite(chapterNumber) && chapterNumber >= 1 && chapterNumber <= (book?.chapters ?? 0);
+
+  // Hooks run before any early return (rules of hooks).
+  const { data, isLoading, isError, refetch } = useQuery({
+    queryKey: ["bible-chapter", book?.slug, chapterNumber],
+    queryFn: () => fetchBibleChapter(book!, chapterNumber),
+    enabled: valid,
+    staleTime: 1000 * 60 * 60 * 24,
+    initialData: () => (valid ? readEmbeddedChapter(book!.slug, chapterNumber) : undefined),
+  });
+
+  if (!book || !valid) {
     return <NotFound />;
   }
-
-  const { data, isLoading, isError, refetch } = useQuery({
-    queryKey: ["bible-chapter", book.slug, chapterNumber],
-    queryFn: () => fetchBibleChapter(book, chapterNumber),
-    staleTime: 1000 * 60 * 60 * 24,
-  });
 
   const hasPrev = chapterNumber > 1;
   const hasNext = chapterNumber < book.chapters;

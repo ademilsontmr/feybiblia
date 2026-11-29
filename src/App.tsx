@@ -10,28 +10,89 @@ import { SiteHead } from "./components/SiteHead";
 import Index from "./pages/Index";
 import { PILLARS } from "@/lib/pillars";
 
-const QuizPage = lazy(() => import("./pages/QuizPage"));
-const CheckoutPage = lazy(() => import("./pages/CheckoutPage"));
-const ResultadoPage = lazy(() => import("./pages/ResultadoPage"));
-const PaymentSuccessPage = lazy(() => import("./pages/PaymentSuccessPage"));
-const PillarHubPage = lazy(() => import("./pages/PillarHubPage"));
-const ProtestantArticlePage = lazy(() => import("./pages/ProtestantArticlePage"));
-const LegacyBlogRedirect = lazy(() =>
-  import("./pages/LegacyBlogRedirect").then((m) => ({ default: m.LegacyBlogRedirect }))
-);
-const TermsOfUse = lazy(() => import("./pages/TermsOfUse"));
-const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy"));
-const Contact = lazy(() => import("./pages/Contact"));
-const DonatePage = lazy(() => import("./pages/DonatePage"));
-const AboutPage = lazy(() => import("./pages/AboutPage"));
-const DailyVersePage = lazy(() => import("./pages/DailyVersePage"));
-const RandomBibleVersePage = lazy(() => import("./pages/RandomBibleVersePage"));
-const BibleVersesHubPage = lazy(() => import("./pages/BibleVersesHubPage"));
-const BibleIndexPage = lazy(() => import("./pages/bible/BibleIndexPage"));
-const BibleChapterPage = lazy(() => import("./pages/bible/BibleChapterPage"));
-const BibleBookRoute = lazy(() => import("./pages/bible/BibleBookRoute"));
-const BlogPage = lazy(() => import("./pages/BlogPage"));
-const NotFound = lazy(() => import("./pages/NotFound"));
+/**
+ * Route chunks. Each loader is used by React.lazy and by preloadRoute(), which main.tsx awaits before the
+ * first render: the prerendered HTML then swaps straight to the finished page instead of flashing the
+ * empty Suspense fallback while the chunk downloads.
+ */
+const loaders = {
+  quiz: () => import("./pages/QuizPage"),
+  checkout: () => import("./pages/CheckoutPage"),
+  resultado: () => import("./pages/ResultadoPage"),
+  paymentSuccess: () => import("./pages/PaymentSuccessPage"),
+  pillarHub: () => import("./pages/PillarHubPage"),
+  article: () => import("./pages/ProtestantArticlePage"),
+  legacyBlog: () =>
+    import("./pages/LegacyBlogRedirect").then((m) => ({ default: m.LegacyBlogRedirect })),
+  terms: () => import("./pages/TermsOfUse"),
+  privacy: () => import("./pages/PrivacyPolicy"),
+  contact: () => import("./pages/Contact"),
+  donate: () => import("./pages/DonatePage"),
+  about: () => import("./pages/AboutPage"),
+  dailyVerse: () => import("./pages/DailyVersePage"),
+  randomVerse: () => import("./pages/RandomBibleVersePage"),
+  versesHub: () => import("./pages/BibleVersesHubPage"),
+  bibleIndex: () => import("./pages/bible/BibleIndexPage"),
+  bibleChapter: () => import("./pages/bible/BibleChapterPage"),
+  bibleBook: () => import("./pages/bible/BibleBookRoute"),
+  blog: () => import("./pages/BlogPage"),
+  notFound: () => import("./pages/NotFound"),
+};
+
+const STATIC_ROUTE_LOADERS: Record<string, keyof typeof loaders> = {
+  "/test": "quiz",
+  "/pago": "checkout",
+  "/pago-exitoso": "paymentSuccess",
+  "/resultados-del-test": "resultado",
+  "/biblia": "bibleIndex",
+  "/blog": "blog",
+  "/terminos": "terms",
+  "/privacidad": "privacy",
+  "/contacto": "contact",
+  "/donar": "donate",
+  "/acerca-de": "about",
+  "/versiculo-del-dia": "dailyVerse",
+  "/versiculo-aleatorio": "randomVerse",
+  "/versiculos-biblicos": "versesHub",
+};
+
+/** Loads the chunk the current URL renders (mirrors <Routes> below). The home page is in the main bundle. */
+export function preloadRoute(pathname: string): Promise<unknown> {
+  const p = pathname.replace(/\/+$/, "") || "/";
+  if (p === "/") return Promise.resolve();
+  let key: keyof typeof loaders | undefined = STATIC_ROUTE_LOADERS[p];
+  if (!key) {
+    if (/^\/biblia\/[^/]+\/[^/]+$/.test(p)) key = "bibleChapter";
+    else if (/^\/biblia\/[^/]+$/.test(p)) key = "bibleBook";
+    else if (/^\/blog\/[^/]+$/.test(p)) key = "legacyBlog";
+    else {
+      const pillar = PILLARS.find((x) => x.id !== "biblia" && (p === x.path || p.startsWith(`${x.path}/`)));
+      key = pillar ? (p === pillar.path ? "pillarHub" : "article") : "notFound";
+    }
+  }
+  return loaders[key]();
+}
+
+const QuizPage = lazy(loaders.quiz);
+const CheckoutPage = lazy(loaders.checkout);
+const ResultadoPage = lazy(loaders.resultado);
+const PaymentSuccessPage = lazy(loaders.paymentSuccess);
+const PillarHubPage = lazy(loaders.pillarHub);
+const ProtestantArticlePage = lazy(loaders.article);
+const LegacyBlogRedirect = lazy(loaders.legacyBlog);
+const TermsOfUse = lazy(loaders.terms);
+const PrivacyPolicy = lazy(loaders.privacy);
+const Contact = lazy(loaders.contact);
+const DonatePage = lazy(loaders.donate);
+const AboutPage = lazy(loaders.about);
+const DailyVersePage = lazy(loaders.dailyVerse);
+const RandomBibleVersePage = lazy(loaders.randomVerse);
+const BibleVersesHubPage = lazy(loaders.versesHub);
+const BibleIndexPage = lazy(loaders.bibleIndex);
+const BibleChapterPage = lazy(loaders.bibleChapter);
+const BibleBookRoute = lazy(loaders.bibleBook);
+const BlogPage = lazy(loaders.blog);
+const NotFound = lazy(loaders.notFound);
 
 const queryClient = new QueryClient();
 
