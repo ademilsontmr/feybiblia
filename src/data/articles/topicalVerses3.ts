@@ -11,7 +11,7 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
     slug: "versiculos-biblicos-sobre-la-amistad",
     title: "Versículos bíblicos sobre la amistad y los amigos fieles",
     description:
-      "Versículos bíblicos sobre la amistad —Proverbios 17:17, Eclesiastés 4, Jonatán y David, y Jesús llamándonos amigos— citados de la Reina-Valera 1909 con contexto protestante sencillo.",
+      "Versículos bíblicos sobre la amistad: Proverbios 17:17, Eclesiastés 4, Jonatán y David, y Jesús llamándonos amigos, en Reina-Valera 1909.",
     keywords:
       "versículos bíblicos sobre la amistad, textos bíblicos sobre los amigos, versículos sobre amigos verdaderos, versículos de amigos fieles, la amistad en la biblia",
     published: "2026-11-24",
@@ -213,7 +213,7 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
     slug: "versiculos-biblicos-sobre-la-muerte-y-el-cielo",
     title: "Versículos bíblicos sobre la muerte y el cielo para consolar",
     description:
-      "Versículos bíblicos sobre la muerte y el cielo para funerales y duelo —Juan 14, 1 Tesalonicenses 4, Apocalipsis 21— citados de la Reina-Valera 1909 con un contexto protestante y cercano.",
+      "Versículos bíblicos sobre la muerte y el cielo para funerales y duelo (Juan 14, 1 Tesalonicenses 4, Apocalipsis 21), en Reina-Valera 1909.",
     keywords:
       "versículos bíblicos sobre la muerte, versículos sobre el cielo, versículos para funerales, textos bíblicos sobre la muerte y la vida eterna, versículos sobre la esperanza de la resurrección",
     published: "2026-11-24",
@@ -410,7 +410,7 @@ export const topicalVerseArticles3: ProtestantArticle[] = [
     slug: "versiculos-biblicos-para-ninos",
     title: "Versículos bíblicos para niños: textos fáciles de memorizar",
     description:
-      "Versículos bíblicos fáciles para niños, agrupados por tema —el amor de Dios, la valentía, la bondad, la oración— citados de la Reina-Valera 1909, con consejos sencillos para ayudarles a memorizarlos.",
+      "Versículos bíblicos fáciles para niños por tema (amor de Dios, valentía, bondad, oración) en Reina-Valera 1909, con consejos para memorizarlos.",
     keywords:
       "versículos bíblicos para niños, versículos fáciles para niños, versículos para memorizar niños, versículos cortos para niños, textos bíblicos para escuela dominical",
     published: "2026-11-24",

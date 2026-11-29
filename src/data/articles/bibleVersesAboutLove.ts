@@ -5,7 +5,7 @@ export const bibleVersesAboutLoveArticle: ProtestantArticle = {
   slug: "versiculos-biblicos-sobre-el-amor",
   title: "Versículos de la Biblia sobre el amor: el amor de Dios y el nuestro",
   description:
-    "Los versículos bíblicos sobre el amor más buscados —Juan 3:16, 1 Juan 4, Romanos 8 y el amor al prójimo y a los enemigos— citados de la Reina-Valera 1909 con contexto protestante sencillo.",
+    "Versículos bíblicos sobre el amor: Juan 3:16, 1 Juan 4, Romanos 8 y el amor al prójimo y al enemigo, en Reina-Valera 1909 con contexto sencillo.",
   keywords:
     "versículos de la Biblia sobre el amor, citas bíblicas de amor, versículos sobre el amor de Dios, amaos unos a otros versículos, versículos para amar al prójimo",
   published: "2026-11-16",

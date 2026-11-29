@@ -5,7 +5,7 @@ export const sabbathProtestantTraditionsArticle: ProtestantArticle = {
   slug: "el-dia-de-reposo-en-las-tradiciones-protestantes",
   title: "Por qué importa el día de reposo en el protestantismo",
   description:
-    "El reposo de la creación, los Diez Mandamientos, el día del Señor y el culto en sábado: cómo adventistas del séptimo día, bautistas del séptimo día y otros protestantes honran el tiempo santo.",
+    "El día de reposo en las tradiciones protestantes: la creación, los Diez Mandamientos, el día del Señor y cómo adventistas y otros honran el tiempo santo.",
   keywords:
     "día de reposo protestantismo, sábado día de reposo bíblico, día del Señor o sábado, sábado adventista del séptimo día, reposo sabático en la Biblia",
   published: "2026-11-15",

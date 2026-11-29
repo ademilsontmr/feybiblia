@@ -28,7 +28,7 @@ export default function BibleVersesHubPage() {
   return (
   <>
     <PageSEO
-      title="Versículos de la Biblia: versículo del día, aleatorio y por tema | Fe y Biblia"
+      title="Versículos bíblicos: del día, aleatorio y por tema | Fe y Biblia"
       description="Versículo del día, generador de versículos bíblicos aleatorios y guías protestantes seleccionadas: esperanza, fortaleza, ansiedad, sanidad, promesas y Salmos."
       path={BIBLE_VERSES_HUB_PATH}
       keywords={getStaticPageKeywords(BIBLE_VERSES_HUB_PATH)}

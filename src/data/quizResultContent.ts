@@ -60,7 +60,7 @@ export function getRecomendacoes(areaScores: AreaScores): string[] {
   const list: string[] = [];
   if (areaScores.worship < 60) {
     list.push("Comprométete con el culto dominical cada semana y con una reunión entre semana.");
-    list.push("Read https://feybiblia.com/biblia/como-leer-la-biblia-para-principiantes/");
+    list.push("Lee nuestra guía «Cómo leer la Biblia para principiantes»: https://feybiblia.com/biblia/como-leer-la-biblia-para-principiantes/");
   }
   if (areaScores.prayer < 60) {
     list.push("Aparta 10 minutos diarios para la lectura bíblica y la oración.");

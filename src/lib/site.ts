@@ -47,3 +47,9 @@ export function linkTo(path: string): string {
   const search = q >= 0 ? full.slice(q) : "";
   return `${canonicalPathname(pathname)}${search}`;
 }
+
+/** Appends " | Fe y Biblia" only while the full title stays within ~65 chars (Google's display width). */
+export function withBrand(title: string, max = 65): string {
+  const branded = `${title} | ${SITE_NAME}`;
+  return branded.length <= max ? branded : title;
+}

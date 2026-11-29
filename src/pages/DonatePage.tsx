@@ -58,7 +58,7 @@ export default function DonatePage() {
       }
       tab?.close();
       setStripeError(
-        error instanceof Error && error.message
+        error instanceof Error && error.message && !/fetch|network|load failed/i.test(error.message)
           ? `${error.message} Inténtalo de nuevo o dona con PayPal.`
           : "No se pudo abrir el pago de Stripe. Inténtalo de nuevo o dona con PayPal."
       );

@@ -7,7 +7,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
     slug: "guia-del-versiculo-diario",
     title: "Versículo diario de la Biblia: guía para la Escritura de hoy",
     description:
-      "Qué es un versículo diario de la Biblia, por qué los protestantes lo valoran y cómo abrir el pasaje de hoy en Fe y Biblia para orar, escribir un diario y tener el culto familiar.",
+      "Qué es un versículo diario de la Biblia, por qué los protestantes lo valoran y cómo usar el pasaje de hoy para orar, escribir y el culto familiar.",
     keywords:
       "versículo diario de la Biblia, versículo bíblico de hoy, meditación en la Escritura protestante, versículo del día en español",
     published: "2026-11-10",
@@ -133,7 +133,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
     slug: "versiculo-biblico-del-dia",
     title: "Versículo bíblico del día: cómo orar y meditar",
     description:
-      "Convierte el versículo del día en oración real: una Lectio Divina sencilla al estilo protestante, con observación, confesión, gratitud y envío para tu mañana o tu hora de almuerzo.",
+      "Convierte el versículo del día en oración: una Lectio Divina sencilla y protestante, con observación, confesión, gratitud y envío para tu mañana.",
     keywords:
       "versículo bíblico del día, oración con el versículo del día, meditación diaria en la Escritura protestante, lectio divina evangélica",
     published: "2026-11-10",
@@ -277,7 +277,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
     slug: "versiculo-aleatorio-vs-versiculo-diario",
     title: "Versículo aleatorio o versículo diario: ¿cuál ayuda más?",
     description:
-      "Compara el generador de versículos bíblicos aleatorios con el versículo del día: cuándo usar cada uno, los riesgos de escoger solo lo que gusta y cómo ambos encajan en los hábitos protestantes con la Escritura.",
+      "Versículo aleatorio o versículo del día: cuándo usar cada uno, el riesgo de escoger solo lo que gusta y cómo encajan en tu hábito con la Escritura.",
     keywords:
       "versículo bíblico aleatorio, versículo aleatorio o versículo diario, generador de versículos cristianos, herramienta para descubrir la Biblia",
     published: "2026-11-10",

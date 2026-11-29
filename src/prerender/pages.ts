@@ -11,7 +11,7 @@ import { protestantDenominationsHubItemListJsonLd } from "@/lib/denominationsHub
 import type { BibleChapterResponse } from "@/lib/bibleApi";
 import type { BibleBookMeta } from "@/data/bibleIndex";
 import { testamentLabel } from "@/lib/bibleBooks";
-import { absoluteUrl, linkTo, SITE_NAME } from "@/lib/site";
+import { absoluteUrl, linkTo, SITE_NAME, withBrand } from "@/lib/site";
 import { bibleChapterPath } from "@/lib/bibleReferenceLink";
 import { blocksToHtml } from "./blocksToHtml";
 import type { PrerenderHead } from "./head";
@@ -121,7 +121,7 @@ ${crossHtml}
 
   return {
     head: {
-      title: `${article.title} | Fe y Biblia`,
+      title: withBrand(article.title),
       description: article.description,
       keywords: article.keywords,
       path,
@@ -312,7 +312,7 @@ export function prerenderBibleVerseDiscoveryPages(): { head: PrerenderHead; body
     },
     {
       path: "/versiculos-biblicos",
-      title: "Versículos bíblicos: versículo del día, aleatorio y por tema | Fe y Biblia",
+      title: "Versículos bíblicos: del día, aleatorio y por tema | Fe y Biblia",
       description:
         "Versículo del día, generador de versículos bíblicos aleatorios y guías protestantes seleccionadas: esperanza, fortaleza, ansiedad, sanidad, promesas y Salmos.",
       h1: "Versículos bíblicos",

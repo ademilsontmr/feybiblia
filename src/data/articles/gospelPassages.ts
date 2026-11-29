@@ -17,7 +17,7 @@ export const gospelPassageArticles: ProtestantArticle[] = [
     slug: "el-camino-de-romanos-a-la-salvacion",
     title: "El camino de Romanos a la salvación, paso a paso",
     description:
-      "El camino de Romanos explicado versículo por versículo: el pecado, la paga del pecado, el amor de Dios, confesar a Jesús como Señor, la paz con Dios y cómo compartirlo con un amigo.",
+      "El camino de Romanos a la salvación, versículo por versículo: el pecado, su paga, el amor de Dios, confesar a Jesús como Señor y cómo compartirlo.",
     keywords:
       "camino de Romanos a la salvación, versículos del camino de Romanos, camino de Romanos explicado, cómo compartir el evangelio con Romanos",
     published: "2026-11-24",
@@ -302,7 +302,7 @@ export const gospelPassageArticles: ProtestantArticle[] = [
     slug: "isaias-53-significado",
     title: "Isaías 53 significado: el siervo sufriente",
     description:
-      "Isaías 53 explicado: quién es el siervo sufriente, los puntos clave versículo por versículo, cómo lo leen Hechos 8 y 1 Pedro 2, y en qué difieren las lecturas judía y cristiana.",
+      "Isaías 53 explicado: quién es el siervo sufriente, sus claves versículo por versículo, cómo lo leen Hechos 8 y 1 Pedro 2, y las lecturas judía y cristiana.",
     keywords:
       "Isaías 53 significado, el siervo sufriente de Isaías, Isaías 53 explicación, Isaías 53 y Jesús, herido fue por nuestras rebeliones",
     published: "2026-11-24",
@@ -447,7 +447,7 @@ export const gospelPassageArticles: ProtestantArticle[] = [
     slug: "salmo-27-significado",
     title: "Salmo 27 significado: Jehová es mi luz",
     description:
-      "El Salmo 27 explicado: «mi luz y mi salvación», la única cosa que David pidió, buscar el rostro de Dios y por qué el salmo termina con el llamado a esperar en Jehová.",
+      "El Salmo 27 explicado: «mi luz y mi salvación», la única cosa que David pidió, buscar el rostro de Dios y el llamado final a esperar en Jehová.",
     keywords:
       "Salmo 27 significado, Jehová es mi luz y mi salvación, Salmo 27 explicación, aguarda a Jehová Salmo 27:14, una cosa he demandado a Jehová",
     published: "2026-11-24",

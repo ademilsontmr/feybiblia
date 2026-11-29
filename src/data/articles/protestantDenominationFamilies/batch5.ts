@@ -5,7 +5,7 @@ export const DENOM_BATCH_5: FamilySpec[] = [
     slug: "pietismo-y-protestantismo-evangelico",
     title: "La tradición pietista y el protestantismo evangélico",
     description:
-      "Spener, Francke, los grupos pequeños y cómo el pietismo alemán moldeó la lectura bíblica, la oración y la religión del corazón de moravos, metodistas y evangélicos modernos.",
+      "Pietismo y protestantismo evangélico: Spener, Francke, los grupos pequeños y cómo el pietismo moldeó la oración de moravos, metodistas y evangélicos.",
     keywords: "pietismo qué es, historia del pietismo evangélico, Spener pietismo alemán, religión del corazón protestante",
     readMinutes: 19,
     faq: [
@@ -60,7 +60,7 @@ export const DENOM_BATCH_5: FamilySpec[] = [
     slug: "iglesias-protestantes-afroamericanas",
     title: "Las iglesias protestantes históricamente afroamericanas de EE. UU.",
     description:
-      "La AME, la AME Sion, la CME, las convenciones bautistas nacionales y la COGIC: la tradición estadounidense que Pew identifica a través del ADN metodista, bautista y pentecostal.",
+      "Iglesias protestantes afroamericanas: la AME, la AME Sion, la CME, las convenciones bautistas nacionales y la COGIC, con raíces metodistas y pentecostales.",
     keywords: "iglesias protestantes afroamericanas, Iglesia Metodista Episcopal Africana, Convención Bautista Nacional, Iglesia de Dios en Cristo COGIC",
     readMinutes: 22,
     faq: [

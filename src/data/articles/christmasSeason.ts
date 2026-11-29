@@ -17,7 +17,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
     slug: "versiculos-biblicos-de-navidad",
     title: "Versículos bíblicos de Navidad: la historia del nacimiento de Jesús",
     description:
-      "Los mejores versículos bíblicos de Navidad —Isaías 9:6, Miqueas 5:2, Lucas 2, Mateo 1— citados de la Reina-Valera 1909, con explicaciones breves para tarjetas, devocionales familiares y la adoración.",
+      "Versículos bíblicos de Navidad (Isaías 9:6, Miqueas 5:2, Lucas 2, Mateo 1) en Reina-Valera 1909, con notas breves para tarjetas y devocionales.",
     keywords:
       "versículos de navidad, versículos bíblicos sobre el nacimiento de jesús, textos bíblicos de navidad, citas bíblicas para tarjetas de navidad, versículos del nacimiento de cristo",
     published: "2026-11-24",
@@ -184,7 +184,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
     slug: "plan-de-lectura-de-adviento",
     title: "Plan de lectura bíblica de Adviento 2026: lecturas diarias",
     description:
-      "Un plan gratuito de lectura bíblica para el Adviento 2026: Escritura diaria del 29 de noviembre al día de Navidad, con temas semanales de esperanza, paz, gozo y amor para familias.",
+      "Plan de lectura de Adviento 2026 gratis: Escritura diaria del 29 de noviembre a Navidad, con temas semanales de esperanza, paz, gozo y amor.",
     keywords:
       "plan de lectura de adviento, lecturas de adviento 2026, devocional de adviento, lecturas bíblicas para adviento, adviento en familia lecturas diarias",
     published: "2026-11-24",
@@ -350,7 +350,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
     slug: "plan-de-lectura-biblica-2027",
     title: "Plan de lectura bíblica 2027: calendario mes a mes",
     description:
-      "Un plan gratuito de lectura bíblica para 2027: lee toda la Biblia del 1 de enero al 31 de diciembre con un calendario sencillo, mes a mes, de lecturas del Antiguo y del Nuevo Testamento.",
+      "Plan de lectura bíblica 2027 gratis: lee toda la Biblia del 1 de enero al 31 de diciembre con un calendario sencillo, mes a mes, del AT y el NT.",
     keywords:
       "plan de lectura bíblica 2027, calendario de lectura de la biblia 2027, leer la biblia en 2027, plan mensual de lectura bíblica, toda la biblia en un año 2027",
     published: "2026-11-24",

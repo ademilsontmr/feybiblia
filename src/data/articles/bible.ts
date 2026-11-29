@@ -111,7 +111,7 @@ export const bibleArticles: ProtestantArticle[] = [
     slug: "como-leer-la-biblia-para-principiantes",
     title: "Cómo leer la Biblia para principiantes",
     description:
-      "Traducciones, contexto, oración, apuntes y rendición de cuentas en la iglesia: cómo leer las Escrituras como cristiano protestante sin ahogarte en culpa ni en malos métodos.",
+      "Cómo leer la Biblia si eres principiante: traducciones, contexto, oración, apuntes y apoyo de la iglesia, sin ahogarte en culpa ni en malos métodos.",
     keywords:
       "cómo leer la Biblia para principiantes, consejos para leer la Biblia, estudio bíblico protestante, lectura inductiva de la Biblia",
     published: "2026-02-03",

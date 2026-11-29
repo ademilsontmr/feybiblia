@@ -17,7 +17,7 @@ export const famousVerseArticles: ProtestantArticle[] = [
     slug: "juan-3-16-significado",
     title: "Juan 3:16 significado: de tal manera amó Dios al mundo",
     description:
-      "Qué significa realmente Juan 3:16: Jesús y Nicodemo, la expresión «de tal manera», la vida eterna y por qué importan los versículos 17–18, explicado en un lenguaje protestante sencillo.",
+      "Qué significa Juan 3:16: Jesús y Nicodemo, «de tal manera», la vida eterna y por qué importan los versículos 17–18, en un lenguaje protestante sencillo.",
     keywords:
       "Juan 3:16 significado, porque de tal manera amó Dios al mundo, Juan 3 16 explicación, Juan 3:16 contexto Nicodemo",
     published: "2026-11-24",
@@ -179,7 +179,7 @@ export const famousVerseArticles: ProtestantArticle[] = [
     slug: "jeremias-29-11-significado",
     title: "Jeremías 29:11 significado: planes, esperanza y exilio",
     description:
-      "Jeremías 29:11 en contexto: una carta a los exiliados en Babilonia, setenta años de espera y lo que significan hoy para los cristianos los pensamientos de paz de Dios.",
+      "Jeremías 29:11 en contexto: una carta a los exiliados en Babilonia, setenta años de espera y qué significan hoy los pensamientos de paz de Dios.",
     keywords:
       "Jeremías 29:11 significado, porque yo sé los pensamientos que tengo acerca de vosotros, Jeremías 29 11 contexto, yo sé los planes que tengo para ustedes",
     published: "2026-11-24",
@@ -314,7 +314,7 @@ export const famousVerseArticles: ProtestantArticle[] = [
     slug: "isaias-41-10-significado",
     title: "Isaías 41:10 significado: no temas, que yo soy contigo",
     description:
-      "Isaías 41:10 explicado: las cinco promesas de Dios a un pueblo con miedo, el siervo Israel, la diestra de su justicia y cómo aferrarse a este versículo en el temor y el duelo.",
+      "Isaías 41:10 explicado: las cinco promesas de Dios a un pueblo con miedo, la diestra de su justicia y cómo aferrarte a este versículo en el temor y el duelo.",
     keywords:
       "Isaías 41:10 significado, no temas que yo soy contigo, Isaías 41 10 explicación, versículo bíblico no tengas miedo",
     published: "2026-11-24",
@@ -437,7 +437,7 @@ export const famousVerseArticles: ProtestantArticle[] = [
     slug: "filipenses-4-6-7-significado",
     title: "Filipenses 4:6–7 significado: la oración frente a la ansiedad",
     description:
-      "Filipenses 4:6–7 explicado: por qué Pablo dice «por nada estéis afanosos», cómo funciona la oración con acción de gracias y cómo la paz de Dios guarda tu corazón y tu mente.",
+      "Filipenses 4:6–7 explicado: por qué Pablo dice «por nada estéis afanosos», cómo orar con acción de gracias y cómo la paz de Dios guarda tu corazón.",
     keywords:
       "Filipenses 4:6-7 significado, por nada estéis afanosos, la paz de Dios que sobrepasa todo entendimiento, Filipenses 4 6 explicación",
     published: "2026-11-24",
@@ -565,7 +565,7 @@ export const famousVerseArticles: ProtestantArticle[] = [
     slug: "juan-10-10-significado",
     title: "Juan 10:10 significado: vida en abundancia en Cristo",
     description:
-      "Juan 10:10 explicado: quién es el ladrón, qué quiso decir Jesús con vida «en abundancia», el contexto del buen pastor y por qué la vida abundante no es el evangelio de la prosperidad.",
+      "Juan 10:10 explicado: quién es el ladrón, qué es la vida «en abundancia», el contexto del buen pastor y por qué no es el evangelio de la prosperidad.",
     keywords:
       "Juan 10:10 significado, he venido para que tengan vida y vida en abundancia, el ladrón no viene sino para hurtar matar y destruir, vida abundante en la Biblia",
     published: "2026-11-24",

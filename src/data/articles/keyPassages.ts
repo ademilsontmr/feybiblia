@@ -18,7 +18,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
     slug: "mateo-6-33-significado",
     title: "Mateo 6:33 significado: buscad primeramente el reino de Dios",
     description:
-      "Qué significa Mateo 6:33: buscar primero el reino de Dios y su justicia, el pasaje sobre la preocupación que lo rodea y lo que «todas estas cosas» realmente promete a los creyentes.",
+      "Qué significa Mateo 6:33: buscar primero el reino de Dios y su justicia, el pasaje sobre la preocupación y lo que de verdad promete «todas estas cosas».",
     keywords:
       "mateo 6:33 significado, buscad primeramente el reino de Dios, buscad primero el reino, mateo 6 33 explicación, el reino de Dios y su justicia",
     published: "2026-11-24",
@@ -159,7 +159,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
     slug: "salmo-46-10-significado",
     title: "Salmo 46:10 significado: estad quietos y conoced que yo soy Dios",
     description:
-      "Salmo 46:10 explicado: por qué «estad quietos» es una orden de dejar de pelear, el contexto de guerra del salmo y cómo descansar en el gobierno de Dios cuando la vida parece temblar.",
+      "Salmo 46:10 explicado: por qué «estad quietos» es una orden de dejar de pelear, su contexto de guerra y cómo descansar en Dios cuando todo tiembla.",
     keywords:
       "salmo 46:10 significado, estad quietos y conoced que yo soy Dios, salmo 46 10 explicación, quédate quieto y reconoce que yo soy Dios",
     published: "2026-11-24",
@@ -292,7 +292,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
     slug: "juan-14-6-significado",
     title: "Juan 14:6 significado: el camino, la verdad y la vida",
     description:
-      "Juan 14:6 explicado: las palabras de despedida de Jesús a discípulos turbados, por qué él es el camino, la verdad y la vida, y qué significa hoy «nadie viene al Padre, sino por mí».",
+      "Juan 14:6 explicado: la despedida de Jesús a discípulos turbados, por qué él es el camino, la verdad y la vida, y qué significa «nadie viene al Padre».",
     keywords:
       "juan 14:6 significado, yo soy el camino la verdad y la vida, juan 14 6 explicación, nadie viene al Padre sino por mí",
     published: "2026-11-24",
@@ -429,7 +429,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
     slug: "los-diez-mandamientos",
     title: "Los Diez Mandamientos: lista, significado y evangelio",
     description:
-      "Los Diez Mandamientos de Éxodo 20 en orden, cómo los numeran las distintas tradiciones, los tres usos de la ley, el resumen de Jesús y cómo los mandamientos nos señalan a Cristo.",
+      "Los Diez Mandamientos de Éxodo 20 en orden, cómo los numera cada tradición, los tres usos de la ley y cómo los mandamientos nos señalan a Cristo.",
     keywords:
       "los diez mandamientos, lista de los 10 mandamientos, diez mandamientos versículo bíblico, éxodo 20 diez mandamientos, los diez mandamientos en orden, cuáles son los diez mandamientos",
     published: "2026-11-24",
@@ -609,7 +609,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
     slug: "las-bienaventuranzas",
     title: "Las Bienaventuranzas: Mateo 5:3–12 explicado",
     description:
-      "Un estudio de las Bienaventuranzas en Mateo 5:3–12: cada bendición explicada, la comparación con Lucas 6 y por qué describen la vida en el reino de Cristo y no una escalera de méritos.",
+      "Las Bienaventuranzas en Mateo 5:3–12: cada bendición explicada, la comparación con Lucas 6 y por qué describen la vida en el reino, no méritos.",
     keywords:
       "las bienaventuranzas, significado de las bienaventuranzas, mateo 5 3-12, bienaventurados los pobres en espíritu, lista de las bienaventuranzas, bienaventuranzas del Sermón del Monte",
     published: "2026-11-24",

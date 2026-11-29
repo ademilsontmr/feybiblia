@@ -27,7 +27,11 @@ const indexPath = path.join(distDir, "index.html");
  */
 const shellPath = path.join(distDir, "404.html");
 /** Client-only routes that must return 200 (Stripe return/cancel URLs land here directly). */
-const CLIENT_ONLY_ROUTES = ["/pago/", "/pago-exitoso/", "/resultados-del-test/"];
+const CLIENT_ONLY_ROUTES = {
+  "/pago/": "Pago seguro | Fe y Biblia",
+  "/pago-exitoso/": "Pago confirmado | Fe y Biblia",
+  "/resultados-del-test/": "Resultados de tu test de fe | Fe y Biblia",
+};
 const templatePath = fs.existsSync(shellPath) ? shellPath : indexPath;
 const ssrEntryPath = path.join(root, "dist-ssr", "entry-server.mjs");
 const cacheDir = path.join(root, "scripts/.cache/bible-chapters");
@@ -69,12 +73,23 @@ if (!fs.existsSync(templatePath)) {
   process.exit(1);
 }
 
-const template = fs.readFileSync(templatePath, "utf8");
+// A re-run without `vite build` reads the 404 shell written below: drop its noindex/title again.
+const DEFAULT_TITLE = "Fe y Biblia | Biblia, oraciones, devocionales y estudio bíblico";
+const template = fs
+  .readFileSync(templatePath, "utf8")
+  .replace(/\s*<meta name="robots" content="noindex, nofollow" \/>/, "")
+  .replace(/<title>[^<]*<\/title>/, `<title>${DEFAULT_TITLE}</title>`);
 if (!template.includes('<div id="root"></div>')) {
   console.error(`Template ${templatePath} is not a clean SPA shell — run vite build first.`);
   process.exit(1);
 }
-fs.writeFileSync(shellPath, template, "utf8");
+/** Shell for pages that must never be indexed: own <title> and robots noindex before any JS runs. */
+function noindexShell(title) {
+  return template
+    .replace(/<title>[^<]*<\/title>/, `<title>${title}</title>`)
+    .replace("</head>", '    <meta name="robots" content="noindex, nofollow" />\n  </head>');
+}
+fs.writeFileSync(shellPath, noindexShell("Página no encontrada | Fe y Biblia"), "utf8");
 
 function routeToFile(routePath) {
   if (routePath === "/") return indexPath;
@@ -82,10 +97,10 @@ function routeToFile(routePath) {
   return path.join(distDir, clean, "index.html");
 }
 
-for (const route of CLIENT_ONLY_ROUTES) {
+for (const [route, title] of Object.entries(CLIENT_ONLY_ROUTES)) {
   const out = routeToFile(route);
   fs.mkdirSync(path.dirname(out), { recursive: true });
-  fs.writeFileSync(out, template, "utf8");
+  fs.writeFileSync(out, noindexShell(title), "utf8");
 }
 
 function writeHtml(routePath, headApplied, bodyHtml) {

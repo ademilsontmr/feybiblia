@@ -13,7 +13,7 @@ export const occasionVerseArticles: ProtestantArticle[] = [
     slug: "versiculos-biblicos-de-cumpleanos",
     title: "Versículos bíblicos de cumpleaños: bendiciones para cada edad",
     description:
-      "Versículos de la Biblia para cumpleaños: para tarjetas, niños, amigos y adultos mayores (Números 6, Salmo 139, Salmo 90), citados de la Reina-Valera 1909 con ideas originales para tarjetas.",
+      "Versículos de la Biblia para cumpleaños: para tarjetas, niños, amigos y mayores (Números 6, Salmo 139, Salmo 90), en Reina-Valera 1909, con ideas.",
     keywords:
       "versículos de cumpleaños, versículos bíblicos para tarjetas de cumpleaños, bendición de cumpleaños bíblica, feliz cumpleaños versículo de la Biblia, versículos de cumpleaños para niños",
     published: PUBLISHED,
@@ -184,7 +184,7 @@ export const occasionVerseArticles: ProtestantArticle[] = [
     slug: "versiculos-biblicos-para-bodas",
     title: "Versículos bíblicos para bodas: ceremonias y tarjetas",
     description:
-      "Versículos de la Biblia para bodas: lecturas para la ceremonia, votos, velas de unidad y tarjetas (Rut 1, Eclesiastés 4, Cantares 8), citados de la Reina-Valera 1909, de dominio público.",
+      "Versículos de la Biblia para bodas: lecturas para la ceremonia, votos y tarjetas (Rut 1, Eclesiastés 4, Cantares 8), citados de la Reina-Valera 1909.",
     keywords:
       "versículos para bodas, versículos bíblicos para ceremonia de boda, lecturas bíblicas para bodas, versículos para tarjetas de boda, versículo para la vela de unidad",
     published: PUBLISHED,
@@ -345,7 +345,7 @@ export const occasionVerseArticles: ProtestantArticle[] = [
     slug: "versiculos-biblicos-de-buenos-dias",
     title: "Versículos bíblicos de buenos días para empezar tu día",
     description:
-      "Versículos de la Biblia de buenos días para empezar la jornada con Dios (Lamentaciones 3, Salmo 5, Salmo 143, Salmo 118:24), citados de la Reina-Valera 1909, con mensajes originales.",
+      "Versículos de la Biblia de buenos días para empezar la jornada con Dios (Lamentaciones 3, Salmo 5, Salmo 118:24), en Reina-Valera 1909, con mensajes.",
     keywords:
       "versículos de buenos días, versículos para empezar el día, versículos bíblicos para la mañana, bendiciones de buenos días con la Biblia, versículos devocionales de la mañana",
     published: PUBLISHED,
@@ -511,7 +511,7 @@ export const occasionVerseArticles: ProtestantArticle[] = [
     slug: "versiculos-biblicos-de-graduacion",
     title: "Versículos bíblicos para graduaciones y nuevos comienzos",
     description:
-      "Versículos de la Biblia para tarjetas y discursos de graduación (Jeremías 29:11, Proverbios 3:5–6, Josué 1:9), citados de la Reina-Valera 1909, de dominio público, con ideas originales para tarjetas.",
+      "Versículos de la Biblia para tarjetas y discursos de graduación (Jeremías 29:11, Proverbios 3:5–6, Josué 1:9), en Reina-Valera 1909, con ideas.",
     keywords:
       "versículos para graduación, versículos bíblicos de graduación, la Biblia para graduados, versículos para tarjetas de graduación, versículos para graduados de secundaria",
     published: PUBLISHED,

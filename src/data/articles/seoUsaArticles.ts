@@ -568,7 +568,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     slug: "versiculos-biblicos-para-la-ansiedad",
     title: "Versículos bíblicos para la ansiedad y la preocupación",
     description:
-      "Las búsquedas más comunes se encuentran con Filipenses 4, el Salmo 94 e Isaías 41, con una visión protestante de la oración y la ayuda profesional. Léelo gratis en Fe y Biblia.",
+      "Versículos bíblicos para la ansiedad: Filipenses 4, el Salmo 94 e Isaías 41, con una visión protestante de la oración y la ayuda profesional.",
     keywords: "versículos bíblicos para la ansiedad, citas bíblicas para la preocupación, versículos contra la ansiedad",
     published: "2026-11-08",
     readMinutes: 17,
@@ -1391,7 +1391,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
     slug: "versiculos-biblicos-para-el-duelo",
     title: "Versículos bíblicos para el duelo y la pérdida",
     description:
-      "Escrituras para la esperanza en un funeral, la pérdida de un embarazo y las tragedias repentinas: lamento honesto con la luz de la resurrección. Léelo gratis en Fe y Biblia.",
+      "Versículos bíblicos para el duelo: esperanza en un funeral, la pérdida de un embarazo y las tragedias repentinas, con lamento y la luz de la resurrección.",
     keywords: "versículos bíblicos para el duelo, citas bíblicas por la muerte de un ser querido, consuelo cristiano en el duelo",
     published: "2026-11-08",
     readMinutes: 17,

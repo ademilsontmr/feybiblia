@@ -21,7 +21,7 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
     slug: "oracion-de-la-serenidad",
     title: "La Oración de la Serenidad: texto, historia y significado",
     description:
-      "La Oración de la Serenidad completa: su versión corta y la larga, el papel de Reinhold Niebuhr, cómo la adoptó Alcohólicos Anónimos, los versículos que la respaldan y cómo orarla bien.",
+      "La Oración de la Serenidad completa, en versión corta y larga: Reinhold Niebuhr, su uso en Alcohólicos Anónimos y los versículos que la respaldan.",
     keywords:
       "oración de la serenidad, oración de la serenidad completa, oración de la serenidad Reinhold Niebuhr, Dios concédeme la serenidad, significado de la oración de la serenidad",
     published: "2026-11-24",
@@ -163,7 +163,7 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
     slug: "como-orar",
     title: "Cómo orar: una guía bíblica sencilla para principiantes",
     description:
-      "¿Nunca sabes qué decirle a Dios? Aprende a orar con Mateo 6, el modelo del Padre Nuestro, el método ACAS, la oración con la Escritura y ayuda honesta frente a los obstáculos.",
+      "¿No sabes qué decirle a Dios? Aprende a orar con Mateo 6, el Padre Nuestro, el método ACAS, la oración con la Escritura y ayuda ante los obstáculos.",
     keywords:
       "cómo orar, cómo orar a Dios, cómo orar para principiantes, aprender a orar cristiano, modelo de oración ACAS, cómo empezar a orar",
     published: "2026-11-24",
@@ -310,7 +310,7 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
     slug: "oracion-para-bendecir-los-alimentos",
     title: "Oración para bendecir los alimentos: oraciones breves en familia",
     description:
-      "Por qué los cristianos dan gracias antes de comer, más oraciones breves y originales para la mesa en familia, con niños e invitados, y la clásica oración «Ven, Señor Jesús».",
+      "Oración para bendecir los alimentos: por qué damos gracias antes de comer, oraciones breves para la familia, niños e invitados, y «Ven, Señor Jesús».",
     keywords:
       "oración para bendecir los alimentos, oración antes de comer, bendición de la mesa, oración corta para antes de comer, oración de la comida para niños, oración cristiana para la cena",
     published: "2026-11-24",
@@ -452,7 +452,7 @@ export const prayerGuideArticles2: ProtestantArticle[] = [
     slug: "oracion-antes-de-dormir",
     title: "Oraciones antes de dormir para adultos y niños",
     description:
-      "Oraciones breves antes de dormir para niños y adultos, el Salmo 4:8, la clásica oración infantil «Ahora me acuesto a dormir» y formas sencillas de crear un hábito familiar de oración cada noche.",
+      "Oración antes de dormir para niños y adultos: oraciones breves, el Salmo 4:8, «Ahora me acuesto a dormir» y cómo crear un hábito familiar cada noche.",
     keywords:
       "oración antes de dormir, oración para dormir para niños, oración de la noche, oraciones cortas para dormir, ahora me acuesto a dormir oración, oración infantil de la noche",
     published: "2026-11-24",

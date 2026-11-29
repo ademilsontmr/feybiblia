@@ -5,7 +5,7 @@ export const DENOM_BATCH_1: FamilySpec[] = [
     slug: "iglesia-luterana-explicada",
     title: "La tradición de la Iglesia luterana explicada",
     description:
-      "Creencias luteranas, la Confesión de Augsburgo, el culto centrado en la Palabra y los sacramentos, y en qué se diferencian las iglesias luteranas hoy, de Estados Unidos a Latinoamérica.",
+      "Iglesia luterana explicada: sus creencias, la Confesión de Augsburgo, el culto centrado en la Palabra y los sacramentos, y sus ramas en América.",
     keywords: "iglesia luterana explicada, qué creen los luteranos, Confesión de Augsburgo protestante, diferencias ELCA y LCMS",
     readMinutes: 20,
     faq: [
@@ -32,7 +32,7 @@ export const DENOM_BATCH_1: FamilySpec[] = [
     slug: "tradicion-reformada-calvinista",
     title: "La tradición reformada o calvinista explicada",
     description:
-      "Calvino, la teología del pacto, las confesiones reformadas, la piedad y en qué se diferencian las iglesias reformadas de los luteranos y de los presbiterianos en su gobierno.",
+      "Tradición reformada y calvinista: Calvino, la teología del pacto, las confesiones reformadas y en qué se diferencia de luteranos y presbiterianos.",
     keywords: "iglesia reformada explicada, qué es el calvinismo, tradición calvinista protestante, teología del pacto básica",
     readMinutes: 20,
     faq: [
@@ -59,7 +59,7 @@ export const DENOM_BATCH_1: FamilySpec[] = [
     slug: "iglesia-presbiteriana-explicada",
     title: "La tradición de la Iglesia presbiteriana explicada",
     description:
-      "El gobierno por ancianos, la Confesión de Westminster, los presbiterios conexionales y cómo adoran y se gobiernan la PC(USA), la PCA y los presbiterianos del mundo, incluidos los de Latinoamérica.",
+      "Iglesia presbiteriana explicada: el gobierno por ancianos, la Confesión de Westminster, los presbiterios y cómo adoran la PC(USA), la PCA y otras.",
     keywords: "iglesia presbiteriana explicada, qué creen los presbiterianos, Confesión de Fe de Westminster, diferencias PCUSA y PCA",
     readMinutes: 19,
     faq: [
@@ -86,7 +86,7 @@ export const DENOM_BATCH_1: FamilySpec[] = [
     slug: "iglesia-bautista-explicada",
     title: "La tradición de la Iglesia bautista explicada",
     description:
-      "El bautismo de creyentes, el gobierno congregacional, la libertad religiosa, la vida bautista del sur de Estados Unidos y cómo predican el evangelio las iglesias bautistas en el mundo hispano.",
+      "Iglesia bautista explicada: bautismo de creyentes, gobierno congregacional, libertad religiosa y cómo predican el evangelio los bautistas hispanos.",
     keywords: "iglesia bautista explicada, qué creen los bautistas, bautismo de creyentes protestante, Convención Bautista del Sur resumen",
     readMinutes: 21,
     faq: [

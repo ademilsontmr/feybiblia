@@ -169,7 +169,7 @@ export const protestantismArticles: ProtestantArticle[] = [
     slug: "principales-denominaciones-protestantes",
     title: "Las principales denominaciones protestantes explicadas",
     description:
-      "Guía central al estilo Pew: 13 familias históricas, 4 movimientos de renovación, la tradición protestante históricamente negra e iglesias independientes; 19 guías completas.",
+      "Principales denominaciones protestantes: 13 familias históricas, 4 movimientos de renovación, la tradición negra e iglesias independientes, en 19 guías.",
     keywords:
       "tipos de protestantismo, denominaciones protestantes, clasificación de iglesias protestantes, principales denominaciones evangélicas explicadas",
     published: "2026-11-08",
@@ -581,7 +581,7 @@ export const protestantismArticles: ProtestantArticle[] = [
     slug: "que-es-el-protestantismo",
     title: "¿Qué es el protestantismo? Creencias e historia",
     description:
-      "Una introducción al cristianismo protestante: la Reforma, sus creencias centrales y en qué se diferencia de la enseñanza católica romana sobre la autoridad y la salvación.",
+      "Qué es el protestantismo: una introducción a la Reforma, sus creencias centrales y en qué se diferencia de la enseñanza católica sobre la salvación.",
     keywords:
       "qué es el protestantismo, significado de protestantismo, cómo comenzó el protestantismo, cuándo se fundó el protestantismo",
     published: "2026-02-01",

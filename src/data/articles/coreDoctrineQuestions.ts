@@ -17,7 +17,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     slug: "que-es-la-trinidad",
     title: "¿Qué es la Trinidad? Un solo Dios en tres personas",
     description:
-      "¿Qué es la Trinidad? Una guía protestante clara sobre un solo Dios en tres personas: la base bíblica, el Credo Niceno, el modalismo y el arrianismo, y por qué las analogías se quedan cortas.",
+      "¿Qué es la Trinidad? Una guía protestante clara: un solo Dios en tres personas, la base bíblica, el Credo Niceno y por qué las analogías se quedan cortas.",
     keywords:
       "qué es la Trinidad, la Trinidad explicada, un solo Dios en tres personas, está la Trinidad en la Biblia, Padre Hijo y Espíritu Santo",
     published: "2026-11-24",
@@ -180,7 +180,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     slug: "quien-es-el-espiritu-santo",
     title: "¿Quién es el Espíritu Santo? Persona, deidad y obra",
     description:
-      "¿Quién es el Espíritu Santo? Una guía protestante sobre la personalidad y la deidad del Espíritu, su obra en la salvación, en la Escritura y en la iglesia, y el debate sobre los dones.",
+      "¿Quién es el Espíritu Santo? Una guía protestante sobre su persona y deidad, su obra en la salvación, la Escritura y la iglesia, y el debate de los dones.",
     keywords:
       "quién es el Espíritu Santo, qué hace el Espíritu Santo, el Espíritu Santo es una persona, dones del Espíritu Santo, cesacionismo y continuismo",
     published: "2026-11-24",
@@ -323,7 +323,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     slug: "que-es-el-bautismo",
     title: "¿Qué es el bautismo? Significado y posturas protestantes",
     description:
-      "¿Qué es el bautismo? Su significado, bautismo de creyentes o de infantes, inmersión o aspersión, y en qué difieren las iglesias bautistas, reformadas, luteranas, anglicanas y metodistas.",
+      "¿Qué es el bautismo? Su significado, de creyentes o de infantes, inmersión o aspersión, y cómo lo entienden bautistas, reformados, luteranos y otros.",
     keywords:
       "qué es el bautismo, significado del bautismo, bautismo de niños o de creyentes, bautismo por inmersión o aspersión, el bautismo salva",
     published: "2026-11-24",
@@ -465,7 +465,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     slug: "que-es-el-cielo",
     title: "¿Qué es el cielo? Lo que enseña la Biblia",
     description:
-      "¿Cómo es el cielo? Lo que dice la Biblia sobre el cielo: estar con Cristo después de la muerte, el cuerpo de la resurrección y los cielos nuevos y la tierra nueva prometidos.",
+      "¿Qué es el cielo? Lo que dice la Biblia: estar con Cristo después de la muerte, el cuerpo de la resurrección y los cielos nuevos y la tierra nueva.",
     keywords:
       "qué es el cielo, cómo es el cielo, qué dice la Biblia sobre el cielo, cielos nuevos y tierra nueva, estado intermedio, nos reconoceremos en el cielo",
     published: "2026-11-24",
@@ -599,7 +599,7 @@ export const coreDoctrineArticles: ProtestantArticle[] = [
     slug: "el-rapto-y-los-ultimos-tiempos",
     title: "El rapto y los últimos tiempos: posturas protestantes",
     description:
-      "¿Qué es el rapto? Las posturas pre, media y postribulacionista, las tres posiciones sobre el milenio, el dispensacionalismo y aquello en lo que todos los protestantes ortodoxos coinciden.",
+      "¿Qué es el rapto? Las posturas pre, media y postribulacionista, las tres posiciones sobre el milenio, el dispensacionalismo y lo que todos comparten.",
     keywords:
       "el rapto y los últimos tiempos, qué es el rapto, rapto pretribulacional, premilenialismo y amilenialismo, dispensacionalismo explicado, segunda venida de Cristo",
     published: "2026-11-24",

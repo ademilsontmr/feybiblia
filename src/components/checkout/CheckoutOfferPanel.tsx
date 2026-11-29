@@ -2,7 +2,7 @@ import { CheckCircle2, Shield, Sparkles } from "lucide-react";
 import { STRIPE_FAITH_QUIZ } from "@/lib/stripeConfig";
 
 const INCLUDED = [
-  "Desglose completo de tu puntuación en los 6 pilares de la fe",
+  "Desglose completo de tu puntuación en los 5 pilares de la fe",
   "Fortalezas personales y oportunidades de crecimiento, con amabilidad",
   "Próximos pasos basados en la Escritura, adaptados a tus respuestas",
   "Guía en PDF descargable + plan de hábitos espirituales de 7 días",

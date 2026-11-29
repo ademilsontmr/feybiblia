@@ -27,9 +27,9 @@ export const PILLARS: Pillar[] = [
     navLabel: "Santa Biblia",
     navShort: "Biblia",
     badge: "Pilar principal",
-    seoTitle: "Santa Biblia en línea: 66 libros, versículos y estudio | Fe y Biblia",
+    seoTitle: "Santa Biblia en línea: los 66 libros y su estudio | Fe y Biblia",
     seoDescription:
-      "Lee y busca en la Biblia protestante (66 libros) en Reina-Valera 1909. Explicaciones de versículos, guías por capítulo y herramientas para conocer las Escrituras, de Génesis a Apocalipsis.",
+      "Lee y busca en la Biblia protestante (66 libros) en Reina-Valera 1909, con explicaciones de versículos, guías por capítulo y herramientas de estudio.",
     h1: "La Santa Biblia",
     intro:
       "Fe y Biblia se centra en Sola Scriptura: los 66 libros del canon protestante, organizados para leer, buscar y descubrir cada día. Lee capítulo por capítulo en línea, explora guías de estudio y forma hábitos que te mantengan en la Palabra de Dios.",
@@ -43,7 +43,7 @@ export const PILLARS: Pillar[] = [
     navShort: "Oraciones",
     seoTitle: "Oraciones cristianas para sanidad, paz y fortaleza | Fe y Biblia",
     seoDescription:
-      "Oraciones bíblicas para la ansiedad, la familia, la sanidad, la gratitud y la fortaleza espiritual. Aprende el Padre Nuestro y modelos de oración basados en las Escrituras.",
+      "Oraciones bíblicas para la ansiedad, la familia, la sanidad, la gratitud y la fortaleza. Aprende el Padre Nuestro y modelos de oración bíblicos.",
     h1: "Oraciones cristianas",
     intro:
       "Oraciones basadas en la Biblia: para sanidad, protección, familia, ansiedad, gratitud y una fe que necesita fortalecerse. Usa nuestras guías moldeadas por las Escrituras para la mañana, la noche y los momentos de crisis.",
@@ -67,7 +67,7 @@ export const PILLARS: Pillar[] = [
     path: "/estudio-biblico",
     navLabel: "Estudio bíblico",
     navShort: "Estudio bíblico",
-    seoTitle: "Guías de estudio bíblico por libro, tema y personaje | Fe y Biblia",
+    seoTitle: "Estudio bíblico por libro, tema y personaje | Fe y Biblia",
     seoDescription:
       "Recursos protestantes de estudio bíblico: resúmenes de libros, contexto por capítulo, personajes clave, estudios temáticos y preguntas de aplicación.",
     h1: "Estudio bíblico",
@@ -82,7 +82,7 @@ export const PILLARS: Pillar[] = [
     navShort: "Protestantismo",
     seoTitle: "Fe protestante, la Reforma y denominaciones | Fe y Biblia",
     seoDescription:
-      "El cristianismo protestante explicado: cronología de la Reforma, las Cinco Solas, la claridad del evangelio, denominaciones (bautista, luterana, metodista) y diferencias entre protestantes y católicos.",
+      "El cristianismo protestante explicado: la Reforma, las Cinco Solas, el evangelio, las denominaciones y las diferencias entre protestantes y católicos.",
     h1: "Protestantismo",
     intro:
       "Once guías a fondo sobre la Reforma, la Contrarreforma, la cronología de Martín Lutero, las denominaciones, las Cinco Solas, la claridad del evangelio y las preguntas entre protestantes y católicos, pensadas para los hispanohablantes.",

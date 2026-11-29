@@ -96,3 +96,24 @@ export function breadcrumbJsonLd(crumbs: { name: string; path: string }[]) {
     })),
   };
 }
+
+const PAGE_TYPES: Record<string, string> = {
+  "/acerca-de": "AboutPage",
+  "/contacto": "ContactPage",
+};
+
+/** Default WebPage node for pages without their own schema (about, contact, legal, donate, quiz). */
+export function webPageJsonLd({ title, description, path }: { title: string; description: string; path: string }) {
+  const clean = path.replace(/\/$/, "") || "/";
+  return {
+    "@context": "https://schema.org",
+    "@type": PAGE_TYPES[clean] ?? "WebPage",
+    "@id": `${absoluteUrl(linkTo(clean))}#webpage`,
+    url: absoluteUrl(linkTo(clean)),
+    name: title,
+    description,
+    inLanguage: "es",
+    isPartOf: { "@id": `${absoluteUrl("/")}#website` },
+    publisher: { "@id": `${absoluteUrl("/")}#organization` },
+  };
+}

@@ -11,7 +11,7 @@ export default function Contact() {
   return (
     <>
       <PageSEO
-        title="Contacto | Fe y Biblia"
+        title="Contacto: escríbenos tus preguntas | Fe y Biblia"
         description="Contacta al equipo de Fe y Biblia: preguntas sobre recursos bíblicos protestantes, oraciones, devocionales y guías de estudio."
         keywords={getStaticPageKeywords("/contacto")}
         path="/contacto"

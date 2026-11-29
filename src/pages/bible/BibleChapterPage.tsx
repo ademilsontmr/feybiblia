@@ -34,7 +34,7 @@ export default function BibleChapterPage() {
   return (
     <>
       <PageSEO
-        title={`${book.name} ${chapterNumber} — RV1909 | Fe y Biblia`}
+        title={`${book.name} ${chapterNumber} — Reina-Valera 1909 | Fe y Biblia`}
         description={`Lee ${book.name} capítulo ${chapterNumber} en línea en la Reina-Valera 1909 (canon protestante).`}
         path={bibleChapterPath(book.slug, chapterNumber)}
         keywords={bibleChapterPageKeywords(book, chapterNumber)}

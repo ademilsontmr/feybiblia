@@ -176,7 +176,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
     slug: "josue-1-9-significado",
     title: "Josué 1:9 significado: esfuérzate y sé valiente",
     description:
-      "Josué 1:9 explicado: el encargo de Dios a Josué junto al Jordán, por qué se repite el mandato, cómo la valentía descansa en la presencia de Dios y qué significa para los cristianos.",
+      "Josué 1:9 explicado: el encargo de Dios a Josué junto al Jordán, por qué repite el mandato y cómo la valentía descansa en la presencia de Dios.",
     keywords:
       "josué 1:9 significado, esfuérzate y sé valiente, josué 1 9 explicación, no temas ni desmayes porque jehová tu dios será contigo, josué 1:9 contexto",
     published: "2026-11-24",
@@ -335,7 +335,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
     slug: "romanos-8-28-significado",
     title: "Romanos 8:28 significado: todas las cosas les ayudan a bien",
     description:
-      "Romanos 8:28 explicado: qué significan «todas las cosas» y «a bien», para quién es la promesa, cómo la definen los versículos 29–39 y cómo sostenerla en el sufrimiento real.",
+      "Romanos 8:28 explicado: qué significan «todas las cosas» y «a bien», para quién es la promesa y cómo sostenerla en el sufrimiento real.",
     keywords:
       "romanos 8:28 significado, todas las cosas les ayudan a bien, romanos 8 28 explicación, a los que a dios aman conforme al propósito son llamados, romanos 8:28 contexto",
     published: "2026-11-24",

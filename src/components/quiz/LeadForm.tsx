@@ -23,14 +23,11 @@ export function LeadForm({ onSubmit, isSubmitting = false, normalizedScore }: Le
   const [phone, setPhone] = useState("");
   const [errors, setErrors] = useState<Partial<Record<keyof CustomerData, string>>>({});
 
+  /** International input: keep a leading "+", digits and single spaces (no US-only mask). */
   const formatPhone = (value: string) => {
-    const digits = value.replace(/\D/g, "").slice(0, 15);
-    if (digits.length <= 3) return digits;
-    if (digits.length <= 6) return `${digits.slice(0, 3)}-${digits.slice(3)}`;
-    if (digits.length <= 10) {
-      return `(${digits.slice(0, 3)}) ${digits.slice(3, 6)}-${digits.slice(6)}`;
-    }
-    return `+${digits.slice(0, digits.length - 10)} (${digits.slice(-10, -7)}) ${digits.slice(-7, -4)}-${digits.slice(-4)}`;
+    const plus = value.trim().startsWith("+") ? "+" : "";
+    const body = value.replace(/[^\d ]/g, "").replace(/\s+/g, " ").trimStart();
+    return (plus + body).slice(0, 20);
   };
 
   const validateEmail = (value: string): boolean => {
@@ -57,8 +54,8 @@ export function LeadForm({ onSubmit, isSubmitting = false, normalizedScore }: Le
     }
 
     const phoneDigits = phone.replace(/\D/g, "");
-    if (phoneDigits.length < 10) {
-      newErrors.phone = "Por favor, escribe un número de teléfono válido";
+    if (phoneDigits.length < 8 || phoneDigits.length > 15) {
+      newErrors.phone = "Escribe un número válido, con código de país (ej. +52 55 1234 5678)";
     }
 
     setErrors(newErrors);
@@ -150,7 +147,7 @@ export function LeadForm({ onSubmit, isSubmitting = false, normalizedScore }: Le
               <Input
                 id="phone"
                 type="tel"
-                placeholder="(555) 123-4567"
+                placeholder="+52 55 1234 5678"
                 value={phone}
                 onChange={handlePhoneChange}
                 maxLength={20}

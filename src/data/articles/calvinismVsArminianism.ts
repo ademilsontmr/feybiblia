@@ -5,7 +5,7 @@ export const calvinismVsArminianismArticle: ProtestantArticle = {
   slug: "calvinismo-vs-arminianismo",
   title: "Calvinismo vs. arminianismo: los 5 puntos comparados",
   description:
-    "Calvinismo y arminianismo lado a lado: TULIP frente a los cinco artículos remonstrantes, el Sínodo de Dort, los versículos clave, qué iglesias sostienen cada postura y lo que tienen en común.",
+    "Calvinismo vs. arminianismo: TULIP frente a los cinco artículos remonstrantes, el Sínodo de Dort, los versículos clave y lo que tienen en común.",
   keywords:
     "calvinismo vs arminianismo, diferencias entre calvinismo y arminianismo, qué es el arminianismo, cinco puntos del calvinismo, TULIP calvinismo",
   published: "2026-11-17",

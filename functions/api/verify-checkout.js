@@ -23,13 +23,14 @@ export async function onRequestGet(context) {
     );
     const data = await stripeRes.json();
     if (!stripeRes.ok) {
-      return json({ paid: false, error: (data.error && data.error.message) || "No se pudo verificar el pago." }, 502);
+      console.error("Stripe verify error", data.error);
+      return json({ paid: false, error: "No se pudo verificar el pago." }, 502);
     }
 
     const paid = data.payment_status === "paid" || data.status === "complete";
     return json({ paid });
   } catch (error) {
-    const message = error instanceof Error ? error.message : "No se pudo verificar el pago. Inténtalo de nuevo.";
-    return json({ paid: false, error: message }, 500);
+    console.error(error);
+    return json({ paid: false, error: "No se pudo verificar el pago. Inténtalo de nuevo." }, 500);
   }
 }

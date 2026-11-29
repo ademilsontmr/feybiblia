@@ -17,7 +17,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
     slug: "2-timoteo-1-7-significado",
     title: "2 Timoteo 1:7 significado: no nos ha dado Dios espíritu de temor",
     description:
-      "2 Timoteo 1:7 explicado: la carta de Pablo desde la prisión a un Timoteo tímido, qué significan fortaleza, amor y templanza, y por qué el versículo habla de valor para el evangelio.",
+      "2 Timoteo 1:7 explicado: la carta de Pablo desde la prisión a un Timoteo tímido y qué significan fortaleza, amor y templanza para el valor en el evangelio.",
     keywords:
       "2 timoteo 1:7 significado, no nos ha dado dios espíritu de temor, espíritu de poder amor y dominio propio, 2 timoteo 1 7 explicación",
     published: "2026-11-24",
@@ -175,7 +175,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
     slug: "mateo-11-28-30-significado",
     title: "Mateo 11:28–30 significado: venid a mí y yo os haré descansar",
     description:
-      "Mateo 11:28–30 explicado: quiénes son los trabajados y cargados, qué significa el yugo de Jesús, por qué su carga es ligera y en qué se diferencia su descanso de un simple relajo.",
+      "Mateo 11:28–30 explicado: quiénes son los trabajados y cargados, qué es el yugo de Jesús, por qué su carga es ligera y cómo es su verdadero descanso.",
     keywords:
       "mateo 11:28-30 significado, venid a mí todos los que estáis trabajados y cargados, mi yugo es fácil y ligera mi carga, mateo 11 28 explicación",
     published: "2026-11-24",
@@ -337,7 +337,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
     slug: "hebreos-11-1-significado",
     title: "Hebreos 11:1 significado: la fe es la sustancia de lo que se espera",
     description:
-      "Hebreos 11:1 explicado: por qué la fe es sustancia y demostración, cómo el versículo abre la galería de la fe y por qué la fe bíblica es confianza en Dios y no un simple deseo.",
+      "Hebreos 11:1 explicado: la fe como sustancia y demostración, la puerta a la galería de la fe y por qué la fe bíblica es confianza en Dios, no un deseo.",
     keywords:
       "hebreos 11:1 significado, es pues la fe la sustancia de las cosas que se esperan, la fe es la certeza de lo que se espera, hebreos 11 1 explicación, definición bíblica de la fe",
     published: "2026-11-24",
@@ -495,7 +495,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
     slug: "romanos-12-2-significado",
     title: "Romanos 12:2 significado: la renovación de vuestro entendimiento",
     description:
-      "Romanos 12:2 explicado: qué significa no conformarse a este siglo, cómo Dios nos transforma renovando nuestro entendimiento y cómo experimentar su voluntad buena, agradable y perfecta.",
+      "Romanos 12:2 explicado: no conformarse a este siglo, ser transformado por la renovación del entendimiento y conocer la voluntad buena y perfecta de Dios.",
     keywords:
       "romanos 12:2 significado, no os conforméis a este siglo, transformaos por medio de la renovación de vuestro entendimiento, romanos 12 2 explicación",
     published: "2026-11-24",
@@ -645,7 +645,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
     slug: "filipenses-4-19-significado",
     title: "Filipenses 4:19 significado: mi Dios suplirá todo lo que os falta",
     description:
-      "Filipenses 4:19 en su contexto: un agradecimiento por la ofrenda de los filipenses, qué significa «todo lo que os falta» y por qué la promesa habla del cuidado de Dios, no de la teología de la prosperidad.",
+      "Filipenses 4:19 en contexto: la gratitud por la ofrenda filipense, qué es «todo lo que os falta» y por qué habla del cuidado de Dios, no de prosperidad.",
     keywords:
       "filipenses 4:19 significado, mi dios pues suplirá todo lo que os falta, filipenses 4 19 contexto, dios suplirá conforme a sus riquezas en gloria",
     published: "2026-11-24",

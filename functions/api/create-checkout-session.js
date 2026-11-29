@@ -58,13 +58,13 @@ export async function onRequestPost(context) {
 
     const data = await stripeRes.json();
     if (!stripeRes.ok || !data.url) {
-      const message = (data.error && data.error.message) || "No se pudo iniciar el pago con Stripe.";
-      return json({ error: message }, 502);
+      console.error("Stripe checkout error", data.error);
+      return json({ error: "No se pudo iniciar el pago con Stripe. Inténtalo de nuevo." }, 502);
     }
 
     return json({ url: data.url });
   } catch (error) {
-    const message = error instanceof Error ? error.message : "No se pudo procesar el pago. Inténtalo de nuevo.";
-    return json({ error: message }, 500);
+    console.error(error);
+    return json({ error: "No se pudo procesar el pago. Inténtalo de nuevo." }, 500);
   }
 }

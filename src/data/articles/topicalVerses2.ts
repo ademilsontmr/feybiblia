@@ -11,7 +11,7 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
     slug: "versiculos-biblicos-de-animo",
     title: "Versículos bíblicos de ánimo para cuando estás cansado",
     description:
-      "Versículos de la Biblia para darte ánimo cuando te sientes agotado, y versículos para animar a otros, citados de la Reina-Valera 1909 con contexto protestante sencillo y una oración.",
+      "Versículos de la Biblia para darte ánimo cuando te sientes agotado y para animar a otros, en Reina-Valera 1909, con contexto sencillo y una oración.",
     keywords:
       "versículos bíblicos de ánimo, versículos para animar, versículos para animar a un amigo, textos bíblicos para el desánimo, animaos unos a otros Biblia",
     published: "2026-11-24",
@@ -189,7 +189,7 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
     slug: "versiculos-biblicos-sobre-la-paz",
     title: "Versículos bíblicos sobre la paz: con Dios y con los demás",
     description:
-      "Versículos de la Biblia sobre la paz con Dios, la paz que Cristo da, la paz para las noches de insomnio y la reconciliación con otros, citados de la Reina-Valera 1909 con contexto protestante.",
+      "Versículos de la Biblia sobre la paz con Dios, la paz de Cristo, la paz para noches de insomnio y la reconciliación, en Reina-Valera 1909.",
     keywords:
       "versículos bíblicos sobre la paz, textos bíblicos de paz, versículos de la paz de Dios, versículos para la paz mental, bienaventurados los pacificadores",
     published: "2026-11-24",
@@ -379,7 +379,7 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
     slug: "versiculos-biblicos-sobre-la-fe",
     title: "Versículos bíblicos sobre la fe: confiar plenamente en Dios",
     description:
-      "Versículos de la Biblia sobre la fe: qué es la fe, la fe que salva, la fe en medio de la duda y la fe que obra, citados de la Reina-Valera 1909 con una explicación protestante clara y una oración.",
+      "Versículos de la Biblia sobre la fe: qué es, la fe que salva, la fe en la duda y la fe que obra, en Reina-Valera 1909 con explicación y oración.",
     keywords:
       "versículos bíblicos sobre la fe, textos bíblicos sobre la fe, versículos de fe, versículos sobre confiar en Dios, versículos de fe en tiempos difíciles",
     published: "2026-11-24",

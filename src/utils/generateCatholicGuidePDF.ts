@@ -768,7 +768,7 @@ export function buildProtestantGuideDoc(data: GuideData) {
 
 export const generateProtestantGuidePDF = (data: GuideData) => {
   const doc = buildProtestantGuideDoc(data);
-  const firstName = (data.userName.split(" ")[0] || "Amigo").replace(/[^\w-]+/g, "");
+  const firstName = (data.userName.split(" ")[0] || "Amigo").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^\w-]+/g, "");
   doc.save(`Guia-Fe-y-Biblia-${firstName}.pdf`);
 };
 

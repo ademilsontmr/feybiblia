@@ -51,13 +51,13 @@ export async function onRequestPost(context) {
 
     const data = await stripeRes.json();
     if (!stripeRes.ok || !data.url) {
-      const message = (data.error && data.error.message) || "No se pudo iniciar la donación con Stripe.";
-      return json({ error: message }, 502);
+      console.error("Stripe donation error", data.error);
+      return json({ error: "No se pudo iniciar la donación con Stripe." }, 502);
     }
 
     return json({ url: data.url });
   } catch (error) {
-    const message = error instanceof Error ? error.message : "No se pudo procesar la donación. Inténtalo de nuevo.";
-    return json({ error: message }, 500);
+    console.error(error);
+    return json({ error: "No se pudo procesar la donación. Inténtalo de nuevo." }, 500);
   }
 }

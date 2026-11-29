@@ -27,7 +27,7 @@ import {
   withCatholicContext,
 } from "@/lib/articleEeat";
 import NotFound from "@/pages/NotFound";
-import { absoluteUrl } from "@/lib/site";
+import { absoluteUrl, withBrand } from "@/lib/site";
 import { PROTESTANT_DENOMINATIONS_HUB_SLUG } from "@/lib/protestantDenominationsNav";
 import {
   ProtestantDenominationsHub,
@@ -86,7 +86,7 @@ export default function ProtestantArticlePage() {
   return (
     <>
       <PageSEO
-        title={`${article.title} | Fe y Biblia`}
+        title={withBrand(article.title)}
         description={article.description}
         keywords={article.keywords}
         path={path}

@@ -33,8 +33,16 @@ const PaymentSuccessPage = () => {
         return;
       }
 
-      const res = await fetch(`/api/verify-checkout?session_id=${encodeURIComponent(sessionId)}`);
-      const data = (await res.json()) as { paid?: boolean; error?: string };
+      let res: Response;
+      let data: { paid?: boolean; error?: string } = {};
+      try {
+        res = await fetch(`/api/verify-checkout?session_id=${encodeURIComponent(sessionId)}`);
+        data = (await res.json().catch(() => ({}))) as { paid?: boolean; error?: string };
+      } catch {
+        setPaymentError("No se pudo verificar el pago. Revisa tu conexión e inténtalo de nuevo.");
+        setReady(true);
+        return;
+      }
       if (!res.ok || !data.paid) {
         setPaymentError(data.error || "El pago aún no está confirmado.");
         setReady(true);

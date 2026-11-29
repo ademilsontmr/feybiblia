@@ -115,7 +115,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
     slug: "mensajes-biblicos-semanales-para-la-vida",
     title: "Temas bíblicos semanales para la vida diaria",
     description:
-      "Siete temas centrados en el evangelio (gracia, santidad, oración, iglesia, trabajo, sufrimiento y esperanza) para organizar tu semana devocional. Lee gratis en Fe y Biblia.",
+      "Mensajes bíblicos semanales: siete temas del evangelio (gracia, santidad, oración, iglesia, trabajo, sufrimiento y esperanza) para tu semana devocional.",
     keywords: "temas devocionales semanales, mensajes bíblicos para la vida, temas para devocionales cristianos",
     published: "2026-11-08",
     updated: "2026-11-09",

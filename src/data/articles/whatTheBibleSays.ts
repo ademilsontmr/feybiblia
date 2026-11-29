@@ -157,7 +157,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
     slug: "que-dice-la-biblia-sobre-el-divorcio",
     title: "¿Qué dice la Biblia sobre el divorcio?",
     description:
-      "Lo que la Biblia dice sobre el divorcio: Malaquías 2, Mateo 19 y 1 Corintios 7, y las posturas protestantes sobre el adulterio, el abandono, las segundas nupcias, el abuso y la gracia.",
+      "Qué dice la Biblia sobre el divorcio: Malaquías 2, Mateo 19, 1 Corintios 7 y las posturas protestantes sobre adulterio, abandono, nuevas nupcias y abuso.",
     keywords:
       "qué dice la Biblia sobre el divorcio, causas bíblicas de divorcio, divorcio y nuevo matrimonio en la Biblia, Mateo 19 divorcio, es pecado divorciarse",
     published: "2026-11-24",
@@ -315,7 +315,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
     slug: "que-dice-la-biblia-sobre-el-alcohol",
     title: "¿Qué dice la Biblia sobre el alcohol?",
     description:
-      "¿Beber alcohol es pecado? El vino en las Escrituras, las advertencias contra la embriaguez, la libertad cristiana, la abstinencia metodista y bautista, y ayuda ante la adicción.",
+      "¿Beber alcohol es pecado? El vino en la Escritura, las advertencias contra la embriaguez, la libertad cristiana, la abstinencia y ayuda ante la adicción.",
     keywords:
       "qué dice la Biblia sobre el alcohol, es pecado tomar alcohol, versículos bíblicos sobre beber vino, la borrachera en la Biblia, los cristianos y el alcohol",
     published: "2026-11-24",
@@ -458,7 +458,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
     slug: "que-dice-la-biblia-sobre-el-diezmo",
     title: "¿Qué dice la Biblia sobre el diezmo?",
     description:
-      "¿Están obligados los cristianos a diezmar el 10 %? El diezmo del Antiguo Testamento, la generosidad del Nuevo Testamento en 2 Corintios 8–9, las distintas posturas y advertencias sobre el evangelio de la prosperidad.",
+      "¿Deben los cristianos diezmar el 10 %? El diezmo del AT, la generosidad de 2 Corintios 8–9, las distintas posturas y el evangelio de la prosperidad.",
     keywords:
       "qué dice la Biblia sobre el diezmo, es bíblico diezmar, los cristianos deben dar el 10 por ciento, Malaquías 3:10 diezmo, las ofrendas en el Nuevo Testamento",
     published: "2026-11-24",

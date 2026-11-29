@@ -11,7 +11,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
     slug: "versiculos-biblicos-cortos",
     title: "Versículos bíblicos cortos para memorizar, agrupados por tema",
     description:
-      "Versículos de la Biblia cortos y poderosos que puedes memorizar en un minuto, agrupados por evangelio, oración, carácter y esperanza, citados de la Reina-Valera 1909 con breves notas protestantes.",
+      "Versículos de la Biblia cortos y poderosos para memorizar en un minuto, por tema: evangelio, oración, carácter y esperanza, en Reina-Valera 1909.",
     keywords:
       "versículos bíblicos cortos, citas bíblicas cortas, versículos cortos y poderosos, versículos cortos para memorizar, frases bíblicas de una línea",
     published: "2026-11-24",
@@ -217,7 +217,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
     slug: "versiculos-biblicos-de-gratitud",
     title: "Versículos bíblicos sobre la gratitud y el agradecimiento",
     description:
-      "Versículos de la Biblia sobre la gratitud para el Día de Acción de Gracias y para cada día: el Salmo 100, el leproso que regresó y dar gracias en todo, citados de la Reina-Valera 1909.",
+      "Versículos de la Biblia sobre la gratitud para Acción de Gracias y cada día: el Salmo 100, el leproso que regresó y dar gracias en todo, en RV1909.",
     keywords:
       "versículos bíblicos de gratitud, versículos sobre el agradecimiento, versículos para el Día de Acción de Gracias, la Biblia sobre dar gracias, citas bíblicas de agradecimiento a Dios",
     published: "2026-11-24",
@@ -413,7 +413,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
     slug: "versiculos-biblicos-sobre-el-miedo",
     title: "Versículos bíblicos sobre el miedo: cuando Dios dice «no temas»",
     description:
-      "Versículos de la Biblia sobre el miedo y el valor: las promesas de «no temas» de Génesis a Apocalipsis, el temor del hombre y el temor de Jehová, citados de la Reina-Valera 1909 con su contexto.",
+      "Versículos de la Biblia sobre el miedo y el valor: los «no temas» de Génesis a Apocalipsis y el temor de Jehová, en Reina-Valera 1909 con contexto.",
     keywords:
       "versículos bíblicos sobre el miedo, versículos de no temas, la Biblia sobre el miedo y el valor, versículos para no tener miedo, cómo vencer el miedo según la Biblia",
     published: "2026-11-24",
@@ -619,7 +619,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
     slug: "versiculos-biblicos-para-mujeres",
     title: "Versículos bíblicos para mujeres: identidad, fortaleza y esperanza",
     description:
-      "Versículos de la Biblia para mujeres sobre la identidad en Cristo, el valor, la sabiduría y el servicio fiel, a partir de Ana, Rut, Ester, María y otras, citados de la Reina-Valera 1909.",
+      "Versículos de la Biblia para mujeres sobre identidad en Cristo, valor, sabiduría y servicio, a partir de Ana, Rut, Ester y María, en Reina-Valera 1909.",
     keywords:
       "versículos bíblicos para mujeres, la Biblia para mujeres, versículos de aliento para mujeres, mujeres de la Biblia versículos, versículos sobre mujeres de fe",
     published: "2026-11-24",

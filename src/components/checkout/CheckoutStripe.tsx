@@ -41,7 +41,7 @@ export function CheckoutStripe({ customerData, normalizedScore }: CheckoutStripe
       try {
         data = raw ? (JSON.parse(raw) as { url?: string; error?: string }) : {};
       } catch {
-        throw new Error(raw.trim().slice(0, 180) || `No se pudo completar el pago (${res.status}).`);
+        throw new Error(`No se pudo completar el pago (${res.status}).`);
       }
       if (!res.ok || !data.url) {
         throw new Error(data.error || "No se pudo abrir el pago de Stripe.");
@@ -49,7 +49,12 @@ export function CheckoutStripe({ customerData, normalizedScore }: CheckoutStripe
       window.location.href = data.url;
     } catch (e) {
       console.error(e);
-      const msg = e instanceof Error ? e.message : "No se pudo completar el pago.";
+      // Browser network errors ("Failed to fetch", "Load failed") are English: show Spanish copy instead.
+      const raw = e instanceof Error ? e.message : "";
+      const msg =
+        raw && !/fetch|network|load failed/i.test(raw)
+          ? raw
+          : "No se pudo completar el pago. Revisa tu conexión e inténtalo de nuevo.";
       setError(msg);
       toast.error(msg);
       setLoading(false);

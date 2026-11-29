@@ -1,5 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { SITE_NAME, absoluteUrl } from "@/lib/site";
+import { webPageJsonLd } from "@/lib/structuredData";
 
 export { organizationJsonLd, articleJsonLd, faqPageJsonLd, breadcrumbJsonLd } from "@/lib/structuredData";
 
@@ -23,6 +24,7 @@ export function PageSEO({
   ogType = "website",
 }: PageSEOProps) {
   const url = absoluteUrl(path);
+  const schema = jsonLd ?? (noindex ? undefined : webPageJsonLd({ title, description, path }));
 
   return (
     <Helmet>
@@ -47,8 +49,8 @@ export function PageSEO({
       <meta name="twitter:card" content="summary" />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
-      {jsonLd &&
-        (Array.isArray(jsonLd) ? jsonLd : [jsonLd]).map((item, index) => (
+      {schema &&
+        (Array.isArray(schema) ? schema : [schema]).map((item, index) => (
           <script key={index} type="application/ld+json">
             {JSON.stringify(item)}
           </script>

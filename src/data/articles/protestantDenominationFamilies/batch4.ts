@@ -32,7 +32,7 @@ export const DENOM_BATCH_4: FamilySpec[] = [
     slug: "movimiento-de-santidad-nazareno",
     title: "El movimiento de santidad explicado",
     description:
-      "Un avivamiento histórico de santidad, no una familia aparte de la Reforma. La santificación completa, los cuerpos nazarenos y wesleyanos, y sus raíces en los campamentos de avivamiento.",
+      "Movimiento de santidad y nazarenos: un avivamiento histórico, no una familia aparte de la Reforma; la santificación completa y sus raíces wesleyanas.",
     keywords: "movimiento de santidad explicado, creencias de la Iglesia del Nazareno, santidad wesleyana protestante, enseñanza de la santificación completa",
     readMinutes: 19,
     faq: [
@@ -59,7 +59,7 @@ export const DENOM_BATCH_4: FamilySpec[] = [
     slug: "movimiento-carismatico-protestante",
     title: "El movimiento carismático en el protestantismo explicado",
     description:
-      "La renovación del Espíritu en las iglesias históricas en los años sesenta, la Tercera Ola, la influencia de La Viña y cómo lo carismático cruza las fronteras denominacionales.",
+      "Movimiento carismático protestante: la renovación del Espíritu en las iglesias históricas en los sesenta, la Tercera Ola, La Viña y su alcance actual.",
     keywords: "movimiento carismático protestante, renovación carismática explicada, Tercera Ola pentecostal, dones del Espíritu en iglesias históricas",
     readMinutes: 18,
     faq: [
@@ -86,7 +86,7 @@ export const DENOM_BATCH_4: FamilySpec[] = [
     slug: "neopentecostalismo-explicado",
     title: "Las redes neopentecostales explicadas",
     description:
-      "Megaiglesias independientes, grupos celulares, debates sobre la prosperidad, redes neocarismáticas latinoamericanas y africanas, y criterios teológicos de evaluación.",
+      "Neopentecostalismo explicado: megaiglesias independientes, grupos celulares, debates sobre la prosperidad, redes latinoamericanas y criterios bíblicos.",
     keywords: "neopentecostalismo explicado, iglesias neocarismáticas protestantes, crítica al evangelio de la prosperidad, megaiglesias del Sur Global",
     readMinutes: 20,
     faq: [

@@ -80,7 +80,7 @@ export const DENOM_BATCH_2: FamilySpec[] = [
     slug: "iglesia-congregacional-explicada",
     title: "La tradición de la iglesia congregacional explicada",
     description:
-      "La autonomía de los peregrinos y puritanos, los pactos de iglesia congregacionales, la herencia de la UCC y las misiones congregacionales evangélicas que continúan hoy.",
+      "Iglesia congregacional explicada: la autonomía de peregrinos y puritanos, los pactos de iglesia, la herencia de la UCC y las misiones evangélicas de hoy.",
     keywords: "iglesia congregacional explicada, congregacionalismo protestante, gobierno eclesiástico de los peregrinos, autonomía de la iglesia local",
     readMinutes: 18,
     faq: [

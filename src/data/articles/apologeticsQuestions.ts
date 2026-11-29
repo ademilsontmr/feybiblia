@@ -17,7 +17,7 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
     slug: "por-que-dios-permite-el-sufrimiento",
     title: "¿Por qué Dios permite el sufrimiento? Una respuesta cristiana",
     description:
-      "¿Por qué Dios permite el sufrimiento y el mal? Una respuesta protestante clara: el libre albedrío, un mundo caído, Job, el lamento, la cruz y la esperanza de un mundo sin lágrimas.",
+      "¿Por qué Dios permite el sufrimiento? Una respuesta protestante clara: el libre albedrío, un mundo caído, Job, el lamento, la cruz y la esperanza.",
     keywords:
       "por qué Dios permite el sufrimiento, el problema del mal cristianismo, por qué Dios permite que pasen cosas malas, dónde está Dios en el sufrimiento",
     published: "2026-11-24",
@@ -160,7 +160,7 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
     slug: "existe-dios",
     title: "¿Existe Dios? Evidencias y razones para creer",
     description:
-      "¿Existe Dios? Los principales argumentos a favor de Dios —el comienzo del universo, el ajuste fino, la moral y la resurrección de Jesús— explicados con claridad desde una perspectiva cristiana.",
+      "¿Existe Dios? Los principales argumentos: el comienzo del universo, el ajuste fino, la moral y la resurrección de Jesús, explicados con claridad.",
     keywords:
       "existe Dios, Dios es real, argumentos de la existencia de Dios, pruebas de que Dios existe",
     published: "2026-11-24",
@@ -289,7 +289,7 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
     slug: "es-jesus-dios",
     title: "¿Es Jesús Dios? Lo que enseñan la Biblia y la Iglesia",
     description:
-      "¿Es Jesús Dios? Lo que Jesús afirmó, lo que escribieron los apóstoles, Juan 1 y Juan 20, el Credo Niceno y Calcedonia, y por qué la deidad de Cristo importa para la salvación.",
+      "¿Es Jesús Dios? Lo que Jesús afirmó, lo que enseñaron los apóstoles, Juan 1 y 20, Nicea y Calcedonia, y por qué su deidad importa para la salvación.",
     keywords:
       "Jesús es Dios, Jesús dijo que era Dios, la deidad de Cristo, Jesús es Dios o el Hijo de Dios",
     published: "2026-11-24",
@@ -412,7 +412,7 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
     slug: "es-confiable-la-biblia",
     title: "¿Es confiable la Biblia? Manuscritos e historia",
     description:
-      "¿Es confiable la Biblia? La evidencia de los manuscritos, los rollos del mar Muerto, la arqueología, el testimonio de testigos oculares y cómo entienden los protestantes la veracidad de la Escritura.",
+      "¿Es confiable la Biblia? Manuscritos, rollos del mar Muerto, arqueología, testigos oculares y cómo entienden los protestantes la veracidad de la Escritura.",
     keywords:
       "es confiable la Biblia, es verdad la Biblia, manuscritos de la Biblia evidencia, confiabilidad histórica de la Biblia",
     published: "2026-11-24",

@@ -55,7 +55,7 @@ export const DENOM_BATCH_3: FamilySpec[] = [
     slug: "movimiento-de-restauracion-iglesias-de-cristo",
     title: "Las Iglesias de Cristo del movimiento de Restauración explicadas",
     description:
-      "El movimiento Stone-Campbell, la restauración de los patrones de la iglesia del Nuevo Testamento, el culto a capela y en qué se diferencian las Iglesias de Cristo y las Iglesias Cristianas.",
+      "Movimiento de Restauración e Iglesias de Cristo: Stone-Campbell, el modelo de la iglesia del Nuevo Testamento, el culto a capela y sus diferencias.",
     keywords: "movimiento de Restauración qué es, Iglesias de Cristo creencias, Stone y Campbell protestantes, Discípulos de Cristo historia",
     readMinutes: 19,
     faq: [
@@ -80,7 +80,7 @@ export const DENOM_BATCH_3: FamilySpec[] = [
     slug: "iglesia-adventista-del-septimo-dia",
     title: "La tradición adventista del séptimo día explicada",
     description:
-      "La observancia del sábado, la esperanza del Advenimiento, el papel de Elena G. de White, el ministerio de salud y cómo se relacionan hoy los adventistas con la familia protestante.",
+      "Iglesia Adventista del Séptimo Día: el sábado, la esperanza del Advenimiento, Elena G. de White, el ministerio de salud y su lugar entre los protestantes.",
     keywords: "adventistas del séptimo día creencias, tradición adventista protestante, iglesia que guarda el sábado, Elena G. de White papel",
     readMinutes: 20,
     faq: [

@@ -191,7 +191,7 @@ export const greatChapterArticles: ProtestantArticle[] = [
     slug: "la-mujer-de-proverbios-31",
     title: "La mujer de Proverbios 31: significado de la mujer virtuosa",
     description:
-      "¿Quién es la mujer de Proverbios 31? La mujer fuerte y virtuosa explicada: el poema acróstico, la sabiduría en la vida diaria, por qué no es una lista de tareas y lecciones para mujeres y hombres.",
+      "¿Quién es la mujer de Proverbios 31? La mujer virtuosa explicada: el poema acróstico, la sabiduría diaria y por qué no es una lista de tareas.",
     keywords:
       "mujer de Proverbios 31, Proverbios 31 significado, mujer virtuosa, Proverbios 31:10-31 explicado, mujer virtuosa en la Biblia, mujer fuerte quién la hallará",
     published: "2026-11-24",
@@ -354,7 +354,7 @@ export const greatChapterArticles: ProtestantArticle[] = [
     slug: "eclesiastes-3-significado",
     title: "Eclesiastés 3 significado: todo tiene su tiempo",
     description:
-      "Eclesiastés 3 significado: «todo tiene su tiempo» en los versículos 1–8, la eternidad puesta en nuestro corazón, por qué se lee en los funerales y qué quiere enseñarnos el Predicador.",
+      "Eclesiastés 3 significado: «todo tiene su tiempo» (vv. 1–8), la eternidad en nuestro corazón, por qué se lee en funerales y qué enseña el Predicador.",
     keywords:
       "Eclesiastés 3 significado, todo tiene su tiempo, hay un tiempo para todo, eternidad en el corazón, Eclesiastés 3:11 significado",
     published: "2026-11-24",
@@ -520,7 +520,7 @@ export const greatChapterArticles: ProtestantArticle[] = [
     slug: "salmo-139-significado",
     title: "Salmo 139 significado: formidables, maravillosas son tus obras",
     description:
-      "Salmo 139 significado: Dios te conoce por completo, está presente en todas partes, te formó en el vientre, y por qué David ora los difíciles versículos 19–22 antes de «Examíname, oh Dios».",
+      "Salmo 139 significado: Dios te conoce por completo, está en todas partes y te formó en el vientre; y por qué David ora los duros versículos 19–22.",
     keywords:
       "Salmo 139 significado, formidables maravillosas son tus obras, Salmo 139 explicado, examíname oh Dios, Salmo 139:13-14, me formaste en el vientre de mi madre",
     published: "2026-11-24",
