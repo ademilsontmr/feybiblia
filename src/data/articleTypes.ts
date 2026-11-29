@@ -7,6 +7,22 @@ export type ContentBlock =
   | { type: "h3"; text: string }
   | { type: "ul"; items: string[] };
 
+/** Subject of a biography article; emitted as a schema.org Person in the Article's `about`. */
+export type ArticlePerson = {
+  name: string;
+  alternateName?: string[];
+  /** ISO date or year, e.g. "1509-07-10" or "1509". */
+  birthDate?: string;
+  deathDate?: string;
+  birthPlace?: string;
+  deathPlace?: string;
+  nationality?: string;
+  /** Short role, e.g. "Reformador protestante". */
+  jobTitle?: string;
+  /** Authoritative profile URLs (Wikipedia es/en, Wikidata, Britannica). */
+  sameAs?: string[];
+};
+
 export type ProtestantArticle = {
   pillar: PillarId;
   slug: string;
@@ -22,6 +38,8 @@ export type ProtestantArticle = {
   blocks: ContentBlock[];
   sources?: { label: string; url: string }[];
   faq?: { q: string; a: string }[];
+  /** Set on biographies: the person the article is about. */
+  person?: ArticlePerson;
 };
 
 /** Light article record shipped to every page (no body, FAQ, or sources). `readMinutes` is computed from the body. */

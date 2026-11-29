@@ -89,6 +89,7 @@ export function prerenderArticle(article: ProtestantArticle): { head: PrerenderH
       dateModified: updated,
       section: pillar?.navLabel,
       keywords: article.keywords,
+      person: article.person,
     }),
     faqPageJsonLd(faq),
   ];

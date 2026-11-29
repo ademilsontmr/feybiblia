@@ -1,3 +1,4 @@
+import type { ArticlePerson } from "@/data/articleTypes";
 import { SITE_EMAIL, SITE_NAME, absoluteUrl, linkTo } from "@/lib/site";
 import { ogImageFor } from "@/lib/ogImage";
 
@@ -73,6 +74,7 @@ export function articleJsonLd({
   dateModified,
   section,
   keywords,
+  person,
 }: {
   headline: string;
   description: string;
@@ -81,6 +83,7 @@ export function articleJsonLd({
   dateModified?: string;
   section?: string;
   keywords?: string;
+  person?: ArticlePerson;
 }) {
   const url = absoluteUrl(path);
   return {
@@ -99,6 +102,7 @@ export function articleJsonLd({
     isPartOf: { "@id": WEBSITE_ID() },
     ...(section && { articleSection: section }),
     ...(keywords && { keywords }),
+    ...(person && { about: personJsonLd(person) }),
     inLanguage: "es",
     isAccessibleForFree: true,
   };
@@ -205,6 +209,22 @@ export function breadcrumbJsonLd(crumbs: { name: string; path: string }[]) {
       name: c.name,
       item: absoluteUrl(linkTo(c.path)),
     })),
+  };
+}
+
+/** schema.org Person for the subject of a biography. */
+export function personJsonLd(p: ArticlePerson) {
+  return {
+    "@type": "Person",
+    name: p.name,
+    ...(p.alternateName?.length && { alternateName: p.alternateName }),
+    ...(p.birthDate && { birthDate: p.birthDate }),
+    ...(p.deathDate && { deathDate: p.deathDate }),
+    ...(p.birthPlace && { birthPlace: { "@type": "Place", name: p.birthPlace } }),
+    ...(p.deathPlace && { deathPlace: { "@type": "Place", name: p.deathPlace } }),
+    ...(p.nationality && { nationality: p.nationality }),
+    ...(p.jobTitle && { jobTitle: p.jobTitle }),
+    ...(p.sameAs?.length && { sameAs: p.sameAs }),
   };
 }
 

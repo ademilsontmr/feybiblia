@@ -68,6 +68,7 @@ export default function ProtestantArticlePage() {
       dateModified: updated,
       section: pillarMeta.navLabel,
       keywords: article.keywords,
+      person: full?.person,
     }),
     breadcrumbJsonLd([
       { name: "Inicio", path: "/" },

@@ -41,6 +41,9 @@ import { dialogoCatolicoArticles } from "./articles/dialogoCatolico";
 import { evangelicosPorPaisArticles } from "./articles/evangelicosPorPais";
 import { evangelicosPorPais2Articles } from "./articles/evangelicosPorPais2";
 import { evangelicosPorPais3Articles } from "./articles/evangelicosPorPais3";
+import { biografiasReformaArticles } from "./articles/biografiasReforma";
+import { biografiasAvivamientoArticles } from "./articles/biografiasAvivamiento";
+import { biografiasModernasArticles } from "./articles/biografiasModernas";
 import { assertNoDuplicateBodies } from "../lib/assertUniqueArticleBodies";
 import { assertUniqueArticleKeywords } from "../lib/assertUniqueArticleKeywords";
 
@@ -122,6 +125,9 @@ const BASE_ARTICLES: ProtestantArticle[] = [
   ...evangelicosPorPaisArticles,
   ...evangelicosPorPais2Articles,
   ...evangelicosPorPais3Articles,
+  ...biografiasReformaArticles,
+  ...biografiasAvivamientoArticles,
+  ...biografiasModernasArticles,
 ];
 
 export const PROTESTANT_ARTICLES: ProtestantArticle[] = attachArticleDepth(
