@@ -10,21 +10,21 @@ import { escapeHtml } from "./escape";
 type Crumb = { name: string; path: string };
 
 const NAV_LINKS: Crumb[] = [
-  { name: "Home", path: "/" },
+  { name: "Inicio", path: "/" },
   ...PILLARS.map((p) => ({ name: p.navLabel, path: p.path })),
-  { name: "Bible Verses", path: "/bible-verses" },
+  { name: "Versículos bíblicos", path: "/versiculos-biblicos" },
   { name: "Blog", path: "/blog" },
-  { name: "Faith Quiz", path: "/quiz" },
+  { name: "Test de fe", path: "/test" },
 ];
 
 const FOOTER_LINKS: Crumb[] = [
-  { name: "Verse of the Day", path: "/daily-verse" },
-  { name: "Random Bible Verse", path: "/random-bible-verse" },
-  { name: "About", path: "/about" },
-  { name: "Contact", path: "/contact" },
-  { name: "Donate", path: "/donate" },
-  { name: "Privacy", path: "/privacy" },
-  { name: "Terms", path: "/terms" },
+  { name: "Versículo del día", path: "/versiculo-del-dia" },
+  { name: "Versículo bíblico aleatorio", path: "/versiculo-aleatorio" },
+  { name: "Acerca de", path: "/acerca-de" },
+  { name: "Contacto", path: "/contacto" },
+  { name: "Donar", path: "/donar" },
+  { name: "Privacidad", path: "/privacidad" },
+  { name: "Términos", path: "/terminos" },
 ];
 
 function linkList(items: Crumb[]): string {
@@ -32,11 +32,11 @@ function linkList(items: Crumb[]): string {
 }
 
 export function siteHeaderHtml(): string {
-  return `<header class="prerender-site-header"><nav aria-label="Main"><ul>${linkList(NAV_LINKS)}</ul></nav></header>`;
+  return `<header class="prerender-site-header"><nav aria-label="Principal"><ul>${linkList(NAV_LINKS)}</ul></nav></header>`;
 }
 
 export function siteFooterHtml(): string {
-  return `<footer class="prerender-site-footer"><nav aria-label="Site"><ul>${linkList(FOOTER_LINKS)}</ul></nav><p>Faith&amp;Bible — Protestant Bible guides, verses, and prayers. Scripture quotations: World English Bible (public domain).</p></footer>`;
+  return `<footer class="prerender-site-footer"><nav aria-label="Sitio"><ul>${linkList(FOOTER_LINKS)}</ul></nav><p>Fe y Biblia — Guías bíblicas, versículos y oraciones protestantes. Citas de las Escrituras: Reina-Valera 1909 (dominio público).</p></footer>`;
 }
 
 export function breadcrumbsHtml(crumbs: Crumb[]): string {
@@ -47,7 +47,7 @@ export function breadcrumbsHtml(crumbs: Crumb[]): string {
         : `<li><a href="${escapeHtml(linkTo(c.path))}">${escapeHtml(c.name)}</a></li>`
     )
     .join("");
-  return `<nav aria-label="Breadcrumb"><ol>${items}</ol></nav>`;
+  return `<nav aria-label="Ruta de navegación"><ol>${items}</ol></nav>`;
 }
 
 export { breadcrumbJsonLd } from "@/lib/structuredData";

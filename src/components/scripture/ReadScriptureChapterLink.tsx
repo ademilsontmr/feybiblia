@@ -13,7 +13,7 @@ export function ReadScriptureChapterLink({ reference, className, variant = "inli
   const parsed = parseScriptureReference(reference);
   if (!parsed) return null;
 
-  const label = `Read ${parsed.bookName} ${parsed.chapter} (full chapter)`;
+  const label = `Leer ${parsed.bookName} ${parsed.chapter} (capítulo completo)`;
 
   if (variant === "button") {
     return (

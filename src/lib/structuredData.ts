@@ -22,7 +22,7 @@ export function organizationJsonLd() {
         url: absoluteUrl("/"),
         name: SITE_NAME,
         publisher: { "@id": `${absoluteUrl("/")}#organization` },
-        inLanguage: "en-US",
+        inLanguage: "es",
       },
     ],
   };
@@ -55,7 +55,7 @@ export function articleJsonLd({
     ...(dateModified && { dateModified }),
     author: {
       "@type": "Organization",
-      name: `${SITE_NAME} Editorial Team`,
+      name: `Equipo editorial de ${SITE_NAME}`,
     },
     publisher: {
       "@type": "Organization",
@@ -65,7 +65,7 @@ export function articleJsonLd({
         url: absoluteUrl("/favicon.svg"),
       },
     },
-    inLanguage: "en-US",
+    inLanguage: "es",
   };
 }
 

@@ -16,7 +16,7 @@ scripts/.cache/
 dist-ssr
 src/data/generated/
 public/article-data/
-data/web-bible-chapters.json
+data/rv1909-bible-chapters.json
 *.local
 .env
 

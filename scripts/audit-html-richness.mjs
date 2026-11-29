@@ -29,6 +29,9 @@ function stats(nums) {
 const issues = [];
 const warnings = [];
 
+/** Common English words that should not appear in translated Spanish titles/descriptions. */
+const ENGLISH_LEFTOVER_RE = /\b(the|and|with|what|how|your|for|verses?|prayers?|meaning)\b/i;
+
 const articleMetrics = PROTESTANT_ARTICLES.map((a) => {
   const h2 = a.blocks.filter((b) => b.type === "h2").length;
   const h3 = a.blocks.filter((b) => b.type === "h3").length;
@@ -44,7 +47,7 @@ const articleMetrics = PROTESTANT_ARTICLES.map((a) => {
   const p = articlePath(a);
   const titleLen = a.title.length;
   const descLen = a.description.length;
-  const titleWithBrand = `${a.title} | Faith&Bible`.length;
+  const titleWithBrand = `${a.title} | Fe y Biblia`.length;
 
   if (h2 < 3) warnings.push({ path: p, code: "few_h2", detail: `${h2} h2 (recommend ≥3)` });
   if (paragraphs < 4) warnings.push({ path: p, code: "few_paragraphs", detail: `${paragraphs} paragraphs` });
@@ -53,6 +56,10 @@ const articleMetrics = PROTESTANT_ARTICLES.map((a) => {
   if (descLen > 165) warnings.push({ path: p, code: "long_description", detail: `${descLen} chars` });
   if (titleWithBrand > 65) warnings.push({ path: p, code: "long_title", detail: `${titleWithBrand} chars` });
   if (!a.faq?.length) warnings.push({ path: p, code: "no_custom_faq", detail: "pillar/default FAQ only" });
+  if (ENGLISH_LEFTOVER_RE.test(`${a.title} ${a.description}`))
+    warnings.push({ path: p, code: "english_leftover", detail: "title/description looks untranslated" });
+  if (/World English Bible|\bWEB\b/.test(JSON.stringify(a.blocks)))
+    issues.push({ path: p, code: "wrong_translation", detail: "mentions World English Bible / WEB (site uses Reina-Valera 1909)" });
 
   return { path: p, pillar: a.pillar, h2, h3, paragraphs, lists, listItems, words, readMin, faqCount: faq.length, sourceCount: sources.length, titleLen, descLen };
 });
@@ -77,14 +84,14 @@ for (const a of PROTESTANT_ARTICLES) {
 
 const indexHtml = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const shellChecks = {
-  htmlLangEn: /<html lang="en"/.test(indexHtml),
+  htmlLangEs: /<html lang="es"/.test(indexHtml),
   viewport: indexHtml.includes("viewport"),
   themeColor: indexHtml.includes("theme-color"),
   hasRoot: indexHtml.includes('id="root"'),
   staticOgImage: indexHtml.includes("og:image"),
 };
 
-if (!shellChecks.htmlLangEn) issues.push({ path: "index.html", code: "lang", detail: "missing lang=en" });
+if (!shellChecks.htmlLangEs) issues.push({ path: "index.html", code: "lang", detail: "missing lang=es" });
 
 const pageFiles = fs
   .readdirSync(path.join(root, "src/pages"), { recursive: true })
@@ -160,7 +167,7 @@ const report = {
   notes: [
     "1189 Bible chapter URLs are Scripture text (rich per chapter, not long-form articles).",
     "Home H1 lives in HeroSection; quiz uses sr-only H1 on QuizHeader.",
-    "Legacy blog Novena (PT) is not in sitemap; intentional for Protestant EN focus.",
+    "Site language is Spanish (lang=es); Scripture text is Reina-Valera 1909 (public domain).",
   ],
 };
 

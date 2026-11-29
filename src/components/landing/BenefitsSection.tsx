@@ -3,35 +3,35 @@ import { BookOpen, Heart, Scroll, Search, Sparkles, Users } from "lucide-react";
 const benefits = [
   {
     icon: BookOpen,
-    title: "Holy Bible first",
+    title: "La Santa Biblia primero",
     description:
-      "Every pillar points back to the 66-book Protestant canon and Christ-centered reading.",
+      "Cada pilar remite al canon protestante de 66 libros y a una lectura centrada en Cristo.",
   },
   {
     icon: Search,
-    title: "SEO-friendly structure",
+    title: "Estructura clara y fácil de encontrar",
     description:
-      "Clear URLs, titles, and meta descriptions aligned with how people search on Google and Bing.",
+      "Direcciones, títulos y descripciones claros, pensados para cómo la gente busca en Google y Bing.",
   },
   {
     icon: Scroll,
-    title: "Bible study depth",
-    description: "Book guides, doctrines, and topical studies without Catholic sacramental framework.",
+    title: "Estudio bíblico a fondo",
+    description: "Guías por libro, doctrinas y estudios temáticos sin el marco sacramental católico.",
   },
   {
     icon: Heart,
-    title: "Prayer & devotionals",
-    description: "Daily habits and Scripture-based prayers for real life—not rote tradition alone.",
+    title: "Oración y devocionales",
+    description: "Hábitos diarios y oraciones basadas en la Escritura para la vida real, no solo tradición repetida.",
   },
   {
     icon: Users,
-    title: "Protestant clarity",
-    description: "Reformation history, denominations, and beliefs explained in plain English.",
+    title: "Claridad protestante",
+    description: "Historia de la Reforma, denominaciones y creencias explicadas en un español sencillo.",
   },
   {
     icon: Sparkles,
-    title: "Christian living",
-    description: "Marriage, parenting, work, and mental health under biblical teaching.",
+    title: "Vida cristiana",
+    description: "Matrimonio, crianza, trabajo y salud mental a la luz de la enseñanza bíblica.",
   },
 ];
 
@@ -41,10 +41,10 @@ export function BenefitsSection() {
       <div className="mx-auto max-w-6xl">
         <div className="mx-auto mb-12 max-w-2xl text-center">
           <h2 className="font-display text-3xl font-bold text-primary md:text-4xl">
-            Why Faith&amp;Bible?
+            ¿Por qué Fe y Biblia?
           </h2>
           <p className="mt-4 text-text-muted">
-            A Protestant, English-first site organized for discovery, discipleship, and search visibility.
+            Un sitio protestante en español, organizado para descubrir, crecer como discípulo y encontrar respuestas con facilidad.
           </p>
         </div>
 

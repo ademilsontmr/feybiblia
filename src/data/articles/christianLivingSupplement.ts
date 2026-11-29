@@ -2,200 +2,200 @@ import type { ContentBlock } from "../articleTypes";
 
 /** Extra longform blocks to reach ~8 min read on Christian Living pillar. */
 export const CHRISTIAN_LIVING_SUPPLEMENT: Record<string, ContentBlock[]> = {
-  "christian-family-life-biblical-guide": [
+  "vida-familiar-cristiana": [
     {
       type: "h2",
-      text: "Deuteronomy 6 in American suburbs",
+      text: "Deuteronomio 6 en la ciudad moderna",
     },
     {
       type: "p",
-      text: "Moses commanded parents when you sit, walk, lie down, and rise—not only when Pharisees watch. SUV commutes and travel sports fragment time. Still, gospel conversation can anchor carpool: one question from Sunday sermon, one kid answers. Post a paper Bible verse on garage door. When teams steal every Sunday evening, negotiate with coaches early summer rather than rage-quitting church in autumn. Suburban idolatry is hurry; fight hurry with planned margins.",
+      text: "Moisés mandó a los padres hablar de la Palabra estando en casa, andando por el camino, al acostarse y al levantarse, no solo cuando alguien los observa. Los largos trayectos en auto o en transporte público y las actividades deportivas fragmentan el tiempo. Aun así, una conversación sobre el evangelio puede anclar el viaje a la escuela: una pregunta sobre el sermón del domingo y uno de los hijos responde. Pega un versículo bíblico en papel en la puerta de la casa. Cuando los entrenamientos se roban cada domingo por la tarde, negocia con los entrenadores al inicio de la temporada en lugar de abandonar la iglesia con enojo meses después. La idolatría de la vida moderna es la prisa; combátela con márgenes planificados.",
     },
     {
       type: "p",
-      text: "Grandparents living far away need FaceTime liturgy: grandchildren recite creed, show crafts, pray goodnight. Deployed parents record Scripture for spouses. Family worship is mobile when Christ is center.",
+      text: "Los abuelos que viven lejos necesitan una liturgia por videollamada: los nietos recitan el credo, muestran sus manualidades y oran antes de dormir. Los padres que trabajan lejos de casa o en el extranjero pueden grabar lecturas de las Escrituras para su familia. La adoración familiar se puede llevar a cualquier parte cuando Cristo está en el centro.",
     },
     {
       type: "h2",
-      text: "Domestic violence and church response",
+      text: "La violencia doméstica y la respuesta de la iglesia",
     },
     {
       type: "p",
-      text: "When abuse surfaces, clergy call law enforcement before marital counseling. Children witness terror; separation may be courage. Church discipline targets abusers, not victims who flee. Offer paid motel nights and legal referrals. Romans 12 hospitality includes safe houses. Forgiveness does not cancel restraining orders.",
+      text: "Cuando sale a la luz un abuso, los pastores llaman a las autoridades antes de ofrecer consejería matrimonial. Los niños son testigos del terror; separarse puede ser un acto de valentía. La disciplina de la iglesia se dirige a los agresores, no a las víctimas que huyen. Ofrece noches de hospedaje pagadas y referencias legales. La hospitalidad de Romanos 12 incluye casas seguras. El perdón no anula una orden de protección.",
     },
   ],
-  "growing-faith-in-hard-seasons": [
+  "crecer-en-la-fe-en-tiempos-dificiles": [
     {
       type: "h2",
-      text: "Spurgeon and the charcoal furnace",
+      text: "Spurgeon y el horno de la aflicción",
     },
     {
       type: "p",
-      text: "The prince of preachers battled depression while preaching to thousands. He did not preach feelings as faith. He preached Christ when feelings flatlined. Modern Protestants quote Spurgeon memes without hospital visits—both matter. Read suffering saints to learn vocabulary for your valley.",
+      text: "El «príncipe de los predicadores» luchó contra la depresión mientras predicaba a miles. No predicaba los sentimientos como si fueran fe. Predicaba a Cristo cuando sus sentimientos se apagaban. Muchos protestantes de hoy citan frases de Spurgeon en redes sociales, pero también hacen falta las visitas al hospital; ambas cosas importan. Lee a los santos que sufrieron para aprender un vocabulario para tu propio valle.",
     },
     {
       type: "h2",
-      text: "Desert seasons in Scripture",
+      text: "Temporadas de desierto en las Escrituras",
     },
     {
       type: "p",
-      text: "Israel wandered forty years; Jesus fasted forty days; Paul trained three years in Arabia. God wastes nothing but He is not hurried. Your season may prune fruitfulness to deepen roots. Journal where God proved faithful five years ago when present data feel empty.",
+      text: "Israel anduvo errante cuarenta años; Jesús ayunó cuarenta días; Pablo pasó tres años en Arabia. Dios no desperdicia nada, pero tampoco tiene prisa. Tu temporada puede podar el fruto para profundizar las raíces. Escribe en un diario cómo Dios se mostró fiel hace cinco años, cuando los datos del presente parezcan vacíos.",
     },
     {
       type: "p",
-      text: "Avoid comparing Instagram testimony highlights to your Monday doubt. Mature believers confess hidden wars to one elder yearly. Secrecy feeds shame; confessed weakness invites prayer armies.",
+      text: "Evita comparar los testimonios destacados de Instagram con tus dudas del lunes. Los creyentes maduros confiesan sus luchas ocultas a un anciano de confianza al menos una vez al año. El secreto alimenta la vergüenza; la debilidad confesada atrae un ejército de oración.",
     },
   ],
-  "biblical-wisdom-for-relationships": [
+  "sabiduria-biblica-para-las-relaciones": [
     {
       type: "h2",
-      text: "The sermon on the Mount and speech ethics",
+      text: "El Sermón del Monte y la ética del hablar",
     },
     {
       type: "p",
-      text: "Anger without cause, lustful looks, and oath exaggeration destroy trust before fists fly. Jesus internalizes righteousness. Digital anger counts—caps-lock is still murder in seed form. Practice twenty-four-hour cooling before public posts about Christians who offended you.",
+      text: "El enojo sin causa, las miradas codiciosas y los juramentos exagerados destruyen la confianza antes de que vuelen los puños. Jesús lleva la justicia al corazón. El enojo digital también cuenta: escribir en mayúsculas sigue siendo homicidio en semilla. Practica esperar veinticuatro horas antes de publicar algo sobre cristianos que te ofendieron.",
     },
     {
       type: "h2",
-      text: "Church discipline as love",
+      text: "La disciplina de la iglesia como acto de amor",
     },
     {
       type: "p",
-      text: "Matthew 18 escalates for unrepentant sin, not petty taste. Gossip masquerades as concern; take it to the person. When leaders sin, congregations act for sheep protection. Relationship wisdom includes institutional courage.",
+      text: "Mateo 18 describe pasos crecientes para el pecado sin arrepentimiento, no para diferencias de gusto. El chisme se disfraza de preocupación; ve directamente a la persona. Cuando los líderes pecan, la congregación actúa para proteger a las ovejas. La sabiduría en las relaciones incluye valentía institucional.",
     },
     {
       type: "p",
-      text: "Refugees, immigrants, and international students in American towns need friends, not projects only. Invite them to potluck before political debates. Love listens before correcting.",
+      text: "Los refugiados, los inmigrantes y los estudiantes extranjeros en nuestras ciudades necesitan amigos, no solo ser proyectos. Invítalos a una comida compartida antes de cualquier debate político. El amor escucha antes de corregir.",
     },
   ],
-  "everyday-discipleship-christian-life": [
+  "discipulado-en-la-vida-diaria": [
     {
       type: "h2",
-      text: "Luther on milkmaids and software engineers",
+      text: "Lutero, las lecheras y los programadores",
     },
     {
       type: "p",
-      text: "Vocation theology claims God milks cows through milkmaids and debugs through programmers. Quality, honesty, and timely delivery worship. Cut corners and you steal from neighbor relying on your work. Union halls and cubicles both bow to Christ when conscience is clean.",
+      text: "La teología de la vocación afirma que Dios ordeña las vacas por medio de las lecheras y corrige errores de software por medio de los programadores. La calidad, la honestidad y la entrega puntual son adoración. Si tomas atajos, le robas al prójimo que depende de tu trabajo. Tanto el taller como la oficina se rinden ante Cristo cuando la conciencia está limpia.",
     },
     {
       type: "h2",
-      text: "Environmental and consumer choices",
+      text: "Decisiones ambientales y de consumo",
     },
     {
       type: "p",
-      text: "Stewardship is not partisan slogan. Waste violates dominion mandate. Protestants need not agree on climate policy to reduce gluttony and share tools with neighbors. Buy less, give more, repair what you can.",
+      text: "La mayordomía no es un eslogan partidista. El desperdicio contradice el mandato de señorear sobre la creación con cuidado. Los protestantes no necesitan estar de acuerdo en políticas climáticas para reducir la glotonería y compartir herramientas con los vecinos. Compra menos, da más y repara lo que puedas.",
     },
     {
       type: "p",
-      text: "Political seasons tempt disciples to baptize parties. Vote, volunteer locally, love opponents at PTA meetings. Eternity outlasts midterms.",
+      text: "Las temporadas electorales tientan a los discípulos a bautizar partidos políticos. Vota, sirve como voluntario en tu comunidad y ama a tus oponentes en las reuniones de padres de la escuela. La eternidad dura más que cualquier elección.",
     },
   ],
-  "christian-marriage-biblical-principles": [
+  "matrimonio-cristiano-principios-biblicos": [
     {
       type: "h2",
-      text: "Covenant repairs after betrayal",
+      text: "Restaurar el pacto después de una traición",
     },
     {
       type: "p",
-      text: "Adultery shatters trust; gospel does not pretend otherwise. Recovery demands transparency, accountability software, and years of counseling. Some marriages survive; some should end when violence persists. pastors distinguish categories without one-size clichés.",
+      text: "El adulterio destroza la confianza, y el evangelio no finge lo contrario. La restauración exige transparencia, herramientas de rendición de cuentas y años de consejería. Algunos matrimonios sobreviven; otros deben terminar cuando la violencia persiste. Los pastores distinguen entre situaciones sin recurrir a clichés que sirvan para todo.",
     },
     {
       type: "h2",
-      text: "Intimacy and aging bodies",
+      text: "La intimidad y el cuerpo que envejece",
     },
     {
       type: "p",
-      text: "Song of Solomon celebrates desire within covenant. Aging, illness, and medication affect intimacy; spouses discuss openly with doctors and pastors without shame. Celibacy in marriage from neglect differs from celibacy from mercy—address both.",
+      text: "Cantares celebra el deseo dentro del pacto. La edad, la enfermedad y los medicamentos afectan la intimidad; los esposos pueden hablarlo abiertamente con médicos y pastores sin vergüenza. La abstinencia en el matrimonio por descuido es distinta de la abstinencia por compasión; hay que atender ambas.",
     },
     {
       type: "p",
-      text: "Pray weekly for spouse eyes to see Christ at work in them—even when dishes annoy.",
+      text: "Ora cada semana para que tus ojos vean a Cristo obrando en tu cónyuge, aun cuando los platos sucios te irriten.",
     },
   ],
-  "faith-and-mental-health": [
+  "fe-y-salud-mental": [
     {
       type: "h2",
-      text: "Integration model for churches",
+      text: "Un modelo de integración para las iglesias",
     },
     {
       type: "p",
-      text: "Healthy churches list licensed counselors in lobby, host grief groups, and train ushers in suicide question protocol. Sermons condemn demonic-only explanations for schizophrenia. Elders visit psych wards without treating patients as projects.",
+      text: "Las iglesias sanas tienen a la vista una lista de consejeros profesionales, organizan grupos de duelo y capacitan a los ujieres para preguntar con cuidado sobre el riesgo de suicidio. Los sermones rechazan las explicaciones que atribuyen la esquizofrenia solo a lo demoníaco. Los ancianos visitan las clínicas psiquiátricas sin tratar a los pacientes como proyectos.",
     },
     {
       type: "h2",
-      text: "Scripture and therapy speaking together",
+      text: "Las Escrituras y la terapia hablando juntas",
     },
     {
       type: "p",
-      text: "CBT reframes lies; gospel names ultimate Truth. Trauma therapy processes memory; Psalms give voice. Neither replaces the other. Pastors sign releases so therapists and clergy coordinate when members consent.",
+      text: "La terapia cognitivo-conductual replantea las mentiras; el evangelio nombra la Verdad suprema. La terapia de trauma procesa los recuerdos; los Salmos les dan voz. Ninguna reemplaza a la otra. Con el consentimiento del miembro, los pastores pueden firmar autorizaciones para coordinar con los terapeutas.",
     },
     {
       type: "p",
-      text: "Christians on disability benefits are not lazy—Paul collected offerings while planting churches. Financial stress worsens depression; deacons help with bills when appropriate.",
+      text: "Los cristianos que reciben apoyo por discapacidad no son perezosos: Pablo recogió ofrendas mientras plantaba iglesias. El estrés financiero empeora la depresión; los diáconos ayudan con las cuentas cuando es apropiado.",
     },
   ],
-  "teaching-kids-the-bible-at-home": [
+  "ensenar-la-biblia-a-los-ninos-en-casa": [
     {
       type: "h2",
-      text: "Competition with public school schedules",
+      text: "La competencia con los horarios escolares",
     },
     {
       type: "p",
-      text: "Homework crowds family worship. Negotiate screen contracts before school year. Athletes hear Scripture audio to practice. Parents trade carpool so one family protects Wednesday nights.",
+      text: "Las tareas escolares desplazan la adoración familiar. Acuerda reglas sobre pantallas antes de que empiece el año escolar. Los niños deportistas pueden escuchar las Escrituras en audio camino al entrenamiento. Los padres pueden turnarse para llevar a los niños y así proteger la noche de los miércoles.",
     },
     {
       type: "h2",
-      text: "Children with disabilities and neurodiversity",
+      text: "Niños con discapacidad y neurodivergencia",
     },
     {
       type: "p",
-      text: "Picture Bibles, sensory fidgets during story, and shorter liturgies honor attention spans. Churches training buddies for kids with autism relieve parents weekly. God loves every learning style.",
+      text: "Las Biblias ilustradas, los objetos sensoriales durante la historia y las liturgias más breves respetan la capacidad de atención. Las iglesias que capacitan acompañantes para niños con autismo dan descanso semanal a los padres. Dios ama todos los estilos de aprendizaje.",
     },
     {
       type: "p",
-      text: "Homeschool, private, and public school families all need gospel at kitchen table—school type does not replace parental catechesis.",
+      text: "Las familias que educan en casa, en escuela privada o en escuela pública necesitan el evangelio en la mesa de la cocina; el tipo de escuela no reemplaza la enseñanza de los padres.",
     },
   ],
-  "bible-verses-about-forgiveness": [
+  "versiculos-biblicos-sobre-el-perdon": [
     {
       type: "h2",
-      text: "Leviticus and forgiveness costs",
+      text: "Levítico y el costo del perdón",
     },
     {
       type: "p",
-      text: "Old Testament sacrifices reminded Israel sin is expensive. Christ paid once. When you forgive, you absorb cost Jesus already measured—yet boundaries may still cost vacation plans or inheritance peace.",
+      text: "Los sacrificios del Antiguo Testamento le recordaban a Israel que el pecado es costoso. Cristo pagó una vez para siempre. Cuando perdonas, absorbes un costo que Jesús ya midió; aun así, los límites sanos pueden costarte planes de vacaciones o la paz en una herencia.",
     },
     {
       type: "p",
-      text: "Workplace forgiveness differs from family reunion. You may forgive a coworker's sarcasm while documenting HR patterns.",
+      text: "El perdón en el trabajo es distinto de la reconciliación familiar. Puedes perdonar el sarcasmo de un compañero y, al mismo tiempo, documentar los patrones ante recursos humanos.",
     },
   ],
-  "bible-verses-for-grief": [
+  "versiculos-biblicos-para-el-duelo": [
     {
       type: "h2",
-      text: "All Saints and Protestant remembrance",
+      text: "El Día de Todos los Santos y la memoria protestante",
     },
     {
       type: "p",
-      text: "Some Protestants observe All Saints Sunday reading names of departed. Others resist Catholic trappings yet benefit from annual remembrance. Light candles with caution—focus on resurrection, not séance.",
+      text: "Algunos protestantes celebran un domingo de Todos los Santos en el que leen los nombres de los fallecidos. Otros evitan los elementos católicos, pero se benefician de un recuerdo anual. Enciende velas con prudencia: el enfoque es la resurrección, no una sesión espiritista.",
     },
     {
       type: "p",
-      text: "Pet loss grieves children deeply. Scripture prioritizes humans made in God's image yet compassion extends to every tear.",
+      text: "La pérdida de una mascota causa un dolor profundo en los niños. Las Escrituras dan prioridad a los seres humanos creados a imagen de Dios, pero la compasión se extiende a cada lágrima.",
     },
   ],
-  "bible-verses-about-marriage-and-love": [
+  "versiculos-biblicos-sobre-el-matrimonio": [
     {
       type: "h2",
-      text: "Reading Song of Solomon without embarrassment",
+      text: "Leer Cantares sin vergüenza",
     },
     {
       type: "p",
-      text: "Protestants affirm wholesome desire. Pastors teach Song in premarital class so couples expect joy, not only duty. Allegorical readings must not erase human love entirely.",
+      text: "Los protestantes afirman el deseo sano. Los pastores enseñan Cantares en la consejería prematrimonial para que las parejas esperen gozo, no solo deber. Las lecturas alegóricas no deben borrar por completo el amor humano.",
     },
     {
       type: "p",
-      text: "Long-distance engagement seasons lean on phone prayer and purity accountability—technology can guard or tempt.",
+      text: "Los noviazgos a distancia se apoyan en la oración por teléfono y en la rendición de cuentas sobre la pureza; la tecnología puede proteger o tentar.",
     },
   ],
 };

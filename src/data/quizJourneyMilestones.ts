@@ -16,31 +16,31 @@ export interface QuizJourneyMilestone {
 export const quizJourneyMilestones: Record<QuizJourneyId, QuizJourneyMilestone> = {
   1: {
     id: 1,
-    badge: "Milestone · 10 of 30",
-    title: "Congratulations — you're doing really well so far!",
+    badge: "Hito · 10 de 30",
+    title: "¡Felicidades! ¡Vas muy bien hasta ahora!",
     subtitle:
-      "You've been thoughtful and honest. That kind of reflection is exactly what helps believers grow in Scripture, prayer, and everyday obedience.",
+      "Has respondido con reflexión y sinceridad. Ese tipo de reflexión es justo lo que ayuda a los creyentes a crecer en la Escritura, la oración y la obediencia diaria.",
     bullets: [
-      "Your answers are shaping a personalized faith profile",
-      "Most people pause here — you kept going",
-      "Only 20 questions left to unlock your full breakdown",
+      "Tus respuestas están formando un perfil de fe personalizado",
+      "La mayoría se detiene aquí, pero tú seguiste adelante",
+      "Solo quedan 20 preguntas para desbloquear tu análisis completo",
     ],
-    cta: "Continue my assessment",
-    progressLabel: "33% complete",
+    cta: "Continuar mi evaluación",
+    progressLabel: "33 % completado",
   },
   2: {
     id: 2,
-    badge: "Milestone · 20 of 30",
-    title: "Well done — you're more than halfway there!",
+    badge: "Hito · 20 de 30",
+    title: "¡Bien hecho! ¡Ya pasaste la mitad del camino!",
     subtitle:
-      "Finishing strong matters. The last stretch covers church life, witness, and spiritual habits — the areas that often reveal where God wants to deepen your walk next.",
+      "Terminar bien importa. El último tramo aborda la vida de iglesia, el testimonio y los hábitos espirituales: las áreas que suelen revelar dónde Dios quiere profundizar tu caminar.",
     bullets: [
-      "You're among the few who reach this point",
-      "Your full pillar scores & PDF guide are almost ready",
-      "Just 10 questions stand between you and your results",
+      "Estás entre los pocos que llegan hasta aquí",
+      "Tus puntajes por pilar y tu guía en PDF están casi listos",
+      "Solo 10 preguntas te separan de tus resultados",
     ],
-    cta: "Finish the last 10 questions",
-    progressLabel: "67% complete",
+    cta: "Terminar las últimas 10 preguntas",
+    progressLabel: "67 % completado",
   },
 };
 

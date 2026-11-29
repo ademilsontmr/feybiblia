@@ -13,7 +13,7 @@ import {
 const dupes = findDuplicateBodyTexts(PROTESTANT_ARTICLES);
 
 const thin = PROTESTANT_ARTICLES.filter((a) => countWordsInBlocks(a.blocks) < 600);
-const cl = PROTESTANT_ARTICLES.filter((a) => a.pillar === "christian-living");
+const cl = PROTESTANT_ARTICLES.filter((a) => a.pillar === "vida-cristiana");
 const clAvgMin =
   cl.reduce((s, a) => s + computeReadMinutes(a.blocks), 0) / (cl.length || 1);
 

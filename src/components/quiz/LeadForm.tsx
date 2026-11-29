@@ -45,20 +45,20 @@ export function LeadForm({ onSubmit, isSubmitting = false, normalizedScore }: Le
     const newErrors: Partial<Record<keyof CustomerData, string>> = {};
 
     if (!name.trim()) {
-      newErrors.name = "Please enter your name";
+      newErrors.name = "Por favor, escribe tu nombre";
     } else if (name.trim().length < 2) {
-      newErrors.name = "Name must be at least 2 characters";
+      newErrors.name = "El nombre debe tener al menos 2 caracteres";
     }
 
     if (!email.trim()) {
-      newErrors.email = "Please enter your email";
+      newErrors.email = "Por favor, escribe tu correo electrónico";
     } else if (!validateEmail(email)) {
-      newErrors.email = "Please enter a valid email address";
+      newErrors.email = "Por favor, escribe un correo electrónico válido";
     }
 
     const phoneDigits = phone.replace(/\D/g, "");
     if (phoneDigits.length < 10) {
-      newErrors.phone = "Please enter a valid phone number";
+      newErrors.phone = "Por favor, escribe un número de teléfono válido";
     }
 
     setErrors(newErrors);
@@ -80,22 +80,21 @@ export function LeadForm({ onSubmit, isSubmitting = false, normalizedScore }: Le
     <div className="w-full animate-slide-up">
       <div className="bg-surface rounded-2xl shadow-soft p-6 md:p-8 border border-border/50 ring-1 ring-accent/10">
         <div className="mb-6 md:mb-8">
-          <p className="text-xs font-semibold uppercase tracking-wider text-accent mb-2">Final step</p>
+          <p className="text-xs font-semibold uppercase tracking-wider text-accent mb-2">Último paso</p>
           <h3 className="font-display text-xl md:text-2xl text-primary mb-2">
-            Where should we send your full results?
+            ¿A dónde te enviamos tus resultados completos?
           </h3>
           <p className="text-sm text-text-muted leading-relaxed">
             {typeof normalizedScore === "number" ? (
               <>
-                Your score (<strong className="text-text">{normalizedScore}/100</strong>) and pillar breakdown
-                unlock immediately after{" "}
-                <strong className="text-text">US$ {STRIPE_FAITH_QUIZ.amountUsd.toFixed(2)}</strong> secure
-                checkout.
+                Tu puntuación (<strong className="text-text">{normalizedScore}/100</strong>) y el desglose por pilares
+                se desbloquean de inmediato tras un pago seguro de{" "}
+                <strong className="text-text">US${STRIPE_FAITH_QUIZ.amountUsd.toFixed(2).replace(".", ",")}</strong>.
               </>
             ) : (
               <>
-                Unlock your complete faith profile for a one-time{" "}
-                <strong className="text-text">US$ {STRIPE_FAITH_QUIZ.amountUsd.toFixed(2)}</strong>.
+                Desbloquea tu perfil de fe completo con un pago único de{" "}
+                <strong className="text-text">US${STRIPE_FAITH_QUIZ.amountUsd.toFixed(2).replace(".", ",")}</strong>.
               </>
             )}
           </p>
@@ -104,14 +103,14 @@ export function LeadForm({ onSubmit, isSubmitting = false, normalizedScore }: Le
         <form onSubmit={handleSubmit} className="space-y-4">
           <div className="space-y-2">
             <Label htmlFor="name" className="text-text font-medium">
-              Full name *
+              Nombre completo *
             </Label>
             <div className="relative">
               <User className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-text-muted" />
               <Input
                 id="name"
                 type="text"
-                placeholder="John Smith"
+                placeholder="Juan Pérez"
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 maxLength={100}
@@ -124,14 +123,14 @@ export function LeadForm({ onSubmit, isSubmitting = false, normalizedScore }: Le
 
           <div className="space-y-2">
             <Label htmlFor="email" className="text-text font-medium">
-              Email for your PDF & results *
+              Correo para tu PDF y tus resultados *
             </Label>
             <div className="relative">
               <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-text-muted" />
               <Input
                 id="email"
                 type="email"
-                placeholder="you@email.com"
+                placeholder="tu@correo.com"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 maxLength={255}
@@ -144,7 +143,7 @@ export function LeadForm({ onSubmit, isSubmitting = false, normalizedScore }: Le
 
           <div className="space-y-2">
             <Label htmlFor="phone" className="text-text font-medium">
-              Phone number *
+              Número de teléfono *
             </Label>
             <div className="relative">
               <Phone className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-text-muted" />
@@ -165,8 +164,8 @@ export function LeadForm({ onSubmit, isSubmitting = false, normalizedScore }: Le
           <div className="flex items-start gap-2 text-sm text-text-muted bg-secondary/50 p-3 rounded-lg">
             <Lock className="w-4 h-4 flex-shrink-0 mt-0.5" />
             <span>
-              We use your details only to deliver your assessment and optional faith resources. Never sold. Unsubscribe
-              anytime.
+              Usamos tus datos solo para enviarte tu evaluación y recursos de fe opcionales. Nunca los vendemos. Puedes
+              darte de baja cuando quieras.
             </span>
           </div>
 
@@ -178,24 +177,24 @@ export function LeadForm({ onSubmit, isSubmitting = false, normalizedScore }: Le
             {isSubmitting ? (
               <>
                 <Loader2 className="w-5 h-5 mr-2 animate-spin" />
-                Preparing checkout…
+                Preparando el pago…
               </>
             ) : (
               <>
-                Unlock my full results — US$ {STRIPE_FAITH_QUIZ.amountUsd.toFixed(2)}
+                Desbloquear mis resultados completos — US${STRIPE_FAITH_QUIZ.amountUsd.toFixed(2).replace(".", ",")}
                 <ArrowRight className="w-5 h-5 ml-2" />
               </>
             )}
           </Button>
 
           <p className="text-center text-xs text-text-muted">
-            By continuing you agree to our{" "}
-            <a href="/terms" className="underline hover:text-primary">
-              Terms
+            Al continuar aceptas nuestros{" "}
+            <a href="/terminos" className="underline hover:text-primary">
+              Términos
             </a>{" "}
-            and{" "}
-            <a href="/privacy/" className="underline hover:text-primary">
-              Privacy Policy
+            y la{" "}
+            <a href="/privacidad/" className="underline hover:text-primary">
+              Política de privacidad
             </a>
             .
           </p>

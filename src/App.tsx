@@ -3,7 +3,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route, Navigate, useLocation, useNavigate } from "react-router-dom";
+import { BrowserRouter, Routes, Route, useLocation, useNavigate } from "react-router-dom";
 import { canonicalPathname } from "@/lib/site";
 import { HelmetProvider } from "react-helmet-async";
 import { SiteHead } from "./components/SiteHead";
@@ -73,20 +73,19 @@ const App = () => (
           <Suspense fallback={<div className="min-h-screen bg-background" />}>
           <Routes>
             <Route path="/" element={<Index />} />
-            <Route path="/quiz" element={<QuizPage />} />
-            <Route path="/checkout" element={<CheckoutPage />} />
-            <Route path="/payment-success" element={<PaymentSuccessPage />} />
-            <Route path="/quiz-results" element={<ResultadoPage />} />
-            <Route path="/resultado" element={<Navigate to="/quiz-results" replace />} />
+            <Route path="/test" element={<QuizPage />} />
+            <Route path="/pago" element={<CheckoutPage />} />
+            <Route path="/pago-exitoso" element={<PaymentSuccessPage />} />
+            <Route path="/resultados-del-test" element={<ResultadoPage />} />
 
-            <Route path="/bible" element={<BibleIndexPage />} />
-            <Route path="/bible/:book/:chapter" element={<BibleChapterPage />} />
-            <Route path="/bible/:book" element={<BibleBookRoute />} />
+            <Route path="/biblia" element={<BibleIndexPage />} />
+            <Route path="/biblia/:book/:chapter" element={<BibleChapterPage />} />
+            <Route path="/biblia/:book" element={<BibleBookRoute />} />
 
-            {PILLARS.filter((p) => p.id !== "bible").map((pillar) => (
+            {PILLARS.filter((p) => p.id !== "biblia").map((pillar) => (
               <Route key={pillar.id} path={pillar.path} element={<PillarHubPage />} />
             ))}
-            {PILLARS.filter((p) => p.id !== "bible").map((pillar) => (
+            {PILLARS.filter((p) => p.id !== "biblia").map((pillar) => (
               <Route
                 key={`${pillar.id}-article`}
                 path={`${pillar.path}/:slug`}
@@ -97,17 +96,14 @@ const App = () => (
             <Route path="/blog" element={<BlogPage />} />
             <Route path="/blog/:slug" element={<LegacyBlogRedirect />} />
 
-            <Route path="/terms" element={<TermsOfUse />} />
-            <Route path="/privacy" element={<PrivacyPolicy />} />
-            <Route path="/contact" element={<Contact />} />
-            <Route path="/donate" element={<DonatePage />} />
-            <Route path="/about" element={<AboutPage />} />
-            <Route path="/daily-verse" element={<DailyVersePage />} />
-            <Route path="/random-bible-verse" element={<RandomBibleVersePage />} />
-            <Route path="/bible-verses" element={<BibleVersesHubPage />} />
-            <Route path="/termos" element={<Navigate to="/terms" replace />} />
-            <Route path="/privacidade" element={<Navigate to="/privacy" replace />} />
-            <Route path="/contato" element={<Navigate to="/contact" replace />} />
+            <Route path="/terminos" element={<TermsOfUse />} />
+            <Route path="/privacidad" element={<PrivacyPolicy />} />
+            <Route path="/contacto" element={<Contact />} />
+            <Route path="/donar" element={<DonatePage />} />
+            <Route path="/acerca-de" element={<AboutPage />} />
+            <Route path="/versiculo-del-dia" element={<DailyVersePage />} />
+            <Route path="/versiculo-aleatorio" element={<RandomBibleVersePage />} />
+            <Route path="/versiculos-biblicos" element={<BibleVersesHubPage />} />
 
             <Route path="*" element={<NotFound />} />
           </Routes>

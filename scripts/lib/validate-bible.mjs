@@ -5,7 +5,7 @@ import { listBibleBooks } from "../../src/lib/bibleBooks.ts";
  * (except the chapter's declared `omittedVerses`) and no empty or footnote-polluted text.
  * Duplicate or truncated chapters hurt indexing.
  */
-export function validateWebBible(bible) {
+export function validateBible(bible) {
   const problems = [];
   let chapters = 0;
   let verses = 0;
@@ -29,12 +29,12 @@ export function validateWebBible(bible) {
       }
       for (const v of list) {
         if (!v.text?.trim()) problems.push(`${key}:${v.verse} empty`);
-        if (/\d+:\d+\s+(The|NU|TR|or,)/.test(v.text)) problems.push(`${key}:${v.verse} footnote text`);
+        if (/\\f|\\w/.test(v.text)) problems.push(`${key}:${v.verse} footnote text`);
       }
     }
   }
   if (problems.length) {
-    throw new Error(`WEB Bible data invalid (${problems.length} problems):\n${problems.slice(0, 20).join("\n")}`);
+    throw new Error(`Bible data invalid (${problems.length} problems):\n${problems.slice(0, 20).join("\n")}`);
   }
   return { chapters, verses };
 }

@@ -3,568 +3,568 @@ import type { ProtestantArticle } from "../articleTypes";
 /**
  * Guides to classic gospel passages: the Romans Road, the Great Commission,
  * Isaiah 53 (the suffering servant), and Psalm 27.
- * Scripture quotations: World English Bible (public domain).
+ * Scripture quotations: Reina-Valera 1909 (public domain).
  */
 
 const WEB_SOURCE = {
-  label: "World English Bible (public domain) — eBible.org",
-  url: "https://ebible.org/web/",
+  label: "Reina-Valera 1909 (dominio público) — eBible.org",
+  url: "https://ebible.org/find/details.php?id=spaRV1909",
 };
 
 export const gospelPassageArticles: ProtestantArticle[] = [
   {
-    pillar: "protestantism",
-    slug: "romans-road-to-salvation",
-    title: "The Romans Road to Salvation, Step by Step",
+    pillar: "protestantismo",
+    slug: "el-camino-de-romanos-a-la-salvacion",
+    title: "El camino de Romanos a la salvación, paso a paso",
     description:
-      "The Romans Road explained verse by verse: sin, the wages of sin, God's love, confessing Jesus as Lord, peace with God, and how to share it with a friend.",
+      "El camino de Romanos explicado versículo por versículo: el pecado, la paga del pecado, el amor de Dios, confesar a Jesús como Señor, la paz con Dios y cómo compartirlo con un amigo.",
     keywords:
-      "romans road to salvation, romans road verses, romans road explained, how to share the gospel with romans",
+      "camino de Romanos a la salvación, versículos del camino de Romanos, camino de Romanos explicado, cómo compartir el evangelio con Romanos",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New step-by-step guide to the Romans Road and how to share it.",
+    updateNote: "Nueva guía paso a paso del camino de Romanos y de cómo compartirlo.",
     readMinutes: 10,
     faq: [
       {
-        q: "What verses are on the Romans Road?",
-        a: "The common core is Romans 3:23, 6:23, 5:8, and 10:9–10, often with 10:13. Many teachers add Romans 5:1 and 8:1 to show the results of faith: peace with God and no condemnation.",
+        q: "¿Qué versículos forman el camino de Romanos?",
+        a: "El núcleo habitual es Romanos 3:23, 6:23, 5:8 y 10:9–10, a menudo junto con 10:13. Muchos maestros añaden Romanos 5:1 y 8:1 para mostrar los resultados de la fe: paz con Dios y ninguna condenación.",
       },
       {
-        q: "Who created the Romans Road?",
-        a: "No single author is known. It grew out of twentieth-century evangelical personal evangelism, when pastors and lay people marked a chain of verses in their Bibles so they could walk a friend through Paul's letter. The verses themselves, of course, come from the apostle Paul.",
+        q: "¿Quién creó el camino de Romanos?",
+        a: "No se conoce un autor único. Surgió de la evangelización personal evangélica del siglo XX, cuando pastores y laicos marcaban una cadena de versículos en sus Biblias para guiar a un amigo por la carta de Pablo. Los versículos, por supuesto, provienen del apóstol Pablo.",
       },
       {
-        q: "Do I have to pray a specific prayer to be saved?",
-        a: "No. Salvation comes through trusting Christ, not through reciting exact words. A prayer is simply a way of telling God what your heart is already doing: turning from sin and resting on Jesus.",
+        q: "¿Tengo que hacer una oración específica para ser salvo?",
+        a: "No. La salvación viene por confiar en Cristo, no por recitar palabras exactas. Una oración es simplemente una manera de decirle a Dios lo que tu corazón ya está haciendo: apartarse del pecado y descansar en Jesús.",
       },
       {
-        q: "Is the Romans Road the whole gospel?",
-        a: "It is a faithful summary, not a replacement for the whole Bible. It works best as a doorway that leads a new believer into reading Romans, the Gospels, and the rest of Scripture within a local church.",
+        q: "¿El camino de Romanos es todo el evangelio?",
+        a: "Es un resumen fiel, no un sustituto de toda la Biblia. Funciona mejor como una puerta que lleva al nuevo creyente a leer Romanos, los Evangelios y el resto de la Escritura dentro de una iglesia local.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — Romans in the World English Bible",
-        url: "https://www.biblegateway.com/passage/?search=Romans+1&version=WEB",
+        label: "Bible Gateway — Romanos en la Reina-Valera Antigua (1909)",
+        url: "https://www.biblegateway.com/passage/?search=Romanos+1&version=RVA",
       },
       {
-        label: "Heidelberg Catechism (Q&A 60) — righteous before God",
+        label: "Catecismo de Heidelberg (pregunta 60) — justos delante de Dios",
         url: "https://www.crcna.org/welcome/beliefs/confessions/heidelberg-catechism",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "The Romans Road is a simple path through Paul's letter to the Romans that explains how a person can be made right with God. Generations of Sunday school teachers, youth leaders, and ordinary church members have used it because it fits on a napkin and stays inside one book of the Bible. You do not need a theology degree to follow it. You only need to know where the verses are and why they come in the order they do. This guide walks each step, shows how the verses connect to Paul's larger argument, and offers practical advice for sharing the path with someone you love.",
+        text: "El camino de Romanos es un recorrido sencillo por la carta de Pablo a los Romanos que explica cómo una persona puede ser reconciliada con Dios. Generaciones de maestros de escuela dominical, líderes de jóvenes y miembros comunes de iglesia lo han usado porque cabe en una servilleta y no sale de un solo libro de la Biblia. No necesitas un título en teología para seguirlo. Solo necesitas saber dónde están los versículos y por qué van en ese orden. Esta guía recorre cada paso, muestra cómo se conectan los versículos con el argumento general de Pablo y ofrece consejos prácticos para compartir el camino con alguien a quien amas.",
       },
       {
         type: "p",
-        text: "Paul wrote Romans around AD 57 to a church he had not yet visited. It is the most carefully argued explanation of the gospel in the New Testament, which is why Martin Luther, John Calvin, and John Wesley each traced turning points in their lives or ministries to it. For a broader overview of the message itself, see our guide to [what the gospel is](/protestantism/what-is-the-gospel).",
+        text: "Pablo escribió Romanos alrededor del año 57 d. C. a una iglesia que todavía no había visitado. Es la explicación más cuidadosamente razonada del evangelio en el Nuevo Testamento, y por eso Martín Lutero, Juan Calvino y Juan Wesley atribuyeron a esta carta momentos decisivos de su vida o de su ministerio. Para una visión más amplia del mensaje en sí, consulta nuestra guía sobre [qué es el evangelio](/protestantismo/que-es-el-evangelio).",
       },
       {
         type: "h2",
-        text: "Step one: everyone has a sin problem (Romans 3:23)",
+        text: "Primer paso: todos tenemos un problema con el pecado (Romanos 3:23)",
       },
       {
         type: "p",
-        text: "\"For all have sinned, and fall short of the glory of God.\" The road starts with bad news, and it starts with everyone. In [Romans 3](/bible/romans/3) Paul has just finished showing that both Jews with the law and Gentiles without it stand guilty before God. \"All\" leaves no exceptions for the religious, the respectable, or the sincere. Sin is not only a list of wrong actions. It is falling short of the glory of God, missing the purpose for which we were made. Most people already sense this. They know they have broken their own standards, let alone God's.",
+        text: "«Por cuanto todos pecaron, y están destituídos de la gloria de Dios». El camino empieza con malas noticias, y empieza con todos. En [Romanos 3](/biblia/romanos/3) Pablo acaba de demostrar que tanto los judíos, que tienen la ley, como los gentiles, que no la tienen, están culpables delante de Dios. «Todos» no deja excepciones para los religiosos, los respetables ni los sinceros. El pecado no es solo una lista de malas acciones. Es estar destituido de la gloria de Dios, errar el propósito para el que fuimos creados. La mayoría de las personas ya lo intuye. Saben que han quebrantado sus propias normas, cuánto más las de Dios.",
       },
       {
         type: "h2",
-        text: "Step two: sin has a cost, and God offers a gift (Romans 6:23)",
+        text: "Segundo paso: el pecado tiene un costo y Dios ofrece una dádiva (Romanos 6:23)",
       },
       {
         type: "p",
-        text: "\"For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.\" Paul sets two economies side by side. Wages are earned; they are what we deserve. A gift is received; it is what we could never earn. The wage that sin pays is death, which in Scripture means more than the end of the body. It is separation from the God who is life itself. Yet the same sentence turns on the word \"but.\" God does not leave us with our paycheck. He offers eternal life, and he locates it in one person, Christ Jesus our Lord.",
+        text: "«Porque la paga del pecado es muerte: mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro». Pablo pone dos economías lado a lado. La paga se gana; es lo que merecemos. La dádiva se recibe; es lo que nunca podríamos ganar. La paga del pecado es la muerte, que en la Escritura significa más que el fin del cuerpo: es la separación del Dios que es la vida misma. Sin embargo, la misma frase gira sobre la palabra «mas». Dios no nos deja con nuestro salario. Ofrece vida eterna, y la sitúa en una sola persona: Cristo Jesús, Señor nuestro.",
       },
       {
         type: "h2",
-        text: "Step three: God has already acted in love (Romans 5:8)",
+        text: "Tercer paso: Dios ya actuó por amor (Romanos 5:8)",
       },
       {
         type: "p",
-        text: "\"But God commends his own love toward us, in that while we were yet sinners, Christ died for us.\" This is the hinge of the road. God did not wait for people to clean themselves up. The timing matters: while we were still sinners, Christ died. The cross is not God's reward for good behavior but his initiative toward people who had nothing to offer. When a friend says, \"God could never accept someone like me,\" this is the verse to open. The love of God is demonstrated in history, not merely announced.",
+        text: "«Mas Dios encarece su caridad para con nosotros, porque siendo aún pecadores, Cristo murió por nosotros». Esta es la bisagra del camino. Dios no esperó a que las personas se limpiaran a sí mismas. El momento importa: siendo aún pecadores, Cristo murió. La cruz no es la recompensa de Dios por el buen comportamiento, sino su iniciativa hacia personas que no tenían nada que ofrecer. Cuando un amigo te diga: «Dios nunca podría aceptar a alguien como yo», este es el versículo que debes abrir. El amor de Dios se demuestra en la historia, no solo se anuncia.",
       },
       {
         type: "h2",
-        text: "Step four: respond with faith and confession (Romans 10:9–10, 13)",
+        text: "Cuarto paso: responder con fe y confesión (Romanos 10:9–10, 13)",
       },
       {
         type: "p",
-        text: "\"That if you will confess with your mouth that Jesus is Lord, and believe in your heart that God raised him from the dead, you will be saved. For with the heart, one believes resulting in righteousness; and with the mouth confession is made resulting in salvation.\" The response Paul describes has an inside and an outside. Inwardly, a person trusts that God raised Jesus from the dead, which means trusting that his death really paid for sin and that he lives now. Outwardly, that trust speaks: Jesus is Lord. In the first century this was a costly claim, since Caesar also demanded to be called lord.",
+        text: "«Que si confesares con tu boca al Señor Jesús, y creyeres en tu corazón que Dios le levantó de los muertos, serás salvo. Porque con el corazón se cree para justicia; mas con la boca se hace confesión para salud». La respuesta que describe Pablo tiene un lado interior y uno exterior. Por dentro, la persona confía en que Dios levantó a Jesús de los muertos, es decir, confía en que su muerte realmente pagó por el pecado y en que hoy vive. Por fuera, esa confianza habla: Jesús es el Señor. En el primer siglo esta era una afirmación costosa, pues el César también exigía que lo llamaran señor.",
       },
       {
         type: "p",
-        text: "Paul then widens the invitation with a quotation from the prophet Joel: \"For, ‘Whoever will call on the name of the Lord will be saved.’\" Notice the word \"whoever.\" The call is not limited by background, nationality, or past. Anyone who calls out to the Lord in genuine trust is received.",
+        text: "Luego Pablo amplía la invitación con una cita del profeta Joel: «Porque todo aquel que invocare el nombre del Señor, será salvo». Fíjate en las palabras «todo aquel». El llamado no está limitado por el origen, la nacionalidad ni el pasado. Todo el que clama al Señor con confianza genuina es recibido.",
       },
       {
         type: "h2",
-        text: "Step five: the results of faith (Romans 5:1 and 8:1)",
+        text: "Quinto paso: los resultados de la fe (Romanos 5:1 y 8:1)",
       },
       {
         type: "p",
-        text: "Many versions of the Romans Road end at chapter 10, but two more verses show what faith brings. \"Being therefore justified by faith, we have peace with God through our Lord Jesus Christ.\" And: \"There is therefore now no condemnation to those who are in Christ Jesus, who don’t walk according to the flesh, but according to the Spirit.\" Peace with God is not a feeling that comes and goes; it is a settled relationship. No condemnation means the verdict has already been given, and it is in the believer's favor.",
+        text: "Muchas versiones del camino de Romanos terminan en el capítulo 10, pero dos versículos más muestran lo que trae la fe. «Justificados pues por la fe, tenemos paz para con Dios por medio de nuestro Señor Jesucristo». Y: «Ahora pues, ninguna condenación hay para los que están en Cristo Jesús, los que no andan conforme a la carne, mas conforme al espíritu». La paz con Dios no es un sentimiento que va y viene; es una relación establecida. Ninguna condenación significa que el veredicto ya se dictó, y es a favor del creyente.",
       },
       {
         type: "h2",
-        text: "Justification by faith alone",
+        text: "Justificación solo por la fe",
       },
       {
         type: "p",
-        text: "The Romans Road is the Reformation in miniature. Justification is a legal word: God declares a guilty person righteous. Paul says believers are \"justified freely by his grace through the redemption that is in Christ Jesus\" (Romans 3:24). The Reformers summarized this as sola fide, faith alone, alongside grace alone and Christ alone. Faith is not a work that earns salvation. It is the empty hand that receives what Christ has done. Good works matter enormously, but they are the fruit of being saved, not the root. Our guide to the [five solas](/protestantism/five-solas-explained) explains how these convictions fit together.",
+        text: "El camino de Romanos es la Reforma en miniatura. La justificación es un término legal: Dios declara justa a una persona culpable. Pablo dice que los creyentes son «justificados gratuitamente por su gracia, por la redención que es en Cristo Jesús» (Romanos 3:24). Los reformadores lo resumieron como sola fide, solo por la fe, junto con solo por gracia y solo Cristo. La fe no es una obra que gana la salvación. Es la mano vacía que recibe lo que Cristo ha hecho. Las buenas obras importan muchísimo, pero son el fruto de la salvación, no su raíz. Nuestra guía de las [Cinco Solas](/protestantismo/las-cinco-solas) explica cómo encajan estas convicciones.",
       },
       {
         type: "h2",
-        text: "How to share the Romans Road",
+        text: "Cómo compartir el camino de Romanos",
       },
       {
         type: "ul",
         items: [
-          "Mark the path in your own Bible. Write the next reference in the margin beside each verse so you can move from 3:23 to 6:23 to 5:8 without hunting.",
-          "Ask before you begin. A question such as \"Can I show you something that changed my life?\" respects your friend and keeps the conversation honest.",
-          "Let the verses do the work. Read each one aloud, then ask what your friend notices before you explain it.",
-          "Share your own story briefly. Describe where you were when these truths became real to you, without exaggeration.",
-          "Do not rush the response. Some people are ready to trust Christ the same day; others need weeks of questions. Stay available either way.",
-          "Point toward a church. New believers need baptism, teaching, and friends who will walk with them.",
+          "Marca el camino en tu propia Biblia. Escribe en el margen, junto a cada versículo, la siguiente referencia para pasar de 3:23 a 6:23 y a 5:8 sin tener que buscar.",
+          "Pide permiso antes de empezar. Una pregunta como «¿Puedo mostrarte algo que cambió mi vida?» respeta a tu amigo y mantiene la conversación honesta.",
+          "Deja que los versículos hagan el trabajo. Lee cada uno en voz alta y pregunta qué nota tu amigo antes de explicarlo.",
+          "Comparte brevemente tu propia historia. Describe dónde estabas cuando estas verdades se hicieron reales para ti, sin exagerar.",
+          "No apresures la respuesta. Algunas personas están listas para confiar en Cristo ese mismo día; otras necesitan semanas de preguntas. Mantente disponible en ambos casos.",
+          "Señala hacia una iglesia. Los nuevos creyentes necesitan el bautismo, la enseñanza y amigos que caminen con ellos.",
         ],
       },
       {
         type: "p",
-        text: "The goal is not to win an argument but to introduce a person to Jesus. Gentleness and patience are part of the message, because they reflect the patience God showed us.",
+        text: "La meta no es ganar una discusión, sino presentarle a una persona a Jesús. La mansedumbre y la paciencia son parte del mensaje, porque reflejan la paciencia que Dios tuvo con nosotros.",
       },
       {
         type: "h2",
-        text: "A prayer of response",
+        text: "Una oración de respuesta",
       },
       {
         type: "p",
-        text: "If you have walked the Romans Road and want to trust Christ, there are no magic words, but you might pray something like this: Lord God, I admit that I have sinned and fallen short of your glory. I deserve the wages of sin, but I thank you that you showed your love by sending Jesus to die for me while I was still a sinner. I believe that you raised him from the dead. I confess that Jesus is Lord, and I call on his name now. Forgive me, make me your child, and give me peace with you. Teach me to follow Jesus for the rest of my life. Amen.",
+        text: "Si has recorrido el camino de Romanos y quieres confiar en Cristo, no hay palabras mágicas, pero podrías orar algo así: Señor Dios, reconozco que he pecado y que estoy destituido de tu gloria. Merezco la paga del pecado, pero te doy gracias porque mostraste tu amor al enviar a Jesús a morir por mí cuando todavía era pecador. Creo que lo levantaste de los muertos. Confieso que Jesús es el Señor, e invoco su nombre ahora. Perdóname, hazme tu hijo y dame paz contigo. Enséñame a seguir a Jesús por el resto de mi vida. Amén.",
       },
       {
         type: "p",
-        text: "If you prayed that prayer sincerely, tell a Christian friend or pastor, begin reading Romans from the start, and ask about being baptized. You are not starting a self-improvement project; you are beginning a new life held by grace.",
+        text: "Si hiciste esa oración con sinceridad, cuéntaselo a un amigo cristiano o a un pastor, empieza a leer Romanos desde el principio y pregunta acerca del bautismo. No estás comenzando un proyecto de superación personal; estás comenzando una vida nueva sostenida por la gracia.",
       },
     ],
   },
   {
-    pillar: "bible-study",
-    slug: "the-great-commission",
-    title: "The Great Commission: Meaning of Matthew 28:19",
+    pillar: "estudio-biblico",
+    slug: "la-gran-comision",
+    title: "La Gran Comisión: significado de Mateo 28:19",
     description:
-      "What is the Great Commission? Matthew 28:18–20, Acts 1:8, and Mark 16:15 explained: making disciples, baptizing, teaching, and a short history of missions.",
+      "¿Qué es la Gran Comisión? Mateo 28:18–20, Hechos 1:8 y Marcos 16:15 explicados: hacer discípulos, bautizar, enseñar y una breve historia de las misiones.",
     keywords:
-      "the great commission, great commission meaning, matthew 28:19-20 explained, go and make disciples of all nations",
+      "la Gran Comisión, Gran Comisión significado, Mateo 28:19-20 explicación, id y haced discípulos a todas las naciones",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New Bible study on the Great Commission in Matthew, Mark, and Acts.",
+    updateNote: "Nuevo estudio bíblico sobre la Gran Comisión en Mateo, Marcos y Hechos.",
     readMinutes: 10,
     faq: [
       {
-        q: "What is the Great Commission in the Bible?",
-        a: "It is Jesus's final charge to his disciples in Matthew 28:18–20 to make disciples of all nations, baptizing them and teaching them to obey his commands, with the promise that he is with them always. Parallel commissions appear in Mark 16:15, Luke 24:46–49, John 20:21, and Acts 1:8.",
+        q: "¿Qué es la Gran Comisión en la Biblia?",
+        a: "Es el encargo final de Jesús a sus discípulos en Mateo 28:18–20: hacer discípulos de todas las naciones, bautizándolos y enseñándoles a guardar sus mandamientos, con la promesa de que él estará con ellos todos los días. Encargos paralelos aparecen en Marcos 16:15, Lucas 24:46–49, Juan 20:21 y Hechos 1:8.",
       },
       {
-        q: "Who first called it the Great Commission?",
-        a: "The label is not in the Bible. It became popular among Protestant mission leaders in the nineteenth century, and it is often associated with the Dutch missionary Justinian von Welz in the 1600s and later with Hudson Taylor, who used the phrase widely.",
+        q: "¿Quién la llamó por primera vez la Gran Comisión?",
+        a: "El nombre no está en la Biblia. Se popularizó entre los líderes misioneros protestantes del siglo XIX, y a menudo se asocia con el misionero neerlandés Justinian von Welz en el siglo XVII y, más tarde, con Hudson Taylor, quien usó mucho la expresión.",
       },
       {
-        q: "Is the Great Commission only for missionaries and pastors?",
-        a: "No. Jesus gave it to his disciples as representatives of the whole church, and he promised to be with them to the end of the age, which shows it outlasts the apostles. Every believer shares in it, whether by going, sending, praying, or making disciples at home.",
+        q: "¿La Gran Comisión es solo para misioneros y pastores?",
+        a: "No. Jesús la dio a sus discípulos como representantes de toda la iglesia, y prometió estar con ellos hasta el fin del mundo, lo que muestra que va más allá de los apóstoles. Todo creyente participa en ella, ya sea yendo, enviando, orando o haciendo discípulos en su propio entorno.",
       },
       {
-        q: "Why do some Bibles bracket the end of Mark?",
-        a: "The oldest complete Greek manuscripts end Mark's Gospel at 16:8. Verses 9–20, which include 16:15, appear in most later manuscripts. Many Bibles print them with a note, and scholars generally treat them as an early summary that agrees with the other Gospels.",
+        q: "¿Por qué algunas Biblias ponen entre corchetes el final de Marcos?",
+        a: "Los manuscritos griegos completos más antiguos terminan el Evangelio de Marcos en 16:8. Los versículos 9–20, que incluyen 16:15, aparecen en la mayoría de los manuscritos posteriores. Muchas Biblias los imprimen con una nota, y los eruditos generalmente los consideran un resumen antiguo que concuerda con los otros Evangelios.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — Matthew 28 in the World English Bible",
-        url: "https://www.biblegateway.com/passage/?search=Matthew+28&version=WEB",
+        label: "Bible Gateway — Mateo 28 en la Reina-Valera Antigua (1909)",
+        url: "https://www.biblegateway.com/passage/?search=Mateo+28&version=RVA",
       },
       {
-        label: "The Lausanne Covenant (1974) — Lausanne Movement",
+        label: "El Pacto de Lausana (1974) — Movimiento de Lausana",
         url: "https://lausanne.org/statement/lausanne-covenant",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Few passages have shaped the life of the church as directly as the last three verses of Matthew's Gospel. Christians call them the Great Commission, and they explain why churches baptize, why Sunday schools exist, and why believers have crossed oceans to translate the Bible into languages that had never been written down. Yet the words are often quoted so quickly that their structure is missed. This study looks closely at what Jesus actually said, compares it with the parallel commissions in Mark and Acts, and ends with practical ways to take part today.",
+        text: "Pocos pasajes han moldeado la vida de la iglesia tan directamente como los últimos tres versículos del Evangelio de Mateo. Los cristianos los llaman la Gran Comisión, y explican por qué las iglesias bautizan, por qué existen las escuelas dominicales y por qué los creyentes han cruzado océanos para traducir la Biblia a idiomas que nunca se habían escrito. Sin embargo, las palabras se citan a menudo tan rápido que se pierde su estructura. Este estudio observa de cerca lo que Jesús realmente dijo, lo compara con los encargos paralelos de Marcos y Hechos, y termina con maneras prácticas de participar hoy.",
       },
       {
         type: "h2",
-        text: "The setting on a mountain in Galilee",
+        text: "El escenario: un monte en Galilea",
       },
       {
         type: "p",
-        text: "In [Matthew 28](/bible/matthew/28) the risen Jesus meets his eleven disciples on a mountain in Galilee. Matthew adds an honest detail: when they saw him, \"they bowed down to him, but some doubted.\" Jesus does not wait for perfect faith before he sends them. He commissions worshipers who still have questions, which is encouraging for anyone who feels unqualified. Galilee also matters. It was the region Matthew earlier called \"Galilee of the Gentiles,\" a fitting place to launch a mission to every nation.",
+        text: "En [Mateo 28](/biblia/mateo/28) Jesús resucitado se encuentra con sus once discípulos en un monte de Galilea. Mateo añade un detalle honesto: cuando lo vieron, «le adoraron: mas algunos dudaban». Jesús no espera una fe perfecta para enviarlos. Comisiona a adoradores que todavía tienen preguntas, lo cual anima a cualquiera que se sienta incapaz. Galilea también importa. Era la región que Mateo había llamado antes «Galilea de los Gentiles», un lugar apropiado para lanzar una misión a todas las naciones.",
       },
       {
         type: "h2",
-        text: "Reading Matthew 28:18–20 phrase by phrase",
+        text: "Leer Mateo 28:18–20 frase por frase",
       },
       {
         type: "p",
-        text: "In the World English Bible the passage reads: \"Jesus came to them and spoke to them, saying, ‘All authority has been given to me in heaven and on earth. Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age.’ Amen.\"",
+        text: "En la Reina-Valera 1909 el pasaje dice: «Y llegando Jesús, les habló, diciendo: Toda potestad me es dada en el cielo y en la tierra. Por tanto, id, y doctrinad a todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo: Enseñándoles que guarden todas las cosas que os he mandado: y he aquí, yo estoy con vosotros todos los días, hasta el fin del mundo. Amén».",
       },
       {
         type: "h3",
-        text: "The foundation: all authority",
+        text: "El fundamento: toda potestad",
       },
       {
         type: "p",
-        text: "The commission begins with a claim, not a command. Jesus has received all authority in heaven and on earth. This echoes Daniel 7, where one like a son of man receives an everlasting dominion over all peoples. Mission rests on who Jesus is. Christians do not go because they think their culture is superior or because they enjoy persuading people. They go because the risen Lord already rules, and the nations belong to him.",
+        text: "La comisión comienza con una afirmación, no con una orden. Jesús ha recibido toda potestad en el cielo y en la tierra. Esto hace eco de Daniel 7, donde uno como un hijo de hombre recibe un dominio eterno sobre todos los pueblos. La misión descansa en quién es Jesús. Los cristianos no van porque crean que su cultura es superior ni porque disfruten persuadiendo a la gente. Van porque el Señor resucitado ya reina, y las naciones le pertenecen.",
       },
       {
         type: "h3",
-        text: "The main command: make disciples",
+        text: "El mandato principal: hacer discípulos",
       },
       {
         type: "p",
-        text: "In Greek, the only imperative verb in the sentence is \"make disciples.\" The words translated \"go,\" \"baptizing,\" and \"teaching\" are participles that describe how the disciple-making happens. That observation guards against two errors. One treats mission as merely traveling somewhere; the other treats it as collecting decisions without ongoing growth. A disciple is a learner and follower of Jesus, someone who is being shaped into his likeness over a lifetime. Our guide to [everyday discipleship](/christian-living/everyday-discipleship-christian-life) explores what that looks like in ordinary life.",
+        text: "En griego, el único verbo en imperativo de la frase es «haced discípulos», que la Reina-Valera 1909 traduce como «doctrinad». Las palabras traducidas «id», «bautizándolos» y «enseñándoles» son participios que describen cómo se hacen los discípulos. Esa observación protege contra dos errores. Uno trata la misión como un simple viaje a algún lugar; el otro la trata como reunir decisiones sin crecimiento continuo. Un discípulo es un aprendiz y seguidor de Jesús, alguien que está siendo formado a su semejanza a lo largo de toda la vida. Nuestra guía sobre el [discipulado en la vida diaria](/vida-cristiana/discipulado-en-la-vida-diaria) explora cómo se ve eso en la vida común.",
       },
       {
         type: "h3",
-        text: "Baptizing in the triune name",
+        text: "Bautizar en el nombre trino",
       },
       {
         type: "p",
-        text: "New disciples are baptized \"in the name of the Father and of the Son and of the Holy Spirit.\" The single word \"name\" joined to three persons became one of the clearest biblical anchors for the doctrine of the Trinity. Baptism marks a person publicly as belonging to this God and to his people. Protestant churches differ on whether infants of believers should be baptized, but all agree that baptism is commanded by Christ. See our article on [what baptism is](/protestantism/what-is-baptism) for those views.",
+        text: "Los nuevos discípulos son bautizados «en el nombre del Padre, y del Hijo, y del Espíritu Santo». La palabra «nombre», en singular, unida a tres personas, se convirtió en uno de los anclajes bíblicos más claros de la doctrina de la Trinidad. El bautismo marca públicamente a una persona como perteneciente a este Dios y a su pueblo. Las iglesias protestantes difieren sobre si se debe bautizar a los hijos pequeños de los creyentes, pero todas coinciden en que el bautismo es un mandato de Cristo. Consulta nuestro artículo sobre [qué es el bautismo](/protestantismo/que-es-el-bautismo) para conocer esas posturas.",
       },
       {
         type: "h3",
-        text: "Teaching obedience",
+        text: "Enseñar la obediencia",
       },
       {
         type: "p",
-        text: "Jesus does not say \"teaching them all things\" but \"teaching them to observe all things.\" The aim is obedience, not just information. That includes the Sermon on the Mount, the call to love enemies, and the command to forgive. Disciple-making therefore requires patient relationships in which believers read Scripture together and help one another live it out.",
+        text: "Jesús no dice «enseñándoles todas las cosas», sino «enseñándoles que guarden todas las cosas». La meta es la obediencia, no solo la información. Eso incluye el Sermón del Monte, el llamado a amar a los enemigos y el mandato de perdonar. Por eso, hacer discípulos requiere relaciones pacientes en las que los creyentes lean juntos la Escritura y se ayuden mutuamente a vivirla.",
       },
       {
         type: "h3",
-        text: "The promise: I am with you",
+        text: "La promesa: yo estoy con vosotros",
       },
       {
         type: "p",
-        text: "Matthew's Gospel opened with the name Immanuel, \"God with us,\" and it closes with Jesus promising, \"I am with you always.\" The commission is impossible on human strength alone, so it ends with presence rather than pressure. The phrase \"to the end of the age\" also shows that the task did not expire with the first apostles.",
+        text: "El Evangelio de Mateo comenzó con el nombre Emmanuel, «Con nosotros Dios», y termina con la promesa de Jesús: «yo estoy con vosotros todos los días». La comisión es imposible con la sola fuerza humana, por eso termina con presencia y no con presión. La frase «hasta el fin del mundo» muestra además que la tarea no caducó con los primeros apóstoles.",
       },
       {
         type: "h2",
-        text: "Acts 1:8 and Mark 16:15",
+        text: "Hechos 1:8 y Marcos 16:15",
       },
       {
         type: "p",
-        text: "Luke records a parallel charge just before the ascension: \"But you will receive power when the Holy Spirit has come upon you. You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.\" This verse works as a table of contents for the book of Acts. The gospel spreads in Jerusalem (chapters 1–7), then through Judea and Samaria (chapters 8–12), and then toward Rome and beyond. Matthew stresses authority; Luke stresses the power of the Spirit. Both are needed.",
+        text: "Lucas registra un encargo paralelo justo antes de la ascensión: «Mas recibiréis la virtud del Espíritu Santo que vendrá sobre vosotros; y me sereís testigos en Jerusalem, y en toda Judea, y Samaria, y hasta lo último de la tierra». Este versículo funciona como el índice del libro de los Hechos. El evangelio se extiende en Jerusalén (capítulos 1–7), luego por Judea y Samaria (capítulos 8–12) y después hacia Roma y más allá. Mateo enfatiza la autoridad; Lucas, el poder del Espíritu. Ambos son necesarios.",
       },
       {
         type: "p",
-        text: "Mark 16:15 adds a brief version: \"He said to them, ‘Go into all the world, and preach the Good News to the whole creation.’\" Readers should know that this verse falls in Mark 16:9–20, a section missing from the two oldest complete Greek manuscripts, which end at verse 8. Most Bibles include the longer ending with a footnote. Evangelical scholars generally regard it as an early addition rather than Mark's original words, yet its call to preach the gospel everywhere agrees fully with Matthew, Luke, and John, so no doctrine depends on it alone.",
+        text: "Marcos 16:15 añade una versión breve: «Y les dijo: Id por todo el mundo; predicad el evangelio a toda criatura». Conviene saber que este versículo está en Marcos 16:9–20, una sección ausente en los dos manuscritos griegos completos más antiguos, que terminan en el versículo 8. La mayoría de las Biblias incluyen el final largo con una nota al pie. Los eruditos evangélicos generalmente lo consideran una adición temprana más que las palabras originales de Marcos; aun así, su llamado a predicar el evangelio en todas partes concuerda plenamente con Mateo, Lucas y Juan, de modo que ninguna doctrina depende solo de él.",
       },
       {
         type: "h2",
-        text: "A brief history of the commission in missions",
+        text: "Breve historia de la comisión en las misiones",
       },
       {
         type: "p",
-        text: "The early church took the commission seriously long before it had a name. Within a few centuries, Christianity had spread across the Roman world and beyond it to Ethiopia, Armenia, and Persia. Later, Irish monks such as Columba carried the faith to Scotland, and missionaries reached many of the peoples of northern Europe.",
+        text: "La iglesia primitiva tomó en serio la comisión mucho antes de que tuviera nombre. En pocos siglos, el cristianismo se había extendido por el mundo romano y más allá, hasta Etiopía, Armenia y Persia. Más tarde, monjes irlandeses como Columba llevaron la fe a Escocia, y los misioneros llegaron a muchos de los pueblos del norte de Europa.",
       },
       {
         type: "p",
-        text: "Among Protestants, the modern missionary movement is often dated to 1792, when William Carey, an English Baptist shoemaker, published a pamphlet arguing that the Great Commission still bound the church. He sailed to India the following year and spent decades translating Scripture. Others followed: Adoniram and Ann Judson in Burma, Hudson Taylor in inland China, and countless lesser-known men and women, many of them local believers who evangelized their own people. In the twentieth century, gatherings such as the 1974 Lausanne Congress renewed the call to world evangelization, and today the majority of Christians live outside Europe and North America.",
+        text: "Entre los protestantes, el movimiento misionero moderno suele fecharse en 1792, cuando William Carey, un zapatero bautista inglés, publicó un folleto en el que sostenía que la Gran Comisión todavía obligaba a la iglesia. Al año siguiente zarpó hacia la India y pasó décadas traduciendo la Escritura. Otros lo siguieron: Adoniram y Ann Judson en Birmania, Hudson Taylor en el interior de China e innumerables hombres y mujeres menos conocidos, muchos de ellos creyentes locales que evangelizaron a su propio pueblo. En el siglo XX, encuentros como el Congreso de Lausana de 1974 renovaron el llamado a la evangelización mundial, y hoy la mayoría de los cristianos vive fuera de Europa y Norteamérica, muchos de ellos en América Latina.",
       },
       {
         type: "h2",
-        text: "How to take part today",
+        text: "Cómo participar hoy",
       },
       {
         type: "ul",
         items: [
-          "Make disciples where you are: invite a newer believer to read a Gospel with you over coffee each week.",
-          "Pray specifically for missionaries your church supports and for peoples who have little access to the Bible.",
-          "Give generously and wisely to gospel work, at home and abroad.",
-          "Welcome internationals in your city, who may have never had a Christian friend.",
-          "Ask God honestly whether he is calling you to go, for a season or for life.",
+          "Haz discípulos donde estás: invita cada semana a un creyente más nuevo a leer contigo un Evangelio mientras toman un café.",
+          "Ora de manera específica por los misioneros que apoya tu iglesia y por los pueblos que tienen poco acceso a la Biblia.",
+          "Ofrenda con generosidad y sabiduría para la obra del evangelio, en tu país y en el extranjero.",
+          "Recibe a los extranjeros e inmigrantes de tu ciudad, que quizá nunca han tenido un amigo cristiano.",
+          "Pregúntale a Dios con honestidad si te está llamando a ir, por una temporada o para toda la vida.",
         ],
       },
       {
         type: "h2",
-        text: "A prayer for the Great Commission",
+        text: "Una oración por la Gran Comisión",
       },
       {
         type: "p",
-        text: "Lord Jesus, all authority in heaven and on earth belongs to you. Thank you for sending your disciples to the nations and for the people who carried the good news until it reached me. Make me a faithful disciple who helps others follow you. Fill your church with your Spirit's power, open doors in every nation, and remind us that you are with us always, even to the end of the age. Amen.",
+        text: "Señor Jesús, toda potestad en el cielo y en la tierra te pertenece. Gracias por enviar a tus discípulos a las naciones y por las personas que llevaron las buenas nuevas hasta que llegaron a mí. Hazme un discípulo fiel que ayude a otros a seguirte. Llena a tu iglesia con el poder de tu Espíritu, abre puertas en cada nación y recuérdanos que estás con nosotros todos los días, hasta el fin del mundo. Amén.",
       },
     ],
   },
   {
-    pillar: "bible",
-    slug: "isaiah-53-meaning",
-    title: "Isaiah 53 Meaning: The Suffering Servant",
+    pillar: "biblia",
+    slug: "isaias-53-significado",
+    title: "Isaías 53 significado: el siervo sufriente",
     description:
-      "Isaiah 53 explained: who the suffering servant is, verse-by-verse highlights, how Acts 8 and 1 Peter 2 read it, and how Jewish and Christian readings differ.",
+      "Isaías 53 explicado: quién es el siervo sufriente, los puntos clave versículo por versículo, cómo lo leen Hechos 8 y 1 Pedro 2, y en qué difieren las lecturas judía y cristiana.",
     keywords:
-      "isaiah 53 meaning, suffering servant isaiah, isaiah 53 explained, isaiah 53 jesus, he was pierced for our transgressions",
+      "Isaías 53 significado, el siervo sufriente de Isaías, Isaías 53 explicación, Isaías 53 y Jesús, herido fue por nuestras rebeliones",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New chapter guide to Isaiah 53 and its New Testament use.",
+    updateNote: "Nueva guía del capítulo Isaías 53 y su uso en el Nuevo Testamento.",
     readMinutes: 11,
     faq: [
       {
-        q: "Who is the suffering servant in Isaiah 53?",
-        a: "Christians since the apostles have identified the servant as Jesus Christ, whose rejection, death, burial, and vindication match the passage closely. Many Jewish interpreters understand the servant as the people of Israel, or as a righteous figure within Israel.",
+        q: "¿Quién es el siervo sufriente de Isaías 53?",
+        a: "Desde los apóstoles, los cristianos han identificado al siervo con Jesucristo, cuyo rechazo, muerte, sepultura y vindicación coinciden estrechamente con el pasaje. Muchos intérpretes judíos entienden que el siervo es el pueblo de Israel o una figura justa dentro de Israel.",
       },
       {
-        q: "Where does Isaiah 53 begin?",
-        a: "The servant song actually begins at Isaiah 52:13 and runs through 53:12. The chapter division was added much later, so reading from 52:13 gives the full poem.",
+        q: "¿Dónde comienza Isaías 53?",
+        a: "El cántico del siervo comienza en realidad en Isaías 52:13 y llega hasta 53:12. La división en capítulos se añadió mucho después, así que leer desde 52:13 te da el poema completo.",
       },
       {
-        q: "Does Isaiah 53:5 promise physical healing?",
-        a: "Peter applies \"by his wounds\" mainly to healing from sin (1 Peter 2:24), while Matthew 8:17 connects verse 4 to Jesus's healing ministry. Christians believe the cross secures complete healing in the end, but not that every illness will be removed in this life.",
+        q: "¿Isaías 53:5 promete sanidad física?",
+        a: "Pedro aplica «por su llaga» principalmente a la sanidad del pecado (1 Pedro 2:24), mientras que Mateo 8:17 relaciona el versículo 4 con el ministerio de sanidad de Jesús. Los cristianos creen que la cruz asegura una sanidad completa al final, pero no que toda enfermedad será quitada en esta vida.",
       },
       {
-        q: "When was Isaiah 53 written?",
-        a: "It was written centuries before Jesus. The Great Isaiah Scroll from the Dead Sea Scrolls, copied around the second century BC, contains the full passage, confirming that it existed long before the events of the Gospels.",
+        q: "¿Cuándo se escribió Isaías 53?",
+        a: "Se escribió siglos antes de Jesús. El Gran Rollo de Isaías, de los Rollos del Mar Muerto, copiado alrededor del siglo II a. C., contiene el pasaje completo, lo que confirma que existía mucho antes de los acontecimientos de los Evangelios.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — Isaiah 53 in the World English Bible",
-        url: "https://www.biblegateway.com/passage/?search=Isaiah+53&version=WEB",
+        label: "Bible Gateway — Isaías 53 en la Reina-Valera Antigua (1909)",
+        url: "https://www.biblegateway.com/passage/?search=Isa%C3%ADas+53&version=RVA",
       },
       {
-        label: "Encyclopaedia Britannica — Dead Sea Scrolls",
+        label: "Encyclopaedia Britannica — Rollos del Mar Muerto",
         url: "https://www.britannica.com/topic/Dead-Sea-Scrolls",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Isaiah 53 has been called the most important chapter in the Old Testament for understanding the cross. Written centuries before Jesus was born, it describes a servant of God who is rejected, wounded, silent before his accusers, buried with the wicked, and then exalted. It is also one of the most debated chapters in the Hebrew Bible, read differently by Jews and Christians. This guide walks through the poem, highlights key verses, shows how the New Testament uses it, and notes the main interpretive views with respect.",
+        text: "Se ha dicho que Isaías 53 es el capítulo más importante del Antiguo Testamento para entender la cruz. Escrito siglos antes del nacimiento de Jesús, describe a un siervo de Dios que es rechazado, herido, que guarda silencio ante sus acusadores, es sepultado con los impíos y luego exaltado. También es uno de los capítulos más debatidos de la Biblia hebrea, leído de manera diferente por judíos y cristianos. Esta guía recorre el poema, resalta los versículos clave, muestra cómo lo usa el Nuevo Testamento y presenta con respeto las principales posturas de interpretación.",
       },
       {
         type: "h2",
-        text: "Where the song begins: Isaiah 52:13–15",
+        text: "Dónde comienza el cántico: Isaías 52:13–15",
       },
       {
         type: "p",
-        text: "The chapter break is misleading. The poem starts three verses earlier, at the end of [Isaiah 52](/bible/isaiah/52): \"Behold, my servant will deal wisely. He will be exalted and lifted up, and will be very high.\" God speaks first, and he begins with the ending: the servant will be honored. Then comes the shock: \"his appearance was marred more than any man.\" The servant will be both lifted up and disfigured, and the result is that \"he will cleanse many nations.\" Kings will be silenced by something no one expected.",
+        text: "La división del capítulo confunde. El poema empieza tres versículos antes, al final de [Isaías 52](/biblia/isaias/52): «He aquí que mi siervo será prosperado, será engrandecido y ensalzado, y será muy sublimado». Dios habla primero, y empieza por el final: el siervo será honrado. Luego viene la sorpresa: «en tanta manera fue desfigurado de los hombres su parecer». El siervo será a la vez ensalzado y desfigurado, y el resultado es que «él rociará muchas gentes». Los reyes cerrarán la boca ante algo que nadie esperaba.",
       },
       {
         type: "p",
-        text: "This is the fourth of the so-called servant songs in Isaiah 40–55 (the others are usually identified in chapters 42, 49, and 50). Together they portray a servant who brings justice to the nations, is a light to the Gentiles, and accepts suffering without turning back.",
+        text: "Este es el cuarto de los llamados cánticos del siervo en Isaías 40–55 (los otros suelen identificarse en los capítulos 42, 49 y 50). Juntos presentan a un siervo que trae justicia a las naciones, es luz para los gentiles y acepta el sufrimiento sin volverse atrás.",
       },
       {
         type: "h2",
-        text: "Verse-by-verse highlights",
+        text: "Puntos clave versículo por versículo",
       },
       {
         type: "h3",
-        text: "Verses 1–3: unimpressive and rejected",
+        text: "Versículos 1–3: sin atractivo y desechado",
       },
       {
         type: "p",
-        text: "The voice now changes to \"we.\" A group of people confesses how badly they misjudged the servant: \"Who has believed our message? To whom has Yahweh’s arm been revealed?\" The arm of the Lord, a picture of his saving power, is revealed in someone who \"grew up before him as a tender plant, and as a root out of dry ground.\" He had no outward majesty. \"He was despised and rejected by men, a man of suffering and acquainted with disease.\" God's power arrives looking like weakness.",
+        text: "Ahora la voz cambia a «nosotros». Un grupo de personas confiesa cuánto se equivocó al juzgar al siervo: «¿Quién ha creído a nuestro anuncio? ¿y sobre quién se ha manifestado el brazo de Jehová?». El brazo del Señor, imagen de su poder salvador, se revela en alguien que «subirá cual renuevo delante de él, y como raíz de tierra seca». No tenía majestad exterior. «Despreciado y desechado entre los hombres, varón de dolores, experimentado en quebranto». El poder de Dios llega con apariencia de debilidad.",
       },
       {
         type: "h3",
-        text: "Verses 4–6: the great exchange",
+        text: "Versículos 4–6: el gran intercambio",
       },
       {
         type: "p",
-        text: "Here is the heart of the poem. \"Surely he has borne our sickness and carried our suffering; yet we considered him plagued, struck by God, and afflicted.\" The onlookers assumed the servant was being punished for his own wrongdoing. Then the truth dawns: \"But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed.\" The servant suffers in the place of others. Verse 6 widens the confession to everyone: \"All we like sheep have gone astray. Everyone has turned to his own way; and Yahweh has laid on him the iniquity of us all.\" Protestant theology calls this substitutionary atonement, and few passages state it so plainly.",
+        text: "Aquí está el corazón del poema. «Ciertamente llevó él nuestras enfermedades, y sufrió nuestros dolores; y nosotros le tuvimos por azotado, por herido de Dios y abatido». Los espectadores suponían que el siervo era castigado por sus propias faltas. Luego amanece la verdad: «Mas él herido fue por nuestras rebeliones, molido por nuestros pecados: el castigo de nuestra paz sobre él; y por su llaga fuimos nosotros curados». El siervo sufre en lugar de otros. El versículo 6 amplía la confesión a todos: «Todos nosotros nos descarriamos como ovejas, cada cual se apartó por su camino: mas Jehová cargó en él el pecado de todos nosotros». La teología protestante llama a esto expiación sustitutiva, y pocos pasajes lo expresan con tanta claridad.",
       },
       {
         type: "h3",
-        text: "Verses 7–9: silent, cut off, and buried",
+        text: "Versículos 7–9: callado, cortado y sepultado",
       },
       {
         type: "p",
-        text: "\"As a lamb that is led to the slaughter, and as a sheep that before its shearers is silent, so he didn’t open his mouth.\" The servant does not defend himself. He is \"cut off out of the land of the living\" through an unjust judgment. Verse 9 adds a striking detail: \"They made his grave with the wicked, and with a rich man in his death, although he had done no violence, nor was any deceit in his mouth.\" The Gospels record that Jesus was crucified between criminals and buried in the tomb of Joseph of Arimathea, a rich man.",
+        text: "«Como cordero fue llevado al matadero; y como oveja delante de sus trasquiladores, enmudeció, y no abrió su boca». El siervo no se defiende. Fue «cortado de la tierra de los vivientes» mediante un juicio injusto. El versículo 9 añade un detalle sorprendente: «Y dispúsose con los impíos su sepultura, mas con los ricos fue en su muerte; porque nunca hizo él maldad, ni hubo engaño en su boca». Los Evangelios registran que Jesús fue crucificado entre malhechores y sepultado en la tumba de José de Arimatea, un hombre rico.",
       },
       {
         type: "h3",
-        text: "Verses 10–12: an offering that ends in victory",
+        text: "Versículos 10–12: una ofrenda que termina en victoria",
       },
       {
         type: "p",
-        text: "The final stanza reveals God's purpose behind the suffering: \"Yet it pleased Yahweh to bruise him.\" This is not cruelty but the plan of redemption, for his soul becomes \"an offering for sin.\" Then the poem does something remarkable for a figure who has died. \"He will see his offspring. He will prolong his days.\" After his suffering \"he will see the light and be satisfied.\" Christians read this as a pointer to resurrection. Verse 11 uses the language of justification: \"My righteous servant will justify many by the knowledge of himself; and he will bear their iniquities.\" The song closes with the servant interceding for transgressors, the very people for whom he died.",
+        text: "La última estrofa revela el propósito de Dios detrás del sufrimiento: «Con todo eso Jehová quiso quebrantarlo». No es crueldad, sino el plan de la redención, pues su vida se convierte en «expiación por el pecado». Entonces el poema hace algo notable para una figura que ha muerto: «verá linaje, vivirá por largos días». Después de su sufrimiento, «del trabajo de su alma verá y será saciado». Los cristianos leen esto como una señal de la resurrección. El versículo 11 usa el lenguaje de la justificación: «con su conocimiento justificará mi siervo justo a muchos, y él llevará las iniquidades de ellos». El cántico se cierra con el siervo orando por los transgresores, las mismas personas por las que murió.",
       },
       {
         type: "h2",
-        text: "How the New Testament reads Isaiah 53",
+        text: "Cómo lee el Nuevo Testamento Isaías 53",
       },
       {
         type: "p",
-        text: "In [Acts 8](/bible/acts/8), an Ethiopian court official is riding home from Jerusalem, reading Isaiah aloud. The passage he is reading is quoted from the Greek Old Testament: \"He was led as a sheep to the slaughter. As a lamb before his shearer is silent, so he doesn’t open his mouth.\" He asks Philip the question every reader of the chapter must face: \"Who is the prophet talking about? About himself, or about someone else?\" Luke records the answer: \"Philip opened his mouth, and beginning from this Scripture, preached to him about Jesus.\" The official believes and is baptized that same day.",
+        text: "En [Hechos 8](/biblia/hechos/8), un funcionario de la corte etíope regresa a casa desde Jerusalén leyendo a Isaías en voz alta. El pasaje que lee se cita según el Antiguo Testamento griego: «Como oveja a la muerte fue llevado; y como cordero mudo delante del que le trasquila, así no abrió su boca». Él le hace a Felipe la pregunta que todo lector del capítulo debe enfrentar: «¿de quién el profeta dice esto? ¿de sí, ó de otro alguno?». Lucas registra la respuesta: «Entonces Felipe, abriendo su boca, y comenzando desde esta escritura, le anunció el evangelio de Jesús». El funcionario cree y es bautizado ese mismo día.",
       },
       {
         type: "p",
-        text: "Peter, writing to believers who were suffering unjustly, weaves the chapter into his encouragement: \"He himself bore our sins in his body on the tree, that we, having died to sins, might live to righteousness. You were healed by his wounds. For you were going astray like sheep; but now you have returned to the Shepherd and Overseer of your souls\" (1 Peter 2:24–25). Peter borrows the wounds, the healing, and the straying sheep of Isaiah 53 and applies them to Christ. Other New Testament echoes include Matthew 8:17, Luke 22:37, John 12:38, and Romans 10:16. Jesus himself said at the Last Supper that the words \"He was counted with transgressors\" must be fulfilled in him (Luke 22:37).",
+        text: "Pedro, al escribir a creyentes que sufrían injustamente, entreteje el capítulo en su exhortación: «El cual mismo llevó nuestros pecados en su cuerpo sobre el madero, para que nosotros siendo muertos a los pecados, vivamos a la justicia: por la herida del cual habéis sido sanados. Porque vosotros erais como ovejas descarriadas; mas ahora habéis vuelto al Pastor y Obispo de vuestras almas» (1 Pedro 2:24–25). Pedro toma las heridas, la sanidad y las ovejas descarriadas de Isaías 53 y las aplica a Cristo. Otros ecos en el Nuevo Testamento incluyen Mateo 8:17, Lucas 22:37, Juan 12:38 y Romanos 10:16. El mismo Jesús dijo en la última cena que debía cumplirse en él lo que está escrito: «Y con los malos fue contado» (Lucas 22:37).",
       },
       {
         type: "h2",
-        text: "Jewish and Christian readings",
+        text: "Lecturas judías y cristianas",
       },
       {
         type: "p",
-        text: "Readers should know that Isaiah 53 is understood differently in Jewish tradition. Since the Middle Ages, many prominent Jewish commentators, including Rashi, have identified the servant with the people of Israel, who suffered among the nations and whose vindication will astonish the kings of the earth. Isaiah does call Israel God's servant in several places, such as 41:8 and 49:3, so this view has real textual roots. Some earlier Jewish sources, including certain Targum and Talmudic passages, linked parts of the chapter to the Messiah, though not to a dying and rising one in the Christian sense.",
+        text: "Conviene saber que Isaías 53 se entiende de otra manera en la tradición judía. Desde la Edad Media, muchos comentaristas judíos prominentes, entre ellos Rashi, han identificado al siervo con el pueblo de Israel, que sufrió entre las naciones y cuya vindicación asombrará a los reyes de la tierra. Isaías sí llama a Israel siervo de Dios en varios lugares, como 41:8 y 49:3, así que esta postura tiene raíces textuales reales. Algunas fuentes judías anteriores, incluidos ciertos pasajes del Targum y del Talmud, relacionaron partes del capítulo con el Mesías, aunque no con uno que muere y resucita en el sentido cristiano.",
       },
       {
         type: "p",
-        text: "Christians respond that within the servant songs the servant also has a mission to Israel (49:5–6), and that the figure in chapter 53 is innocent, suffers willingly, and dies for others' sins, features that fit an individual better than a nation. Most decisively, the apostles, who were themselves Jews, read the passage as fulfilled in Jesus. These disagreements are serious, and they are best discussed with humility and friendship rather than contempt. Christians should remember the long history of mistreatment of Jewish people by those claiming Christ's name and approach the conversation with honesty and love.",
+        text: "Los cristianos responden que, dentro de los cánticos del siervo, el siervo también tiene una misión hacia Israel (49:5–6), y que la figura del capítulo 53 es inocente, sufre voluntariamente y muere por los pecados de otros, rasgos que encajan mejor con un individuo que con una nación. Lo más decisivo es que los apóstoles, que eran judíos, leyeron el pasaje como cumplido en Jesús. Estos desacuerdos son serios, y es mejor conversarlos con humildad y amistad que con desprecio. Los cristianos deben recordar la larga historia de maltrato contra el pueblo judío por parte de quienes decían llevar el nombre de Cristo, y acercarse a la conversación con honestidad y amor.",
       },
       {
         type: "h2",
-        text: "Living in the light of Isaiah 53",
+        text: "Vivir a la luz de Isaías 53",
       },
       {
         type: "ul",
         items: [
-          "Read the whole poem from 52:13 to 53:12 in one sitting before focusing on single verses.",
-          "Read it alongside the Passion accounts in the Gospels during Holy Week.",
-          "Let verse 6 lead you to honest confession, then let verse 5 lead you to thanksgiving.",
-          "When you suffer unjustly, remember that Peter used this chapter to comfort people in exactly that situation.",
+          "Lee todo el poema, de 52:13 a 53:12, de una sola vez antes de concentrarte en versículos sueltos.",
+          "Léelo junto con los relatos de la Pasión en los Evangelios durante la Semana Santa.",
+          "Deja que el versículo 6 te lleve a una confesión honesta, y luego que el versículo 5 te lleve a la gratitud.",
+          "Cuando sufras injustamente, recuerda que Pedro usó este capítulo para consolar a personas exactamente en esa situación.",
         ],
       },
       {
         type: "p",
-        text: "For more on how Christ's death brings us to God, see our guide to [what the gospel is](/protestantism/what-is-the-gospel), and read the full chapter of [Isaiah 53](/bible/isaiah/53).",
+        text: "Para saber más sobre cómo la muerte de Cristo nos lleva a Dios, consulta nuestra guía sobre [qué es el evangelio](/protestantismo/que-es-el-evangelio) y lee el capítulo completo de [Isaías 53](/biblia/isaias/53).",
       },
       {
         type: "h2",
-        text: "A prayer from Isaiah 53",
+        text: "Una oración desde Isaías 53",
       },
       {
         type: "p",
-        text: "Lord Jesus, I have gone astray like a sheep and turned to my own way. Thank you that you were pierced for my transgressions and crushed for my iniquities, and that by your wounds I am healed. You were silent before your accusers so that I could be declared righteous. Help me to return to you, the Shepherd and Overseer of my soul, and to live for righteousness every day. Amen.",
+        text: "Señor Jesús, me he descarriado como oveja y me he apartado por mi propio camino. Gracias porque fuiste herido por mis rebeliones y molido por mis pecados, y porque por tu llaga he sido curado. Guardaste silencio ante tus acusadores para que yo pudiera ser declarado justo. Ayúdame a volver a ti, el Pastor y Obispo de mi alma, y a vivir para la justicia cada día. Amén.",
       },
     ],
   },
   {
-    pillar: "bible",
-    slug: "psalm-27-meaning",
-    title: "Psalm 27 Meaning: The Lord Is My Light",
+    pillar: "biblia",
+    slug: "salmo-27-significado",
+    title: "Salmo 27 significado: Jehová es mi luz",
     description:
-      "Psalm 27 explained: \"my light and my salvation,\" the one thing David asked, seeking God's face, and why the psalm ends with the call to wait for the Lord.",
+      "El Salmo 27 explicado: «mi luz y mi salvación», la única cosa que David pidió, buscar el rostro de Dios y por qué el salmo termina con el llamado a esperar en Jehová.",
     keywords:
-      "psalm 27 meaning, the lord is my light and my salvation, psalm 27 explained, wait for the lord psalm 27:14, one thing i ask",
+      "Salmo 27 significado, Jehová es mi luz y mi salvación, Salmo 27 explicación, aguarda a Jehová Salmo 27:14, una cosa he demandado a Jehová",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New psalm guide covering Psalm 27 verse by verse.",
+    updateNote: "Nueva guía del Salmo 27 versículo por versículo.",
     readMinutes: 9,
     faq: [
       {
-        q: "What does Psalm 27:1 say?",
-        a: "In the World English Bible: \"Yahweh is my light and my salvation. Whom shall I fear? Yahweh is the strength of my life. Of whom shall I be afraid?\" Many translations render the divine name as \"the LORD.\"",
+        q: "¿Qué dice el Salmo 27:1?",
+        a: "En la Reina-Valera 1909: «Jehová es mi luz y mi salvación: ¿de quién temeré? Jehová es la fortaleza de mi vida: ¿de quién he de atemorizarme?». Muchas traducciones modernas traducen el nombre divino como «el Señor».",
       },
       {
-        q: "What is the one thing David asked for in Psalm 27?",
-        a: "In verse 4 he asks to dwell in Yahweh's house all the days of his life, to see his beauty, and to inquire in his temple. Above safety or victory, he wants nearness to God.",
+        q: "¿Cuál es la única cosa que David pidió en el Salmo 27?",
+        a: "En el versículo 4 pide estar en la casa de Jehová todos los días de su vida, contemplar su hermosura e inquirir en su templo. Por encima de la seguridad o la victoria, quiere cercanía con Dios.",
       },
       {
-        q: "Who wrote Psalm 27?",
-        a: "The heading attributes it to David. The psalm's references to armies, false witnesses, and enemies fit the many seasons of danger in David's life, though no specific event is named.",
+        q: "¿Quién escribió el Salmo 27?",
+        a: "El encabezado se lo atribuye a David. Las referencias del salmo a ejércitos, testigos falsos y enemigos encajan con las muchas temporadas de peligro en la vida de David, aunque no se menciona un acontecimiento específico.",
       },
       {
-        q: "What does it mean to wait for the Lord?",
-        a: "Waiting in the psalms is active trust, not passive resignation. It means continuing to pray, obey, and hope while God's answer has not yet come, which is why verse 14 pairs waiting with being strong and taking courage.",
+        q: "¿Qué significa esperar en el Señor?",
+        a: "En los salmos, esperar es una confianza activa, no una resignación pasiva. Significa seguir orando, obedeciendo y esperando mientras la respuesta de Dios todavía no llega; por eso el versículo 14 une la espera con esforzarse y alentar el corazón.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — Psalm 27 in the World English Bible",
-        url: "https://www.biblegateway.com/passage/?search=Psalm+27&version=WEB",
+        label: "Bible Gateway — Salmo 27 en la Reina-Valera Antigua (1909)",
+        url: "https://www.biblegateway.com/passage/?search=Salmos+27&version=RVA",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Psalm 27 is a song for people who are afraid and refuse to let fear have the final word. It opens with one of the boldest statements of confidence in the Psalter, turns halfway through into an urgent plea for help, and ends by telling the reader to wait. That movement from confidence to petition to patience is what makes the psalm so honest. Faith in Psalm 27 is not a straight line upward. It is a heart that keeps returning to God while enemies are still near.",
+        text: "El Salmo 27 es un cántico para personas que tienen miedo y se niegan a dejar que el temor tenga la última palabra. Comienza con una de las declaraciones de confianza más audaces del Salterio, a mitad de camino se convierte en una súplica urgente de ayuda y termina diciéndole al lector que espere. Ese movimiento de la confianza a la petición y a la paciencia es lo que hace al salmo tan honesto. La fe del Salmo 27 no es una línea recta hacia arriba. Es un corazón que sigue volviendo a Dios mientras los enemigos todavía están cerca.",
       },
       {
         type: "p",
-        text: "The World English Bible uses the divine name Yahweh where many English Bibles print \"the LORD\" in small capitals. Both point to the covenant name God revealed to Moses. You can read the whole poem at [Psalm 27](/bible/psalms/27).",
+        text: "La Reina-Valera 1909 usa el nombre divino Jehová donde muchas Biblias modernas escriben «el Señor» o «el SEÑOR». Ambos apuntan al nombre del pacto que Dios reveló a Moisés. Puedes leer todo el poema en el [Salmo 27](/biblia/salmos/27).",
       },
       {
         type: "h2",
-        text: "Verses 1–3: light, salvation, and strength",
+        text: "Versículos 1–3: luz, salvación y fortaleza",
       },
       {
         type: "p",
-        text: "\"Yahweh is my light and my salvation. Whom shall I fear? Yahweh is the strength of my life. Of whom shall I be afraid?\" David uses three pictures. Light drives away darkness and shows the way forward. Salvation means rescue from danger. Strength, sometimes rendered \"stronghold,\" is a fortress where a hunted person can hide. Each picture is personal: my light, my salvation, the strength of my life. This is the only place in the Old Testament where God is directly called \"my light,\" an image the New Testament later takes up when Jesus says he is the light of the world.",
+        text: "«Jehová es mi luz y mi salvación: ¿de quién temeré? Jehová es la fortaleza de mi vida: ¿de quién he de atemorizarme?». David usa tres imágenes. La luz ahuyenta las tinieblas y muestra el camino. La salvación significa ser rescatado del peligro. La fortaleza es una plaza fuerte donde una persona perseguida puede esconderse. Cada imagen es personal: mi luz, mi salvación, la fortaleza de mi vida. Es el único lugar del Antiguo Testamento donde a Dios se le llama directamente «mi luz», una imagen que el Nuevo Testamento retoma cuando Jesús dice que él es la luz del mundo.",
       },
       {
         type: "p",
-        text: "The two questions are not requests for information. They are a defiant shrug at whatever threatens. David then recalls the past, when evildoers \"stumbled and fell,\" and projects that confidence into the future: \"Though an army should encamp against me, my heart shall not fear. Though war should rise against me, even then I will be confident.\" Memory of God's faithfulness becomes fuel for courage.",
+        text: "Las dos preguntas no buscan información. Son un desafiante encogimiento de hombros ante cualquier amenaza. Luego David recuerda el pasado, cuando los malignos «tropezaron y cayeron», y proyecta esa confianza hacia el futuro: «Aunque se asiente campo contra mí, no temerá mi corazón: aunque contra mí se levante guerra, yo en esto confío». El recuerdo de la fidelidad de Dios se convierte en combustible para el valor.",
       },
       {
         type: "h2",
-        text: "Verses 4–6: the one thing",
+        text: "Versículos 4–6: una sola cosa",
       },
       {
         type: "p",
-        text: "\"One thing I have asked of Yahweh, that I will seek after: that I may dwell in Yahweh’s house all the days of my life, to see Yahweh’s beauty, and to inquire in his temple.\" In the middle of a psalm about enemies, David's deepest request is not for victory. It is for God himself. He wants to live in God's presence, to gaze at his beauty, and to seek his guidance. That priority reshapes everything else. Safety matters, but it is not the main thing.",
+        text: "«Una cosa he demandado a Jehová, ésta buscaré: que esté yo en la casa de Jehová todos los días de mi vida, para contemplar la hermosura de Jehová, y para inquirir en su templo». En medio de un salmo sobre enemigos, la petición más profunda de David no es la victoria. Es Dios mismo. Quiere vivir en la presencia de Dios, contemplar su hermosura y buscar su dirección. Esa prioridad reordena todo lo demás. La seguridad importa, pero no es lo principal.",
       },
       {
         type: "p",
-        text: "Jesus made a similar point to Martha in Luke 10, when he told her that only one thing is needed and that Mary had chosen the good part by sitting at his feet. A busy, anxious life can crowd out the one thing. Psalm 27:4 invites a simpler desire. Verses 5–6 then explain why nearness to God is also the safest place: \"In the day of trouble, he will keep me secretly in his pavilion... He will lift me up on a rock.\" The result is worship: \"I will sing, yes, I will sing praises to Yahweh.\"",
+        text: "Jesús le dijo algo parecido a Marta en Lucas 10, cuando le explicó que solo una cosa es necesaria y que María había escogido la buena parte al sentarse a sus pies. Una vida ocupada y ansiosa puede desplazar esa única cosa. El Salmo 27:4 invita a un deseo más sencillo. Luego los versículos 5–6 explican por qué la cercanía con Dios es también el lugar más seguro: «Porque él me esconderá en su tabernáculo en el día del mal; ocultaráme en lo reservado de su pabellón; pondráme en alto sobre una roca». El resultado es adoración: «cantaré y salmearé a Jehová».",
       },
       {
         type: "h2",
-        text: "Verses 7–12: the tone changes",
+        text: "Versículos 7–12: cambia el tono",
       },
       {
         type: "p",
-        text: "Suddenly the confident voice becomes a cry: \"Hear, Yahweh, when I cry with my voice. Have mercy also on me, and answer me.\" Some scholars have suggested that Psalm 27 was originally two poems, but the change makes good sense as one prayer. Real faith often speaks boldly about God and then, a moment later, pleads with him. The psalm gives permission for both.",
+        text: "De pronto la voz confiada se convierte en un clamor: «Oye, oh Jehová, mi voz con que a ti clamo; y ten misericordia de mí, respóndeme». Algunos eruditos han sugerido que el Salmo 27 eran originalmente dos poemas, pero el cambio tiene mucho sentido como una sola oración. La fe verdadera a menudo habla con audacia acerca de Dios y, un momento después, le suplica. El salmo da permiso para ambas cosas.",
       },
       {
         type: "p",
-        text: "Verse 8 is a small dialogue: \"When you said, ‘Seek my face,’ my heart said to you, ‘I will seek your face, Yahweh.’\" Prayer here begins with God's invitation, and the heart simply answers yes. To seek someone's face is to want their personal attention and favor, not just their help. That is why the next line is so raw: \"Don’t hide your face from me.\"",
+        text: "El versículo 8 es un pequeño diálogo: «Mi corazón ha dicho de ti: Buscad mi rostro. Tu rostro buscaré, oh Jehová». Aquí la oración comienza con la invitación de Dios, y el corazón simplemente responde que sí. Buscar el rostro de alguien es desear su atención personal y su favor, no solo su ayuda. Por eso la siguiente línea es tan cruda: «No escondas tu rostro de mí».",
       },
       {
         type: "p",
-        text: "Verse 10 is one of the most tender in the Psalms: \"When my father and my mother forsake me, then Yahweh will take me up.\" Whether David is speaking literally or using the strongest possible picture of abandonment, the promise is clear. Even if the closest human bonds fail, God receives his child. Many readers who have experienced rejection by family have found this verse to be a lifeline. David also asks for guidance, \"Teach me your way, Yahweh. Lead me in a straight path,\" and for protection from false witnesses who breathe out cruelty.",
+        text: "El versículo 10 es uno de los más tiernos de los Salmos: «Aunque mi padre y mi madre me dejaran, Jehová con todo me recogerá». Ya sea que David hable literalmente o use la imagen más fuerte posible del abandono, la promesa es clara. Aunque fallen los lazos humanos más cercanos, Dios recibe a su hijo. Muchos lectores que han sufrido el rechazo de su familia han encontrado en este versículo un salvavidas. David también pide dirección, «Enséñame, oh Jehová, tu camino, y guíame por senda de rectitud», y protección contra los testigos falsos y «los que respiran crueldad».",
       },
       {
         type: "h2",
-        text: "Verses 13–14: still confident, still waiting",
+        text: "Versículos 13–14: todavía confiado, todavía esperando",
       },
       {
         type: "p",
-        text: "\"I am still confident of this: I will see the goodness of Yahweh in the land of the living.\" The word \"still\" carries the weight of everything before it. After the cries and the false accusations, David has not lost hope. He expects to see God's goodness not only in the life to come but here, in the land of the living. Christians hold both hopes: daily evidence of God's kindness now and the fullness of his goodness in the new creation.",
+        text: "«Hubiera yo desmayado, si no creyese que tengo de ver la bondad de Jehová en la tierra de los vivientes». Las palabras «si no creyese» llevan el peso de todo lo anterior. Después de los clamores y las acusaciones falsas, David no ha perdido la esperanza. Espera ver la bondad de Dios no solo en la vida venidera, sino aquí, en la tierra de los vivientes. Los cristianos sostienen ambas esperanzas: evidencias diarias de la bondad de Dios ahora y la plenitud de su bondad en la nueva creación.",
       },
       {
         type: "p",
-        text: "The psalm ends with David speaking to himself, or perhaps to every reader: \"Wait for Yahweh. Be strong, and let your heart take courage. Yes, wait for Yahweh.\" The command to wait appears twice, framing the call to courage. Waiting is not giving up. It is the courageous act of refusing to take matters into your own hands while God works. Isaiah 40:31 makes a similar promise to those who wait, and our guide to [Isaiah 40:31](/bible/isaiah-40-31-meaning) explores it further.",
+        text: "El salmo termina con David hablándose a sí mismo, o quizá a cada lector: «Aguarda a Jehová; esfuérzate, y aliéntese tu corazón: sí, espera a Jehová». El mandato de esperar aparece dos veces y enmarca el llamado al valor. Esperar no es rendirse. Es el acto valiente de negarse a tomar las cosas en tus propias manos mientras Dios obra. Isaías 40:31 hace una promesa parecida a los que esperan, y nuestra guía sobre [Isaías 40:31](/biblia/isaias-40-31-significado) la explora con más detalle.",
       },
       {
         type: "h2",
-        text: "Praying Psalm 27 today",
+        text: "Orar el Salmo 27 hoy",
       },
       {
         type: "ul",
         items: [
-          "Name your fears honestly, then answer each one aloud with verse 1.",
-          "Ask yourself what your \"one thing\" has become, and bring verse 4 to God as a request to reorder your desires.",
-          "When God feels distant, pray verses 8–9 word for word; the psalm gives you language when your own runs out.",
-          "If you have been hurt by family, read verse 10 slowly and let God's welcome speak louder than human rejection.",
-          "End each prayer time with verse 14, choosing to wait with courage rather than worry.",
+          "Nombra tus temores con honestidad y luego responde a cada uno en voz alta con el versículo 1.",
+          "Pregúntate en qué se ha convertido tu «una cosa» y lleva el versículo 4 a Dios como una petición para reordenar tus deseos.",
+          "Cuando Dios parezca distante, ora los versículos 8–9 palabra por palabra; el salmo te da lenguaje cuando el tuyo se agota.",
+          "Si tu familia te ha herido, lee despacio el versículo 10 y deja que la bienvenida de Dios hable más fuerte que el rechazo humano.",
+          "Termina cada tiempo de oración con el versículo 14, eligiendo esperar con valor en lugar de preocuparte.",
         ],
       },
       {
         type: "p",
-        text: "Psalm 27 pairs well with [Psalm 23](/bible-study/psalm-23-meaning), where the Lord is shepherd in the valley, and with [Psalm 46:10](/bible/psalm-46-10-meaning), which calls God's people to be still. If fear is pressing hard right now, our [prayer for anxiety and peace](/prayers/prayer-for-anxiety-and-peace) may help you put this psalm into words.",
+        text: "El Salmo 27 combina bien con el [Salmo 23](/estudio-biblico/salmo-23-significado), donde el Señor es pastor en el valle, y con el [Salmo 46:10](/biblia/salmo-46-10-significado), que llama al pueblo de Dios a estar quieto. Si el temor te presiona con fuerza ahora mismo, nuestra [oración para la ansiedad y la paz](/oraciones/oracion-para-la-ansiedad-y-la-paz) puede ayudarte a poner este salmo en palabras.",
       },
       {
         type: "h2",
-        text: "A prayer from Psalm 27",
+        text: "Una oración desde el Salmo 27",
       },
       {
         type: "p",
-        text: "Lord, you are my light and my salvation, the strength of my life. When fear surrounds me, remind me that I do not need to be afraid. Make the one thing I seek to be nearness to you, to see your beauty and to know your will. When you seem hidden, help my heart answer your invitation to seek your face. Give me courage to wait for you, confident that I will see your goodness in the land of the living. In Jesus's name, Amen.",
+        text: "Señor, tú eres mi luz y mi salvación, la fortaleza de mi vida. Cuando el temor me rodee, recuérdame que no tengo por qué tener miedo. Haz que la única cosa que busque sea estar cerca de ti, contemplar tu hermosura y conocer tu voluntad. Cuando parezcas escondido, ayuda a mi corazón a responder a tu invitación de buscar tu rostro. Dame valor para esperarte, confiado en que veré tu bondad en la tierra de los vivientes. En el nombre de Jesús, amén.",
       },
     ],
   },

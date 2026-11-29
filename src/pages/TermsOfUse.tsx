@@ -10,10 +10,10 @@ export default function TermsOfUse() {
   return (
     <>
       <PageSEO
-        title="Terms of Use | Faith&Bible"
-        description="Terms of use for Faith&Bible Protestant Bible resources, quizzes, and editorial content."
-        keywords={getStaticPageKeywords("/terms")}
-        path="/terms"
+        title="Términos de uso | Fe y Biblia"
+        description="Términos de uso de los recursos bíblicos protestantes, tests y contenido editorial de Fe y Biblia."
+        keywords={getStaticPageKeywords("/terminos")}
+        path="/terminos"
       />
 
       <div className="min-h-screen bg-background">
@@ -23,10 +23,10 @@ export default function TermsOfUse() {
           <div className="container mx-auto px-4">
             <nav className="flex items-center gap-2 text-sm text-text-muted">
               <Link to="/" className="hover:text-accent">
-                Home
+                Inicio
               </Link>
               <span>/</span>
-              <span className="text-text">Terms of Use</span>
+              <span className="text-text">Términos de uso</span>
             </nav>
           </div>
         </div>
@@ -35,7 +35,7 @@ export default function TermsOfUse() {
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
               <ArrowLeft className="w-4 h-4" />
-              Back to home
+              Volver al inicio
             </Link>
 
             <header className="mb-8">
@@ -43,86 +43,90 @@ export default function TermsOfUse() {
                 <span className="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-medium">Legal</span>
                 <span className="flex items-center gap-1">
                   <FileText className="w-4 h-4" />
-                  Last updated: December 29, 2024
+                  Última actualización: 29 de diciembre de 2024
                 </span>
               </div>
 
-              <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">Terms of Use</h1>
+              <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">Términos de uso</h1>
             </header>
 
             <div className="prose prose-lg max-w-none text-text">
               <p className="leading-relaxed mb-6">
-                Welcome to Faith&amp;Bible. By accessing or using this website, you agree to these Terms of Use. If you do
-                not agree, please do not use the site.
+                Bienvenido a Fe y Biblia. Al acceder a este sitio web o utilizarlo, aceptas estos Términos de uso. Si
+                no estás de acuerdo, por favor no utilices el sitio.
               </p>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">1. Acceptance of terms</h2>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">1. Aceptación de los términos</h2>
               <p className="leading-relaxed mb-6">
-                Your use of faithandbible.com constitutes acceptance of these terms. We may update them at any time;
-                continued use after changes means you accept the revised terms. Please review this page periodically.
+                El uso de feybiblia.com constituye la aceptación de estos términos. Podemos actualizarlos en cualquier
+                momento; si continúas usando el sitio después de los cambios, aceptas los términos revisados. Te
+                recomendamos revisar esta página periódicamente.
               </p>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">2. Intellectual property</h2>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">2. Propiedad intelectual</h2>
               <p className="leading-relaxed mb-6">
-                Content on this site—including text, graphics, logos, icons, images, and software—is owned by
-                Faith&amp;Bible or its licensors and protected by applicable copyright laws. You may not copy, distribute,
-                or modify content without prior written permission, except for personal, non-commercial use with
-                copyright notices intact.
+                El contenido de este sitio —incluidos textos, gráficos, logotipos, íconos, imágenes y software— es
+                propiedad de Fe y Biblia o de sus licenciantes y está protegido por las leyes de derechos de autor
+                aplicables. No puedes copiar, distribuir ni modificar el contenido sin autorización previa por escrito,
+                salvo para uso personal y no comercial, manteniendo intactos los avisos de derechos de autor. El texto
+                bíblico de la Reina-Valera 1909 es de dominio público.
               </p>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">3. Use of content</h2>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">3. Uso del contenido</h2>
               <p className="leading-relaxed mb-6">
-                Material on Faith&amp;Bible is provided for informational and spiritual formation purposes. It is not
-                professional counseling, medical, or legal advice. Quiz results and guides are educational tools, not
-                guarantees of spiritual outcome.
+                El material de Fe y Biblia se ofrece con fines informativos y de formación espiritual. No constituye
+                consejería profesional ni asesoramiento médico o legal. Los resultados del test y las guías son
+                herramientas educativas, no garantías de un resultado espiritual.
               </p>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">4. Disclaimer</h2>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">4. Exención de responsabilidad</h2>
               <p className="leading-relaxed mb-6">
-                We strive for accurate, Scripture-honoring content but do not warrant that all information is complete or
-                error-free. You use the site at your own risk. Faith&amp;Bible is not liable for direct or indirect damages
-                arising from use of the site or inability to use it, to the fullest extent permitted by law.
+                Nos esforzamos por ofrecer contenido preciso y fiel a las Escrituras, pero no garantizamos que toda la
+                información sea completa o esté libre de errores. Usas el sitio bajo tu propio riesgo. En la máxima
+                medida permitida por la ley, Fe y Biblia no se hace responsable de daños directos o indirectos derivados
+                del uso del sitio o de la imposibilidad de usarlo.
               </p>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">5. Third-party links</h2>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">5. Enlaces de terceros</h2>
               <p className="leading-relaxed mb-6">
-                The site may link to third-party websites or payment processors. We do not control their content or
-                practices and are not responsible for any loss or damage from your use of those services.
+                El sitio puede incluir enlaces a sitios web de terceros o a procesadores de pago. No controlamos su
+                contenido ni sus prácticas, y no somos responsables de ninguna pérdida o daño derivado del uso que hagas
+                de esos servicios.
               </p>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">6. Privacy</h2>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">6. Privacidad</h2>
               <p className="leading-relaxed mb-6">
-                Use of the site is also governed by our{" "}
-                <Link to="/privacy/" className="text-accent hover:underline">
-                  Privacy Policy
+                El uso del sitio también se rige por nuestra{" "}
+                <Link to="/privacidad/" className="text-accent hover:underline">
+                  Política de privacidad
                 </Link>
-                , which explains how we collect and protect personal information.
+                , que explica cómo recopilamos y protegemos la información personal.
               </p>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">7. Paid quiz and refunds</h2>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">7. Test de pago y reembolsos</h2>
               <p className="leading-relaxed mb-6">
-                Paid quiz access is delivered digitally on your device after checkout. If you have billing issues, contact{" "}
+                El acceso al test de pago se entrega de forma digital en tu dispositivo después de completar el pago. Si tienes problemas con el cobro, escribe a{" "}
                 <a href={`mailto:${SITE_EMAIL}`} className="text-accent hover:underline">
                   {SITE_EMAIL}
                 </a>{" "}
-                with your receipt details. Refund handling follows the policies of our payment provider where applicable.
+                con los datos de tu recibo. Los reembolsos se gestionan conforme a las políticas de nuestro proveedor de pagos, cuando corresponda.
               </p>
 
-              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">8. Governing law</h2>
+              <h2 className="font-display text-2xl font-bold text-text mt-10 mb-4">8. Ley aplicable</h2>
               <p className="leading-relaxed mb-6">
-                These terms are governed by the laws of the United States, without regard to conflict-of-law principles.
-                Disputes shall be resolved in courts of competent jurisdiction unless otherwise required by applicable
-                consumer protection law in your country of residence.
+                Estos términos se rigen por las leyes de los Estados Unidos, sin tener en cuenta los principios sobre
+                conflicto de leyes. Las controversias se resolverán ante los tribunales competentes, salvo que la
+                legislación de protección al consumidor aplicable en tu país de residencia disponga otra cosa.
               </p>
 
               <p className="mt-12 text-sm text-text-muted italic">
-                Questions about these Terms? Email{" "}
+                ¿Tienes preguntas sobre estos Términos? Escribe a{" "}
                 <a href={`mailto:${SITE_EMAIL}`} className="text-accent hover:underline">
                   {SITE_EMAIL}
                 </a>{" "}
-                or visit our{" "}
-                <Link to="/contact/" className="text-accent hover:underline">
-                  contact page
+                o visita nuestra{" "}
+                <Link to="/contacto/" className="text-accent hover:underline">
+                  página de contacto
                 </Link>
                 .
               </p>

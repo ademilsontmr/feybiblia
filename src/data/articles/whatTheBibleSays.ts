@@ -3,600 +3,600 @@ import type { ProtestantArticle } from "../articleTypes";
 /**
  * "What does the Bible say about…" guides for common Christian living questions
  * (tattoos, divorce, alcohol, tithing).
- * Scripture quotations: World English Bible (public domain).
+ * Scripture quotations: Reina-Valera 1909 (public domain).
  */
 
 const WEB_SOURCE = {
-  label: "World English Bible (public domain) — eBible.org",
-  url: "https://ebible.org/web/",
+  label: "Reina-Valera 1909 (dominio público) — eBible.org",
+  url: "https://ebible.org/find/details.php?id=spaRV1909",
 };
 
 export const whatTheBibleSaysArticles: ProtestantArticle[] = [
   {
-    pillar: "christian-living",
-    slug: "what-does-the-bible-say-about-tattoos",
-    title: "What Does the Bible Say About Tattoos?",
+    pillar: "vida-cristiana",
+    slug: "que-dice-la-biblia-sobre-los-tatuajes",
+    title: "¿Qué dice la Biblia sobre los tatuajes?",
     description:
-      "Are tattoos a sin? Leviticus 19:28 read in context, ceremonial and moral law, Christian liberty, and wise questions to ask before you get inked.",
+      "¿Tatuarse es pecado? Levítico 19:28 leído en su contexto, la ley ceremonial y la ley moral, la libertad cristiana y preguntas sabias antes de hacerte un tatuaje.",
     keywords:
-      "what does the bible say about tattoos, are tattoos a sin, leviticus 19:28 tattoos, can christians get tattoos, christian tattoo bible verse",
+      "qué dice la Biblia sobre los tatuajes, es pecado tatuarse, Levítico 19:28 tatuajes, puede un cristiano tatuarse, versículo bíblico sobre tatuajes",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide to Leviticus 19:28 and Christian freedom on tattoos.",
+    updateNote: "Nueva guía sobre Levítico 19:28 y la libertad cristiana frente a los tatuajes.",
     readMinutes: 8,
     faq: [
       {
-        q: "Is getting a tattoo a sin for Christians?",
-        a: "Most Protestant teachers conclude that a tattoo is not sinful in itself. Leviticus 19:28 forbade marks tied to pagan mourning rites in ancient Israel. What matters now is motive, content, conscience, and love for others.",
+        q: "¿Hacerse un tatuaje es pecado para los cristianos?",
+        a: "La mayoría de los maestros protestantes concluyen que un tatuaje no es pecado en sí mismo. Levítico 19:28 prohibía marcas ligadas a ritos paganos de luto en el antiguo Israel. Lo que importa hoy es el motivo, el contenido, la conciencia y el amor por los demás.",
       },
       {
-        q: "What does Leviticus 19:28 actually say?",
-        a: "In the World English Bible it reads: \"You shall not make any cuttings in your flesh for the dead, nor tattoo any marks on you. I am Yahweh.\" The verse sits among laws separating Israel from Canaanite religious practices, especially rituals for the dead.",
+        q: "¿Qué dice exactamente Levítico 19:28?",
+        a: "En la Reina-Valera 1909 dice: «Y no haréis rasguños en vuestra carne por un muerto, ni imprimiréis en vosotros señal alguna: Yo Jehová». El versículo está entre leyes que separaban a Israel de las prácticas religiosas cananeas, especialmente de los rituales por los muertos.",
       },
       {
-        q: "Does 'your body is a temple' rule out tattoos?",
-        a: "1 Corinthians 6:19–20 is about sexual purity and belonging to God, not body art. It does call believers to honor God with their bodies, which is a good question to bring to any decision about a tattoo, but it does not directly forbid one.",
+        q: "¿La frase «tu cuerpo es templo» descarta los tatuajes?",
+        a: "1 Corintios 6:19–20 trata sobre la pureza sexual y sobre pertenecer a Dios, no sobre el arte corporal. Sí llama a los creyentes a glorificar a Dios con su cuerpo, lo cual es una buena pregunta para cualquier decisión sobre un tatuaje, pero no lo prohíbe directamente.",
       },
       {
-        q: "What if my parents or church think tattoos are wrong?",
-        a: "Take their concern seriously and talk it through respectfully. Paul urges believers not to use their freedom in a way that wounds others (Romans 14). Sometimes waiting, or choosing not to, is the more loving path.",
+        q: "¿Y si mis padres o mi iglesia piensan que los tatuajes están mal?",
+        a: "Toma en serio su preocupación y conversa con respeto. Pablo pide a los creyentes que no usen su libertad de una manera que hiera a otros (Romanos 14). A veces esperar, o decidir no hacerlo, es el camino más amoroso.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — Leviticus 19 (World English Bible)",
-        url: "https://www.biblegateway.com/passage/?search=Leviticus+19&version=WEB",
+        label: "Bible Gateway — Levítico 19 (Reina-Valera 1909)",
+        url: "https://www.biblegateway.com/passage/?search=Lev%C3%ADtico+19&version=RVA",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "A teenager shows her youth pastor a sketch of a cross she wants on her wrist. A veteran wonders whether the unit insignia on his arm displeases God. A mother quietly worries about her son's sleeve of ink. Few topics stir as much feeling in church hallways as tattoos, and most of the debate comes back to a single verse in Leviticus. Reading that verse carefully, and then reading the rest of the Bible, gives a much calmer and clearer answer than either side's slogans.",
+        text: "Una adolescente le muestra a su pastor de jóvenes el dibujo de una cruz que quiere tatuarse en la muñeca. Un exmilitar se pregunta si la insignia de su unidad en el brazo desagrada a Dios. Una madre se preocupa en silencio por el brazo tatuado de su hijo. Pocos temas despiertan tantas emociones en los pasillos de la iglesia como los tatuajes, y casi todo el debate vuelve a un solo versículo de Levítico. Leer ese versículo con cuidado, y luego leer el resto de la Biblia, da una respuesta mucho más serena y clara que los lemas de cualquiera de los dos bandos.",
       },
       {
         type: "h2",
-        text: "The question in plain words",
+        text: "La pregunta en palabras sencillas",
       },
       {
         type: "p",
-        text: "Christians want to know two things. First, does the Bible forbid tattoos for believers today? Second, even if it does not, is getting one wise? Those are different questions. The first is about God's command; the second is about discernment within freedom. Confusing them leads either to legalism, where personal taste becomes a rule for everyone, or to carelessness, where nothing is weighed at all.",
+        text: "Los cristianos quieren saber dos cosas. Primero, ¿prohíbe la Biblia los tatuajes a los creyentes de hoy? Segundo, aunque no los prohíba, ¿es sabio hacerse uno? Son preguntas distintas. La primera trata del mandato de Dios; la segunda, del discernimiento dentro de la libertad. Confundirlas lleva al legalismo, donde el gusto personal se convierte en regla para todos, o al descuido, donde no se evalúa nada.",
       },
       {
         type: "h2",
-        text: "Leviticus 19:28 in its setting",
+        text: "Levítico 19:28 en su contexto",
       },
       {
         type: "p",
-        text: "Here is the verse together with the two that come right before it in [Leviticus 19](/bible/leviticus/19):",
+        text: "Este es el versículo junto con los dos que lo preceden en [Levítico 19](/biblia/levitico/19):",
       },
       {
         type: "ul",
         items: [
-          "\"You shall not eat any meat with the blood still in it. You shall not use enchantments, nor practice sorcery.\" (Leviticus 19:26)",
-          "\"You shall not cut the hair on the sides of your head or clip off the edge of your beard.\" (Leviticus 19:27)",
-          "\"You shall not make any cuttings in your flesh for the dead, nor tattoo any marks on you. I am Yahweh.\" (Leviticus 19:28)",
+          "«No comeréis cosa alguna con sangre. No seréis agoreros, ni adivinaréis». (Levítico 19:26)",
+          "«No cortaréis en redondo las extremidades de vuestras cabezas, ni dañarás la punta de tu barba». (Levítico 19:27)",
+          "«Y no haréis rasguños en vuestra carne por un muerto, ni imprimiréis en vosotros señal alguna: Yo Jehová». (Levítico 19:28)",
         ],
       },
       {
         type: "p",
-        text: "Notice the company the verse keeps. Sorcery, a particular haircut, a trimmed beard, and gashes made \"for the dead\" all point to the religious customs of the surrounding nations, especially their rites of grief and their attempts to contact or appease the departed. The marks in verse 28 were bound up with those practices. God was forming a people who would grieve, worship, and even groom themselves in a way that announced they belonged to him alone, not to the gods of Canaan.",
+        text: "Observa en qué compañía aparece el versículo. La adivinación, un corte de cabello particular, la barba recortada y las heridas hechas «por un muerto» apuntan a las costumbres religiosas de las naciones vecinas, especialmente a sus ritos de duelo y a sus intentos de comunicarse con los difuntos o aplacarlos. Las marcas del versículo 28 estaban ligadas a esas prácticas. Dios estaba formando un pueblo que lloraría, adoraría e incluso se arreglaría de una manera que anunciara que le pertenecía solo a Él, no a los dioses de Canaán.",
       },
       {
         type: "p",
-        text: "The same chapter also says, \"You shall not sow your field with two kinds of seed\" and \"Don't wear a garment made of two kinds of material\" (Leviticus 19:19). Very few Christians think a cotton-polyester shirt is sinful. That should make us careful about lifting verse 28 out of its chapter and applying it directly while ignoring its neighbors.",
+        text: "El mismo capítulo dice: «Tu haza no sembrarás con mistura de semillas, y no te pondrás vestidos con mezcla de diversas cosas» (Levítico 19:19). Muy pocos cristianos piensan que una camisa de algodón y poliéster sea pecado. Eso debería hacernos cuidadosos antes de sacar el versículo 28 de su capítulo y aplicarlo directamente mientras ignoramos los versículos que lo rodean.",
       },
       {
         type: "h2",
-        text: "Ceremonial and moral law",
+        text: "La ley ceremonial y la ley moral",
       },
       {
         type: "p",
-        text: "Protestant theology has long distinguished between the moral law, which reflects God's unchanging character (do not murder, do not steal, love your neighbor), and the ceremonial and civil laws that governed Israel as a nation and pointed ahead to Christ. Leviticus 19 mixes both kinds: verse 18 commands, \"you shall love your neighbor as yourself,\" which Jesus repeats, while verse 19 regulates seeds and fabrics.",
+        text: "La teología protestante ha distinguido desde hace mucho entre la ley moral, que refleja el carácter inmutable de Dios (no matarás, no hurtarás, ama a tu prójimo), y las leyes ceremoniales y civiles que gobernaban a Israel como nación y apuntaban a Cristo. Levítico 19 mezcla ambas: el versículo 18 manda «amarás a tu prójimo como a ti mismo», algo que Jesús repite, mientras que el versículo 19 regula semillas y telas.",
       },
       {
         type: "p",
-        text: "The New Testament tells believers that the boundary markers of the old covenant have been fulfilled. Paul writes, \"Let no one therefore judge you in eating, or in drinking, or with respect to a feast day or a new moon or a Sabbath day, which are a shadow of the things to come; but the body is Christ's\" (Colossians 2:16–17). Because the ban in verse 28 was tied to pagan mourning ritual and Israel's distinct identity, most Protestant interpreters place it on the ceremonial side. The moral principle underneath it, do not join in false worship, still stands.",
+        text: "El Nuevo Testamento enseña que las señales distintivas del antiguo pacto se han cumplido. Pablo escribe: «Por tanto, nadie os juzgue en comida, ó en bebida, ó en parte de día de fiesta, ó de nueva luna, ó de sábados: lo cual es la sombra de lo por venir; mas el cuerpo es de Cristo» (Colosenses 2:16–17). Como la prohibición del versículo 28 estaba ligada a ritos paganos de luto y a la identidad particular de Israel, la mayoría de los intérpretes protestantes la ubican del lado ceremonial. El principio moral que la sostiene —no participar en la adoración falsa— sigue vigente.",
       },
       {
         type: "h2",
-        text: "What the Bible does not say",
+        text: "Lo que la Biblia no dice",
       },
       {
         type: "ul",
         items: [
-          "It never mentions modern decorative tattoos as they exist today, chosen for art, memory, or identity.",
-          "It does not teach that a person with ink is less saved, less holy, or less welcome at the Lord's Table.",
-          "It does not make outward appearance the measure of a heart; God told Samuel that man looks at the outward appearance, \"but Yahweh looks at the heart\" (1 Samuel 16:7).",
-          "It does not require someone who regrets a tattoo to remove it in order to be forgiven.",
+          "Nunca menciona los tatuajes decorativos modernos tal como existen hoy, elegidos por arte, memoria o identidad.",
+          "No enseña que una persona tatuada sea menos salva, menos santa o menos bienvenida a la Mesa del Señor.",
+          "No hace de la apariencia exterior la medida del corazón; Dios le dijo a Samuel que el hombre mira lo que está delante de sus ojos, «mas Jehová mira el corazón» (1 Samuel 16:7).",
+          "No exige que quien se arrepiente de un tatuaje lo elimine para ser perdonado.",
         ],
       },
       {
         type: "h2",
-        text: "Christian liberty and its limits",
+        text: "La libertad cristiana y sus límites",
       },
       {
         type: "p",
-        text: "\"Stand firm therefore in the liberty by which Christ has made us free,\" Paul says (Galatians 5:1). Freedom in Christ is real. But Paul immediately teaches that freedom is meant for love, not self-display. In a different debate about food, he wrote: \"'All things are lawful for me,' but not all things are profitable. 'All things are lawful for me,' but not all things build up\" (1 Corinthians 10:23). He ends that discussion with a principle that fits tattoos perfectly: \"Whether therefore you eat, or drink, or whatever you do, do all to the glory of God\" (1 Corinthians 10:31).",
+        text: "«Estad, pues, firmes en la libertad con que Cristo nos hizo libres», dice Pablo (Gálatas 5:1). La libertad en Cristo es real. Pero Pablo enseña enseguida que la libertad existe para el amor, no para la exhibición personal. En otro debate, sobre la comida, escribió: «Todo me es lícito, mas no todo conviene: todo me es lícito, mas no todo edifica» (1 Corintios 10:23). Y termina esa discusión con un principio que se aplica perfectamente a los tatuajes: «Si pues coméis, ó bebéis, ó hacéis otra cosa, hacedlo todo a gloria de Dios» (1 Corintios 10:31).",
       },
       {
         type: "p",
-        text: "Many sincere believers, often from older generations or certain cultures, still see tattoos as rebellious or worldly. Others see them as a creative way to bear witness. Romans 14 asks both groups not to despise or judge one another. A person who is not fully convinced should hold back, because \"whatever is not of faith is sin\" (Romans 14:23). A person who is convinced should still be gentle toward those who disagree.",
+        text: "Muchos creyentes sinceros, a menudo de generaciones mayores o de ciertas culturas, todavía ven los tatuajes como algo rebelde o mundano. Otros los ven como una forma creativa de dar testimonio. Romanos 14 pide a ambos grupos que no se menosprecien ni se juzguen. Quien no está plenamente convencido debe abstenerse, porque «todo lo que no es de fe, es pecado» (Romanos 14:23). Quien sí está convencido debe seguir siendo amable con quienes no están de acuerdo.",
       },
       {
         type: "h2",
-        text: "Wisdom questions before getting a tattoo",
+        text: "Preguntas de sabiduría antes de tatuarte",
       },
       {
         type: "ul",
         items: [
-          "Motive: Am I doing this to honor God, mark a meaningful moment, or simply to provoke or fit in?",
-          "Content: Would I be glad for Jesus to read these words or see this image? Does it celebrate anything Scripture calls evil?",
-          "Permanence: Will this still reflect who I want to be in twenty or forty years?",
-          "Relationships: If I live at home or am under authority, have I honored my parents, spouse, or employer by talking with them?",
-          "Witness: In my setting, will this open doors for conversation about Christ or close them?",
-          "Stewardship: Is the cost reasonable, and is the studio safe and hygienic, given that my body belongs to God (1 Corinthians 6:19–20)?",
+          "Motivo: ¿Lo hago para honrar a Dios, marcar un momento significativo, o solo para provocar o encajar?",
+          "Contenido: ¿Me alegraría que Jesús leyera estas palabras o viera esta imagen? ¿Celebra algo que la Escritura llama malo?",
+          "Permanencia: ¿Seguirá reflejando quién quiero ser dentro de veinte o cuarenta años?",
+          "Relaciones: Si vivo en casa de mis padres o estoy bajo autoridad, ¿he honrado a mis padres, a mi cónyuge o a mi empleador conversando con ellos?",
+          "Testimonio: En mi entorno, ¿abrirá esto puertas para hablar de Cristo o las cerrará?",
+          "Mayordomía: ¿Es razonable el costo, y el estudio es seguro e higiénico, sabiendo que mi cuerpo pertenece a Dios (1 Corintios 6:19–20)?",
         ],
       },
       {
         type: "p",
-        text: "If you already have tattoos you regret, remember that grace covers the past. Some believers choose cover-ups or removal; others let old ink become part of their testimony of what God has changed. Either can be done in freedom. If you are still praying through a decision, read [Leviticus 19](/bible/leviticus/19) and [1 Corinthians 10](/bible/1-corinthians/10) slowly and talk it over with a mature believer you trust.",
+        text: "Si ya tienes tatuajes de los que te arrepientes, recuerda que la gracia cubre el pasado. Algunos creyentes eligen cubrirlos o eliminarlos; otros dejan que la tinta antigua forme parte de su testimonio de lo que Dios ha cambiado. Ambas cosas pueden hacerse en libertad. Si todavía estás orando por una decisión, lee despacio [Levítico 19](/biblia/levitico/19) y [1 Corintios 10](/biblia/1-corintios/10), y conversa con un creyente maduro de tu confianza.",
       },
       {
         type: "h2",
-        text: "A prayer for discernment",
+        text: "Una oración por discernimiento",
       },
       {
         type: "p",
-        text: "Lord, thank you that I belong to you, body and spirit. Search my heart and show me my real motives. Give me wisdom to use my freedom for your glory and for the good of others, and keep me from judging brothers and sisters who decide differently. Whatever marks I carry on my skin, let my life bear the clearer mark of your grace. In Jesus' name, amen.",
+        text: "Señor, gracias porque te pertenezco en cuerpo y espíritu. Examina mi corazón y muéstrame mis verdaderos motivos. Dame sabiduría para usar mi libertad para Tu gloria y para el bien de los demás, y guárdame de juzgar a los hermanos y hermanas que deciden de otra manera. Sean cuales sean las marcas que lleve en la piel, que mi vida lleve la marca más clara de Tu gracia. En el nombre de Jesús, amén.",
       },
     ],
   },
   {
-    pillar: "christian-living",
-    slug: "what-does-the-bible-say-about-divorce",
-    title: "What Does the Bible Say About Divorce?",
+    pillar: "vida-cristiana",
+    slug: "que-dice-la-biblia-sobre-el-divorcio",
+    title: "¿Qué dice la Biblia sobre el divorcio?",
     description:
-      "What the Bible says about divorce: Malachi 2, Matthew 19, and 1 Corinthians 7, Protestant views on adultery, abandonment, remarriage, abuse, and grace.",
+      "Lo que la Biblia dice sobre el divorcio: Malaquías 2, Mateo 19 y 1 Corintios 7, y las posturas protestantes sobre el adulterio, el abandono, las segundas nupcias, el abuso y la gracia.",
     keywords:
-      "what does the bible say about divorce, biblical grounds for divorce, divorce and remarriage bible, matthew 19 divorce, is divorce a sin",
+      "qué dice la Biblia sobre el divorcio, causas bíblicas de divorcio, divorcio y nuevo matrimonio en la Biblia, Mateo 19 divorcio, es pecado divorciarse",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide to divorce, remarriage, abuse, and grace in Scripture.",
+    updateNote: "Nueva guía sobre el divorcio, las segundas nupcias, el abuso y la gracia en las Escrituras.",
     readMinutes: 10,
     faq: [
       {
-        q: "Does the Bible allow divorce?",
-        a: "Scripture presents marriage as a lifelong covenant and treats divorce as a tragedy. Many Protestant churches, following Matthew 19:9 and 1 Corinthians 7:15, recognize sexual unfaithfulness and abandonment by an unbelieving spouse as situations in which divorce is permitted, though never required.",
+        q: "¿La Biblia permite el divorcio?",
+        a: "La Escritura presenta el matrimonio como un pacto para toda la vida y trata el divorcio como una tragedia. Muchas iglesias protestantes, siguiendo Mateo 19:9 y 1 Corintios 7:15, reconocen la infidelidad sexual y el abandono por parte de un cónyuge no creyente como situaciones en las que el divorcio está permitido, aunque nunca es obligatorio.",
       },
       {
-        q: "Can a divorced Christian remarry?",
-        a: "Protestants differ. Many hold that a person divorced on biblical grounds is free to remarry. Others believe remarriage is only permitted after a spouse's death. Talk with your pastor and study the texts carefully, but know that divorced believers are full members of God's family.",
+        q: "¿Puede volver a casarse un cristiano divorciado?",
+        a: "Los protestantes difieren. Muchos sostienen que una persona divorciada por causas bíblicas es libre de volver a casarse. Otros creen que un nuevo matrimonio solo es permitido tras la muerte del cónyuge. Habla con tu pastor y estudia los textos con cuidado, pero ten la certeza de que los creyentes divorciados son miembros plenos de la familia de Dios.",
       },
       {
-        q: "What should I do if I am being abused by my spouse?",
-        a: "Your safety comes first. Get to a safe place, contact local emergency services if you are in danger, and reach out to a domestic violence advocate (in the U.S., the National Domestic Violence Hotline is 1-800-799-7233). God does not ask you to stay in harm's way. Seek help from trusted people and a pastor who will take abuse seriously.",
+        q: "¿Qué debo hacer si mi cónyuge me maltrata?",
+        a: "Tu seguridad es lo primero. Ve a un lugar seguro, comunícate con los servicios de emergencia de tu país si estás en peligro y busca apoyo especializado en violencia doméstica (en Estados Unidos, la Línea Nacional sobre la Violencia Doméstica, con atención en español, es el 1-800-799-7233). Dios no te pide que te quedes donde corres peligro. Busca ayuda de personas de confianza y de un pastor que tome en serio el abuso.",
       },
       {
-        q: "Does God hate divorced people?",
-        a: "No. Malachi 2 condemns treacherous and violent treatment of a spouse, not the people who suffer it. The gospel offers forgiveness and a new beginning to everyone, including those whose marriages have ended.",
+        q: "¿Dios odia a las personas divorciadas?",
+        a: "No. Malaquías 2 condena el trato desleal y violento hacia el cónyuge, no a las personas que lo sufren. El evangelio ofrece perdón y un nuevo comienzo a todos, incluidos aquellos cuyo matrimonio ha terminado.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Westminster Confession of Faith, chapter 24 (Of Marriage and Divorce) — OPC",
+        label: "Confesión de Fe de Westminster, capítulo 24 (Del matrimonio y el divorcio) — OPC",
         url: "https://www.opc.org/wcf.html",
       },
       {
-        label: "Bible Gateway — Matthew 19 (World English Bible)",
-        url: "https://www.biblegateway.com/passage/?search=Matthew+19&version=WEB",
+        label: "Bible Gateway — Mateo 19 (Reina-Valera 1909)",
+        url: "https://www.biblegateway.com/passage/?search=Mateo+19&version=RVA",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Divorce rarely arrives as an abstract theological question. It comes as a sleepless night, a lawyer's letter, a child asking why Dad moved out, or a quiet fear that God has turned away. Some readers are trying to save a marriage; others are grieving one that has ended; still others are wondering whether they are allowed to leave a dangerous home. Scripture speaks to all of them, with both seriousness about marriage and tenderness toward the wounded.",
+        text: "El divorcio rara vez llega como una pregunta teológica abstracta. Llega como una noche de insomnio, una carta de un abogado, un hijo que pregunta por qué papá se fue de la casa o un temor silencioso de que Dios se haya alejado. Algunos lectores intentan salvar su matrimonio; otros lloran uno que ya terminó; y otros se preguntan si se les permite salir de un hogar peligroso. La Escritura les habla a todos, con seriedad sobre el matrimonio y con ternura hacia los heridos.",
       },
       {
         type: "p",
-        text: "If you are in danger right now, please stop reading and get to safety. Call emergency services, or in the United States contact the National Domestic Violence Hotline at 1-800-799-7233. Nothing in the Bible requires you to remain where you are being harmed.",
+        text: "Si estás en peligro ahora mismo, por favor deja de leer y ponte a salvo. Llama a los servicios de emergencia de tu país o, en Estados Unidos, a la Línea Nacional sobre la Violencia Doméstica al 1-800-799-7233. Nada en la Biblia te obliga a permanecer donde te están haciendo daño.",
       },
       {
         type: "h2",
-        text: "The question stated plainly",
+        text: "La pregunta planteada con claridad",
       },
       {
         type: "p",
-        text: "Christians ask: Is divorce ever permitted? If so, on what grounds? May a divorced person marry again? And how should the church treat people whose marriages have broken down? Protestant churches agree on the high view of marriage but answer the specific questions in somewhat different ways. A fair reading of the key passages helps explain why.",
+        text: "Los cristianos preguntan: ¿Se permite el divorcio en algún caso? Si es así, ¿por qué causas? ¿Puede una persona divorciada volver a casarse? ¿Y cómo debe tratar la iglesia a quienes han visto romperse su matrimonio? Las iglesias protestantes coinciden en una visión elevada del matrimonio, pero responden a estas preguntas específicas de maneras algo distintas. Una lectura justa de los pasajes clave ayuda a entender por qué.",
       },
       {
         type: "h2",
-        text: "Malachi 2: covenant faithfulness",
+        text: "Malaquías 2: fidelidad al pacto",
       },
       {
         type: "p",
-        text: "In Malachi's day, men in Israel were abandoning the wives they had married when young. God refused their worship because \"Yahweh has been witness between you and the wife of your youth, against whom you have dealt treacherously, though she is your companion, and the wife of your covenant\" (Malachi 2:14). Then comes the line people often quote: \"One who hates and divorces\", says Yahweh, the God of Israel, \"covers his garment with violence!\" (Malachi 2:16).",
+        text: "En tiempos de Malaquías, los hombres de Israel abandonaban a las esposas con las que se habían casado en su juventud. Dios rechazó su adoración «porque Jehová ha atestiguado entre ti y la mujer de tu mocedad, contra la cual tú has sido desleal, siendo ella tu compañera, y la mujer de tu pacto» (Malaquías 2:14). Luego viene la frase que muchos citan: «Jehová Dios de Israel ha dicho que él aborrece que sea repudiada; y cubra la iniquidad con su vestido» (Malaquías 2:16).",
       },
       {
         type: "p",
-        text: "The target of God's anger is the treacherous spouse who discards a faithful partner. The passage defends the abandoned wife. It should never be used to shame a victim or to keep someone chained to a person who is breaking the covenant through cruelty.",
+        text: "El blanco de la ira de Dios es el cónyuge desleal que desecha a una pareja fiel. El pasaje defiende a la esposa abandonada. Nunca debe usarse para avergonzar a una víctima ni para mantener a alguien encadenado a una persona que está rompiendo el pacto mediante la crueldad.",
       },
       {
         type: "h2",
-        text: "Jesus in Matthew 19",
+        text: "Jesús en Mateo 19",
       },
       {
         type: "p",
-        text: "The Pharisees asked Jesus, \"Is it lawful for a man to divorce his wife for any reason?\" (Matthew 19:3). Rabbis of the day debated how loosely to read Deuteronomy 24:1. Jesus went back further, to creation: \"So that they are no more two, but one flesh. What therefore God has joined together, don't let man tear apart\" (Matthew 19:6). When they pointed to Moses, he answered, \"Moses, because of the hardness of your hearts, allowed you to divorce your wives, but from the beginning it has not been so\" (Matthew 19:8).",
+        text: "Los fariseos le preguntaron a Jesús: «¿Es lícito al hombre repudiar a su mujer por cualquiera causa?» (Mateo 19:3). Los rabinos de la época debatían qué tan ampliamente debía leerse Deuteronomio 24:1. Jesús se remontó más atrás, a la creación: «Así que, no son ya más dos, sino una carne: por tanto, lo que Dios juntó, no lo aparte el hombre» (Mateo 19:6). Cuando ellos apelaron a Moisés, respondió: «Por la dureza de vuestro corazón Moisés os permitió repudiar a vuestras mujeres: mas al principio no fue así» (Mateo 19:8).",
       },
       {
         type: "p",
-        text: "Then he added: \"I tell you that whoever divorces his wife, except for sexual immorality, and marries another, commits adultery\" (Matthew 19:9; compare Matthew 5:32). Jesus raised the bar far above the easy divorce of his time, yet he also named an exception. Sexual unfaithfulness shatters the one-flesh union in a way that may release the innocent spouse. You can read the whole exchange in [Matthew 19](/bible/matthew/19).",
+        text: "Luego añadió: «Y yo os digo que cualquiera que repudiare a su mujer, si no fuere por causa de fornicación, y se casare con otra, adultera» (Mateo 19:9; compara Mateo 5:32). Jesús elevó la norma muy por encima del divorcio fácil de su tiempo, pero también nombró una excepción. La infidelidad sexual destroza la unión de una sola carne de una manera que puede liberar al cónyuge inocente. Puedes leer todo el diálogo en [Mateo 19](/biblia/mateo/19).",
       },
       {
         type: "h2",
-        text: "Paul in 1 Corinthians 7",
+        text: "Pablo en 1 Corintios 7",
       },
       {
         type: "p",
-        text: "Paul repeats the Lord's teaching that spouses should not separate, and if they do, \"let her remain unmarried, or else be reconciled to her husband\" (1 Corinthians 7:11). He then addresses a new situation: a believer married to an unbeliever. If the unbelieving partner is willing to stay, the believer should not leave. \"Yet if the unbeliever departs, let there be separation. The brother or the sister is not under bondage in such cases, but God has called us in peace\" (1 Corinthians 7:15). See the full chapter in [1 Corinthians 7](/bible/1-corinthians/7).",
+        text: "Pablo repite la enseñanza del Señor de que los cónyuges no deben separarse, y que si lo hacen, la mujer «se quede sin casar, ó reconcíliese con su marido» (1 Corintios 7:11). Luego aborda una situación nueva: un creyente casado con un no creyente. Si el cónyuge no creyente está dispuesto a quedarse, el creyente no debe dejarlo. «Pero si el infiel se aparta, apártese: que no es el hermano ó la hermana sujeto a servidumbre en semejante caso; antes a paz nos llamó Dios» (1 Corintios 7:15). Lee el capítulo completo en [1 Corintios 7](/biblia/1-corintios/7).",
       },
       {
         type: "h2",
-        text: "How Protestants have applied these texts",
+        text: "Cómo han aplicado los protestantes estos textos",
       },
       {
         type: "p",
-        text: "Many Protestant traditions recognize two grounds on which divorce is permitted, though never commanded: adultery and abandonment. The Westminster Confession of Faith (chapter 24) teaches this, describing willful desertion that cannot be remedied as sufficient cause to dissolve the bond. Reconciliation is always the first hope where repentance is real.",
+        text: "Muchas tradiciones protestantes reconocen dos causas por las que el divorcio está permitido, aunque nunca mandado: el adulterio y el abandono. La Confesión de Fe de Westminster (capítulo 24) lo enseña así, y describe el abandono deliberado que no puede remediarse como causa suficiente para disolver el vínculo. Donde el arrepentimiento es real, la reconciliación siempre es la primera esperanza.",
       },
       {
         type: "ul",
         items: [
-          "Permanence view: some evangelicals hold that marriage can end only at death, so a divorced person should remain single while the former spouse lives.",
-          "Two-grounds view: many Reformed, Baptist, and evangelical churches permit divorce, and remarriage for the innocent party, after adultery or desertion.",
-          "Broader covenant view: a number of pastors and scholars argue that persistent abuse is itself a form of abandoning the vows to love and cherish, and counts as breaking the covenant.",
+          "Postura de la permanencia: algunos evangélicos sostienen que el matrimonio solo termina con la muerte, de modo que la persona divorciada debe permanecer soltera mientras viva su excónyuge.",
+          "Postura de las dos causas: muchas iglesias reformadas, bautistas y evangélicas permiten el divorcio, y un nuevo matrimonio para la parte inocente, después del adulterio o el abandono.",
+          "Postura amplia del pacto: varios pastores y estudiosos sostienen que el abuso persistente es en sí mismo una forma de abandonar los votos de amar y cuidar, y que equivale a romper el pacto.",
         ],
       },
       {
         type: "p",
-        text: "Christians of good faith hold each of these positions. Whatever your church teaches about remarriage, its leaders should apply it with humility and care for real people.",
+        text: "Hay cristianos de buena fe en cada una de estas posturas. Sea cual sea la enseñanza de tu iglesia sobre las segundas nupcias, sus líderes deberían aplicarla con humildad y cuidado por las personas reales.",
       },
       {
         type: "h2",
-        text: "Abuse and safety",
+        text: "El abuso y la seguridad",
       },
       {
         type: "p",
-        text: "Let this be said clearly: if your spouse is hitting, threatening, sexually coercing, or controlling you through fear, you should seek safety and help. Leaving to protect yourself and your children is not rebellion against God. Scripture repeatedly condemns violence and oppression, and Malachi itself links treachery against a spouse with violence. Separation for safety is wise and right. Contact local emergency services or a domestic violence program, document what is happening, and tell trusted friends and a pastor who will believe you. A church that pressures a victim to return to an unsafe home is not following Christ.",
+        text: "Digámoslo con claridad: si tu cónyuge te golpea, te amenaza, te coacciona sexualmente o te controla por medio del miedo, debes buscar seguridad y ayuda. Irte para protegerte a ti y a tus hijos no es rebelarte contra Dios. La Escritura condena repetidamente la violencia y la opresión, y el mismo Malaquías relaciona la deslealtad hacia el cónyuge con la iniquidad que cubre el vestido. Separarse por seguridad es sabio y correcto. Comunícate con los servicios de emergencia o con un programa contra la violencia doméstica, documenta lo que está pasando y cuéntaselo a amigos de confianza y a un pastor que te crea. Una iglesia que presiona a una víctima para que regrese a un hogar inseguro no está siguiendo a Cristo.",
       },
       {
         type: "h2",
-        text: "What the Bible does not say",
+        text: "Lo que la Biblia no dice",
       },
       {
         type: "ul",
         items: [
-          "It does not call divorce the unforgivable sin or bar divorced people from church life.",
-          "It does not order anyone to submit to violence in the name of keeping a marriage together.",
-          "It does not hold an abandoned or betrayed spouse guilty for the other person's choices.",
-          "It does not treat children of divorce as second-class members of God's family.",
+          "No llama al divorcio el pecado imperdonable ni excluye a las personas divorciadas de la vida de la iglesia.",
+          "No ordena a nadie someterse a la violencia con el pretexto de mantener unido un matrimonio.",
+          "No culpa al cónyuge abandonado o traicionado por las decisiones de la otra persona.",
+          "No trata a los hijos de padres divorciados como miembros de segunda clase en la familia de Dios.",
         ],
       },
       {
         type: "h2",
-        text: "Grace for the divorced",
+        text: "Gracia para los divorciados",
       },
       {
         type: "p",
-        text: "Many readers carry guilt for their own part in a marriage that ended. Others carry wounds they did nothing to deserve. The gospel speaks to both. Paul reminded the Corinthians, many of whom had messy pasts, \"Some of you were such, but you were washed. But you were sanctified. But you were justified in the name of the Lord Jesus, and in the Spirit of our God\" (1 Corinthians 6:11). And the psalmist promises that God \"heals the broken in heart, and binds up their wounds\" (Psalm 147:3). If you are struggling to forgive or to receive forgiveness, our [Bible verses about forgiveness](/christian-living/bible-verses-about-forgiveness) may help.",
+        text: "Muchos lectores cargan con culpa por su parte en un matrimonio que terminó. Otros cargan heridas que no merecían. El evangelio habla a ambos. Pablo les recordó a los corintios, muchos de los cuales tenían un pasado complicado: «Y esto erais algunos: mas ya sois lavados, mas ya sois santificados, mas ya sois justificados en el nombre del Señor Jesús, y por el Espíritu de nuestro Dios» (1 Corintios 6:11). Y el salmista promete que Dios «sana a los quebrantados de corazón, y liga sus heridas» (Salmo 147:3). Si te cuesta perdonar o recibir perdón, nuestros [versículos bíblicos sobre el perdón](/vida-cristiana/versiculos-biblicos-sobre-el-perdon) pueden ayudarte.",
       },
       {
         type: "ul",
         items: [
-          "If your marriage is struggling but safe, seek a counselor and your pastor early; see our guide to [biblical principles for Christian marriage](/christian-living/christian-marriage-biblical-principles).",
-          "If you are divorced, find a church community where you can grieve honestly and serve freely.",
-          "If you are considering remarriage, take time to heal and study the question with wise counsel.",
-          "If you know someone going through divorce, offer meals, childcare, and presence before opinions.",
+          "Si tu matrimonio atraviesa dificultades pero es seguro, busca pronto a un consejero y a tu pastor; consulta nuestra guía sobre los [principios bíblicos del matrimonio cristiano](/vida-cristiana/matrimonio-cristiano-principios-biblicos).",
+          "Si estás divorciado, busca una comunidad de iglesia donde puedas hacer tu duelo con honestidad y servir con libertad.",
+          "Si estás pensando en volver a casarte, date tiempo para sanar y estudia la cuestión con consejo sabio.",
+          "Si conoces a alguien que está pasando por un divorcio, ofrécele comidas, cuidado de los niños y tu presencia antes que tus opiniones.",
         ],
       },
       {
         type: "h2",
-        text: "A prayer for the brokenhearted",
+        text: "Una oración por los quebrantados de corazón",
       },
       {
         type: "p",
-        text: "Faithful God, you keep covenant when we fail and when others fail us. Where my marriage is hurting, give wisdom and courage. Where it has ended, heal what has been torn. Protect all who live in fear, and lead them to safety and to people who will help. Forgive my sins, free me from bitterness, and remind me that I am fully loved in Jesus Christ. Amen.",
+        text: "Dios fiel, Tú guardas el pacto cuando nosotros fallamos y cuando otros nos fallan. Donde mi matrimonio está herido, dame sabiduría y valor. Donde ha terminado, sana lo que se ha roto. Protege a todos los que viven con miedo y guíalos a un lugar seguro y a personas que los ayuden. Perdona mis pecados, líbrame de la amargura y recuérdame que soy plenamente amado en Jesucristo. Amén.",
       },
     ],
   },
   {
-    pillar: "christian-living",
-    slug: "what-does-the-bible-say-about-alcohol",
-    title: "What Does the Bible Say About Alcohol?",
+    pillar: "vida-cristiana",
+    slug: "que-dice-la-biblia-sobre-el-alcohol",
+    title: "¿Qué dice la Biblia sobre el alcohol?",
     description:
-      "Is drinking alcohol a sin? Wine in Scripture, warnings against drunkenness, Christian liberty, Methodist and Baptist abstinence, and help for addiction.",
+      "¿Beber alcohol es pecado? El vino en las Escrituras, las advertencias contra la embriaguez, la libertad cristiana, la abstinencia metodista y bautista, y ayuda ante la adicción.",
     keywords:
-      "what does the bible say about alcohol, is drinking a sin, bible verses about drinking wine, drunkenness in the bible, christians and alcohol",
+      "qué dice la Biblia sobre el alcohol, es pecado tomar alcohol, versículos bíblicos sobre beber vino, la borrachera en la Biblia, los cristianos y el alcohol",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide to wine, drunkenness, and abstinence in Scripture.",
+    updateNote: "Nueva guía sobre el vino, la embriaguez y la abstinencia en las Escrituras.",
     readMinutes: 9,
     faq: [
       {
-        q: "Is it a sin for Christians to drink alcohol?",
-        a: "Scripture does not forbid drinking alcohol in moderation; Jesus turned water into wine and Psalm 104 calls wine a gift. It clearly condemns drunkenness (Ephesians 5:18). Many Christians choose total abstinence out of wisdom, love for others, or personal history, and that choice deserves respect.",
+        q: "¿Es pecado que un cristiano beba alcohol?",
+        a: "La Escritura no prohíbe beber alcohol con moderación; Jesús convirtió el agua en vino y el Salmo 104 llama al vino un regalo. Lo que sí condena claramente es la embriaguez (Efesios 5:18). Muchos cristianos eligen la abstinencia total por sabiduría, por amor a los demás o por su historia personal, y esa decisión merece respeto.",
       },
       {
-        q: "Was the wine in the Bible alcoholic?",
-        a: "Yes, ordinary wine in the ancient world was fermented, which is why the Bible can warn against drunkenness from it. Some abstinence advocates have argued that certain passages refer to unfermented juice, but most scholars today read biblical wine as alcoholic.",
+        q: "¿El vino de la Biblia tenía alcohol?",
+        a: "Sí. El vino común del mundo antiguo era fermentado, y por eso la Biblia puede advertir contra embriagarse con él. Algunos defensores de la abstinencia han sostenido que ciertos pasajes se refieren a jugo sin fermentar, pero la mayoría de los estudiosos actuales entienden que el vino bíblico era alcohólico.",
       },
       {
-        q: "Why do Methodists and Baptists often avoid alcohol?",
-        a: "In the eighteenth and nineteenth centuries, many Methodists and Baptists saw the devastation of cheap liquor on families and the poor. They became leaders in the temperance movement and often adopted abstinence as a church standard, a conviction many members still hold.",
+        q: "¿Por qué los metodistas y los bautistas suelen evitar el alcohol?",
+        a: "En los siglos XVIII y XIX, muchos metodistas y bautistas vieron la devastación que el licor barato causaba en las familias y entre los pobres. Se convirtieron en líderes del movimiento de templanza y a menudo adoptaron la abstinencia como norma de la iglesia, una convicción que muchos miembros siguen teniendo.",
       },
       {
-        q: "What if I think I have a drinking problem?",
-        a: "Reach out today. Tell a doctor, a pastor, or a trusted friend, and consider a recovery group. In the U.S., the SAMHSA National Helpline (1-800-662-4357) is free and confidential. Seeking help is an act of faith and courage, not weakness.",
+        q: "¿Y si creo que tengo un problema con la bebida?",
+        a: "Pide ayuda hoy mismo. Cuéntaselo a un médico, a un pastor o a un amigo de confianza, y considera un grupo de recuperación. En Estados Unidos, la Línea Nacional de Ayuda de SAMHSA (1-800-662-4357) es gratuita, confidencial y atiende en español; en otros países, busca los servicios de salud o de atención a las adicciones locales. Pedir ayuda es un acto de fe y de valentía, no de debilidad.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Britannica — Temperance movement",
+        label: "Britannica — Movimiento de templanza (en inglés)",
         url: "https://www.britannica.com/topic/temperance-movement",
       },
       {
-        label: "Bible Gateway — Proverbs 23 (World English Bible)",
-        url: "https://www.biblegateway.com/passage/?search=Proverbs+23&version=WEB",
+        label: "Bible Gateway — Proverbios 23 (Reina-Valera 1909)",
+        url: "https://www.biblegateway.com/passage/?search=Proverbios+23&version=RVA",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "At one church potluck the punch bowl holds grape juice and everyone assumes alcohol is off limits. At another church across town, the small group meets at a brewery. Both congregations open the same Bible. The question of whether Christians may drink is one where honest believers land in different places, and the reasons are worth understanding before we draw conclusions about one another.",
+        text: "En la comida compartida de una iglesia, la ponchera tiene jugo de uva y todos dan por sentado que el alcohol está prohibido. En otra iglesia al otro lado de la ciudad, el grupo pequeño se reúne en una cervecería. Ambas congregaciones abren la misma Biblia. La pregunta de si los cristianos pueden beber es una en la que creyentes sinceros llegan a conclusiones distintas, y vale la pena entender sus razones antes de sacar conclusiones unos sobre otros.",
       },
       {
         type: "h2",
-        text: "The question stated plainly",
+        text: "La pregunta planteada con claridad",
       },
       {
         type: "p",
-        text: "Is drinking alcohol itself sinful? If not, where is the line? And should believers abstain for the sake of others or for their own protection? Scripture answers the first two questions fairly directly. The third calls for wisdom, conscience, and love.",
+        text: "¿Beber alcohol es pecado en sí mismo? Si no lo es, ¿dónde está el límite? ¿Y deberían los creyentes abstenerse por el bien de otros o para su propia protección? La Escritura responde las dos primeras preguntas de forma bastante directa. La tercera requiere sabiduría, conciencia y amor.",
       },
       {
         type: "h2",
-        text: "Wine as a gift in Scripture",
+        text: "El vino como regalo en las Escrituras",
       },
       {
         type: "p",
-        text: "The Bible often speaks of wine as part of God's good provision. Psalm 104 praises the Creator for growing plants so that people may produce \"wine that makes the heart of man glad, oil to make his face to shine, and bread that strengthens man's heart\" (Psalm 104:15). Wine appears at feasts, in offerings, and in prophetic pictures of the coming kingdom.",
+        text: "La Biblia habla a menudo del vino como parte de la buena provisión de Dios. El Salmo 104 alaba al Creador por hacer crecer las plantas para que la gente produzca «el vino que alegra el corazón del hombre, y el aceite que hace lucir el rostro, y el pan que sustenta el corazón del hombre» (Salmo 104:15). El vino aparece en las fiestas, en las ofrendas y en las imágenes proféticas del reino venidero.",
       },
       {
         type: "p",
-        text: "Jesus' first sign took place at a wedding in Cana, where he turned water into wine. The master of the feast was so surprised by the quality that he told the groom, \"You have kept the good wine until now!\" (John 2:10). Paul even advised Timothy, \"Be no longer a drinker of water only, but use a little wine for your stomach's sake and your frequent infirmities\" (1 Timothy 5:23). And at the Last Supper Jesus used the cup of wine to signify his blood of the new covenant.",
+        text: "La primera señal de Jesús ocurrió en una boda en Caná, donde convirtió el agua en vino. El maestresala quedó tan sorprendido por la calidad que le dijo al esposo: «Mas tú has guardado el buen vino hasta ahora» (Juan 2:10). Pablo incluso aconsejó a Timoteo: «No bebas de aquí adelante agua, sino usa de un poco de vino por causa del estómago, y de tus continuas enfermedades» (1 Timoteo 5:23). Y en la Última Cena, Jesús usó la copa de vino para representar su sangre del nuevo pacto.",
       },
       {
         type: "h2",
-        text: "Drunkenness clearly condemned",
+        text: "La embriaguez, claramente condenada",
       },
       {
         type: "p",
-        text: "The same Bible speaks bluntly about the danger. \"Wine is a mocker and beer is a brawler. Whoever is led astray by them is not wise\" (Proverbs 20:1). Proverbs 23 paints a vivid portrait of the heavy drinker: \"Who has woe? Who has sorrow? Who has strife? Who has complaints? Who has needless bruises? Who has bloodshot eyes? Those who stay long at the wine\" (Proverbs 23:29–30). The passage ends with the drinker who wakes up bruised and wants another round, a painfully accurate description of addiction written thousands of years ago.",
+        text: "La misma Biblia habla sin rodeos del peligro. «El vino es escarnecedor, la cerveza alborotadora; y cualquiera que por ello errare, no será sabio» (Proverbios 20:1). Proverbios 23 pinta un retrato vívido del bebedor empedernido: «¿Para quién será el ay? ¿para quién el ay? ¿para quién las rencillas? ¿para quién las quejas? ¿para quién las heridas en balde? ¿para quién lo amoratado de los ojos? Para los que se detienen mucho en el vino» (Proverbios 23:29–30). El pasaje termina con el bebedor que despierta golpeado y quiere otra ronda: una descripción dolorosamente exacta de la adicción escrita hace miles de años.",
       },
       {
         type: "p",
-        text: "The New Testament command is short and direct: \"Don't be drunken with wine, in which is dissipation, but be filled with the Spirit\" (Ephesians 5:18). Drunkenness appears in Paul's lists of the works of the flesh (Galatians 5:21) and among behaviors that do not fit those who belong to Christ. The issue is not the substance alone but the loss of self-control and everything that follows from it.",
+        text: "El mandato del Nuevo Testamento es breve y directo: «Y no os embriaguéis de vino, en lo cual hay disolución; mas sed llenos de Espíritu» (Efesios 5:18). La embriaguez aparece en la lista de Pablo de las obras de la carne (Gálatas 5:21) y entre las conductas que no corresponden a quienes pertenecen a Cristo. El problema no es solo la sustancia, sino la pérdida del dominio propio y todo lo que viene después.",
       },
       {
         type: "h2",
-        text: "Christian liberty and the weaker brother",
+        text: "La libertad cristiana y el hermano débil",
       },
       {
         type: "p",
-        text: "Most Protestant interpreters conclude that moderate drinking by adults is a matter of Christian freedom. Yet freedom is always shaped by love. Paul writes, \"It is good to not eat meat, drink wine, nor do anything by which your brother stumbles, is offended, or is made weak\" (Romans 14:21). Elsewhere he warns, \"be careful that by no means does this liberty of yours become a stumbling block to the weak\" (1 Corinthians 8:9).",
+        text: "La mayoría de los intérpretes protestantes concluyen que el consumo moderado de alcohol por parte de los adultos es un asunto de libertad cristiana. Pero la libertad siempre está moldeada por el amor. Pablo escribe: «Bueno es no comer carne, ni beber vino, ni nada en que tu hermano tropiece, ó se ofenda, ó sea debilitado» (Romanos 14:21). En otro lugar advierte: «Mas mirad que esta vuestra libertad no sea tropezadero a los que son flacos» (1 Corintios 8:9).",
       },
       {
         type: "p",
-        text: "In practice this means a believer who drinks will decline a glass when dining with a friend in recovery, will not pressure others, and will never make alcohol a badge of spiritual maturity. Likewise, an abstaining believer should not treat those who drink in moderation as second-class Christians.",
+        text: "En la práctica, esto significa que un creyente que bebe rechazará una copa cuando cene con un amigo en recuperación, no presionará a otros y nunca hará del alcohol una insignia de madurez espiritual. Del mismo modo, un creyente que se abstiene no debería tratar como cristianos de segunda clase a quienes beben con moderación.",
       },
       {
         type: "h2",
-        text: "Abstinence traditions in Protestant history",
+        text: "Las tradiciones de abstinencia en la historia protestante",
       },
       {
         type: "p",
-        text: "For much of church history, wine and beer were normal at Christian tables, including in the homes of Reformers like Martin Luther. Things changed as distilled spirits became cheap and widespread in the industrial era. John Wesley strongly opposed the sale and use of spirits, and early Methodists became known for their stand against them. In nineteenth-century America, Methodists, Baptists, and other evangelicals helped lead the temperance movement after watching alcohol devastate families, wages, and whole neighborhoods.",
+        text: "Durante gran parte de la historia de la iglesia, el vino y la cerveza eran normales en las mesas cristianas, incluso en los hogares de reformadores como Martín Lutero. Las cosas cambiaron cuando los licores destilados se volvieron baratos y comunes en la era industrial. Juan Wesley se opuso firmemente a la venta y al consumo de licores, y los primeros metodistas se hicieron conocidos por su postura contra ellos. En el siglo XIX, en Estados Unidos, metodistas, bautistas y otros evangélicos ayudaron a liderar el movimiento de templanza después de ver cómo el alcohol devastaba familias, salarios y barrios enteros; esa convicción llegó también a muchas iglesias evangélicas de América Latina por medio de los misioneros.",
       },
       {
         type: "p",
-        text: "One lasting result was the use of grape juice at communion. A Methodist dentist named Thomas Welch developed a way to preserve unfermented grape juice so churches could celebrate the Lord's Supper without wine. Many Baptist and Methodist congregations still ask members, and especially leaders, to abstain. You can learn more about these families of churches in our overviews of the [Methodist and Wesleyan tradition](/protestantism/methodist-wesleyan-tradition-explained) and the [Baptist tradition](/protestantism/baptist-church-tradition-explained). Abstinence held as wise counsel and love for neighbor is a respectable conviction; it becomes a problem only when it is taught as though Scripture itself forbids all drinking.",
+        text: "Un resultado duradero fue el uso de jugo de uva en la comunión. Un dentista metodista llamado Thomas Welch desarrolló un método para conservar el jugo de uva sin fermentar, de modo que las iglesias pudieran celebrar la Cena del Señor sin vino. Muchas congregaciones bautistas y metodistas todavía piden a sus miembros, y especialmente a sus líderes, que se abstengan. Puedes conocer más sobre estas familias de iglesias en nuestras guías sobre la [tradición metodista y wesleyana](/protestantismo/tradicion-metodista-wesleyana) y la [tradición bautista](/protestantismo/iglesia-bautista-explicada). La abstinencia, entendida como consejo sabio y amor al prójimo, es una convicción respetable; solo se vuelve un problema cuando se enseña como si la Escritura misma prohibiera todo consumo de alcohol.",
       },
       {
         type: "h2",
-        text: "What the Bible does not say",
+        text: "Lo que la Biblia no dice",
       },
       {
         type: "ul",
         items: [
-          "It does not say that every sip of alcohol is sinful, since Jesus himself provided wine.",
-          "It does not say drunkenness is harmless or a minor slip; it treats it as a serious sin.",
-          "It does not say Christians who abstain are legalistic, or that those who drink moderately are worldly.",
-          "It does not override the law of the land, including drinking-age and driving laws, which believers should obey (Romans 13:1).",
+          "No dice que cada sorbo de alcohol sea pecado, ya que Jesús mismo proveyó vino.",
+          "No dice que la embriaguez sea inofensiva o un tropiezo menor; la trata como un pecado grave.",
+          "No dice que los cristianos que se abstienen sean legalistas, ni que quienes beben con moderación sean mundanos.",
+          "No anula las leyes del país, incluidas las de edad mínima para beber y las de tránsito, que los creyentes deben obedecer (Romanos 13:1).",
         ],
       },
       {
         type: "h2",
-        text: "Addiction, recovery, and help",
+        text: "Adicción, recuperación y ayuda",
       },
       {
         type: "p",
-        text: "For some people, the question is not theoretical. If you find you cannot stop once you start, hide how much you drink, or keep breaking promises to yourself and others, you may be facing addiction. That is not a reason for shame; it is a reason to get help. God promises that no temptation is beyond the common human experience and that he \"will with the temptation also make the way of escape\" (1 Corinthians 10:13). Often that way of escape comes through people: a doctor, a counselor, a recovery group, or a church ministry.",
+        text: "Para algunas personas, esta pregunta no es teórica. Si descubres que no puedes parar una vez que empiezas, escondes cuánto bebes o sigues rompiendo las promesas que te haces a ti y a otros, quizá estés enfrentando una adicción. Eso no es motivo de vergüenza; es motivo para buscar ayuda. Dios promete que no nos ha tomado tentación que no sea humana y que «dará también juntamente con la tentación la salida, para que podáis aguantar» (1 Corintios 10:13). A menudo esa salida llega por medio de personas: un médico, un consejero, un grupo de recuperación o un ministerio de la iglesia.",
       },
       {
         type: "ul",
         items: [
-          "Tell someone you trust this week, rather than waiting for a crisis.",
-          "Talk to a medical professional before stopping heavy drinking suddenly, since withdrawal can be dangerous.",
-          "In the U.S., call the free, confidential SAMHSA National Helpline at 1-800-662-4357.",
-          "Look for a Christ-centered or general recovery group near you, and let your church walk with you.",
-          "If someone you love is struggling, set healthy boundaries while continuing to pray and offer support.",
+          "Cuéntaselo esta semana a alguien de confianza, en lugar de esperar a una crisis.",
+          "Habla con un profesional de la salud antes de dejar de golpe un consumo excesivo, porque la abstinencia puede ser peligrosa.",
+          "En Estados Unidos, llama a la Línea Nacional de Ayuda de SAMHSA, gratuita, confidencial y con atención en español, al 1-800-662-4357; en otros países, acude a los servicios de salud locales.",
+          "Busca cerca de ti un grupo de recuperación cristocéntrico o general, y deja que tu iglesia camine contigo.",
+          "Si alguien a quien amas está luchando, establece límites sanos mientras sigues orando y ofreciendo apoyo.",
         ],
       },
       {
         type: "h2",
-        text: "A prayer for self-control",
+        text: "Una oración por dominio propio",
       },
       {
         type: "p",
-        text: "Lord, thank you for every good gift you give. Teach me to receive your gifts with gratitude and self-control, and to love my neighbor more than my own freedom. Where I am caught in something I cannot break, give me honesty to ask for help and courage to take the next step. Fill me with your Spirit, so that my joy comes from you. In Jesus' name, amen.",
+        text: "Señor, gracias por cada buen regalo que nos das. Enséñame a recibir Tus dones con gratitud y dominio propio, y a amar a mi prójimo más que a mi propia libertad. Donde esté atrapado en algo que no puedo romper, dame honestidad para pedir ayuda y valor para dar el siguiente paso. Lléname de Tu Espíritu, para que mi gozo venga de Ti. En el nombre de Jesús, amén.",
       },
     ],
   },
   {
-    pillar: "christian-living",
-    slug: "what-does-the-bible-say-about-tithing",
-    title: "What Does the Bible Say About Tithing?",
+    pillar: "vida-cristiana",
+    slug: "que-dice-la-biblia-sobre-el-diezmo",
+    title: "¿Qué dice la Biblia sobre el diezmo?",
     description:
-      "Is tithing 10% required for Christians? The Old Testament tithe, New Testament generosity in 2 Corinthians 8–9, differing views, and prosperity gospel warnings.",
+      "¿Están obligados los cristianos a diezmar el 10 %? El diezmo del Antiguo Testamento, la generosidad del Nuevo Testamento en 2 Corintios 8–9, las distintas posturas y advertencias sobre el evangelio de la prosperidad.",
     keywords:
-      "what does the bible say about tithing, is tithing biblical, do christians have to tithe 10 percent, malachi 3:10 tithe, new testament giving",
+      "qué dice la Biblia sobre el diezmo, es bíblico diezmar, los cristianos deben dar el 10 por ciento, Malaquías 3:10 diezmo, las ofrendas en el Nuevo Testamento",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide to the tithe, generous giving, and the prosperity gospel.",
+    updateNote: "Nueva guía sobre el diezmo, la generosidad y el evangelio de la prosperidad.",
     readMinutes: 9,
     faq: [
       {
-        q: "Are Christians required to tithe 10 percent?",
-        a: "Protestants differ. Some teach the tithe as a continuing standard; many others hold that the New Testament calls for proportional, cheerful, sacrificial giving without a fixed percentage. Most agree that 10 percent is a helpful starting point for many believers, not a ceiling.",
+        q: "¿Los cristianos están obligados a diezmar el 10 por ciento?",
+        a: "Los protestantes difieren. Algunos enseñan el diezmo como una norma vigente; muchos otros sostienen que el Nuevo Testamento llama a dar de forma proporcional, alegre y sacrificial, sin un porcentaje fijo. La mayoría coincide en que el 10 por ciento es un punto de partida útil para muchos creyentes, no un techo.",
       },
       {
-        q: "Should I tithe on gross or net income?",
-        a: "The Bible does not address modern tax systems. Ask what honors God and reflects a generous heart, and decide prayerfully with your household. 2 Corinthians 9:7 says each person should give as he has determined in his heart.",
+        q: "¿Debo diezmar sobre mi ingreso bruto o neto?",
+        a: "La Biblia no habla de los sistemas tributarios modernos. Pregúntate qué honra a Dios y refleja un corazón generoso, y decídelo en oración con tu familia. 2 Corintios 9:7 dice que cada uno dé «como propuso en su corazón».",
       },
       {
-        q: "Does Malachi 3:10 promise that God will make me rich if I give?",
-        a: "Malachi 3 addressed Israel's covenant offerings that supplied food for the temple and its workers. God does promise to provide for his people, but the passage is not a financial formula, and the New Testament warns against those who want to be rich.",
+        q: "¿Malaquías 3:10 promete que Dios me hará rico si doy?",
+        a: "Malaquías 3 se refería a las ofrendas del pacto de Israel que proveían alimento para el templo y sus servidores. Dios sí promete proveer para su pueblo, pero el pasaje no es una fórmula financiera, y el Nuevo Testamento advierte contra quienes quieren enriquecerse.",
       },
       {
-        q: "What if I am in debt and cannot afford to give much?",
-        a: "Start where you are. Jesus praised the poor widow's two small coins (Luke 21:1–4). Give something regularly and joyfully, work toward financial stability, and seek wise counsel. God looks at the heart, not the size of the gift.",
+        q: "¿Y si tengo deudas y no puedo dar mucho?",
+        a: "Empieza donde estás. Jesús elogió las dos pequeñas monedas de la viuda pobre (Lucas 21:1–4). Da algo con regularidad y alegría, trabaja hacia la estabilidad financiera y busca consejo sabio. Dios mira el corazón, no el tamaño de la ofrenda.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — 2 Corinthians 8 (World English Bible)",
-        url: "https://www.biblegateway.com/passage/?search=2+Corinthians+8&version=WEB",
+        label: "Bible Gateway — 2 Corintios 8 (Reina-Valera 1909)",
+        url: "https://www.biblegateway.com/passage/?search=2+Corintios+8&version=RVA",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "The offering plate comes down the row, and a young couple with student loans hesitates. A retiree wonders whether she should still give a tenth from a fixed income. A new believer heard a television preacher promise that a big gift will unlock a financial miracle. Money questions touch everyday life, which is exactly why Jesus talked about money so often. What Scripture says about tithing is both more freeing and more challenging than many people expect.",
+        text: "El platillo de la ofrenda pasa por la fila, y una pareja joven con préstamos estudiantiles duda. Una jubilada se pregunta si todavía debe dar el diezmo de una pensión fija. Un nuevo creyente escuchó a un predicador de televisión prometer que una ofrenda grande desatará un milagro financiero. Las preguntas sobre el dinero tocan la vida diaria, y precisamente por eso Jesús habló tanto del dinero. Lo que la Escritura dice sobre el diezmo es más liberador y, a la vez, más desafiante de lo que muchos esperan.",
       },
       {
         type: "h2",
-        text: "The question in plain words",
+        text: "La pregunta en palabras sencillas",
       },
       {
         type: "p",
-        text: "A tithe literally means a tenth. Christians want to know whether God requires believers today to give 10 percent of their income to the church, and if not, what kind of giving he does ask for. Underneath is a deeper question: what does faithful, joyful generosity look like for someone saved by grace?",
+        text: "Diezmo significa literalmente «la décima parte». Los cristianos quieren saber si Dios exige hoy a los creyentes dar el 10 por ciento de sus ingresos a la iglesia y, si no, qué tipo de ofrenda pide. En el fondo hay una pregunta más profunda: ¿cómo es la generosidad fiel y alegre de alguien salvado por gracia?",
       },
       {
         type: "h2",
-        text: "The tithe in the Old Testament",
+        text: "El diezmo en el Antiguo Testamento",
       },
       {
         type: "p",
-        text: "The first tenth in Scripture comes before the law. After a battle, Abram met Melchizedek, king and priest, who blessed God Most High, and \"Abram gave him a tenth of all\" (Genesis 14:20). Later the law of Moses established tithes of crops and herds. \"You shall surely tithe all the increase of your seed, that which comes out of the field year by year\" (Deuteronomy 14:22). These tithes supported the Levites, who had no land inheritance, funded worship festivals, and provided for the foreigner, the orphan, and the widow.",
+        text: "El primer diezmo de la Escritura aparece antes de la ley. Después de una batalla, Abram se encontró con Melquisedec, rey y sacerdote, que bendijo al Dios Altísimo, «y dióle Abram los diezmos de todo» (Génesis 14:20). Más tarde, la ley de Moisés estableció diezmos de las cosechas y del ganado: «Indispensablemente diezmarás todo el producto de tu simiente, que rindiere el campo cada un año» (Deuteronomio 14:22). Estos diezmos sostenían a los levitas, que no tenían herencia de tierra, financiaban las fiestas de adoración y proveían para el extranjero, el huérfano y la viuda.",
       },
       {
         type: "p",
-        text: "By Malachi's time, Israel had neglected these offerings. God confronted them: \"Will a man rob God? Yet you rob me! But you say, 'How have we robbed you?' In tithes and offerings\" (Malachi 3:8). He then invited them to \"Bring the whole tithe into the storehouse, that there may be food in my house\" (Malachi 3:10). The storehouse was a literal room in the temple that fed the priests and the needy. The call was to covenant faithfulness that would sustain worship and care for the vulnerable.",
+        text: "En tiempos de Malaquías, Israel había descuidado estas ofrendas. Dios los confrontó: «¿Robará el hombre a Dios? Pues vosotros me habéis robado. Y dijisteis: ¿En qué te hemos robado? Los diezmos y las primicias» (Malaquías 3:8). Luego los invitó: «Traed todos los diezmos al alfolí, y haya alimento en mi casa» (Malaquías 3:10). El alfolí era un depósito literal en el templo que alimentaba a los sacerdotes y a los necesitados. El llamado era a una fidelidad al pacto que sostuviera la adoración y el cuidado de los vulnerables.",
       },
       {
         type: "h2",
-        text: "Jesus and the tithe",
+        text: "Jesús y el diezmo",
       },
       {
         type: "p",
-        text: "Jesus mentioned tithing while rebuking religious leaders who measured out tiny portions of garden herbs but ignored what mattered most: \"you tithe mint, dill, and cumin, and have left undone the weightier matters of the law: justice, mercy, and faith. But you ought to have done these, and not to have left the other undone\" (Matthew 23:23; compare Luke 11:42). He affirmed their tithing as fitting under the law they lived by, while insisting that careful percentages mean little without a heart of justice and love.",
+        text: "Jesús mencionó el diezmo al reprender a líderes religiosos que medían pequeñas porciones de hierbas del huerto, pero ignoraban lo más importante: «diezmáis la menta y el eneldo y el comino, y dejasteis lo que es lo más grave de la ley, es a saber, el juicio y la misericordia y la fe: esto era menester hacer, y no dejar lo otro» (Mateo 23:23; compara Lucas 11:42). Afirmó que su diezmo era apropiado bajo la ley en la que vivían, pero insistió en que los porcentajes cuidadosos significan poco sin un corazón de justicia y amor.",
       },
       {
         type: "h2",
-        text: "New Testament generosity: 2 Corinthians 8–9",
+        text: "La generosidad en el Nuevo Testamento: 2 Corintios 8–9",
       },
       {
         type: "p",
-        text: "The longest New Testament passage on giving never mentions a tenth. Paul describes the churches of Macedonia, who were poor and persecuted, yet \"the abundance of their joy and their deep poverty abounded to the riches of their generosity\" (2 Corinthians 8:2). They gave beyond their means because \"first they gave their own selves to the Lord\" (2 Corinthians 8:5). Paul roots all Christian giving in the gospel: \"though he was rich, yet for your sakes he became poor, that you through his poverty might become rich\" (2 Corinthians 8:9).",
+        text: "El pasaje más extenso del Nuevo Testamento sobre las ofrendas nunca menciona la décima parte. Pablo describe a las iglesias de Macedonia, que eran pobres y perseguidas, y sin embargo «la abundancia de su gozo y su profunda pobreza abundaron en riquezas de su bondad» (2 Corintios 8:2). Dieron más allá de sus posibilidades porque «a sí mismos se dieron primeramente al Señor» (2 Corintios 8:5). Pablo arraiga toda ofrenda cristiana en el evangelio: «por amor de vosotros se hizo pobre, siendo rico; para que vosotros con su pobreza fueseis enriquecidos» (2 Corintios 8:9).",
       },
       {
         type: "p",
-        text: "In the next chapter he lays out principles: \"he who sows sparingly will also reap sparingly. He who sows bountifully will also reap bountifully. Let each man give according as he has determined in his heart, not grudgingly or under compulsion, for God loves a cheerful giver\" (2 Corinthians 9:6–7). Elsewhere he tells the Corinthians to set money aside \"On the first day of every week\" in proportion \"as he may prosper\" (1 Corinthians 16:2). Giving is regular, planned, proportional, willing, and joyful. Read the whole argument in [2 Corinthians 9](/bible/2-corinthians/9).",
+        text: "En el capítulo siguiente expone principios: «El que siembra escasamente, también segará escasamente; y el que siembra en bendiciones, en bendiciones también segará. Cada uno dé como propuso en su corazón: no con tristeza, ó por necesidad; porque Dios ama el dador alegre» (2 Corintios 9:6–7). En otro lugar pide a los corintios que aparten dinero «cada primer día de la semana», según lo que cada uno «por la bondad de Dios pudiere» (1 Corintios 16:2). La ofrenda es regular, planificada, proporcional, voluntaria y alegre. Lee todo el argumento en [2 Corintios 9](/biblia/2-corintios/9).",
       },
       {
         type: "h2",
-        text: "Does the 10% apply today?",
+        text: "¿Se aplica hoy el 10 %?",
       },
       {
         type: "p",
-        text: "Faithful Protestants hold several positions, and each takes Scripture seriously.",
+        text: "Los protestantes fieles sostienen varias posturas, y todas toman en serio la Escritura.",
       },
       {
         type: "ul",
         items: [
-          "Tithe as a continuing standard: because Abraham tithed before the law and Jesus spoke approvingly of tithing, some churches teach a tenth as the normal baseline for every believer.",
-          "Tithe as a wise guide: many pastors teach that the New Testament does not command a specific percentage, but a tenth remains a helpful benchmark that most Christians in prosperous settings can meet and exceed.",
-          "Grace giving without a fixed figure: others emphasize that the Mosaic tithes were fulfilled in Christ and that believers should give generously, sacrificially, and proportionally as the Spirit leads, which may be well above or, in seasons of real hardship, below ten percent.",
+          "El diezmo como norma vigente: como Abraham diezmó antes de la ley y Jesús habló con aprobación del diezmo, algunas iglesias enseñan la décima parte como la base normal para todo creyente.",
+          "El diezmo como guía sabia: muchos pastores enseñan que el Nuevo Testamento no manda un porcentaje específico, pero que la décima parte sigue siendo una referencia útil que la mayoría de los cristianos con ingresos estables pueden alcanzar y superar.",
+          "Ofrendar por gracia sin una cifra fija: otros enfatizan que los diezmos mosaicos se cumplieron en Cristo y que los creyentes deben dar con generosidad, sacrificio y proporción según los guíe el Espíritu, lo cual puede estar muy por encima del diez por ciento o, en temporadas de verdadera dificultad, por debajo.",
         ],
       },
       {
         type: "p",
-        text: "What unites these views matters more than what divides them. Each says that Christians should give regularly, support their local church and its ministers (1 Corinthians 9:14), care for the poor, and hold money with open hands. None of them encourages stinginess.",
+        text: "Lo que une a estas posturas importa más que lo que las separa. Todas dicen que los cristianos deben dar con regularidad, sostener a su iglesia local y a sus ministros (1 Corintios 9:14), cuidar de los pobres y administrar el dinero con las manos abiertas. Ninguna de ellas promueve la tacañería.",
       },
       {
         type: "h2",
-        text: "A warning against the prosperity gospel",
+        text: "Una advertencia contra el evangelio de la prosperidad",
       },
       {
         type: "p",
-        text: "Some preachers teach that giving is a seed that guarantees a financial harvest, often urging listeners to send money to their own ministries in order to receive healing or wealth. This distorts Scripture. Paul's sowing image in 2 Corinthians 9 promises that God will supply what is needed \"to every good work\" (2 Corinthians 9:8), not luxury. He warns that \"those who are determined to be rich fall into a temptation, a snare\" and that \"the love of money is a root of all kinds of evil\" (1 Timothy 6:9–10). Giving to get is not generosity; it is investment dressed in religious language. Be cautious of any teacher whose message centers on your bank account and their own fundraising.",
+        text: "Algunos predicadores enseñan que ofrendar es una semilla que garantiza una cosecha financiera, y a menudo instan a los oyentes a enviar dinero a sus propios ministerios para recibir sanidad o riqueza. Esto distorsiona la Escritura. La imagen de la siembra en 2 Corintios 9 promete que Dios dará lo necesario para que abundemos «para toda buena obra» (2 Corintios 9:8), no lujos. Pablo advierte que «los que quieren enriquecerse, caen en tentación y lazo», y que «el amor del dinero es la raíz de todos los males» (1 Timoteo 6:9–10). Dar para recibir no es generosidad; es una inversión disfrazada de lenguaje religioso. Ten cuidado con cualquier maestro cuyo mensaje gire en torno a tu cuenta bancaria y a su propia recaudación de fondos.",
       },
       {
         type: "h2",
-        text: "What the Bible does not say",
+        text: "Lo que la Biblia no dice",
       },
       {
         type: "ul",
         items: [
-          "It does not say God loves you more if you give more, or less if your gift is small.",
-          "It does not say generosity earns salvation; we give because we have already received grace.",
-          "It does not say giving should leave your family without food or rent; Scripture also calls us to provide for our households (1 Timothy 5:8).",
-          "It does not say a church may manipulate, shame, or pressure people into giving.",
+          "No dice que Dios te ame más si das más, ni menos si tu ofrenda es pequeña.",
+          "No dice que la generosidad gane la salvación; damos porque ya hemos recibido gracia.",
+          "No dice que ofrendar deba dejar a tu familia sin comida o sin pagar el alquiler; la Escritura también nos llama a proveer para los nuestros (1 Timoteo 5:8).",
+          "No dice que una iglesia pueda manipular, avergonzar o presionar a las personas para que den.",
         ],
       },
       {
         type: "h2",
-        text: "Putting generosity into practice",
+        text: "Cómo poner en práctica la generosidad",
       },
       {
         type: "ul",
         items: [
-          "Decide your giving at the start of each month instead of with whatever is left over.",
-          "Start with a percentage you can sustain, then increase it as God provides.",
-          "Give first to your local church, then look for gospel and mercy work you can support.",
-          "Remember that Jesus said, \"It is more blessed to give than to receive\" (Acts 20:35).",
-          "If money is tight, pray specifically about it; our [prayer for finances](/prayers/prayer-for-finances) offers words to start.",
+          "Decide tu ofrenda al comienzo de cada mes, en lugar de dar lo que sobre.",
+          "Empieza con un porcentaje que puedas sostener y auméntalo a medida que Dios provea.",
+          "Da primero a tu iglesia local y luego busca obras de evangelización y misericordia que puedas apoyar.",
+          "Recuerda que Jesús dijo: «Más bienaventurada cosa es dar que recibir» (Hechos 20:35).",
+          "Si el dinero escasea, ora específicamente por ello; nuestra [oración por las finanzas](/oraciones/oracion-por-las-finanzas) te ofrece palabras para comenzar.",
         ],
       },
       {
         type: "h2",
-        text: "A prayer for a generous heart",
+        text: "Una oración por un corazón generoso",
       },
       {
         type: "p",
-        text: "Father, everything I have comes from you. Thank you for Jesus, who became poor so that I could be rich in grace. Free me from fear and from the love of money. Teach me to give regularly, cheerfully, and wisely, to support your church and to care for people in need. Provide for my household, and let my giving reflect your generosity toward me. In Jesus' name, amen.",
+        text: "Padre, todo lo que tengo viene de Ti. Gracias por Jesús, que se hizo pobre para que yo fuera rico en gracia. Líbrame del miedo y del amor al dinero. Enséñame a dar con regularidad, alegría y sabiduría, para sostener a Tu iglesia y cuidar de las personas necesitadas. Provee para mi hogar, y que mi generosidad refleje la Tuya hacia mí. En el nombre de Jesús, amén.",
       },
     ],
   },

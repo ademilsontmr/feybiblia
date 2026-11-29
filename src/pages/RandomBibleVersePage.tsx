@@ -24,18 +24,18 @@ export default function RandomBibleVersePage() {
   return (
     <>
       <PageSEO
-        title="Random Bible Verse | Faith&Bible"
-        description="Discover a random Scripture verse from the Protestant Bible for prayer, meditation, or memorization."
-        path="/random-bible-verse"
-        keywords={getStaticPageKeywords("/random-bible-verse")}
+        title="Versículo bíblico aleatorio | Fe y Biblia"
+        description="Descubre un versículo bíblico aleatorio de la Reina-Valera 1909 para orar, meditar o memorizar."
+        path="/versiculo-aleatorio"
+        keywords={getStaticPageKeywords("/versiculo-aleatorio")}
         jsonLd={faqPageJsonLd(RANDOM_VERSE_PAGE_FAQS)}
       />
       <div className="min-h-screen bg-background">
         <Navbar />
         <main className="mx-auto max-w-2xl px-4 py-12 md:py-16 text-center">
-          <p className="text-xs font-semibold uppercase tracking-widest text-primary">Scripture</p>
-          <h1 className="font-display mt-2 text-3xl font-bold text-text">Random Bible verse</h1>
-          <p className="mt-2 text-sm text-text-muted">Tap below for another passage from God&apos;s Word.</p>
+          <p className="text-xs font-semibold uppercase tracking-widest text-primary">Escrituras</p>
+          <h1 className="font-display mt-2 text-3xl font-bold text-text">Versículo bíblico aleatorio</h1>
+          <p className="mt-2 text-sm text-text-muted">Toca el botón de abajo para ver otro pasaje de la Palabra de Dios.</p>
 
           <blockquote className="mt-10 rounded-2xl border border-border bg-surface p-8 shadow-soft">
             <p className="font-display text-xl leading-relaxed text-text md:text-2xl">&ldquo;{verse.text}&rdquo;</p>
@@ -56,25 +56,25 @@ export default function RandomBibleVersePage() {
 
           <Button type="button" onClick={pickNew} className="mt-8 rounded-full">
             <RefreshCw className="mr-2 h-4 w-4" />
-            New random verse
+            Nuevo versículo aleatorio
           </Button>
 
           <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
             <Button asChild variant="outline" className="rounded-full">
-              <Link to={SITE_ROUTES.dailyVerse}>Today&apos;s daily verse</Link>
+              <Link to={SITE_ROUTES.dailyVerse}>Versículo del día de hoy</Link>
             </Button>
             <Button asChild className="rounded-full">
-              <Link to={SITE_ROUTES.bible}>Holy Bible</Link>
+              <Link to={SITE_ROUTES.bible}>Santa Biblia</Link>
             </Button>
           </div>
 
           <p className="mt-10 text-sm text-text-muted">
-            <Link to="/devotionals/random-vs-daily-bible-verse" className="text-accent hover:underline">
-              Random vs daily Bible verse
+            <Link to="/devocionales/versiculo-aleatorio-vs-versiculo-diario" className="text-accent hover:underline">
+              Versículo aleatorio vs. versículo del día
             </Link>
             {" · "}
-            <Link to="/bible-verses" className="text-accent hover:underline">
-              Bible Verses hub
+            <Link to="/versiculos-biblicos" className="text-accent hover:underline">
+              Centro de versículos bíblicos
             </Link>
           </p>
 

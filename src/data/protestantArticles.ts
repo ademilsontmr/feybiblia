@@ -37,7 +37,7 @@ import { assertUniqueArticleKeywords } from "../lib/assertUniqueArticleKeywords"
 
 function attachChristianLivingLongform(articles: ProtestantArticle[]): ProtestantArticle[] {
   return articles.map((article) => {
-    if (article.pillar !== "christian-living") return article;
+    if (article.pillar !== "vida-cristiana") return article;
     const extra = [
       ...(CHRISTIAN_LIVING_SUPPLEMENT[article.slug] ?? []),
       ...(CHRISTIAN_LIVING_LONGFORM[article.slug] ?? []),
@@ -57,14 +57,14 @@ function attachArticleDepth(articles: ProtestantArticle[]): ProtestantArticle[] 
       ...article,
       blocks: [...article.blocks, ...extra],
       updated: article.updated ?? "2026-11-10",
-      updateNote: article.updateNote ?? "Expanded with additional study and application sections.",
+      updateNote: article.updateNote ?? "Ampliado con nuevas secciones de estudio y aplicación.",
     };
   });
 }
 
 function attachProtestantismTrends(articles: ProtestantArticle[]): ProtestantArticle[] {
   return articles.map((article) => {
-    if (article.pillar !== "protestantism") return article;
+    if (article.pillar !== "protestantismo") return article;
     const extraBlocks = PROTESTANTISM_TRENDS_SUPPLEMENT[article.slug] ?? [];
     const extraFaq = PROTESTANTISM_TRENDS_FAQ[article.slug] ?? [];
     if (!extraBlocks.length && !extraFaq.length) return article;

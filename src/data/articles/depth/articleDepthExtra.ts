@@ -2,207 +2,207 @@ import type { ContentBlock } from "../../articleTypes";
 
 /** Final word-count lift — unique paragraphs only (lists avoided for dedup safety). */
 export const ARTICLE_DEPTH_EXTRA: Record<string, ContentBlock[]> = {
-  "bible-verses-about-strength": [
-    { type: "h2", text: "Memorize with a friend this month" },
+  "versiculos-biblicos-sobre-la-fortaleza": [
+    { type: "h2", text: "Memoriza con un amigo este mes" },
     {
       type: "p",
-      text: "Pick Isaiah 40:31 and 2 Corinthians 12:9 together. Recite on Monday walks. Protestants strengthen one another when memorization is duet, not isolated guilt when blanking on verse three.",
+      text: "Elijan juntos Isaías 40:31 y 2 Corintios 12:9. Recítenlos en sus caminatas de los lunes. Los creyentes se fortalecen unos a otros cuando memorizar es un dúo y no una culpa solitaria al olvidar el tercer versículo.",
     },
   ],
-  "prayer-for-protection-and-safety": [
-    { type: "h2", text: "Blessing the workplace" },
+  "oracion-de-proteccion": [
+    { type: "h2", text: "Bendecir el lugar de trabajo" },
     {
       type: "p",
-      text: "Pray protection over ethically messy offices without claiming God endorses greed. Ask for integrity and witnesses bold enough to report harm.",
+      text: "Ora por protección sobre oficinas éticamente complicadas sin afirmar que Dios respalda la codicia. Pide integridad y testigos con valor suficiente para denunciar el daño.",
     },
   ],
-  "prayer-for-family-unity": [
-    { type: "h2", text: "Empty nest transitions" },
+  "oracion-por-la-unidad-familiar": [
+    { type: "h2", text: "Cuando los hijos se van de casa" },
     {
       type: "p",
-      text: "When children leave, pray marriage rediscovery before critiquing their faith choices from distance. Telephone calls beat surveillance.",
+      text: "Cuando los hijos se van, ora para redescubrir tu matrimonio antes de criticar a la distancia sus decisiones de fe. Una llamada telefónica vale más que la vigilancia.",
     },
   ],
-  "prayer-of-gratitude-and-thanksgiving": [
-    { type: "h2", text: "Thanksgiving holiday reset" },
+  "oracion-de-gratitud-y-accion-de-gracias": [
+    { type: "h2", text: "Un nuevo comienzo en las fiestas" },
     {
       type: "p",
-      text: "Before turkey, each guest names one unseen mercy from the year. Host prays without twelve-minute sermon, inviting brevity and tears.",
+      text: "Antes de la cena festiva, cada invitado nombra una misericordia escondida del año. El anfitrión ora sin un sermón de doce minutos, dando lugar a la brevedad y a las lágrimas.",
     },
   ],
-  "prayers-to-strengthen-faith": [
-    { type: "h2", text: "Hospital waiting rooms" },
+  "oraciones-para-fortalecer-la-fe": [
+    { type: "h2", text: "Salas de espera del hospital" },
     {
       type: "p",
-      text: "Faith falters in fluorescent hallways; whisper Mark 9 aloud with loved one waiting on surgeon. Nurses overhearing sometimes ask for prayer too.",
+      text: "La fe flaquea en los pasillos de luz fluorescente; lee en voz baja Marcos 9 con tu ser querido mientras esperan al cirujano. A veces las enfermeras que escuchan también piden oración.",
     },
   ],
-  "lords-prayer-meaning": [
-    { type: "h2", text: "Ecumenical gatherings" },
+  "padre-nuestro-significado": [
+    { type: "h2", text: "Reuniones ecuménicas" },
     {
       type: "p",
-      text: "Protestants may recite Lord's Prayer with Catholics at civic events—Christ taught it publicly. Do not debate suppers there; do preach gospel privately when asked.",
+      text: "Los protestantes pueden recitar el Padre Nuestro con católicos en actos cívicos: Cristo lo enseñó públicamente. No debatas allí sobre la Santa Cena; sí comparte el evangelio en privado cuando te lo pidan.",
     },
   ],
-  "prayer-for-anxiety-and-peace": [
-    { type: "h2", text: "Seminary examination weeks" },
+  "oracion-para-la-ansiedad-y-la-paz": [
+    { type: "h2", text: "Semanas de exámenes en el seminario" },
     {
       type: "p",
-      text: "Students breathe Philippians 4 before Greek exams. Academic anxiety is real; tenure does not replace child of God identity.",
+      text: "Los estudiantes respiran Filipenses 4 antes de los exámenes de griego. La ansiedad académica es real; ningún título reemplaza la identidad de hijo de Dios.",
     },
   ],
-  "morning-prayer-to-start-the-day": [
-    { type: "h2", text: "Shift workers" },
+  "oracion-de-la-manana-para-empezar-el-dia": [
+    { type: "h2", text: "Trabajadores de turno" },
     {
       type: "p",
-      text: "Night nurses pray morning lauds at 7 p.m. God receives chron-shifted praise; churches should offer vigils, not only nine a.m. services.",
+      text: "Las enfermeras del turno de noche hacen su oración de la mañana a las 7 p. m. Dios recibe la alabanza en cualquier horario; las iglesias deberían ofrecer vigilias, no solo cultos a las nueve de la mañana.",
     },
   ],
-  "daily-reflection-messages-scripture": [
-    { type: "h2", text: "Voice memo journals" },
+  "reflexiones-diarias-de-la-biblia": [
+    { type: "h2", text: "Diarios en notas de voz" },
     {
       type: "p",
-      text: "Drivers record sixty-second reflections after commute. Transcribe monthly for patterns. Voice captures emotion pen hides.",
+      text: "Quienes manejan graban reflexiones de sesenta segundos después del trayecto. Transcríbelas cada mes para descubrir patrones. La voz capta la emoción que la pluma esconde.",
     },
   ],
-  "weekly-biblical-messages-for-life": [
-    { type: "h2", text: "Text thread discipleship" },
+  "mensajes-biblicos-semanales-para-la-vida": [
+    { type: "h2", text: "Discipulado por chat" },
     {
       type: "p",
-      text: "Five friends text one verse and one obedience step Fridays. Low-tech accountability sustains busy parents better than unused apps.",
+      text: "Cinco amigos se envían cada viernes un versículo y un paso de obediencia. Esta rendición de cuentas sencilla sostiene a los padres ocupados mejor que las aplicaciones que nadie usa.",
     },
   ],
-  "90-day-new-testament-devotional": [
-    { type: "h2", text: "Immigrant churches" },
+  "devocional-nuevo-testamento-90-dias": [
+    { type: "h2", text: "Iglesias de inmigrantes" },
     {
       type: "p",
-      text: "Ninety-day plans launch new English classes in diaspora congregations—Gospels bridge language confidence and salvation clarity simultaneously.",
+      text: "Los planes de noventa días pueden abrir nuevas clases de idioma en congregaciones de la diáspora: los Evangelios dan a la vez confianza en la lengua y claridad sobre la salvación.",
     },
   ],
-  "daily-bible-verse-habit": [
-    { type: "h2", text: "Lock screen discipline" },
+  "habito-de-versiculo-diario": [
+    { type: "h2", text: "Disciplina en la pantalla de bloqueo" },
     {
       type: "p",
-      text: "Replace doom graphic with verse image refreshed weekly. Thumb muscle learns pause before unlock doomscroll.",
+      text: "Cambia la imagen deprimente por un versículo que renueves cada semana. Tu pulgar aprende a hacer una pausa antes de desbloquear y caer en el scroll infinito.",
     },
   ],
-  "one-year-bible-reading-plan": [
-    { type: "h2", text: "Prison ministry copies" },
+  "plan-de-lectura-biblica-en-un-ano": [
+    { type: "h2", text: "Copias para el ministerio en cárceles" },
     {
       type: "p",
-      text: "Print trim plans for chaplains—completed years produce mentors inside walls. Hope needs schedule inside boredom.",
+      text: "Imprime planes resumidos para los capellanes: los años completados forman mentores dentro de los muros. La esperanza necesita un horario en medio del tedio.",
     },
   ],
-  "evening-devotional-reflection": [
-    { type: "h2", text: "Singles households" },
+  "devocional-de-la-noche": [
+    { type: "h2", text: "Hogares de personas solas" },
     {
       type: "p",
-      text: "Alone does not mean unseen. Evening prayer names church as family; text elder one confession monthly to fight isolation.",
+      text: "Estar solo no significa pasar inadvertido. La oración de la noche reconoce a la iglesia como familia; envía cada mes un mensaje a un anciano con una confesión para combatir el aislamiento.",
     },
   ],
-  "how-to-study-bible-by-book": [
-    { type: "h2", text: "Commentary discipline" },
+  "como-estudiar-la-biblia-por-libros": [
+    { type: "h2", text: "Disciplina con los comentarios" },
     {
       type: "p",
-      text: "Read commentators only after personal outline done. Let Calvin or Spurgeon confirm or correct, not replace your eyes.",
+      text: "Lee a los comentaristas solo después de terminar tu propio bosquejo. Deja que Calvino o Spurgeon confirmen o corrijan tu lectura, no que reemplacen tus ojos.",
     },
   ],
-  "chapter-by-chapter-bible-study-method": [
-    { type: "h2", text: "Kids coloring outlines" },
+  "metodo-de-estudio-biblico-capitulo-por-capitulo": [
+    { type: "h2", text: "Bosquejos para colorear con niños" },
     {
       type: "p",
-      text: "Children draw chapter story while parents outline—family worship includes crayon theology. Hang drawings on fridge beside memory verses.",
+      text: "Los niños dibujan la historia del capítulo mientras los padres hacen el bosquejo: el culto familiar incluye teología con crayones. Pega los dibujos en el refrigerador junto a los versículos para memorizar.",
     },
   ],
-  "major-bible-characters-study-guide": [
-    { type: "h2", text: "Villain week warning" },
+  "guia-de-personajes-biblicos": [
+    { type: "h2", text: "Advertencia para la semana de los villanos" },
     {
       type: "p",
-      text: "Studying Judas or Abimelech requires age guidance. Pastors prep parents for nightmares versus moral clarity distinction.",
+      text: "Estudiar a Judas o a Abimelec requiere orientación según la edad. Los pastores preparan a los padres para distinguir entre las pesadillas y la claridad moral.",
     },
   ],
-  "how-to-study-a-bible-passage": [
-    { type: "h2", text: "ESV vs WEB comparison" },
+  "como-estudiar-un-pasaje-biblico": [
+    { type: "h2", text: "Comparar la RV1909 con otra versión" },
     {
       type: "p",
-      text: "Lay two translations side by side when verbs confuse. Protestant wealth is multiple versions, not sectarian Latin lockout.",
+      text: "Pon dos traducciones lado a lado cuando los verbos confundan. La riqueza protestante son las múltiples versiones, no un latín sectario que deja fuera al pueblo.",
     },
   ],
-  "topical-bible-study-themes": [
-    { type: "h2", text: "Money theme safeguards" },
+  "estudio-biblico-por-temas": [
+    { type: "h2", text: "Salvaguardas en el tema del dinero" },
     {
       type: "p",
-      text: "Pair prosperity passages with warnings on greed same week. Balance prevents fundraising abuse dressed as topical series.",
+      text: "Combina en la misma semana los pasajes de prosperidad con las advertencias contra la codicia. El equilibrio evita el abuso recaudatorio disfrazado de serie temática.",
     },
   ],
-  "book-of-john-study-guide": [
-    { type: "h2", text: "Pool of Bethesda mercy" },
+  "estudio-del-evangelio-de-juan": [
+    { type: "h2", text: "La misericordia en el estanque de Betesda" },
     {
       type: "p",
-      text: "Chapter five shows Sabbath controversy—apply to modern church legalism without canceling legitimate rest.",
+      text: "El capítulo cinco muestra la controversia sobre el día de reposo: aplícalo al legalismo de la iglesia moderna sin anular el descanso legítimo.",
     },
   ],
-  "what-is-sola-scriptura": [
-    { type: "h2", text: "Worship song Scripture index" },
+  "que-es-sola-scriptura": [
+    { type: "h2", text: "Índice bíblico de los cantos de adoración" },
     {
       type: "p",
-      text: "Audit Sunday playlist lyrics against Bible. If chorus contradicts Romans, choose better hymn before youth internalize error.",
+      text: "Revisa las letras de los cantos del domingo a la luz de la Biblia. Si un coro contradice Romanos, elige un himno mejor antes de que los jóvenes interioricen el error.",
     },
   ],
-  "fruit-of-the-spirit-study": [
-    { type: "h2", text: "Longsuffering in queues" },
+  "estudio-del-fruto-del-espiritu": [
+    { type: "h2", text: "Longanimidad en las filas" },
     {
       type: "p",
-      text: "Practice patience at DMV as spiritual discipline. Banal settings reveal whether fruit is performance or Spirit growth.",
+      text: "Practica la paciencia en la fila del trámite como disciplina espiritual. Los lugares comunes revelan si el fruto es actuación o crecimiento por el Espíritu.",
     },
   ],
-  "core-protestant-doctrines": [
-    { type: "h2", text: "New elder examinations" },
+  "doctrinas-protestantes-fundamentales": [
+    { type: "h2", text: "Exámenes para nuevos ancianos" },
     {
       type: "p",
-      text: "Elders must articulate justification without notes. Flock security depends on officers who confess doctrines under questions.",
+      text: "Los ancianos deben explicar la justificación sin notas. La seguridad del rebaño depende de oficiales que confiesan las doctrinas cuando se les pregunta.",
     },
   ],
-  "key-reformation-leaders-beyond-luther": [
-    { type: "h2", text: "Women printers' risk" },
+  "lideres-de-la-reforma-ademas-de-lutero": [
+    { type: "h2", text: "El riesgo de las impresoras" },
     {
       type: "p",
-      text: "Honor wives who smuggled typosetting plates—Reformation economics included feminine courage historians now recover.",
+      text: "Honra a las esposas que contrabandeaban planchas tipográficas: la economía de la Reforma incluyó una valentía femenina que los historiadores hoy recuperan.",
     },
   ],
-  "psalm-121-meaning": [
-    { type: "h2", text: "College move-in day" },
+  "salmo-121-significado": [
+    { type: "h2", text: "El día de mudanza a la universidad" },
     {
       type: "p",
-      text: "Parents whisper 121 over packed sedans. Students need Keeper theology dorm posters more than inspirational athletes.",
+      text: "Los padres susurran el Salmo 121 sobre los autos cargados. Los estudiantes necesitan en su dormitorio la teología del Dios que guarda más que pósteres de atletas inspiradores.",
     },
   ],
-  "bible-verses-about-gods-promises": [
-    { type: "h2", text: "Estate planning witness" },
+  "versiculos-biblicos-sobre-las-promesas-de-dios": [
+    { type: "h2", text: "Testimonio en la planificación del patrimonio" },
     {
       type: "p",
-      text: "Wills can fund missions fulfilling promise to Abraham regarding nations blessed. Lawyers and elders review together.",
+      text: "Un testamento puede financiar misiones que cumplen la promesa a Abraham de bendecir a las naciones. Abogados y ancianos pueden revisarlo juntos.",
     },
   ],
-  "bible-verses-about-hope": [
-    { type: "h2", text: "Infertility grief" },
+  "versiculos-biblicos-sobre-la-esperanza": [
+    { type: "h2", text: "El duelo de la infertilidad" },
     {
       type: "p",
-      text: "Hope verses never bully childless couples. Pray honestly with Romans 8 creation groaning until adoption or miraculous pregnancy.",
+      text: "Los versículos de esperanza nunca deben usarse para presionar a parejas sin hijos. Oren con honestidad junto al gemir de la creación en Romanos 8, hasta la adopción o un embarazo milagroso.",
     },
   ],
-  "prayer-for-finances": [
-    { type: "h2", text: "Sudden inheritance" },
+  "oracion-por-las-finanzas": [
+    { type: "h2", text: "Una herencia repentina" },
     {
       type: "p",
-      text: "Windfalls tempt idolatry; pray stewardship plan before spending spree. Elders advise percentage giving locked early.",
+      text: "El dinero inesperado tienta a la idolatría; ora por un plan de mayordomía antes de lanzarte a gastar. Los ancianos aconsejan fijar desde temprano un porcentaje para ofrendar.",
     },
   ],
-  "armor-of-god-ephesians-6": [
-    { type: "h2", text: "Youth group mock battle" },
+  "armadura-de-dios-efesios-6": [
+    { type: "h2", text: "Batalla simulada en el grupo de jóvenes" },
     {
       type: "p",
-      text: "Teens label real temptations on cardboard shields—porn, plagiarism, gossip. Silly props teach serious readiness.",
+      text: "Los adolescentes escriben tentaciones reales en escudos de cartón: pornografía, plagio, chisme. Los accesorios sencillos enseñan una preparación seria.",
     },
   ],
 };

@@ -1,70 +1,70 @@
 import type { ContentBlock } from "../../articleTypes";
 
 export const ARTICLE_DEPTH_MICRO4: Record<string, ContentBlock[]> = {
-  "prayer-of-gratitude-and-thanksgiving": [
-    { type: "p", text: "Elders open board meetings with thanks before budgets—corporate gratitude prevents churches from becoming complaint factories." },
+  "oracion-de-gratitud-y-accion-de-gracias": [
+    { type: "p", text: "Los ancianos abren las reuniones de la junta con acción de gracias antes de hablar de presupuestos; la gratitud compartida evita que la iglesia se convierta en una fábrica de quejas." },
   ],
-  "prayers-to-strengthen-faith": [
-    { type: "p", text: "Bookmark this page on hospital chapel tablets when available." },
+  "oraciones-para-fortalecer-la-fe": [
+    { type: "p", text: "Guarda esta página en las tabletas de la capilla del hospital cuando estén disponibles." },
   ],
-  "prayer-for-anxiety-and-peace": [
-    { type: "p", text: "Suicide prevention hotline volunteers may read Philippians 4 silently between calls as personal anchor." },
+  "oracion-para-la-ansiedad-y-la-paz": [
+    { type: "p", text: "Los voluntarios de líneas de prevención del suicidio pueden leer en silencio Filipenses 4 entre llamada y llamada como ancla personal." },
   ],
-  "morning-prayer-to-start-the-day": [
-    { type: "p", text: "Substitute teachers pray before classroom doors open—public schools allow private whispered prayer at desk." },
+  "oracion-de-la-manana-para-empezar-el-dia": [
+    { type: "p", text: "Los maestros suplentes oran antes de abrir la puerta del salón; aun en escuelas públicas se puede orar en voz baja y en privado desde el escritorio." },
   ],
-  "daily-reflection-messages-scripture": [
-    { type: "p", text: "Missionaries in isolation email reflections home monthly; distance accountability sustains field endurance." },
+  "reflexiones-diarias-de-la-biblia": [
+    { type: "p", text: "Los misioneros que sirven en aislamiento envían sus reflexiones a casa cada mes; rendir cuentas a la distancia sostiene la perseverancia en el campo." },
   ],
-  "weekly-biblical-messages-for-life": [
-    { type: "p", text: "Rural house churches without pastors rotate weekly guides from printed outlines like this article provides." },
+  "mensajes-biblicos-semanales-para-la-vida": [
+    { type: "p", text: "Las iglesias en casas de zonas rurales que no tienen pastor rotan guías semanales a partir de bosquejos impresos como los que ofrece este artículo." },
   ],
-  "90-day-new-testament-devotional": [
-    { type: "p", text: "Baptism class homework assign days forty-five through sixty in epistles for doctrine integration." },
+  "devocional-nuevo-testamento-90-dias": [
+    { type: "p", text: "En la clase de bautismo, asigna como tarea los días cuarenta y cinco al sesenta, en las epístolas, para integrar la doctrina." },
   ],
-  "daily-bible-verse-habit": [
-    { type: "p", text: "Nursing homes project large-print verses in activity rooms for residents with failing sight." },
+  "habito-de-versiculo-diario": [
+    { type: "p", text: "Los hogares de ancianos proyectan versículos en letra grande en las salas de actividades para los residentes que ya no ven bien." },
   ],
-  "one-year-bible-reading-plan": [
-    { type: "p", text: "New members receive plan at covenant signing; baseline literacy expectation communicated pastorally, not hidden." },
+  "plan-de-lectura-biblica-en-un-ano": [
+    { type: "p", text: "Los nuevos miembros reciben el plan al firmar el pacto de membresía; la expectativa básica de conocimiento bíblico se comunica con cuidado pastoral, no se esconde." },
   ],
-  "evening-devotional-reflection": [
-    { type: "p", text: "Security guards on graveyard shifts pray evening psalms in parking booths—night workers count among saints." },
+  "devocional-de-la-noche": [
+    { type: "p", text: "Los guardias de seguridad del turno de madrugada oran salmos vespertinos en sus casetas de estacionamiento; quienes trabajan de noche también se cuentan entre los santos." },
   ],
-  "how-to-study-bible-by-book": [
-    { type: "p", text: "Recording chapters read on Biblia Sacra chart motivates completion without legalistic stars only." },
+  "como-estudiar-la-biblia-por-libros": [
+    { type: "p", text: "Registrar los capítulos leídos en una tabla de la Biblia motiva a terminar sin caer en estrellitas legalistas." },
   ],
-  "chapter-by-chapter-bible-study-method": [
-    { type: "p", text: "YouVersion plans paired with written OIA notes beat passive scrolling through purple devotional blurbs." },
+  "metodo-de-estudio-biblico-capitulo-por-capitulo": [
+    { type: "p", text: "Los planes de YouVersion acompañados de notas escritas con el método OIA (observar, interpretar, aplicar) superan al desplazamiento pasivo por frases devocionales decoradas." },
   ],
-  "major-bible-characters-study-guide": [
-    { type: "p", text: "Compare two biblical characters monthly to see covenant threads—Moses and Joshua, Ruth and Naomi." },
+  "guia-de-personajes-biblicos": [
+    { type: "p", text: "Compara cada mes a dos personajes bíblicos para ver los hilos del pacto: Moisés y Josué, Rut y Noemí." },
   ],
-  "how-to-study-a-bible-passage": [
-    { type: "p", text: "Highlight only five colors maximum per passage to avoid rainbow confusion masking main verb." },
+  "como-estudiar-un-pasaje-biblico": [
+    { type: "p", text: "Usa como máximo cinco colores de resaltador por pasaje para que un arcoíris confuso no oculte el verbo principal." },
   ],
-  "topical-bible-study-themes": [
-    { type: "p", text: "Season of creation themes link stewardship texts with local creek cleanups—orthopraxy validates orthodoxy." },
+  "estudio-biblico-por-temas": [
+    { type: "p", text: "Los temas sobre la creación pueden unir los textos de mayordomía con jornadas de limpieza del arroyo local; la práctica fiel respalda la doctrina fiel." },
   ],
-  "book-of-john-study-guide": [
-    { type: "p", text: "Memorize seven I AM statements on seven successive weeks; each Sunday test one before sermon." },
+  "estudio-del-evangelio-de-juan": [
+    { type: "p", text: "Memoriza las siete declaraciones «Yo soy» en siete semanas seguidas; cada domingo repasa una antes del sermón." },
   ],
-  "what-is-sola-scriptura": [
-    { type: "p", text: "Office hours after worship welcome questions on authority; anonymity reduces fear asking about Mary or tradition." },
+  "que-es-sola-scriptura": [
+    { type: "p", text: "Un horario de consultas después del culto da lugar a preguntas sobre la autoridad; el anonimato reduce el temor de preguntar sobre María o la tradición." },
   ],
-  "fruit-of-the-spirit-study": [
-    { type: "p", text: "Worship team evaluates set lists for gentleness toward visitors uncomfortable with volume wars." },
+  "estudio-del-fruto-del-espiritu": [
+    { type: "p", text: "El equipo de alabanza revisa su repertorio pensando en la mansedumbre hacia los visitantes que se sienten incómodos con las guerras de volumen." },
   ],
-  "core-protestant-doctrines": [
+  "doctrinas-protestantes-fundamentales": [
     {
       type: "p",
-      text: "Close doctrine series with Lord's Supper when theology centered on Christ's body and blood—taste confirms what notebooks summarized.",
+      text: "Cierra la serie doctrinal con la Cena del Señor cuando la teología se haya centrado en el cuerpo y la sangre de Cristo: el sabor confirma lo que resumieron los cuadernos.",
     },
   ],
-  "key-reformation-leaders-beyond-luther": [
-    { type: "p", text: "Pair biography reading with primary source day—short letter beats Netflix every time for accuracy." },
+  "lideres-de-la-reforma-ademas-de-lutero": [
+    { type: "p", text: "Combina la lectura de biografías con un día de fuentes primarias: una carta breve supera a cualquier serie de Netflix en precisión." },
   ],
-  "prayer-for-finances": [
-    { type: "p", text: "Financial peace university graduates lead small groups combining Ramsey-style prudence with gospel generosity, not wealth gospel." },
+  "oracion-por-las-finanzas": [
+    { type: "p", text: "Quienes terminaron cursos de finanzas personales dirigen grupos pequeños que combinan la prudencia al estilo de Ramsey con la generosidad del evangelio, no con el evangelio de la prosperidad." },
   ],
 };

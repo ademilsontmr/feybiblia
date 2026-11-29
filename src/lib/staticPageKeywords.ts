@@ -1,40 +1,40 @@
 export const HOME_PAGE_KEYWORDS =
-  "Faith and Bible homepage, Protestant Scripture hub, English Bible prayers devotionals, Six pillars discipleship";
+  "Fe y Biblia inicio, recursos bíblicos protestantes, Biblia oraciones devocionales en español, seis pilares discipulado";
 
 export const BLOG_PAGE_KEYWORDS =
-  "Faith and Bible blog index, Protestant faith articles hub, Scripture prayer study guides catalog";
+  "blog Fe y Biblia, artículos de fe protestante, guías de oración y estudio bíblico";
 
 export const STATIC_PAGE_KEYWORDS: Record<string, string> = {
-  "/about":
-    "about Faith and Bible, Protestant editorial mission, free Bible study resources team",
-  "/donate":
-    "support Faith and Bible, donate Protestant Bible resources, Stripe PayPal ministry gift",
-  "/contact":
-    "contact Faith and Bible, Bible resource questions, Protestant content feedback email",
-  "/terms":
-    "Faith and Bible terms of use, website terms Protestant quiz editorial",
-  "/privacy":
-    "Faith and Bible privacy policy, data cookies quiz checkout Protestant site",
-  "/quiz":
-    "Christian faith quiz Protestant, Bible prayer church assessment, discipleship self check",
-  "/checkout":
-    "Faith and Bible quiz checkout, Protestant faith assessment purchase",
-  "/payment-success":
-    "Faith and Bible payment confirmation, quiz purchase receipt Protestant",
-  "/quiz-results":
-    "Protestant faith quiz results, full score breakdown Faith and Bible",
-  "/daily-verse":
-    "daily bible verse, daily Bible verse today, verse of the day Protestant WEB, Scripture meditation English",
-  "/random-bible-verse":
-    "random Bible verse generator, surprise Scripture Protestant canon WEB",
-  "/bible-verses":
-    "Bible verses hub, verse of the day, random verse topics hope strength anxiety healing Protestant WEB",
+  "/acerca-de":
+    "acerca de Fe y Biblia, misión editorial protestante, equipo de recursos bíblicos gratuitos",
+  "/donar":
+    "apoyar a Fe y Biblia, donar recursos bíblicos protestantes, ofrenda ministerio Stripe PayPal",
+  "/contacto":
+    "contacto Fe y Biblia, preguntas sobre recursos bíblicos, comentarios correo electrónico",
+  "/terminos":
+    "términos de uso Fe y Biblia, condiciones del sitio test de fe contenido editorial",
+  "/privacidad":
+    "política de privacidad Fe y Biblia, datos cookies test pago sitio protestante",
+  "/test":
+    "test de fe cristiana protestante, evaluación de Biblia oración e iglesia, autoevaluación de discipulado",
+  "/pago":
+    "pago del test Fe y Biblia, compra evaluación de fe protestante",
+  "/pago-exitoso":
+    "confirmación de pago Fe y Biblia, recibo de compra del test",
+  "/resultados-del-test":
+    "resultados del test de fe protestante, puntuación completa Fe y Biblia",
+  "/versiculo-del-dia":
+    "versículo del día, versículo bíblico de hoy, versículo diario Reina-Valera 1909, meditación en las Escrituras",
+  "/versiculo-aleatorio":
+    "versículo bíblico aleatorio, generador de versículos, Escritura sorpresa canon protestante",
+  "/versiculos-biblicos":
+    "versículos bíblicos por tema, versículo del día, versículos de esperanza fortaleza ansiedad sanidad",
   "/404":
-    "Faith and Bible page not found, missing URL Protestant resources",
+    "Fe y Biblia página no encontrada, enlace no disponible recursos protestantes",
 };
 
 export function getStaticPageKeywords(path: string): string {
-  /** Routes use trailing slashes (`/bible-verses/`); the registry is keyed without them. */
+  /** Routes use trailing slashes (`/versiculos-biblicos/`); the registry is keyed without them. */
   const key = path.length > 1 ? path.replace(/\/+$/, "") : path;
   const keywords = STATIC_PAGE_KEYWORDS[key];
   if (!keywords) {

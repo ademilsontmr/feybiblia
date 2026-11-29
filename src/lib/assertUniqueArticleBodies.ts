@@ -1,10 +1,10 @@
 import type { ContentBlock, ProtestantArticle } from "@/data/articleTypes";
 
 /** Scripture lists repeat canonical text; uniqueness applies to editorial prose. */
-const PILLARS_SKIP_LIST_UNIQUENESS = new Set(["bible"]);
+const PILLARS_SKIP_LIST_UNIQUENESS = new Set(["biblia"]);
 
 function norm(t: string): string {
-  return t.trim().toLowerCase().replace(/\s+/g, " ");
+  return t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().toLowerCase().replace(/\s+/g, " ");
 }
 
 function textsFromArticle(article: ProtestantArticle): { text: string; minLen: number }[] {

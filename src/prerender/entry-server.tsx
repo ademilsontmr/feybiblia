@@ -46,7 +46,7 @@ function bookRoutes(): [string, ReactElement][] {
   return listBibleBooks().map((book) => [
     bibleBookPath(book.slug),
     <Routes>
-      <Route path="/bible/:book" element={<BibleBookPage />} />
+      <Route path="/biblia/:book" element={<BibleBookPage />} />
     </Routes>,
   ]);
 }

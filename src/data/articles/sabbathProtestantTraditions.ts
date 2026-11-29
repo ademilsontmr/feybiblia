@@ -1,235 +1,235 @@
 import type { ProtestantArticle } from "../articleTypes";
 
 export const sabbathProtestantTraditionsArticle: ProtestantArticle = {
-  pillar: "protestantism",
-  slug: "sabbath-importance-protestant-traditions-guide",
-  title: "Why the Sabbath Matters in Protestantism",
+  pillar: "protestantismo",
+  slug: "el-dia-de-reposo-en-las-tradiciones-protestantes",
+  title: "Por qué importa el día de reposo en el protestantismo",
   description:
-    "Creation rest, the Ten Commandments, Lord's Day, and Saturday worship—how Seventh-day Adventists, Seventh Day Baptists, and other Protestants honor holy time.",
+    "El reposo de la creación, los Diez Mandamientos, el día del Señor y el culto en sábado: cómo adventistas del séptimo día, bautistas del séptimo día y otros protestantes honran el tiempo santo.",
   keywords:
-    "Sabbath Protestantism, seventh day Sabbath, Lord's Day vs Sabbath, Seventh-day Adventist Sabbath, Sabbath rest Bible",
+    "día de reposo protestantismo, sábado día de reposo bíblico, día del Señor o sábado, sábado adventista del séptimo día, reposo sabático en la Biblia",
   published: "2026-11-15",
   updated: "2026-11-15",
-  updateNote: "New guide: biblical theology, Reformation Lord's Day, and Saturday-keeping Protestant families with cited sources.",
+  updateNote: "Nueva guía: teología bíblica, el día del Señor en la Reforma y las familias protestantes que guardan el sábado, con fuentes citadas.",
   readMinutes: 23,
   faq: [
     {
-      q: "Do all Protestants worship on Saturday?",
-      a: "No. Most Protestant churches gather on Sunday as the Lord's Day, stressing Christ's resurrection. A minority—including Seventh-day Adventists and Seventh Day Baptists—worship on the seventh day (Saturday) as Sabbath rest.",
+      q: "¿Todos los protestantes celebran el culto en sábado?",
+      a: "No. La mayoría de las iglesias protestantes se reúne el domingo como día del Señor, recalcando la resurrección de Cristo. Una minoría, entre ellos los adventistas del séptimo día y los bautistas del séptimo día, adora en el séptimo día (sábado) como reposo sabático.",
     },
     {
-      q: "Is the Sabbath the same as the Lord's Day?",
-      a: "In classic Reformed and Presbyterian teaching, the Christian Sabbath shifted to Sunday—the Lord's Day—while keeping the commandment's rest and worship intent. Sabbatarian Protestants argue the seventh day itself was never divinely changed.",
+      q: "¿El día de reposo es lo mismo que el día del Señor?",
+      a: "En la enseñanza reformada y presbiteriana clásica, el día de reposo cristiano pasó al domingo, el día del Señor, conservando la intención de descanso y adoración del mandamiento. Los protestantes sabatistas sostienen que Dios nunca cambió el séptimo día.",
     },
     {
-      q: "Why do Seventh-day Adventists keep Saturday?",
-      a: "They teach that the fourth commandment memorializes Creation and points to final rest in Christ, that no biblical text transfers the day to Sunday, and that Sabbath keeping is part of loyal witness amid end-time witness (see their official beliefs).",
+      q: "¿Por qué los adventistas del séptimo día guardan el sábado?",
+      a: "Enseñan que el cuarto mandamiento conmemora la creación y apunta al reposo final en Cristo, que ningún texto bíblico traslada el día al domingo y que guardar el sábado forma parte de un testimonio fiel en los últimos tiempos (consulta sus creencias oficiales).",
     },
     {
-      q: "Did the Reformation restore Sabbath theology?",
-      a: "Reformers recovered the commandment's moral force against workaholism and neglect of worship, yet they uniformly structured civic and church life around Sunday. Debates moved from Catholic feast calendars to how Christians rest, not whether Saturday public worship was mandatory.",
+      q: "¿La Reforma restauró la teología del día de reposo?",
+      a: "Los reformadores recuperaron la fuerza moral del mandamiento frente al exceso de trabajo y el descuido del culto, pero de manera uniforme organizaron la vida civil y eclesial en torno al domingo. El debate pasó de los calendarios de fiestas católicas a cómo descansan los cristianos, no a si el culto público en sábado era obligatorio.",
     },
     {
-      q: "How should Protestants disagree charitably?",
-      a: "Romans 14 warns against despising another's conscience before the Lord. Whether your church meets on Sunday or Saturday, love God, love neighbors, and study Scripture with primary sources before debating on social media.",
+      q: "¿Cómo pueden los protestantes discrepar con caridad?",
+      a: "Romanos 14 advierte contra menospreciar la conciencia de otro delante del Señor. Ya sea que tu iglesia se reúna el domingo o el sábado, ama a Dios, ama a tu prójimo y estudia la Escritura con fuentes primarias antes de debatir en redes sociales.",
     },
   ],
   sources: [
     {
-      label: "Seventh-day Adventist Church — Sabbath belief",
+      label: "Iglesia Adventista del Séptimo Día — creencia sobre el sábado",
       url: "https://www.adventist.org/en/beliefs/god-creation/sabbath/",
     },
     {
-      label: "Seventh Day Baptist General Conference — heritage",
+      label: "Conferencia General Bautista del Séptimo Día — herencia",
       url: "https://www.seventh-daybaptist.org/heritage/",
     },
     {
-      label: "Westminster Confession of Faith — Of Religious Worship and the Sabbath Day",
+      label: "Confesión de Fe de Westminster — Del culto religioso y del día de reposo",
       url: "https://www.ccel.org/ccel/anonymous/westminster2.iv.xxi.html",
     },
     {
-      label: "The Book of Concord — Luther's Large Catechism (Third Commandment)",
+      label: "El Libro de Concordia — Catecismo Mayor de Lutero (Tercer Mandamiento)",
       url: "https://bookofconcord.org/largecatechism/1-the-ten-commandments/",
     },
     {
-      label: "Encyclopedia of Seventh-day Adventists — Joseph Bates",
+      label: "Enciclopedia de los Adventistas del Séptimo Día — Joseph Bates",
       url: "https://encyclopedia.adventist.org/article?id=G8C4",
     },
     {
-      label: "Britannica — Sabbath (religion)",
+      label: "Britannica — Sabbath (religión)",
       url: "https://www.britannica.com/topic/Sabbath",
     },
     {
-      label: "Ligonier Ministries — The Sabbath Day and the Lord's Day",
+      label: "Ligonier Ministries — El día de reposo y el día del Señor",
       url: "https://www.ligonier.org/learn/articles/sabbath-day-and-lords-day",
     },
   ],
   blocks: [
     {
       type: "p",
-      text: "Ask ten American Protestants about holy time and nine will assume the question means Sunday worship. That assumption is historically understandable—resurrection faith reshaped the week for Lutherans, Anglicans, Baptists, and Pentecostals alike. Yet millions of Protestants worldwide still treat **Friday sunset to Saturday sunset** (or the civil Saturday) as the Bible's Sabbath: a weekly cease-fire with commerce, a cradle for family prayer, and a public sign that the Creator who rested on the seventh day still claims their calendars. This guide traces why Sabbath theology never disappeared from Protestant memory, where Saturday-keeping churches fit on the map, and how Lord's Day Christians can study the debate without caricature.",
+      text: "Pregunta a diez protestantes sobre el tiempo santo y nueve supondrán que hablas del culto dominical. Esa suposición es comprensible históricamente: la fe en la resurrección transformó la semana para luteranos, anglicanos, bautistas y pentecostales por igual. Sin embargo, millones de protestantes en todo el mundo todavía consideran **desde la puesta del sol del viernes hasta la puesta del sol del sábado** (o el sábado civil) como el día de reposo bíblico: una tregua semanal con el comercio, una cuna para la oración familiar y una señal pública de que el Creador que reposó el séptimo día sigue reclamando sus calendarios. Esta guía muestra por qué la teología del día de reposo nunca desapareció de la memoria protestante, dónde se ubican en el mapa las iglesias que guardan el sábado y cómo los cristianos que guardan el día del Señor pueden estudiar el debate sin caricaturas.",
     },
     {
       type: "h2",
-      text: "Sabbath before denominations: Creation and covenant",
+      text: "El día de reposo antes de las denominaciones: creación y pacto",
     },
     {
       type: "p",
-      text: "Scripture opens the Sabbath narrative before Sinai. Genesis describes God finishing creation and **resting** on the seventh day, blessing and sanctifying it (Genesis 2:2–3). Exodus later embeds that rhythm in the Decalogue: Israel must **remember** the Sabbath because the Lord delivered them from Egypt—and because creation itself declares his lordship (Exodus 20:8–11; Deuteronomy 5:12–15). Deuteronomy's version highlights liberation; Exodus ties rest to God's creative authority. Protestant exegesis has long debated how much of Israel's ceremonial calendar Christ fulfills, yet virtually every tradition agrees the Bible presents weekly rest as **theological**, not merely cultural convenience.",
+      text: "La Escritura abre el relato del día de reposo antes del Sinaí. Génesis describe a Dios terminando la creación y **reposando** el séptimo día, bendiciéndolo y santificándolo (Génesis 2:2–3). Más adelante, Éxodo inserta ese ritmo en el Decálogo: Israel debe **acordarse** del día de reposo porque el Señor lo libró de Egipto y porque la creación misma declara su señorío (Éxodo 20:8–11; Deuteronomio 5:12–15). La versión de Deuteronomio resalta la liberación; la de Éxodo vincula el descanso con la autoridad creadora de Dios. La exégesis protestante ha debatido por mucho tiempo cuánto del calendario ceremonial de Israel cumple Cristo, pero prácticamente todas las tradiciones coinciden en que la Biblia presenta el descanso semanal como algo **teológico**, no como una simple conveniencia cultural.",
     },
     {
       type: "p",
-      text: "Prophets warn against Sabbath desecration as idolatry of profit (Isaiah 58:13–14; Amos 8:5). Nehemiah enforces gates closed against merchants on holy time (Nehemiah 13:15–22). By the Second Temple era, Jewish communities codified Sabbath limits to guard joy and mercy—a fence Moses never wrote in stone but pastors used to protect the commandment from erosion. When Jesus disputes Pharisees over grain-plucking or healing, he claims to be **Lord of the Sabbath** (Mark 2:27–28), not to abolish rest but to restore its life-giving center: people, not rules, exist for Sabbath.",
+      text: "Los profetas advierten que profanar el día de reposo es idolatría del lucro (Isaías 58:13–14; Amós 8:5). Nehemías hace cerrar las puertas a los comerciantes en el tiempo santo (Nehemías 13:15–22). Para la época del Segundo Templo, las comunidades judías codificaron límites para el sábado a fin de proteger el gozo y la misericordia: una cerca que Moisés nunca grabó en piedra, pero que los maestros usaron para resguardar el mandamiento de la erosión. Cuando Jesús discute con los fariseos sobre arrancar espigas o sanar, afirma que es «Señor aun del sábado» (Marcos 2:27–28), no para abolir el descanso, sino para restaurar su centro vivificante: el sábado existe para las personas, no las personas para las reglas.",
     },
     {
       type: "h2",
-      text: "From apostolic assembly to Lord's Day",
+      text: "De la asamblea apostólica al día del Señor",
     },
     {
       type: "p",
-      text: "First-century believers gathered, broke bread, and took offerings—often on the **first day** in memory of the resurrection (Acts 20:7; 1 Corinthians 16:2). Revelation calls Sunday \"the Lord's day\" (Revelation 1:10), language early fathers linked to Easter faith. By the Patristic era, Sunday worship was normative across the Mediterranean church. Councils and imperial edicts later reinforced Sunday while many Christians still respected Jewish Sabbath boundaries in mixed cities. The shift was gradual, pastoral, and tied to Christ's victory—not a single proof-text that says, \"The fourth commandment now reads Sunday.\" That historical gap becomes the hinge in Protestant argument.",
+      text: "Los creyentes del primer siglo se reunían, partían el pan y recogían ofrendas, a menudo el **primer día** de la semana en memoria de la resurrección (Hechos 20:7; 1 Corintios 16:2). Apocalipsis llama al domingo «el día del Señor» (Apocalipsis 1:10), expresión que los primeros padres de la Iglesia relacionaron con la fe pascual. En la época patrística, el culto dominical era la norma en toda la iglesia del Mediterráneo. Concilios y edictos imperiales reforzaron después el domingo, mientras muchos cristianos todavía respetaban los límites del sábado judío en ciudades mixtas. El cambio fue gradual, pastoral y ligado a la victoria de Cristo, no a un único texto que diga: «El cuarto mandamiento ahora dice domingo». Ese vacío histórico se convierte en el eje del debate protestante.",
     },
     {
       type: "p",
-      text: "Medieval Catholicism layered feast days, monastic hours, and market regulations onto the week. Luther and Calvin did not return Europe to Saturday synagogue worship; they **re-catechized** the commandment against neglect of preaching, divine service, and bodily rest on the **Lord's Day**. For a full Reformation timeline see [Protestant Reformation history](/protestantism/protestant-reformation-history-guide); for shared gospel grammar see [core Protestant doctrines](/protestantism/core-protestant-doctrines).",
+      text: "El catolicismo medieval sumó a la semana días de fiesta, horas monásticas y regulaciones del mercado. Lutero y Calvino no devolvieron a Europa al culto sabático de la sinagoga; **volvieron a catequizar** el mandamiento contra el descuido de la predicación, del culto divino y del descanso corporal en el **día del Señor**. Para una cronología completa de la Reforma, consulta la [historia de la Reforma protestante](/protestantismo/historia-de-la-reforma-protestante); para la gramática común del evangelio, mira las [doctrinas protestantes fundamentales](/protestantismo/doctrinas-protestantes-fundamentales).",
     },
     {
       type: "h2",
-      text: "Lord's Day Protestantism: moral rest on Sunday",
+      text: "El protestantismo del día del Señor: descanso moral en domingo",
     },
     {
       type: "h3",
-      text: "Luther's Large Catechism",
+      text: "El Catecismo Mayor de Lutero",
     },
     {
       type: "p",
-      text: "Luther treats the Third Commandment (in his numbering) as God's insistence that common people **hear the Word** and cease exploiting laborers. Hitting taverns while skipping preaching mocks the Sabbath, he warns. Lutheran courts and village ordinances preserved Monday quiet so Sunday could be protected—less puritanical than Geneva, yet still anti-workaholic. Readers can study his catechism treatment in [the Book of Concord](https://bookofconcord.org/largecatechism/1-the-ten-commandments/).",
+      text: "Lutero trata el Tercer Mandamiento (según su numeración) como la insistencia de Dios en que la gente común **escuche la Palabra** y deje de explotar a los trabajadores. Advierte que ir a la taberna mientras se falta a la predicación es burlarse del día de reposo. Las cortes y ordenanzas de las aldeas luteranas protegieron el domingo, de forma menos puritana que en Ginebra, pero igualmente contraria al exceso de trabajo. Puedes estudiar su explicación del catecismo en [el Libro de Concordia](https://bookofconcord.org/largecatechism/1-the-ten-commandments/).",
     },
     {
       type: "h3",
-      text: "Westminster and the Christian Sabbath",
+      text: "Westminster y el día de reposo cristiano",
     },
     {
       type: "p",
-      text: "English Puritans and Scots Presbyterians argued the moral law is perpetual; therefore one day in seven remains **holy unto the Lord**, now fulfilled on Sunday after the resurrection. The Westminster Confession calls believers to rest from worldly employments and recreation that hinder worship, while spending the day in public and private exercises of piety (Westminster Confession 21.7–8). New England blue laws, Scottish kirks, and African American \"sacred Sunday\" dress traditions all drink from this stream—compare [Presbyterian church tradition](/protestantism/presbyterian-church-tradition-explained) and [Lutheran church tradition](/protestantism/lutheran-church-tradition-explained).",
+      text: "Los puritanos ingleses y los presbiterianos escoceses sostenían que la ley moral es perpetua; por lo tanto, un día de cada siete sigue siendo **santo para el Señor**, cumplido ahora en el domingo después de la resurrección. La Confesión de Westminster llama a los creyentes a descansar de los trabajos y recreaciones mundanos que estorban el culto, y a dedicar el día a ejercicios públicos y privados de piedad (Confesión de Westminster 21.7–8). Las leyes dominicales de Nueva Inglaterra, las iglesias escocesas y la tradición afroamericana de vestirse para el «domingo sagrado» beben de esta corriente; compara la [tradición de la iglesia presbiteriana](/protestantismo/iglesia-presbiteriana-explicada) y la [tradición de la iglesia luterana](/protestantismo/iglesia-luterana-explicada).",
     },
     {
       type: "h3",
-      text: "Modern evangelical Sunday",
+      text: "El domingo evangélico moderno",
     },
     {
       type: "p",
-      text: "Twenty-first-century evangelicals rarely use \"Christian Sabbath\" language, yet youth sports conflicts, overtime shifts, and phone addiction revived practical questions about rest. Contemporary Reformed teachers like R.C. Sproul and successors at Ligonier distinguish **creation ordinance**, **Mosaic administration**, and **New Covenant Lord's Day**—helpful categories in [their Sabbath and Lord's Day article](https://www.ligonier.org/learn/articles/sabbath-day-and-lords-day). Most Baptists and charismatics emphasize **gathering**, not calendar technicalities: if the church meets and the gospel sounds, they rejoice without debating sunset times.",
+      text: "Los evangélicos del siglo XXI rara vez hablan del «día de reposo cristiano», pero los conflictos con los deportes juveniles, los turnos extra y la adicción al teléfono han revivido preguntas prácticas sobre el descanso. Maestros reformados contemporáneos como R. C. Sproul y sus sucesores en Ligonier distinguen entre **ordenanza de la creación**, **administración mosaica** y **día del Señor del Nuevo Pacto**, categorías útiles que aparecen en [su artículo sobre el día de reposo y el día del Señor](https://www.ligonier.org/learn/articles/sabbath-day-and-lords-day). La mayoría de los bautistas y carismáticos enfatizan la **reunión**, no los tecnicismos del calendario: si la iglesia se congrega y se oye el evangelio, se alegran sin debatir la hora de la puesta del sol.",
     },
     {
       type: "h2",
-      text: "Saturday-keeping Protestants: who they are",
+      text: "Protestantes que guardan el sábado: quiénes son",
     },
     {
       type: "p",
-      text: "Three overlapping families keep the seventh day while confessing Protestant Scripture principle: **Seventh Day Baptists**, **Seventh-day Adventists**, and smaller **Church of God (Seventh Day)** networks. Each has distinct polity, yet all insist no New Testament passage **transfers** the Sabbath to Sunday or reduces the commandment to Jewish shadow alone.",
+      text: "Tres familias que se superponen guardan el séptimo día mientras confiesan el principio protestante de la Escritura: los **bautistas del séptimo día**, los **adventistas del séptimo día** y redes más pequeñas de la **Iglesia de Dios (Séptimo Día)**. Cada una tiene su propio gobierno eclesiástico, pero todas insisten en que ningún pasaje del Nuevo Testamento **traslada** el día de reposo al domingo ni reduce el mandamiento a una simple sombra judía.",
     },
     {
       type: "h3",
-      text: "Seventh Day Baptists",
+      text: "Bautistas del séptimo día",
     },
     {
       type: "p",
-      text: "English Baptists in the 1650s, reading the Bible without state-church tradition, concluded Saturday worship followed apostolic simplicity. Rhode Island congregations planted an American line that survives as the [Seventh Day Baptist General Conference](https://www.seventh-daybaptist.org/heritage/)—small in numbers, large in historical significance as proof that Sabbath Protestantism predates Adventism. They practice believer's baptism, congregational government, and Saturday Lord's Supper in many parishes. Their story shows Sabbath conviction can coexist with classic Baptist liberty of conscience.",
+      text: "En la década de 1650, bautistas ingleses que leían la Biblia sin la tradición de la iglesia estatal concluyeron que el culto en sábado seguía la sencillez apostólica. Congregaciones de Rhode Island establecieron una rama estadounidense que sobrevive como la [Conferencia General Bautista del Séptimo Día](https://www.seventh-daybaptist.org/heritage/): pequeña en número, pero grande en importancia histórica como prueba de que el protestantismo sabatista es anterior al adventismo. Practican el bautismo de creyentes, el gobierno congregacional y, en muchas congregaciones, la Santa Cena en sábado. Su historia muestra que la convicción sabática puede convivir con la clásica libertad de conciencia bautista.",
     },
     {
       type: "h3",
-      text: "Seventh-day Adventists",
+      text: "Adventistas del séptimo día",
     },
     {
       type: "p",
-      text: "Adventists arose from Millerite disappointment (1844) when leaders like **Joseph Bates** persuaded colleagues that Sabbath reform belonged to last-day proclamation (see the [Adventist encyclopedia entry on Bates](https://encyclopedia.adventist.org/article?id=G8C4)). Official teaching links Sabbath to Creation, worship, and the first angel's message of Revelation 14—honoring the Creator ([Adventist Sabbath belief](https://www.adventist.org/en/beliefs/god-creation/sabbath/)). Friday vespers, Pathfinder clubs, global hospitals, and Loma Linda research give their Sabbath rhythm public visibility. Our [Seventh-day Adventist tradition guide](/protestantism/seventh-day-adventist-tradition) walks worship etiquette and theology in more detail.",
+      text: "Los adventistas surgieron tras el chasco millerita (1844), cuando líderes como **Joseph Bates** convencieron a sus compañeros de que la reforma del sábado formaba parte de la proclamación de los últimos días (consulta la [entrada sobre Bates en la enciclopedia adventista](https://encyclopedia.adventist.org/article?id=G8C4)). La enseñanza oficial vincula el sábado con la creación, la adoración y el mensaje del primer ángel de Apocalipsis 14, que llama a honrar al Creador ([creencia adventista sobre el sábado](https://www.adventist.org/en/beliefs/god-creation/sabbath/)). Las vísperas del viernes, los clubes de Conquistadores, sus hospitales en todo el mundo y la investigación de Loma Linda dan visibilidad pública a su ritmo sabático. Nuestra [guía de la tradición adventista del séptimo día](/protestantismo/iglesia-adventista-del-septimo-dia) explica con más detalle sus costumbres de culto y su teología.",
     },
     {
       type: "h3",
-      text: "Other seventh-day communities",
+      text: "Otras comunidades del séptimo día",
     },
     {
       type: "p",
-      text: "The Church of God (Seventh Day) (Denver/Mérida fellowships), Sabbath-keeping branches among **Church of God (Seventh Day)**-heritage groups, and scattered **Hebrew Roots** congregations influence the American landscape. Sabbatarian Adventist offshoots (various \"Church of God\" titles) debate sanctuary doctrine yet still gather Saturday. Numbers remain modest beside 2.4 billion Christians worldwide, but their scholarship, hymnody, and mission hospitals keep the question alive for ecumenical conversation.",
+      text: "La Iglesia de Dios (Séptimo Día) (con sus confraternidades de Denver y Mérida), ramas sabatistas entre los grupos con herencia de la **Iglesia de Dios (Séptimo Día)** y algunas congregaciones dispersas de **Raíces Hebreas** influyen en el panorama del continente americano. Ramas adventistas sabatistas (con diversos nombres de «Iglesia de Dios») debaten la doctrina del santuario, pero siguen reuniéndose en sábado. Sus números son modestos frente a los 2.400 millones de cristianos del mundo, pero su erudición, sus himnos y sus hospitales misioneros mantienen viva la pregunta en el diálogo ecuménico.",
     },
     {
       type: "h2",
-      text: "Theological arguments you will hear in a Bible study",
+      text: "Argumentos teológicos que escucharás en un estudio bíblico",
     },
     {
       type: "ul",
       items: [
-        "**Perpetuity** — Does the moral law in Exodus 20:8–11 bind believers after the cross, like prohibition of idolatry and theft?",
-        "**Fulfillment** — Does Colossians 2:16–17 or Romans 14:5–6 release Gentile churches from calendar disputes while leaving love to shape practice?",
-        "**Resurrection day** — Is Sunday worship apostolic custom sufficient authority, or must a text explicitly move the blessed day?",
-        "**Ecclesiology** — Can a global church rest when nurses, police, and power plants still work? Sabbatarians answer with prepared mercy ministries and rotational schedules.",
-        "**Mission** — Does Saturday witness attract seekers or isolate teens from sports leagues? Both sides tell stories; data is anecdotal.",
+        "**Perpetuidad**: ¿la ley moral de Éxodo 20:8–11 obliga a los creyentes después de la cruz, como la prohibición de la idolatría y del robo?",
+        "**Cumplimiento**: ¿Colosenses 2:16–17 o Romanos 14:5–6 liberan a las iglesias gentiles de las disputas de calendario, dejando que el amor dé forma a la práctica?",
+        "**Día de la resurrección**: ¿la costumbre apostólica del culto dominical es autoridad suficiente, o hace falta un texto que traslade explícitamente el día bendecido?",
+        "**Eclesiología**: ¿puede descansar una iglesia global cuando enfermeras, policías y plantas de energía siguen trabajando? Los sabatistas responden con ministerios de misericordia preparados y horarios rotativos.",
+        "**Misión**: ¿el testimonio sabático atrae a quienes buscan o aísla a los adolescentes de las ligas deportivas? Ambos lados cuentan historias; los datos son anecdóticos.",
       ],
     },
     {
       type: "p",
-      text: "Hebrews 4's \"Sabbath rest\" for God's people reframes the debate christologically: believers enter God's rest by faith today and await eternal rest. Lord's Day Protestants say weekly Sunday embodies that promise; Saturday Sabbatarians say the seventh day still **signs** it until heaven. Neither side denies Christ is the goal.",
+      text: "El «reposo para el pueblo de Dios» de Hebreos 4 replantea el debate de forma cristológica: los creyentes entran hoy por la fe en el reposo de Dios y esperan el reposo eterno. Los protestantes del día del Señor dicen que el domingo semanal encarna esa promesa; los sabatistas dicen que el séptimo día sigue siendo su **señal** hasta el cielo. Ninguno de los dos lados niega que Cristo es la meta.",
     },
     {
       type: "h2",
-      text: "Social footprint: why outsiders notice",
+      text: "Huella social: por qué lo notan los de afuera",
     },
     {
       type: "p",
-      text: "Sabbath-keeping shapes grocery runs, HR forms, and school excuse notes. Adventist families explain missing Friday-night games; Seventh Day Baptists in rural towns negotiate shift swaps. Employers increasingly face Title VII religious accommodation cases—evidence that holy time is not a private opinion but a **public commitment**. Lord's Day Christians face parallel tensions when employers schedule mandatory Sunday inventory. The shared Protestant instinct is that **time belongs to God**, even if calendars differ.",
+      text: "Guardar el sábado moldea las compras del súper, los formularios de recursos humanos y los justificantes escolares. Las familias adventistas explican por qué faltan a los partidos del viernes por la noche; los bautistas del séptimo día en pueblos rurales negocian cambios de turno. En Estados Unidos, los empleadores enfrentan cada vez más casos de adaptación religiosa bajo el Título VII, prueba de que el tiempo santo no es una opinión privada sino un **compromiso público**. Los cristianos del día del Señor enfrentan tensiones paralelas cuando la empresa programa inventarios obligatorios en domingo. El instinto protestante compartido es que **el tiempo pertenece a Dios**, aunque los calendarios difieran.",
     },
     {
       type: "p",
-      text: "Health research sometimes spotlights Adventist longevity (Loma Linda Blue Zone studies) where Sabbath rest, diet, and community overlap—correlation is not proof of theology, yet it shows disciplined holy time can affect bodies, not only souls.",
+      text: "A veces la investigación médica destaca la longevidad adventista (los estudios de Loma Linda como «zona azul»), donde se combinan el descanso sabático, la dieta y la comunidad. La correlación no prueba una teología, pero muestra que un tiempo santo disciplinado puede afectar el cuerpo, no solo el alma.",
     },
     {
       type: "h2",
-      text: "Ecumenical posture and Roman Catholic contrast",
+      text: "Postura ecuménica y contraste con el catolicismo romano",
     },
     {
       type: "p",
-      text: "Medieval Catholicism listed Sabbath-breaking among sins requiring confession; Trent-era catechesis assumed Sunday observance under church authority. Modern Catholic teaching celebrates Sunday Eucharist while honoring the Decalogue's spirit. Protestants arguing Saturday versus Sunday rarely return to papal decree; they argue **Scripture and early church practice**. Still, awareness of [Council of Trent](/protestantism/counter-reformation-council-of-trent) Sabbath language helps historians see why Reformers fought feast-day abuse without adopting Jewish civil law wholesale.",
+      text: "El catolicismo medieval incluía el quebrantamiento del día de reposo entre los pecados que requerían confesión; la catequesis de la época de Trento daba por sentada la observancia dominical bajo la autoridad de la iglesia. La enseñanza católica moderna celebra la Eucaristía dominical honrando el espíritu del Decálogo. Los protestantes que debaten entre sábado y domingo rara vez recurren a un decreto papal; argumentan a partir de **la Escritura y la práctica de la iglesia primitiva**. Aun así, conocer el lenguaje del [Concilio de Trento](/protestantismo/contrarreforma-concilio-de-trento) sobre el día de reposo ayuda a los historiadores a entender por qué los reformadores combatieron el abuso de los días de fiesta sin adoptar por completo la ley civil judía.",
     },
     {
       type: "p",
-      text: "When National Association of Evangelicals debates Adventist membership, friction often centers on Sabbath and sanctuary distinctives—not on Trinity or resurrection. Fair dialogue names differences while affirming hospitals, universities, and disaster relief alongside [main Protestant denominations](/protestantism/main-protestant-denominations-explained).",
+      text: "Cuando la Asociación Nacional de Evangélicos de Estados Unidos debate la membresía adventista, la fricción suele girar en torno al sábado y a las doctrinas particulares del santuario, no a la Trinidad ni a la resurrección. Un diálogo justo nombra las diferencias y a la vez reconoce sus hospitales, universidades y ayuda en desastres junto a las [principales denominaciones protestantes](/protestantismo/principales-denominaciones-protestantes).",
     },
     {
       type: "h2",
-      text: "Practical wisdom for any Protestant household",
+      text: "Sabiduría práctica para cualquier hogar protestante",
     },
     {
       type: "ul",
       items: [
-        "Read Exodus 20 and Deuteronomy 5 side by side before quoting memes.",
-        "Visit a local Sabbath church once with questions written from the Bible, not Netflix documentaries.",
-        "If you worship Sunday, protect one weekly block for worship, sleep, and neighbor hospitality—avoid cynicism toward families who protect Saturday.",
-        "Teach children that holy time fights greed and burnout; the day on the calendar is secondary to fearing the Lord.",
-        "Study [how to read the Bible](/bible/how-to-read-the-bible-for-beginners) with note-taking habits before hosting debate nights.",
+        "Lee Éxodo 20 y Deuteronomio 5 lado a lado antes de compartir memes.",
+        "Visita una vez una iglesia sabatista de tu localidad con preguntas escritas a partir de la Biblia, no de documentales de streaming.",
+        "Si adoras en domingo, protege un bloque semanal para el culto, el sueño y la hospitalidad con tu prójimo, y evita el cinismo hacia las familias que guardan el sábado.",
+        "Enseña a tus hijos que el tiempo santo combate la codicia y el agotamiento; el día del calendario es secundario frente al temor del Señor.",
+        "Estudia [cómo leer la Biblia](/biblia/como-leer-la-biblia-para-principiantes) con hábitos de tomar notas antes de organizar noches de debate.",
       ],
     },
     {
       type: "h2",
-      text: "Further reading on Faith&Bible",
+      text: "Más lecturas en Fe y Biblia",
     },
     {
       type: "ul",
       items: [
-        "[Seventh-day Adventist tradition explained](/protestantism/seventh-day-adventist-tradition)",
-        "[Moravian and Pietist heart religion](/protestantism/moravian-church-unitas-fratrum) — Sunday hymnody that still values rest",
-        "[Protestant vs Catholic key differences](/protestantism/protestant-vs-catholic-key-differences) — authority and worship calendars",
-        "[What is the gospel](/protestantism/what-is-the-gospel) — the center both sides defend",
-        "[Daily verse habits](/daily-verse) — Scripture seven days a week, whatever your congregation's meeting day",
+        "[La tradición adventista del séptimo día explicada](/protestantismo/iglesia-adventista-del-septimo-dia)",
+        "[La religión del corazón de moravos y pietistas](/protestantismo/iglesia-morava-unitas-fratrum): himnos dominicales que todavía valoran el descanso",
+        "[Diferencias clave entre protestantes y católicos](/protestantismo/diferencias-entre-protestantes-y-catolicos): autoridad y calendarios de culto",
+        "[Qué es el evangelio](/protestantismo/que-es-el-evangelio): el centro que ambos lados defienden",
+        "[Hábitos con el versículo del día](/versiculo-del-dia): la Escritura los siete días de la semana, sea cual sea el día de reunión de tu congregación",
       ],
     },
     {
       type: "h2",
-      text: "Closing prayer orientation",
+      text: "Orientación para una oración final",
     },
     {
       type: "p",
-      text: "Heavenly Father, you rested after creation and commanded your people to remember your salvation. Teach us whether we pause on Saturday or Sunday to receive your Word without distraction, to bless workers and travelers, and to hope for the eternal rest purchased by Jesus. Keep us humble when we disagree about calendars, zealous when we share the gospel, and gentle toward every conscience that trembles before your throne. Amen.",
+      text: "Padre celestial, tú reposaste después de la creación y mandaste a tu pueblo acordarse de tu salvación. Enséñanos, ya sea que hagamos una pausa el sábado o el domingo, a recibir tu Palabra sin distracciones, a bendecir a los trabajadores y viajeros, y a esperar el reposo eterno comprado por Jesús. Guárdanos humildes cuando discrepemos sobre los calendarios, celosos cuando compartamos el evangelio y amables con toda conciencia que tiembla delante de tu trono. Amén.",
     },
   ],
 };

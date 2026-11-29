@@ -2,142 +2,142 @@ import type { ContentBlock } from "../../articleTypes";
 
 /** Final micro-expansion — closes remaining sub-600 word gaps. */
 export const ARTICLE_DEPTH_MICRO3: Record<string, ContentBlock[]> = {
-  "prayer-of-gratitude-and-thanksgiving": [
+  "oracion-de-gratitud-y-accion-de-gracias": [
     {
       type: "p",
-      text: "Mission teams debrief gratitude orally after hard trips; naming local partners prevents savior narratives and honors God who worked through hosts, translators, and donors back home.",
+      text: "Los equipos misioneros comparten su gratitud en voz alta después de viajes difíciles; nombrar a los colaboradores locales evita las narrativas de «salvadores» y honra a Dios, que obró a través de anfitriones, traductores y donantes en casa.",
     },
   ],
-  "prayers-to-strengthen-faith": [
+  "oraciones-para-fortalecer-la-fe": [
     {
       type: "p",
-      text: "Campus ministers stock this prayer guide for finals week carts—students equate performance with worth unless elders proclaim justification afresh at pizza nights.",
+      text: "Los ministros universitarios reparten esta guía de oración en la semana de exámenes finales: los estudiantes confunden rendimiento con valor personal a menos que los mayores les proclamen de nuevo la justificación en las noches de pizza.",
     },
   ],
-  "prayer-for-anxiety-and-peace": [
+  "oracion-para-la-ansiedad-y-la-paz": [
     {
       type: "p",
-      text: "Emergency dispatch chaplains pray Philippians peace over responders after violent calls; first responders need shalom theology, not only civilians.",
+      text: "Los capellanes de servicios de emergencia oran la paz de Filipenses sobre los rescatistas después de llamadas violentas; los primeros respondedores también necesitan una teología del shalom, no solo los civiles.",
     },
   ],
-  "morning-prayer-to-start-the-day": [
+  "oracion-de-la-manana-para-empezar-el-dia": [
     {
       type: "p",
-      text: "Truckers pray at weigh stations before long hauls; vocational prayer defeats myth that saints pray only at kitchen tables in suburbia.",
+      text: "Los camioneros oran en las básculas de carretera antes de los viajes largos; la oración en el trabajo derriba el mito de que los santos solo oran en la mesa de la cocina de un barrio tranquilo.",
     },
   ],
-  "daily-reflection-messages-scripture": [
+  "reflexiones-diarias-de-la-biblia": [
     {
       type: "p",
-      text: "College roommates rotate reflection leader nightly; dorm becomes monastery-lite when fraternity noise yields to ten-minute gospel check-ins.",
+      text: "Compañeros de cuarto universitarios se turnan cada noche para guiar la reflexión; el dormitorio se vuelve un pequeño monasterio cuando el ruido de las fiestas cede ante diez minutos de conversación sobre el evangelio.",
     },
   ],
-  "weekly-biblical-messages-for-life": [
+  "mensajes-biblicos-semanales-para-la-vida": [
     {
       type: "p",
-      text: "Prison chaplains adapt weekly themes for pod devotion; incarcerated readers need same dignity of prepared messages as suburban small groups, not leftover tracts.",
+      text: "Los capellanes de prisiones adaptan los temas semanales para los devocionales de cada pabellón; los lectores encarcelados merecen la misma dignidad de mensajes preparados que los grupos pequeños de cualquier iglesia, no folletos sobrantes.",
     },
   ],
-  "90-day-new-testament-devotional": [
+  "devocional-nuevo-testamento-90-dias": [
     {
       type: "p",
-      text: "Church planters on support raising complete ninety days before launch Sunday; New Testament saturation fuels bold gospel invitation at first public meeting.",
+      text: "Los plantadores de iglesias que levantan sostén completan los noventa días antes del domingo de lanzamiento; empaparse del Nuevo Testamento alimenta una invitación valiente al evangelio en la primera reunión pública.",
     },
   ],
-  "daily-bible-verse-habit": [
+  "habito-de-versiculo-diario": [
     {
       type: "p",
-      text: "Factory break rooms post verses union reps agree on; Protestant witness enters shift work when management and labor both welcome Scripture pauses.",
+      text: "En los comedores de algunas fábricas se publican versículos acordados con los representantes sindicales; el testimonio protestante entra al trabajo por turnos cuando tanto la gerencia como los trabajadores aceptan pausas con la Escritura.",
     },
   ],
-  "one-year-bible-reading-plan": [
+  "plan-de-lectura-biblica-en-un-ano": [
     {
       type: "p",
-      text: "Widows pair with teens reading same plan; intergenerational texts encourage consistency when motivation dips in March slumps.",
+      text: "Viudas se emparejan con adolescentes que leen el mismo plan; los mensajes entre generaciones animan la constancia cuando la motivación decae en el bajón de marzo.",
     },
   ],
-  "evening-devotional-reflection": [
+  "devocional-de-la-noche": [
     {
       type: "p",
-      text: "Firefighters between calls journal one gratitude line; unpredictable shifts need portable examen more than nine p.m. legalism.",
+      text: "Los bomberos escriben una línea de gratitud entre llamada y llamada; los turnos impredecibles necesitan un examen de conciencia portátil más que un legalismo de «a las nueve de la noche».",
     },
   ],
-  "how-to-study-bible-by-book": [
+  "como-estudiar-la-biblia-por-libros": [
     {
       type: "p",
-      text: "Vocational Bible institutes assign one public domain commentary per book; poor pastors globally depend on free tools—depth supplements must stay accessible.",
+      text: "Los institutos bíblicos asignan un comentario de dominio público por libro; muchos pastores de escasos recursos en el mundo dependen de herramientas gratuitas, así que los materiales de profundización deben seguir siendo accesibles.",
     },
   ],
-  "chapter-by-chapter-bible-study-method": [
+  "metodo-de-estudio-biblico-capitulo-por-capitulo": [
     {
       type: "p",
-      text: "Podcast hosts release chapter-by-chapter companions; listeners pause episodes to read text first, defeating passive consumption without open Bible.",
+      text: "Algunos podcasts publican acompañamientos capítulo por capítulo; los oyentes pausan el episodio para leer primero el texto, y así vencen el consumo pasivo sin la Biblia abierta.",
     },
   ],
-  "major-bible-characters-study-guide": [
+  "guia-de-personajes-biblicos": [
     {
       type: "p",
-      text: "Seminary wives study characters while spouses parse Greek; lay track prevents clergy families from splitting into expert and bored camp.",
+      text: "Las esposas de seminaristas estudian los personajes bíblicos mientras sus esposos analizan el griego; un camino para laicos evita que las familias pastorales se dividan entre «expertos» y aburridos.",
     },
   ],
-  "how-to-study-a-bible-passage": [
+  "como-estudiar-un-pasaje-biblico": [
     {
       type: "p",
-      text: "Immigration attorneys study justice passages to inform advocacy; Protestant exegesis serves neighbor love in courtrooms, not only sermons.",
+      text: "Abogados de inmigración estudian pasajes sobre la justicia para orientar su defensa; la exégesis protestante sirve al amor al prójimo en los tribunales, no solo en los sermones.",
     },
   ],
-  "topical-bible-study-themes": [
+  "estudio-biblico-por-temas": [
     {
       type: "p",
-      text: "Disability ministry curates suffering-hope themes with pastoral care oversight; topical lists can wound if deployed without trauma training.",
+      text: "Los ministerios de discapacidad seleccionan temas de sufrimiento y esperanza bajo supervisión pastoral; las listas temáticas pueden herir si se usan sin formación en trauma.",
     },
   ],
-  "book-of-john-study-guide": [
+  "estudio-del-evangelio-de-juan": [
     {
       type: "p",
-      text: "Evangelism teams memorize John 20:31 purpose statement before door canvassing; clarity on belief goal prevents bait-and-switch programs.",
+      text: "Los equipos de evangelismo memorizan el propósito declarado en Juan 20:31 antes de visitar casa por casa; tener claro que la meta es creer evita programas de «anzuelo y cambio».",
     },
   ],
-  "what-is-sola-scriptura": [
+  "que-es-sola-scriptura": [
     {
       type: "p",
-      text: "Library kiosks in church foyers display Scripture readings against Catholic track brochures charitably; Protestant hospitality answers questions without shouting matches.",
+      text: "Los kioscos de biblioteca en los vestíbulos de las iglesias exhiben lecturas bíblicas junto a folletos católicos con caridad; la hospitalidad protestante responde preguntas sin peleas a gritos.",
     },
   ],
-  "fruit-of-the-spirit-study": [
+  "estudio-del-fruto-del-espiritu": [
     {
       type: "p",
-      text: "Elder nominations include fruit interview questions; character outweighs charisma when guarding flock from polished wolves.",
+      text: "Las nominaciones a ancianos incluyen preguntas sobre el fruto del Espíritu; el carácter pesa más que el carisma cuando se trata de proteger al rebaño de lobos bien pulidos.",
     },
   ],
-  "core-protestant-doctrines": [
+  "doctrinas-protestantes-fundamentales": [
     {
       type: "p",
-      text: "Podcast listeners submit doctrine questions monthly; pastors record ten-minute answers tying each to Heidelberg or Baptist proofs for accessible catechesis.",
+      text: "Los oyentes de podcasts envían preguntas doctrinales cada mes; los pastores graban respuestas de diez minutos que vinculan cada una con el Catecismo de Heidelberg o con confesiones bautistas, para una catequesis accesible.",
     },
   ],
-  "key-reformation-leaders-beyond-luther": [
+  "lideres-de-la-reforma-ademas-de-lutero": [
     {
       type: "p",
-      text: "Homeschool co-ops stage reformer monologue day; teenagers research primary quotes, defeating TikTok caricatures of the past.",
+      text: "Las cooperativas de educación en casa organizan un día de monólogos de reformadores; los adolescentes investigan citas de fuentes primarias y derriban las caricaturas del pasado que circulan en TikTok.",
     },
   ],
-  "psalm-121-meaning": [
+  "salmo-121-significado": [
     {
       type: "p",
-      text: "Aviation chaplains print 121 for nervous flyers in airport ministry; keeper God meets modern metal birds as He met dusty roads.",
+      text: "Los capellanes de aeropuerto imprimen el Salmo 121 para los pasajeros nerviosos; el Dios que guarda acompaña a los modernos pájaros de metal como acompañó a los peregrinos en los caminos polvorientos.",
     },
   ],
-  "bible-verses-about-hope": [
+  "versiculos-biblicos-sobre-la-esperanza": [
     {
       type: "p",
-      text: "Print hope verses on funeral bookmarks alongside one application line so grieving visitors leave with Scripture, not generic condolences only.",
+      text: "Imprime versículos de esperanza en separadores para funerales, junto con una línea de aplicación, para que quienes están de luto se lleven la Escritura y no solo condolencias genéricas.",
     },
   ],
-  "prayer-for-finances": [
+  "oracion-por-las-finanzas": [
     {
       type: "p",
-      text: "Budget coaches in churches pray before spreadsheet sessions; numbers discipleship is worship when offered without shame toward lower incomes.",
+      text: "Los consejeros de presupuesto en las iglesias oran antes de las sesiones con hojas de cálculo; el discipulado de los números es adoración cuando se ofrece sin avergonzar a quienes ganan menos.",
     },
   ],
 };

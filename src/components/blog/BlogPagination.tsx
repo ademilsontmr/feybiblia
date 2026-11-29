@@ -32,16 +32,16 @@ export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps)
               aria-disabled
             >
               <ChevronLeft className="h-4 w-4" />
-              Previous
+              Anterior
             </span>
           ) : (
             <Link
               to={blogPageUrl(currentPage - 1)}
               className={cn(buttonVariants({ variant: "ghost", size: "default" }), "gap-1 pl-2.5")}
-              aria-label="Previous page"
+              aria-label="Página anterior"
             >
               <ChevronLeft className="h-4 w-4" />
-              Previous
+              Anterior
             </Link>
           )}
         </PaginationItem>
@@ -75,16 +75,16 @@ export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps)
               className={cn(buttonVariants({ variant: "ghost", size: "default" }), "gap-1 pr-2.5 opacity-40")}
               aria-disabled
             >
-              Next
+              Siguiente
               <ChevronRight className="h-4 w-4" />
             </span>
           ) : (
             <Link
               to={blogPageUrl(currentPage + 1)}
               className={cn(buttonVariants({ variant: "ghost", size: "default" }), "gap-1 pr-2.5")}
-              aria-label="Next page"
+              aria-label="Página siguiente"
             >
-              Next
+              Siguiente
               <ChevronRight className="h-4 w-4" />
             </Link>
           )}

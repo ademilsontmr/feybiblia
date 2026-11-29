@@ -3,757 +3,757 @@ import type { ProtestantArticle } from "../articleTypes";
 /**
  * Core doctrine questions people search most often
  * (the Trinity, the Holy Spirit, baptism, heaven, the rapture and end times).
- * Scripture quotations: World English Bible (public domain).
+ * Scripture quotations: Reina-Valera 1909 (public domain).
  */
 
 const WEB_SOURCE = {
-  label: "World English Bible (public domain) — eBible.org",
-  url: "https://ebible.org/web/",
+  label: "Reina-Valera 1909 (dominio público) — eBible.org",
+  url: "https://ebible.org/find/details.php?id=spaRV1909",
 };
 
 export const coreDoctrineArticles: ProtestantArticle[] = [
   {
-    pillar: "protestantism",
-    slug: "what-is-the-trinity",
-    title: "What Is the Trinity? One God in Three Persons",
+    pillar: "protestantismo",
+    slug: "que-es-la-trinidad",
+    title: "¿Qué es la Trinidad? Un solo Dios en tres personas",
     description:
-      "What is the Trinity? A clear Protestant guide to one God in three persons: the biblical basis, the Nicene Creed, modalism and Arianism, and why analogies fall short.",
+      "¿Qué es la Trinidad? Una guía protestante clara sobre un solo Dios en tres personas: la base bíblica, el Credo Niceno, el modalismo y el arrianismo, y por qué las analogías se quedan cortas.",
     keywords:
-      "what is the trinity, trinity explained, one god in three persons, is the trinity in the bible, father son and holy spirit",
+      "qué es la Trinidad, la Trinidad explicada, un solo Dios en tres personas, está la Trinidad en la Biblia, Padre Hijo y Espíritu Santo",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide explaining the doctrine of the Trinity from Scripture and the creeds.",
+    updateNote: "Nueva guía que explica la doctrina de la Trinidad a partir de la Escritura y los credos.",
     readMinutes: 10,
     faq: [
       {
-        q: "Is the word \"Trinity\" in the Bible?",
-        a: "No. The word was first used in Latin by Tertullian around the early third century. But the teaching it names is drawn from Scripture: there is one God, and the Father, the Son, and the Holy Spirit are each fully God and yet distinct from one another.",
+        q: "¿Aparece la palabra «Trinidad» en la Biblia?",
+        a: "No. La palabra fue usada por primera vez en latín por Tertuliano a comienzos del siglo III. Pero la enseñanza que nombra proviene de la Escritura: hay un solo Dios, y el Padre, el Hijo y el Espíritu Santo son cada uno plenamente Dios y, a la vez, distintos entre sí.",
       },
       {
-        q: "Do Christians worship three gods?",
-        a: "No. Christians are monotheists. The Bible insists there is only one God (Deuteronomy 6:4). The Trinity does not add gods; it describes the one God as he has revealed himself: one being, three persons.",
+        q: "¿Los cristianos adoran a tres dioses?",
+        a: "No. Los cristianos son monoteístas. La Biblia insiste en que hay un solo Dios (Deuteronomio 6:4). La Trinidad no añade dioses; describe al único Dios tal como él se ha revelado: un solo ser, tres personas.",
       },
       {
-        q: "Is the Trinity a contradiction?",
-        a: "A contradiction would be saying God is one and three in the same sense. The doctrine says God is one in essence or being and three in persons. That is a mystery beyond full human understanding, but it is not a logical contradiction.",
+        q: "¿Es la Trinidad una contradicción?",
+        a: "Una contradicción sería decir que Dios es uno y tres en el mismo sentido. La doctrina dice que Dios es uno en esencia o ser, y tres en personas. Es un misterio que supera la plena comprensión humana, pero no es una contradicción lógica.",
       },
       {
-        q: "Which churches deny the Trinity?",
-        a: "Groups such as Jehovah's Witnesses, The Church of Jesus Christ of Latter-day Saints, Christadelphians, and Oneness Pentecostals reject the historic doctrine. Lutheran, Reformed, Anglican, Methodist, Baptist, and most Pentecostal churches affirm it as essential Christian teaching.",
+        q: "¿Qué iglesias niegan la Trinidad?",
+        a: "Grupos como los Testigos de Jehová, La Iglesia de Jesucristo de los Santos de los Últimos Días, los cristadelfianos y los pentecostales unicitarios rechazan la doctrina histórica. Las iglesias luteranas, reformadas, anglicanas, metodistas, bautistas y la mayoría de las pentecostales la afirman como enseñanza cristiana esencial.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Encyclopaedia Britannica — Trinity (Christianity)",
+        label: "Encyclopaedia Britannica — Trinidad (cristianismo)",
         url: "https://www.britannica.com/topic/Trinity-Christianity",
       },
       {
-        label: "Encyclopaedia Britannica — Nicene Creed",
+        label: "Encyclopaedia Britannica — Credo Niceno",
         url: "https://www.britannica.com/topic/Nicene-Creed",
       },
       {
-        label: "Westminster Confession of Faith (chapter 2) — Of God and the Holy Trinity",
+        label: "Confesión de Fe de Westminster (capítulo 2) — De Dios y de la Santa Trinidad",
         url: "https://www.opc.org/wcf.html",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Every Sunday, millions of Protestants are baptized, blessed, and dismissed \"in the name of the Father and of the Son and of the Holy Spirit.\" Yet when someone asks, \"What is the Trinity?\" many believers struggle to answer. Some reach for an illustration about water or an egg; others say it is simply a mystery and leave it there. The doctrine is indeed beyond our full comprehension, but it is not vague. Christians across the centuries have stated it with care, because it describes who God actually is. This guide explains the teaching in plain words, shows where it comes from in Scripture, and points out the mistakes the church learned to avoid.",
+        text: "Cada domingo, millones de protestantes son bautizados, bendecidos y despedidos «en el nombre del Padre, y del Hijo, y del Espíritu Santo». Sin embargo, cuando alguien pregunta: «¿Qué es la Trinidad?», muchos creyentes no saben qué responder. Algunos recurren a una ilustración con agua o con un huevo; otros dicen que simplemente es un misterio y lo dejan ahí. La doctrina ciertamente supera nuestra plena comprensión, pero no es vaga. Los cristianos a lo largo de los siglos la han formulado con cuidado, porque describe quién es Dios realmente. Esta guía explica la enseñanza en palabras sencillas, muestra de dónde viene en la Escritura y señala los errores que la iglesia aprendió a evitar.",
       },
       {
         type: "h2",
-        text: "The Trinity in one sentence",
+        text: "La Trinidad en una frase",
       },
       {
         type: "p",
-        text: "There is one God, eternally existing as three distinct persons, the Father, the Son, and the Holy Spirit, each of whom is fully and equally God. Three claims are packed into that sentence, and the doctrine needs all three at once: God is one; the Father, Son, and Spirit are each truly God; and the three are genuinely distinct from each other, not three names for the same person. Remove any one of these and you end up with something other than the Christian faith.",
+        text: "Hay un solo Dios, que existe eternamente en tres personas distintas, el Padre, el Hijo y el Espíritu Santo, cada una de las cuales es plena e igualmente Dios. En esa frase caben tres afirmaciones, y la doctrina necesita las tres a la vez: Dios es uno; el Padre, el Hijo y el Espíritu son cada uno verdaderamente Dios; y los tres son realmente distintos entre sí, no tres nombres para la misma persona. Si quitas cualquiera de ellas, terminas con algo distinto de la fe cristiana.",
       },
       {
         type: "p",
-        text: "Theologians use two words to keep this straight. God is one in \"essence\" or \"being\" (what God is), and three in \"persons\" (who God is). The Father is not the Son, the Son is not the Spirit, and the Spirit is not the Father, yet they share one undivided divine life. They are not three parts of God, each holding a third of the divine nature. Each person is wholly God.",
+        text: "Los teólogos usan dos palabras para mantener esto claro. Dios es uno en «esencia» o «ser» (lo que Dios es) y tres en «personas» (quién es Dios). El Padre no es el Hijo, el Hijo no es el Espíritu y el Espíritu no es el Padre; sin embargo, comparten una sola vida divina indivisa. No son tres partes de Dios, cada una con un tercio de la naturaleza divina. Cada persona es Dios por completo.",
       },
       {
         type: "h2",
-        text: "Where the Bible teaches it",
+        text: "Dónde lo enseña la Biblia",
       },
       {
         type: "p",
-        text: "The Trinity is not stated in a single verse, but it rises out of the whole biblical story. The Old Testament lays the foundation with an uncompromising confession of one God: \"Hear, Israel: Yahweh is our God. Yahweh is one\" (Deuteronomy 6:4). Through Isaiah, God declares, \"I am Yahweh, and there is no one else. Besides me, there is no God\" (Isaiah 45:5). The New Testament never retreats from this. The apostles were devout Jewish monotheists.",
+        text: "La Trinidad no se enuncia en un solo versículo, sino que surge de toda la historia bíblica. El Antiguo Testamento pone el fundamento con una confesión inflexible de un solo Dios: «Oye, Israel: Jehová nuestro Dios, Jehová uno es» (Deuteronomio 6:4). Por medio de Isaías, Dios declara: «Yo Jehová, y ninguno más hay: no hay Dios fuera de mí» (Isaías 45:5). El Nuevo Testamento nunca se aparta de esto. Los apóstoles eran judíos monoteístas devotos.",
       },
       {
         type: "p",
-        text: "Yet the same apostles worshiped Jesus and spoke of the Spirit as God. John begins his Gospel, \"In the beginning was the Word, and the Word was with God, and the Word was God\" (John 1:1), language that both distinguishes the Word from God the Father and identifies him as God. When Ananias lied about his gift, Peter told him he had lied \"to the Holy Spirit\" and in the next breath, \"You haven't lied to men, but to God\" (Acts 5:3–4). Paul could write that \"to us there is one God, the Father... and one Lord, Jesus Christ, through whom are all things\" (1 Corinthians 8:6), placing Jesus inside Israel's confession of the one Lord.",
+        text: "Sin embargo, esos mismos apóstoles adoraban a Jesús y hablaban del Espíritu como Dios. Juan comienza su Evangelio así: «En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios» (Juan 1:1), un lenguaje que a la vez distingue al Verbo de Dios Padre y lo identifica como Dios. Cuando Ananías mintió acerca de su ofrenda, Pedro le dijo que había mentido «al Espíritu Santo» y enseguida añadió: «No has mentido a los hombres, sino a Dios» (Hechos 5:3–4). Pablo pudo escribir: «Nosotros empero no tenemos más de un Dios, el Padre... y un Señor Jesucristo, por el cual son todas las cosas» (1 Corintios 8:6), colocando a Jesús dentro de la confesión de Israel del único Señor.",
       },
       {
         type: "ul",
         items: [
-          "At Jesus's baptism all three persons appear together: the Son comes up from the water, the Spirit descends \"as a dove,\" and the Father's voice says, \"This is my beloved Son, with whom I am well pleased\" (Matthew 3:16–17).",
-          "The Great Commission names one name shared by three: \"baptizing them in the name of the Father and of the Son and of the Holy Spirit\" (Matthew 28:19).",
-          "Paul closes a letter with a three-part blessing: \"The grace of the Lord Jesus Christ, God's love, and the fellowship of the Holy Spirit be with you all\" (2 Corinthians 13:14).",
-          "Peter describes salvation as the work of the Father's foreknowledge, the Spirit's sanctifying, and obedience to Jesus Christ (1 Peter 1:2).",
-          "Jesus speaks of the Spirit as \"another Counselor\" whom the Father will send (John 14:16), showing that the Spirit is a distinct person, not merely a force.",
+          "En el bautismo de Jesús aparecen juntas las tres personas: el Hijo sube del agua, el Espíritu desciende «como paloma» y la voz del Padre dice: «Este es mi Hijo amado, en el cual tengo contentamiento» (Mateo 3:16–17).",
+          "La Gran Comisión menciona un solo nombre compartido por tres: «bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo» (Mateo 28:19).",
+          "Pablo cierra una carta con una bendición en tres partes: «La gracia del Señor Jesucristo, y el amor de Dios, y la participación del Espíritu Santo sea con vosotros todos» (2 Corintios 13:13).",
+          "Pedro describe la salvación como obra de la presciencia del Padre, de la santificación del Espíritu y de la obediencia a Jesucristo (1 Pedro 1:2).",
+          "Jesús habla del Espíritu como «otro Consolador» que el Padre enviará (Juan 14:16), lo que muestra que el Espíritu es una persona distinta, no una simple fuerza.",
         ],
       },
       {
         type: "h2",
-        text: "How the church put it into words",
+        text: "Cómo lo puso en palabras la iglesia",
       },
       {
         type: "p",
-        text: "Early Christians prayed and baptized in a Trinitarian way long before they wrote formal definitions. Definitions came when teachers proposed ideas that threatened the gospel. The Council of Nicaea in AD 325 confessed that the Son is \"of one being with the Father,\" using the Greek word homoousios. The Council of Constantinople in 381 expanded the creed to confess the Holy Spirit as \"the Lord, the giver of life,\" who \"with the Father and the Son is worshiped and glorified.\" This Nicene-Constantinopolitan Creed is the most widely shared statement of faith in Christianity, recited by Orthodox, Roman Catholic, and many Protestant congregations alike.",
+        text: "Los primeros cristianos oraban y bautizaban de manera trinitaria mucho antes de escribir definiciones formales. Las definiciones llegaron cuando algunos maestros propusieron ideas que amenazaban el evangelio. El Concilio de Nicea, en el año 325 d. C., confesó que el Hijo es «de la misma sustancia que el Padre», usando la palabra griega homoousios. El Concilio de Constantinopla, en el 381, amplió el credo para confesar al Espíritu Santo como «Señor y dador de vida», que «con el Padre y el Hijo recibe una misma adoración y gloria». Este Credo Niceno-Constantinopolitano es la declaración de fe más compartida del cristianismo, recitada por igual en congregaciones ortodoxas, católicas romanas y muchas protestantes.",
       },
       {
         type: "p",
-        text: "The Reformers did not reopen these questions. Luther's Augsburg Confession (1530) begins its first article by affirming the Nicene teaching on God. The Westminster Confession of Faith (1646) states that \"in the unity of the Godhead there be three persons, of one substance, power, and eternity.\" Baptist confessions, Anglican Articles, and Methodist Articles of Religion all say the same. You can read how this fits with other shared convictions in our overview of [core Protestant doctrines](/protestantism/core-protestant-doctrines).",
+        text: "Los reformadores no reabrieron estas preguntas. La Confesión de Augsburgo de Lutero (1530) comienza su primer artículo afirmando la enseñanza nicena sobre Dios. La Confesión de Fe de Westminster (1646) afirma que «en la unidad de la Deidad hay tres personas de una misma sustancia, poder y eternidad». Las confesiones bautistas, los Artículos anglicanos y los Artículos de Religión metodistas dicen lo mismo. Puedes ver cómo encaja esto con otras convicciones compartidas en nuestro panorama de las [doctrinas protestantes fundamentales](/protestantismo/doctrinas-protestantes-fundamentales).",
       },
       {
         type: "h2",
-        text: "Three errors the church rejected",
+        text: "Tres errores que la iglesia rechazó",
       },
       {
         type: "h3",
-        text: "Modalism",
+        text: "Modalismo",
       },
       {
         type: "p",
-        text: "Modalism, associated with the third-century teacher Sabellius, says God is one person who appears in three different modes or roles: as Father in creation, as Son in redemption, and as Spirit in the church. It sounds simple, but it cannot explain why the Son prays to the Father, why the Father speaks from heaven while the Son stands in the Jordan, or why Jesus promises to send another Counselor. A version of this view survives today in Oneness Pentecostal churches.",
+        text: "El modalismo, asociado con el maestro del siglo III Sabelio, dice que Dios es una sola persona que aparece en tres modos o papeles diferentes: como Padre en la creación, como Hijo en la redención y como Espíritu en la iglesia. Suena sencillo, pero no puede explicar por qué el Hijo ora al Padre, por qué el Padre habla desde el cielo mientras el Hijo está en el Jordán, ni por qué Jesús promete enviar otro Consolador. Una versión de esta postura sobrevive hoy en las iglesias pentecostales unicitarias.",
       },
       {
         type: "h3",
-        text: "Tritheism",
+        text: "Triteísmo",
       },
       {
         type: "p",
-        text: "Tritheism overcorrects in the other direction, treating the Father, Son, and Spirit as three separate gods who cooperate closely. This keeps the distinctions but loses the oneness that Scripture insists upon. Christians do not picture a committee of deities; they worship one God.",
+        text: "El triteísmo corrige en exceso en la dirección opuesta y trata al Padre, al Hijo y al Espíritu como tres dioses separados que cooperan estrechamente. Así conserva las distinciones, pero pierde la unidad en la que la Escritura insiste. Los cristianos no imaginan un comité de deidades; adoran a un solo Dios.",
       },
       {
         type: "h3",
-        text: "Arianism",
+        text: "Arrianismo",
       },
       {
         type: "p",
-        text: "Arianism, named after the Alexandrian priest Arius, holds that the Son is the first and highest creature, exalted but not eternal. Its slogan was that there was a time when the Son did not exist. Nicaea rejected this because a created Son could neither reveal God fully nor save us. Similar ideas appear in modern groups that call Jesus a god but not God. For a fuller treatment of Christ's deity, see [Is Jesus God?](/bible-study/is-jesus-god).",
+        text: "El arrianismo, llamado así por el presbítero alejandrino Arrio, sostiene que el Hijo es la primera y más alta criatura, exaltada pero no eterna. Su lema era que hubo un tiempo en que el Hijo no existía. Nicea lo rechazó porque un Hijo creado no podría revelar plenamente a Dios ni salvarnos. Ideas parecidas aparecen en grupos modernos que llaman a Jesús un dios, pero no Dios. Para un tratamiento más completo de la deidad de Cristo, consulta [¿Es Jesús Dios?](/estudio-biblico/es-jesus-dios).",
       },
       {
         type: "h2",
-        text: "Analogies and their limits",
+        text: "Las analogías y sus límites",
       },
       {
         type: "p",
-        text: "Teachers often reach for comparisons. Water can be ice, liquid, or steam. An egg has a shell, white, and yolk. A man can be a father, a son, and a husband. Each picture captures something, but each also slips into one of the errors above. Water changing states is modalism, because the same thing takes turns being different forms. The egg suggests God has three parts, none of which is fully God. The man with three roles is again one person wearing different hats.",
+        text: "Los maestros suelen recurrir a comparaciones. El agua puede ser hielo, líquido o vapor. Un huevo tiene cáscara, clara y yema. Un hombre puede ser padre, hijo y esposo. Cada imagen capta algo, pero cada una también cae en alguno de los errores anteriores. El agua que cambia de estado es modalismo, porque la misma cosa va tomando formas diferentes por turnos. El huevo sugiere que Dios tiene tres partes, ninguna de las cuales es plenamente Dios. El hombre con tres papeles es, otra vez, una sola persona con diferentes sombreros.",
       },
       {
         type: "p",
-        text: "That does not mean analogies are useless; they can help a child grasp that \"three\" and \"one\" can both be true in different senses. But mature faith learns to say where the picture breaks. In the end, the best guide is not an object from nature but the way the Bible itself speaks: the Father sends, the Son is sent and obeys, the Spirit is poured out and testifies, and all three are worshiped as the one Lord.",
+        text: "Eso no significa que las analogías sean inútiles; pueden ayudar a un niño a captar que «tres» y «uno» pueden ser verdad en sentidos distintos. Pero una fe madura aprende a decir dónde se rompe la imagen. Al final, la mejor guía no es un objeto de la naturaleza, sino la manera en que habla la Biblia misma: el Padre envía, el Hijo es enviado y obedece, el Espíritu es derramado y da testimonio, y los tres son adorados como el único Señor.",
       },
       {
         type: "h2",
-        text: "Why the Trinity matters",
+        text: "Por qué importa la Trinidad",
       },
       {
         type: "ul",
         items: [
-          "It shows that God is love in himself. Before creation, the Father loved the Son in the Spirit, so God did not need the world in order to love.",
-          "It makes the gospel possible. The Father sends the Son to save, the Son offers himself, and the Spirit applies that salvation to our hearts. Read [What Is the Gospel?](/protestantism/what-is-the-gospel) for how these fit together.",
-          "It shapes prayer. Christians pray to the Father, through the Son, in the power of the Spirit (Romans 8:26).",
-          "It guards the identity of Jesus. Without the Trinity, either Jesus is not God or the Father and Son collapse into one person.",
+          "Muestra que Dios es amor en sí mismo. Antes de la creación, el Padre amaba al Hijo en el Espíritu, así que Dios no necesitaba al mundo para amar.",
+          "Hace posible el evangelio. El Padre envía al Hijo a salvar, el Hijo se ofrece a sí mismo y el Espíritu aplica esa salvación a nuestro corazón. Lee [¿Qué es el evangelio?](/protestantismo/que-es-el-evangelio) para ver cómo encaja todo.",
+          "Da forma a la oración. Los cristianos oran al Padre, por medio del Hijo, en el poder del Espíritu (Romanos 8:26).",
+          "Protege la identidad de Jesús. Sin la Trinidad, o Jesús no es Dios, o el Padre y el Hijo se confunden en una sola persona.",
         ],
       },
       {
         type: "p",
-        text: "Genesis 1:26 already hints at a richness within God when he says, \"Let's make man in our image.\" Christians have long seen in such texts a foreshadowing of what the New Testament makes plain. The Trinity is not an abstract puzzle added to Christianity. It is the shape of the God who meets us in Jesus.",
+        text: "Génesis 1:26 ya insinúa una riqueza dentro de Dios cuando él dice: «Hagamos al hombre a nuestra imagen». Desde hace mucho, los cristianos ven en esos textos un anticipo de lo que el Nuevo Testamento muestra con claridad. La Trinidad no es un rompecabezas abstracto añadido al cristianismo. Es la forma del Dios que nos sale al encuentro en Jesús.",
       },
       {
         type: "h2",
-        text: "A prayer to the triune God",
+        text: "Una oración al Dios trino",
       },
       {
         type: "p",
-        text: "Holy Father, thank you for loving me before I knew you. Lord Jesus, eternal Son, thank you for becoming one of us and giving yourself for me. Holy Spirit, thank you for living in me and teaching me to call God my Father. One God, blessed forever, I worship you with my whole heart. Amen.",
+        text: "Santo Padre, gracias por amarme antes de que yo te conociera. Señor Jesús, Hijo eterno, gracias por hacerte uno de nosotros y entregarte por mí. Espíritu Santo, gracias por vivir en mí y enseñarme a llamar a Dios mi Padre. Único Dios, bendito para siempre, te adoro con todo mi corazón. Amén.",
       },
     ],
   },
   {
-    pillar: "protestantism",
-    slug: "who-is-the-holy-spirit",
-    title: "Who Is the Holy Spirit? Person, Deity, and Work",
+    pillar: "protestantismo",
+    slug: "quien-es-el-espiritu-santo",
+    title: "¿Quién es el Espíritu Santo? Persona, deidad y obra",
     description:
-      "Who is the Holy Spirit? A Protestant guide to the Spirit's personhood and deity, his work in salvation, Scripture, and the church, and the debate over the gifts.",
+      "¿Quién es el Espíritu Santo? Una guía protestante sobre la personalidad y la deidad del Espíritu, su obra en la salvación, en la Escritura y en la iglesia, y el debate sobre los dones.",
     keywords:
-      "who is the holy spirit, what does the holy spirit do, is the holy spirit a person, holy spirit gifts, cessationism vs continuationism",
+      "quién es el Espíritu Santo, qué hace el Espíritu Santo, el Espíritu Santo es una persona, dones del Espíritu Santo, cesacionismo y continuismo",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide on the person and work of the Holy Spirit across Protestant traditions.",
+    updateNote: "Nueva guía sobre la persona y la obra del Espíritu Santo en las tradiciones protestantes.",
     readMinutes: 11,
     faq: [
       {
-        q: "Is the Holy Spirit a force or a person?",
-        a: "Scripture presents the Spirit as a person: he teaches, speaks, testifies, intercedes, can be lied to, and can be grieved (John 14:26; Acts 13:2; Ephesians 4:30). An impersonal force cannot be grieved. Historic Christianity confesses the Spirit as the third person of the Trinity.",
+        q: "¿El Espíritu Santo es una fuerza o una persona?",
+        a: "La Escritura presenta al Espíritu como una persona: enseña, habla, da testimonio, intercede, se le puede mentir y se le puede contristar (Juan 14:26; Hechos 13:2; Efesios 4:30). Una fuerza impersonal no puede ser contristada. El cristianismo histórico confiesa al Espíritu como la tercera persona de la Trinidad.",
       },
       {
-        q: "When does a Christian receive the Holy Spirit?",
-        a: "Most Protestants teach that every believer receives the Spirit at conversion, since \"if any man doesn't have the Spirit of Christ, he is not his\" (Romans 8:9). Classical Pentecostals add a distinct experience, called baptism in the Spirit, usually marked by speaking in tongues.",
+        q: "¿Cuándo recibe un cristiano el Espíritu Santo?",
+        a: "La mayoría de los protestantes enseña que todo creyente recibe el Espíritu en la conversión, pues «si alguno no tiene el Espíritu de Cristo, el tal no es de él» (Romanos 8:9). Los pentecostales clásicos añaden una experiencia distinta, llamada bautismo en el Espíritu, que normalmente se manifiesta con el hablar en lenguas.",
       },
       {
-        q: "Are miraculous gifts like tongues and prophecy for today?",
-        a: "Protestants disagree. Pentecostal and charismatic believers say all the gifts continue. Cessationists believe the sign gifts ended with the apostolic age. Many others are open but cautious, welcoming the gifts while testing them carefully by Scripture.",
+        q: "¿Los dones milagrosos, como las lenguas y la profecía, son para hoy?",
+        a: "Los protestantes no están de acuerdo. Los creyentes pentecostales y carismáticos dicen que todos los dones continúan. Los cesacionistas creen que los dones de señal terminaron con la era apostólica. Muchos otros están abiertos pero son cautelosos: reciben los dones mientras los prueban cuidadosamente con la Escritura.",
       },
       {
-        q: "What is the fruit of the Spirit?",
-        a: "Galatians 5:22–23 lists love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control. These qualities are the Spirit's character growing in a believer, and every Christian tradition agrees they matter more than any particular gift.",
+        q: "¿Qué es el fruto del Espíritu?",
+        a: "Gálatas 5:22–23 enumera caridad, gozo, paz, tolerancia, benignidad, bondad, fe, mansedumbre y templanza. Estas cualidades son el carácter del Espíritu que crece en el creyente, y todas las tradiciones cristianas coinciden en que importan más que cualquier don en particular.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Encyclopaedia Britannica — Holy Spirit",
+        label: "Encyclopaedia Britannica — Espíritu Santo",
         url: "https://www.britannica.com/topic/Holy-Spirit",
       },
       {
-        label: "Encyclopaedia Britannica — Pentecostalism",
+        label: "Encyclopaedia Britannica — Pentecostalismo",
         url: "https://www.britannica.com/topic/Pentecostalism",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Of the three persons of the Trinity, the Holy Spirit is the one Christians often find hardest to describe. We can picture a father, and Jesus walked the roads of Galilee, but the Spirit seems invisible and elusive. Older English Bibles called him the Holy Ghost, which only added to the haze. Some believers think of the Spirit as a feeling during worship; others think of a mysterious power. Scripture gives a much clearer picture. The Holy Spirit is God, a personal presence who gives life, speaks through Scripture, unites believers to Christ, and equips the church. This guide walks through what the Bible says and where Protestant traditions agree and differ.",
+        text: "De las tres personas de la Trinidad, el Espíritu Santo es la que a los cristianos a menudo les resulta más difícil de describir. Podemos imaginar a un padre, y Jesús caminó por los caminos de Galilea, pero el Espíritu parece invisible y difícil de captar. Algunos creyentes piensan en el Espíritu como un sentimiento durante la adoración; otros, como un poder misterioso. La Escritura ofrece una imagen mucho más clara. El Espíritu Santo es Dios, una presencia personal que da vida, habla por medio de la Escritura, une a los creyentes con Cristo y capacita a la iglesia. Esta guía recorre lo que dice la Biblia y en qué coinciden y difieren las tradiciones protestantes.",
       },
       {
         type: "h2",
-        text: "The Spirit is a person, not a force",
+        text: "El Espíritu es una persona, no una fuerza",
       },
       {
         type: "p",
-        text: "Jesus never speaks of the Spirit as an \"it.\" He calls him \"another Counselor\" who \"will be with you forever\" (John 14:16), and the word another implies someone like Jesus himself. \"The Counselor, the Holy Spirit, whom the Father will send in my name, will teach you all things, and will remind you of all that I said to you\" (John 14:26). Teaching and reminding are personal acts.",
+        text: "Jesús nunca habla del Espíritu como de una «cosa». Lo llama «otro Consolador», «para que esté con vosotros para siempre» (Juan 14:16), y la palabra otro implica a alguien semejante a Jesús mismo. «Mas el Consolador, el Espíritu Santo, al cual el Padre enviará en mi nombre, él os enseñará todas las cosas, y os recordará todas las cosas que os he dicho» (Juan 14:26). Enseñar y recordar son actos personales.",
       },
       {
         type: "ul",
         items: [
-          "He speaks: \"the Holy Spirit said, 'Separate Barnabas and Saul for me'\" (Acts 13:2).",
-          "He testifies about Jesus (John 15:26) and assures believers \"that we are children of God\" (Romans 8:16).",
-          "He prays for us \"with groanings which can't be uttered\" when we do not know how to pray (Romans 8:26).",
-          "He can be grieved: \"Don't grieve the Holy Spirit of God, in whom you were sealed for the day of redemption\" (Ephesians 4:30).",
-          "He makes decisions, distributing gifts \"to each one separately as he desires\" (1 Corinthians 12:11).",
+          "Habla: «dijo el Espíritu Santo: Apartadme a Bernabé y a Saulo» (Hechos 13:2).",
+          "Da testimonio de Jesús (Juan 15:26) y asegura a los creyentes «que somos hijos de Dios» (Romanos 8:16).",
+          "Pide por nosotros «con gemidos indecibles» cuando no sabemos orar como conviene (Romanos 8:26).",
+          "Puede ser contristado: «Y no contristéis al Espíritu Santo de Dios, con el cual estáis sellados para el día de la redención» (Efesios 4:30).",
+          "Toma decisiones y reparte dones «particularmente a cada uno como quiere» (1 Corintios 12:11).",
         ],
       },
       {
         type: "h2",
-        text: "The Spirit is fully God",
+        text: "El Espíritu es plenamente Dios",
       },
       {
         type: "p",
-        text: "The Bible treats the Spirit as divine, not as a lesser being. In Acts 5, Peter tells Ananias that lying to the Holy Spirit is lying \"to God\" (Acts 5:3–4). Paul says believers are \"a temple of God\" because \"God's Spirit lives in you\" (1 Corinthians 3:16). The Spirit shares the single divine name in the baptismal formula of Matthew 28:19. He does what only God does: he gives life, searches the depths of God, and raises the dead.",
+        text: "La Biblia trata al Espíritu como divino, no como un ser inferior. En Hechos 5, Pedro le dice a Ananías que mentir al Espíritu Santo es mentir «a Dios» (Hechos 5:3–4). Pablo dice que los creyentes son «templo de Dios» porque «el Espíritu de Dios mora en vosotros» (1 Corintios 3:16). El Espíritu comparte el único nombre divino en la fórmula bautismal de Mateo 28:19. Hace lo que solo Dios hace: da vida, escudriña lo profundo de Dios y resucita a los muertos.",
       },
       {
         type: "p",
-        text: "The early church formally confessed this at the Council of Constantinople in AD 381, after some teachers had argued that the Spirit was a created servant. The council added to the Nicene Creed that the Spirit is \"the Lord, the giver of life, who proceeds from the Father,\" and who \"with the Father and the Son is worshiped and glorified.\" Western churches later added the phrase \"and the Son\" (the filioque), a wording most Protestant churches inherited. For how the Spirit relates to the Father and the Son, see our guide [What Is the Trinity?](/protestantism/what-is-the-trinity).",
+        text: "La iglesia primitiva lo confesó formalmente en el Concilio de Constantinopla, en el año 381 d. C., después de que algunos maestros afirmaran que el Espíritu era un siervo creado. El concilio añadió al Credo Niceno que el Espíritu es «Señor y dador de vida, que procede del Padre», y que «con el Padre y el Hijo recibe una misma adoración y gloria». Más tarde, las iglesias occidentales añadieron la frase «y del Hijo» (el filioque), una redacción que la mayoría de las iglesias protestantes heredó. Para ver cómo se relaciona el Espíritu con el Padre y el Hijo, consulta nuestra guía [¿Qué es la Trinidad?](/protestantismo/que-es-la-trinidad).",
       },
       {
         type: "h2",
-        text: "What the Holy Spirit does",
+        text: "Lo que hace el Espíritu Santo",
       },
       {
         type: "h3",
-        text: "In salvation",
+        text: "En la salvación",
       },
       {
         type: "p",
-        text: "No one comes to faith without the Spirit's work. Jesus said the Spirit \"will convict the world about sin, about righteousness, and about judgment\" (John 16:8). He told Nicodemus that \"unless one is born of water and spirit, he can't enter into God's Kingdom\" (John 3:5). Paul writes that God \"saved us through the washing of regeneration and renewing by the Holy Spirit\" (Titus 3:5). The Spirit opens blind eyes, unites believers to Christ, and seals them as God's own. This is why the Reformers, while insisting on salvation by grace through faith, also insisted that faith itself is the Spirit's gift.",
+        text: "Nadie llega a la fe sin la obra del Espíritu. Jesús dijo que el Espíritu «redargüirá al mundo de pecado, y de justicia, y de juicio» (Juan 16:8). Le dijo a Nicodemo que «el que no naciere de agua y del Espíritu, no puede entrar en el reino de Dios» (Juan 3:5). Pablo escribe que Dios «nos salvó, por el lavacro de la regeneración, y de la renovación del Espíritu Santo» (Tito 3:5). El Espíritu abre los ojos ciegos, une a los creyentes con Cristo y los sella como propiedad de Dios. Por eso los reformadores, mientras insistían en la salvación por gracia mediante la fe, insistían también en que la fe misma es un don del Espíritu.",
       },
       {
         type: "h3",
-        text: "In Scripture",
+        text: "En la Escritura",
       },
       {
         type: "p",
-        text: "Peter explains that biblical prophecy did not originate in human will, \"but holy men of God spoke, being moved by the Holy Spirit\" (2 Peter 1:21). Paul calls every Scripture \"God-breathed\" (2 Timothy 3:16). John Calvin spoke of the \"inner testimony of the Holy Spirit,\" by which the same Spirit who inspired the Bible persuades readers that it is God's Word. Protestants hold that the Spirit does not bypass Scripture with new revelations that compete with it; he illuminates and applies what he has already spoken.",
+        text: "Pedro explica que la profecía bíblica no se originó en la voluntad humana, «sino los santos hombres de Dios hablaron siendo inspirados del Espíritu Santo» (2 Pedro 1:21). Pablo afirma que «toda Escritura es inspirada divinamente» (2 Timoteo 3:16). Juan Calvino hablaba del «testimonio interno del Espíritu Santo», por el cual el mismo Espíritu que inspiró la Biblia convence a los lectores de que es la Palabra de Dios. Los protestantes sostienen que el Espíritu no pasa por alto la Escritura con nuevas revelaciones que compitan con ella; ilumina y aplica lo que ya ha dicho.",
       },
       {
         type: "h3",
-        text: "In the Christian life and the church",
+        text: "En la vida cristiana y en la iglesia",
       },
       {
         type: "p",
-        text: "The Spirit makes believers holy over time, producing \"love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control\" (Galatians 5:22–23). He empowers witness: \"you will receive power when the Holy Spirit has come upon you\" (Acts 1:8). He binds Christians into one body, for \"in one Spirit we were all baptized into one body\" (1 Corinthians 12:13). And he gives gifts \"for the profit of all\" (1 Corinthians 12:7), such as teaching, serving, encouragement, leadership, mercy, healing, and prophecy. Paul's command to \"be filled with the Spirit\" (Ephesians 5:18) is a call to ongoing dependence, not a one-time achievement.",
+        text: "El Espíritu santifica a los creyentes con el tiempo y produce «caridad, gozo, paz, tolerancia, benignidad, bondad, fe, mansedumbre, templanza» (Gálatas 5:22–23). Capacita para el testimonio: «recibiréis la virtud del Espíritu Santo que vendrá sobre vosotros» (Hechos 1:8). Une a los cristianos en un solo cuerpo, porque «por un Espíritu somos todos bautizados en un cuerpo» (1 Corintios 12:13). Y da dones «para provecho» (1 Corintios 12:7), como enseñar, servir, exhortar, dirigir, mostrar misericordia, sanar y profetizar. El mandato de Pablo, «sed llenos de Espíritu» (Efesios 5:18), es un llamado a una dependencia continua, no a un logro de una sola vez.",
       },
       {
         type: "h2",
-        text: "Pentecost and the debate over spiritual gifts",
+        text: "Pentecostés y el debate sobre los dones espirituales",
       },
       {
         type: "p",
-        text: "On the day of Pentecost, the disciples \"were all filled with the Holy Spirit, and began to speak with other languages, as the Spirit gave them the ability to speak\" (Acts 2:4). All Protestants celebrate Pentecost as the birthday of the church. They differ on how much of that day's experience should be expected now. Three broad positions are held by sincere, Bible-believing Christians.",
+        text: "El día de Pentecostés, los discípulos «fueron todos llenos del Espíritu Santo, y comenzaron a hablar en otras lenguas, como el Espíritu les daba que hablasen» (Hechos 2:4). Todos los protestantes celebran Pentecostés como el nacimiento de la iglesia. Difieren en cuánto de la experiencia de aquel día debemos esperar hoy. Cristianos sinceros que creen en la Biblia sostienen tres posturas generales.",
       },
       {
         type: "ul",
         items: [
-          "Pentecostal: Classical Pentecostalism, which grew rapidly after the Azusa Street revival in Los Angeles beginning in 1906, teaches a baptism in the Spirit subsequent to conversion, ordinarily evidenced by speaking in tongues. See our guide to the [Pentecostal tradition](/protestantism/pentecostal-church-tradition-explained).",
-          "Charismatic: From around 1960, believers in Episcopal, Lutheran, Catholic, and other churches began embracing tongues, prophecy, and healing without necessarily adopting Pentecostal theology of a second blessing. Learn more about the [charismatic movement](/protestantism/charismatic-movement-protestant).",
-          "Cessationist: Many Reformed, Presbyterian, Baptist, and Lutheran teachers, following theologians such as B. B. Warfield, hold that miraculous sign gifts authenticated the apostles and ended once the New Testament was complete. They often cite 1 Corinthians 13:8, though that verse is read differently by each side.",
-          "Open but cautious: A large middle group believes God can still give any gift but resists making tongues a test of spiritual maturity, stressing order and the testing of prophecy by Scripture.",
+          "Pentecostal: el pentecostalismo clásico, que creció rápidamente después del avivamiento de la calle Azusa en Los Ángeles a partir de 1906, enseña un bautismo en el Espíritu posterior a la conversión, normalmente evidenciado por el hablar en lenguas. Hoy es una de las expresiones evangélicas más extendidas en América Latina. Consulta nuestra guía de la [tradición pentecostal](/protestantismo/iglesia-pentecostal-explicada).",
+          "Carismática: desde alrededor de 1960, creyentes de iglesias episcopales, luteranas, católicas y otras comenzaron a abrazar las lenguas, la profecía y la sanidad sin adoptar necesariamente la teología pentecostal de una segunda bendición. Conoce más sobre el [movimiento carismático](/protestantismo/movimiento-carismatico-protestante).",
+          "Cesacionista: muchos maestros reformados, presbiterianos, bautistas y luteranos, siguiendo a teólogos como B. B. Warfield, sostienen que los dones milagrosos de señal autenticaron a los apóstoles y terminaron una vez completado el Nuevo Testamento. A menudo citan 1 Corintios 13:8, aunque cada lado lee ese versículo de manera distinta.",
+          "Abierta pero cautelosa: un gran grupo intermedio cree que Dios todavía puede dar cualquier don, pero se resiste a convertir las lenguas en una prueba de madurez espiritual, y enfatiza el orden y la evaluación de la profecía a la luz de la Escritura.",
         ],
       },
       {
         type: "p",
-        text: "Both sides bring real strengths. Continuationists remind the church that the Spirit is living and active, not a doctrine on a shelf. Cessationists guard the finality and sufficiency of Scripture against claims of new revelation. Paul's own priority in 1 Corinthians 12–14 is clear: gifts are given to build up others, and love is the greater way.",
+        text: "Ambos lados aportan fortalezas reales. Los continuistas recuerdan a la iglesia que el Espíritu está vivo y activo, no es una doctrina guardada en un estante. Los cesacionistas protegen el carácter definitivo y suficiente de la Escritura frente a pretensiones de nuevas revelaciones. La prioridad de Pablo en 1 Corintios 12–14 es clara: los dones se dan para edificar a otros, y el amor es el camino más excelente.",
       },
       {
         type: "h2",
-        text: "Why knowing the Spirit matters",
+        text: "Por qué importa conocer al Espíritu",
       },
       {
         type: "p",
-        text: "If the Spirit is a person, then Christians relate to him, not just about him. Believers are never alone, because Jesus promised the Counselor would live with them and \"be in you\" (John 14:17). Holiness is not a self-improvement project; it is the Spirit's fruit. Prayer is not a performance, because the Spirit helps our weakness. And unity across denominations is possible, since there is \"one body and one Spirit\" (Ephesians 4:4).",
+        text: "Si el Espíritu es una persona, entonces los cristianos se relacionan con él, no solo hablan acerca de él. Los creyentes nunca están solos, porque Jesús prometió que el Consolador estaría con ellos y «será en vosotros» (Juan 14:17). La santidad no es un proyecto de superación personal; es fruto del Espíritu. La oración no es una actuación, porque el Espíritu ayuda nuestra flaqueza. Y la unidad entre denominaciones es posible, pues hay «un cuerpo, y un Espíritu» (Efesios 4:4).",
       },
       {
         type: "h2",
-        text: "A prayer for the Spirit's help",
+        text: "Una oración para pedir la ayuda del Espíritu",
       },
       {
         type: "p",
-        text: "Holy Spirit, Lord and giver of life, thank you for opening my eyes to Jesus. Teach me through the Scriptures, produce your fruit in me, and use whatever gifts you give me to serve others. Keep me from grieving you, and fill me again today, so that my life points to Christ. Amen.",
+        text: "Espíritu Santo, Señor y dador de vida, gracias por abrir mis ojos para ver a Jesús. Enséñame por medio de las Escrituras, produce tu fruto en mí y usa los dones que me des para servir a otros. Guárdame de contristarte y lléname otra vez hoy, para que mi vida apunte a Cristo. Amén.",
       },
     ],
   },
   {
-    pillar: "protestantism",
-    slug: "what-is-baptism",
-    title: "What Is Baptism? Meaning and Protestant Views",
+    pillar: "protestantismo",
+    slug: "que-es-el-bautismo",
+    title: "¿Qué es el bautismo? Significado y posturas protestantes",
     description:
-      "What is baptism? What it means, believer's vs infant baptism, immersion vs sprinkling, and how Baptist, Reformed, Lutheran, Anglican, and Methodist churches differ.",
+      "¿Qué es el bautismo? Su significado, bautismo de creyentes o de infantes, inmersión o aspersión, y en qué difieren las iglesias bautistas, reformadas, luteranas, anglicanas y metodistas.",
     keywords:
-      "what is baptism, meaning of baptism, infant baptism vs believers baptism, immersion vs sprinkling, does baptism save you",
+      "qué es el bautismo, significado del bautismo, bautismo de niños o de creyentes, bautismo por inmersión o aspersión, el bautismo salva",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide comparing Protestant teaching and practice on baptism.",
+    updateNote: "Nueva guía que compara la enseñanza y la práctica protestante sobre el bautismo.",
     readMinutes: 11,
     faq: [
       {
-        q: "Do you have to be baptized to be saved?",
-        a: "Most Protestants teach that salvation is by grace through faith (Ephesians 2:8–9) and that baptism is commanded but not a work that earns salvation; the thief on the cross was promised paradise without it. Lutherans call baptism a means of grace through which God gives forgiveness, while still teaching that faith receives it.",
+        q: "¿Hay que bautizarse para ser salvo?",
+        a: "La mayoría de los protestantes enseña que la salvación es por gracia mediante la fe (Efesios 2:8–9) y que el bautismo es un mandato, pero no una obra que gana la salvación; al ladrón en la cruz se le prometió el paraíso sin él. Los luteranos llaman al bautismo un medio de gracia por el cual Dios da el perdón, aunque también enseñan que la fe lo recibe.",
       },
       {
-        q: "Why do some churches baptize babies?",
-        a: "Lutheran, Reformed, Presbyterian, Anglican, and Methodist churches see baptism as a sign of God's covenant promise, which extends to believers' children (Acts 2:39), much as circumcision did in Israel. They also point to whole households being baptized in Acts.",
+        q: "¿Por qué algunas iglesias bautizan a los bebés?",
+        a: "Las iglesias luteranas, reformadas, presbiterianas, anglicanas y metodistas ven el bautismo como una señal de la promesa del pacto de Dios, que se extiende a los hijos de los creyentes (Hechos 2:39), de manera parecida a la circuncisión en Israel. También señalan que en Hechos se bautizan familias enteras.",
       },
       {
-        q: "Is sprinkling a valid form of baptism?",
-        a: "Churches that baptize infants generally accept sprinkling, pouring, or immersion. Baptists and many other evangelicals hold that immersion is the biblical mode because the Greek word means to dip and the act pictures burial and resurrection with Christ.",
+        q: "¿Es válida la aspersión como forma de bautismo?",
+        a: "Las iglesias que bautizan infantes generalmente aceptan la aspersión, la efusión o la inmersión. Los bautistas y muchos otros evangélicos sostienen que la inmersión es el modo bíblico, porque la palabra griega significa sumergir y el acto representa la sepultura y la resurrección con Cristo.",
       },
       {
-        q: "Should I be baptized again if I was baptized as a baby?",
-        a: "It depends on your convictions and your church. Baptist churches usually ask believers baptized as infants to be baptized as believers. Churches that practice infant baptism regard a valid Trinitarian baptism as unrepeatable. Talk with a pastor and study Romans 6 and Colossians 2.",
+        q: "¿Debo bautizarme otra vez si me bautizaron de bebé?",
+        a: "Depende de tus convicciones y de tu iglesia. Las iglesias bautistas suelen pedir a los creyentes bautizados de niños que se bauticen como creyentes. Las iglesias que practican el bautismo de infantes consideran que un bautismo trinitario válido no se repite. Habla con un pastor y estudia Romanos 6 y Colosenses 2.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Encyclopaedia Britannica — Baptism",
+        label: "Encyclopaedia Britannica — Bautismo",
         url: "https://www.britannica.com/topic/baptism",
       },
       {
-        label: "Westminster Confession of Faith (chapter 28) — Of Baptism",
+        label: "Confesión de Fe de Westminster (capítulo 28) — Del bautismo",
         url: "https://www.opc.org/wcf.html",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Few Christian practices are as visible, or as debated, as baptism. One church fills a tank behind the pulpit and lowers a teenager under the water while the congregation cheers. Another gathers around a font as a pastor pours water three times over a sleeping infant's head. A third holds baptisms in a river on a summer afternoon. All of them obey the same command of Jesus, and all of them believe baptism matters. Yet they disagree about who should be baptized, how, and what exactly happens. This guide explains what baptism means in the New Testament, then lays out the main Protestant positions fairly so you can understand your own church and your neighbor's.",
+        text: "Pocas prácticas cristianas son tan visibles, o tan debatidas, como el bautismo. Una iglesia llena un estanque detrás del púlpito y sumerge a un adolescente mientras la congregación aplaude. Otra se reúne alrededor de una pila mientras el pastor derrama agua tres veces sobre la cabeza de un bebé dormido. Una tercera celebra bautismos en un río una tarde de verano. Todas obedecen el mismo mandato de Jesús, y todas creen que el bautismo importa. Sin embargo, no están de acuerdo sobre quién debe ser bautizado, cómo, ni qué sucede exactamente. Esta guía explica qué significa el bautismo en el Nuevo Testamento y luego presenta con justicia las principales posturas protestantes, para que entiendas tu propia iglesia y la de tu vecino.",
       },
       {
         type: "h2",
-        text: "Baptism in plain terms",
+        text: "El bautismo en términos sencillos",
       },
       {
         type: "p",
-        text: "Baptism is the rite of initiation into the Christian church, using water in the name of the triune God. Jesus commanded it before his ascension: \"Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit\" (Matthew 28:19). Together with the Lord's Supper, it is one of the two ordinances or sacraments that Protestant churches recognize. The word comes from a Greek verb meaning to dip, plunge, or wash.",
+        text: "El bautismo es el rito de iniciación en la iglesia cristiana, que usa agua en el nombre del Dios trino. Jesús lo ordenó antes de su ascensión: «Por tanto, id, y doctrinad a todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo» (Mateo 28:19). Junto con la Santa Cena, es una de las dos ordenanzas o sacramentos que reconocen las iglesias protestantes. La palabra proviene de un verbo griego que significa sumergir, zambullir o lavar.",
       },
       {
         type: "h2",
-        text: "What baptism signifies",
+        text: "Lo que significa el bautismo",
       },
       {
         type: "p",
-        text: "Whatever their disagreements, Protestants share a common vocabulary drawn from the apostles. Baptism is connected with union with Christ in his death and resurrection: \"We were buried therefore with him through baptism into death, that just as Christ was raised from the dead through the glory of the Father, so we also might walk in newness of life\" (Romans 6:4). It pictures cleansing from sin, as Ananias told Saul, \"Arise, be baptized, and wash away your sins, calling on the name of the Lord\" (Acts 22:16). It marks entry into the one body, because \"in one Spirit we were all baptized into one body\" (1 Corinthians 12:13). And it is a badge of belonging: \"as many of you as were baptized into Christ have put on Christ\" (Galatians 3:27).",
+        text: "Sean cuales sean sus desacuerdos, los protestantes comparten un vocabulario común tomado de los apóstoles. El bautismo está ligado a la unión con Cristo en su muerte y resurrección: «Porque somos sepultados juntamente con él a muerte por el bautismo; para que como Cristo resucitó de los muertos por la gloria del Padre, así también nosotros andemos en novedad de vida» (Romanos 6:4). Representa la limpieza del pecado, como le dijo Ananías a Saulo: «Levántate, y bautízate, y lava tus pecados, invocando su nombre» (Hechos 22:16). Marca la entrada en el único cuerpo, porque «por un Espíritu somos todos bautizados en un cuerpo» (1 Corintios 12:13). Y es una señal de pertenencia: «todos los que habéis sido bautizados en Cristo, de Cristo estáis vestidos» (Gálatas 3:27).",
       },
       {
         type: "p",
-        text: "Peter offers a striking line: baptism \"now saves you—not the putting away of the filth of the flesh, but the answer of a good conscience toward God, through the resurrection of Jesus Christ\" (1 Peter 3:21). The water itself has no magic; what matters is the response of faith and the risen Christ to whom baptism points. How to hold those words together with salvation by grace is exactly where the traditions part ways.",
+        text: "Pedro ofrece una frase sorprendente: «el bautismo que ahora corresponde nos salva (no quitando las inmundicias de la carne, sino como demanda de una buena conciencia delante de Dios,) por la resurrección de Jesucristo» (1 Pedro 3:21). El agua en sí no tiene nada de mágico; lo que importa es la respuesta de fe y el Cristo resucitado al que apunta el bautismo. Cómo armonizar esas palabras con la salvación por gracia es justamente donde las tradiciones se separan.",
       },
       {
         type: "h2",
-        text: "Who should be baptized?",
+        text: "¿Quién debe ser bautizado?",
       },
       {
         type: "h3",
-        text: "Believer's baptism",
+        text: "Bautismo de creyentes",
       },
       {
         type: "p",
-        text: "Baptists, most Pentecostals, Churches of Christ, many nondenominational congregations, and Anabaptists such as Mennonites baptize only those who personally profess faith. They note that every clear New Testament example involves people who first heard and believed. On the day of Pentecost, \"those who gladly received his word were baptized\" (Acts 2:41). The Ethiopian official asked, \"What is keeping me from being baptized?\" after hearing the gospel (Acts 8:36). For these churches, baptism is a public testimony of a faith already present, and an infant cannot yet make that confession. The modern movement traces back to Zurich in January 1525, when early Anabaptists performed adult baptisms, and to English Baptists in the early seventeenth century. Learn more in our guide to the [Baptist tradition](/protestantism/baptist-church-tradition-explained).",
+        text: "Los bautistas, la mayoría de los pentecostales, las Iglesias de Cristo, muchas congregaciones no denominacionales y los anabautistas, como los menonitas, bautizan solo a quienes profesan personalmente la fe. Señalan que todos los ejemplos claros del Nuevo Testamento involucran a personas que primero oyeron y creyeron. El día de Pentecostés, «los que recibieron su palabra, fueron bautizados» (Hechos 2:41). El funcionario etíope preguntó: «¿qué impide que yo sea bautizado?» después de oír el evangelio (Hechos 8:36). Para estas iglesias, el bautismo es un testimonio público de una fe que ya está presente, y un bebé todavía no puede hacer esa confesión. El movimiento moderno se remonta a Zúrich en enero de 1525, cuando los primeros anabautistas realizaron bautismos de adultos, y a los bautistas ingleses de comienzos del siglo XVII. Conoce más en nuestra guía de la [tradición bautista](/protestantismo/iglesia-bautista-explicada).",
       },
       {
         type: "h3",
-        text: "Infant baptism",
+        text: "Bautismo de infantes",
       },
       {
         type: "p",
-        text: "Lutherans, Reformed and Presbyterian churches, Anglicans, and Methodists baptize the infant children of believers as well as adult converts. They argue that God has always included children in his covenant: Israelite boys received circumcision as infants, and Paul links circumcision with baptism in Colossians 2:11–12. Peter's Pentecost sermon said, \"the promise is to you, and to your children\" (Acts 2:39). Acts also records entire households being baptized, as when the Philippian jailer \"was immediately baptized, he and all his household\" (Acts 16:33). These churches also stress that infant baptism displays grace that comes before any human response, and they expect baptized children to profess faith personally as they grow, often in confirmation.",
+        text: "Los luteranos, las iglesias reformadas y presbiterianas, los anglicanos y los metodistas bautizan a los hijos pequeños de los creyentes además de a los convertidos adultos. Argumentan que Dios siempre ha incluido a los niños en su pacto: los varones israelitas recibían la circuncisión siendo bebés, y Pablo relaciona la circuncisión con el bautismo en Colosenses 2:11–12. El sermón de Pedro en Pentecostés dijo: «para vosotros es la promesa, y para vuestros hijos» (Hechos 2:39). Hechos también registra el bautismo de familias enteras, como cuando el carcelero de Filipos «se bautizó luego él, y todos los suyos» (Hechos 16:33). Estas iglesias también recalcan que el bautismo de infantes muestra una gracia que precede a cualquier respuesta humana, y esperan que los niños bautizados profesen personalmente la fe al crecer, a menudo en la confirmación.",
       },
       {
         type: "h2",
-        text: "Immersion, pouring, or sprinkling?",
+        text: "¿Inmersión, efusión o aspersión?",
       },
       {
         type: "p",
-        text: "Baptists insist on immersion. The meaning of the Greek word, the imagery of burial in Romans 6 and Colossians 2:12, and narratives in which people go \"down into the water\" (Acts 8:38) or gather where \"there was much water\" (John 3:23) all point, they say, to full submersion. English Particular Baptists made immersion a defining mark in their London Confession of 1644.",
+        text: "Los bautistas insisten en la inmersión. El significado de la palabra griega, la imagen de la sepultura en Romanos 6 y Colosenses 2:12, y los relatos en los que las personas «descendieron ambos al agua» (Hechos 8:38) o se reúnen donde «había allí muchas aguas» (Juan 3:23) apuntan, según ellos, a una inmersión completa. Los bautistas particulares ingleses hicieron de la inmersión una marca distintiva en su Confesión de Londres de 1644.",
       },
       {
         type: "p",
-        text: "Churches that baptize infants usually allow any of the three modes. The Westminster Confession states that dipping is not necessary and that baptism is rightly administered by pouring or sprinkling. They note that the Spirit is described as \"poured out\" and that cleansing in the Old Testament often involved sprinkling. Even the early Christian manual known as the Didache, generally dated to the late first or early second century, permitted pouring water on the head when there was not enough water for immersion. Many Lutheran, Anglican, and Methodist churches today offer immersion on request.",
+        text: "Las iglesias que bautizan infantes suelen permitir cualquiera de los tres modos. La Confesión de Westminster afirma que no es necesario sumergir y que el bautismo se administra correctamente por efusión o aspersión. Señalan que el Espíritu se describe como «derramado» y que la purificación en el Antiguo Testamento a menudo incluía la aspersión. Incluso el antiguo manual cristiano conocido como la Didajé, generalmente fechado a finales del siglo I o comienzos del II, permitía derramar agua sobre la cabeza cuando no había suficiente agua para la inmersión. Hoy muchas iglesias luteranas, anglicanas y metodistas ofrecen la inmersión a quien la solicite.",
       },
       {
         type: "h2",
-        text: "How the major traditions understand it",
+        text: "Cómo lo entienden las principales tradiciones",
       },
       {
         type: "ul",
         items: [
-          "Baptist: an ordinance of obedience and public profession, given only to believers by immersion. It symbolizes but does not cause regeneration.",
-          "Reformed and Presbyterian: a sacrament and sign and seal of the covenant of grace. The Spirit truly offers what baptism signifies, but its effect is not tied to the moment of administration, and salvation does not depend on it absolutely. See the [Presbyterian tradition](/protestantism/presbyterian-church-tradition-explained).",
-          "Lutheran: a means of grace in which God works forgiveness of sins and new birth through the Word joined to the water. Luther's Small Catechism (1529) says it is not water alone that does this but God's Word with the water and faith that trusts it. See the [Lutheran tradition](/protestantism/lutheran-church-tradition-explained).",
-          "Anglican: Article 27 of the Thirty-nine Articles calls baptism a sign of regeneration by which those rightly receiving it are grafted into the church. Anglicans range from those who stress the sacrament's objective grace to evangelicals who emphasize the faith that receives it. See the [Anglican tradition](/protestantism/anglican-episcopal-tradition-explained).",
-          "Methodist: following John Wesley, a sacrament of initiation and a means of grace, administered to infants and adults by any mode, with personal faith and growth in holiness expected to follow. See the [Methodist tradition](/protestantism/methodist-wesleyan-tradition-explained).",
+          "Bautista: una ordenanza de obediencia y profesión pública, que se da solo a creyentes por inmersión. Simboliza la regeneración, pero no la causa.",
+          "Reformada y presbiteriana: un sacramento, señal y sello del pacto de gracia. El Espíritu ofrece verdaderamente lo que el bautismo significa, pero su efecto no está atado al momento de su administración, y la salvación no depende absolutamente de él. Consulta la [tradición presbiteriana](/protestantismo/iglesia-presbiteriana-explicada).",
+          "Luterana: un medio de gracia en el que Dios obra el perdón de los pecados y el nuevo nacimiento por medio de la Palabra unida al agua. El Catecismo Menor de Lutero (1529) dice que no es el agua sola la que hace esto, sino la Palabra de Dios con el agua y la fe que confía en ella. Consulta la [tradición luterana](/protestantismo/iglesia-luterana-explicada).",
+          "Anglicana: el artículo 27 de los Treinta y Nueve Artículos llama al bautismo una señal de la regeneración por la cual quienes lo reciben debidamente son injertados en la iglesia. Entre los anglicanos hay desde quienes recalcan la gracia objetiva del sacramento hasta evangélicos que enfatizan la fe que lo recibe. Consulta la [tradición anglicana](/protestantismo/iglesia-anglicana-episcopal).",
+          "Metodista: siguiendo a Juan Wesley, un sacramento de iniciación y un medio de gracia, administrado a infantes y adultos en cualquier modo, del que se espera que sigan la fe personal y el crecimiento en santidad. Consulta la [tradición metodista](/protestantismo/tradicion-metodista-wesleyana).",
         ],
       },
       {
         type: "h2",
-        text: "Baptism and salvation by grace",
+        text: "El bautismo y la salvación por gracia",
       },
       {
         type: "p",
-        text: "Mainstream Protestantism holds firmly that \"by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast\" (Ephesians 2:8–9). Baptism is therefore not a work by which a person earns God's favor. Paul even said, \"Christ sent me not to baptize, but to preach the Good News\" (1 Corinthians 1:17), which would be strange if the rite itself were the cause of salvation. Most Protestants see baptism as the normal and commanded first step of a believer's obedience, and refusing it deliberately would be a serious matter.",
+        text: "El protestantismo histórico sostiene con firmeza que «por gracia sois salvos por la fe; y esto no de vosotros, pues es don de Dios: No por obras, para que nadie se gloríe» (Efesios 2:8–9). Por lo tanto, el bautismo no es una obra con la que una persona gana el favor de Dios. Pablo incluso dijo: «no me envió Cristo a bautizar, sino a predicar el evangelio» (1 Corintios 1:17), algo extraño si el rito en sí fuera la causa de la salvación. La mayoría de los protestantes ve el bautismo como el primer paso normal y ordenado de la obediencia de un creyente, y rechazarlo deliberadamente sería un asunto serio.",
       },
       {
         type: "p",
-        text: "Lutherans would gently add that baptism is not our work at all but God's. In their view, it is precisely because baptism is God's gift that it gives what it promises, received by faith. Reformed Christians speak of baptism as a seal that strengthens faith. Baptists speak of it as faith's first public act. All agree that it points away from ourselves to Christ. Our article on [the five solas](/protestantism/five-solas-explained) explains why grace and faith are central.",
+        text: "Los luteranos añadirían con amabilidad que el bautismo no es obra nuestra en absoluto, sino de Dios. Desde su punto de vista, precisamente porque el bautismo es un regalo de Dios da lo que promete, y se recibe por la fe. Los cristianos reformados hablan del bautismo como un sello que fortalece la fe. Los bautistas hablan de él como el primer acto público de la fe. Todos coinciden en que apunta lejos de nosotros mismos, hacia Cristo. Nuestro artículo sobre [las Cinco Solas](/protestantismo/las-cinco-solas) explica por qué la gracia y la fe son centrales.",
       },
       {
         type: "h2",
-        text: "If you are considering baptism",
+        text: "Si estás pensando en bautizarte",
       },
       {
         type: "p",
-        text: "Talk with a pastor about what your church teaches and why. Read Romans 6, Acts 8, and Colossians 2 slowly. If you trust Christ and have never been baptized, do not delay out of fear or embarrassment; the Ethiopian official's question still stands. And if you were baptized as a child, give thanks for the promise spoken over you and take hold of it personally by faith.",
+        text: "Habla con un pastor sobre lo que enseña tu iglesia y por qué. Lee despacio Romanos 6, Hechos 8 y Colosenses 2. Si confías en Cristo y nunca te has bautizado, no lo pospongas por temor o vergüenza; la pregunta del funcionario etíope sigue en pie. Y si te bautizaron de niño, da gracias por la promesa que se pronunció sobre ti y aférrate a ella personalmente por la fe.",
       },
       {
         type: "h2",
-        text: "A prayer about baptism",
+        text: "Una oración sobre el bautismo",
       },
       {
         type: "p",
-        text: "Lord Jesus, thank you for dying and rising for me. Whether I am preparing to be baptized or remembering a baptism long ago, help me to live as one who belongs to you, dead to sin and alive to God. Let my life match the promise of the water. Amen.",
+        text: "Señor Jesús, gracias por morir y resucitar por mí. Ya sea que me esté preparando para bautizarme o que recuerde un bautismo de hace mucho tiempo, ayúdame a vivir como alguien que te pertenece, muerto al pecado y vivo para Dios. Que mi vida esté a la altura de la promesa del agua. Amén.",
       },
     ],
   },
   {
-    pillar: "protestantism",
-    slug: "what-is-heaven",
-    title: "What Is Heaven? What the Bible Teaches",
+    pillar: "protestantismo",
+    slug: "que-es-el-cielo",
+    title: "¿Qué es el cielo? Lo que enseña la Biblia",
     description:
-      "What is heaven like? What the Bible says about heaven: being with Christ after death, the resurrection body, and the promised new heavens and new earth.",
+      "¿Cómo es el cielo? Lo que dice la Biblia sobre el cielo: estar con Cristo después de la muerte, el cuerpo de la resurrección y los cielos nuevos y la tierra nueva prometidos.",
     keywords:
-      "what is heaven, what is heaven like, what does the bible say about heaven, new heavens and new earth, intermediate state, will we recognize each other in heaven",
+      "qué es el cielo, cómo es el cielo, qué dice la Biblia sobre el cielo, cielos nuevos y tierra nueva, estado intermedio, nos reconoceremos en el cielo",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New doctrinal guide to the Christian hope of heaven and the new creation.",
+    updateNote: "Nueva guía doctrinal sobre la esperanza cristiana del cielo y la nueva creación.",
     readMinutes: 10,
     faq: [
       {
-        q: "Do Christians go to heaven immediately when they die?",
-        a: "Most Protestants believe that at death the believer's soul goes immediately to be with Christ. Paul said he would rather \"be absent from the body and to be at home with the Lord\" (2 Corinthians 5:8). This is a conscious, joyful but temporary state awaiting the resurrection of the body.",
+        q: "¿Los cristianos van al cielo inmediatamente al morir?",
+        a: "La mayoría de los protestantes cree que, al morir, el alma del creyente va de inmediato a estar con Cristo. Pablo dijo que «más quisiéramos partir del cuerpo, y estar presentes al Señor» (2 Corintios 5:8). Es un estado consciente y gozoso, pero temporal, que espera la resurrección del cuerpo.",
       },
       {
-        q: "Will we recognize each other in heaven?",
-        a: "Scripture suggests yes. The risen Jesus was recognized by his friends, and Paul comforts grieving believers with the promise of being reunited with those who died in Christ (1 Thessalonians 4:13–18). Our identities are not erased but redeemed.",
+        q: "¿Nos reconoceremos unos a otros en el cielo?",
+        a: "La Escritura sugiere que sí. Sus amigos reconocieron a Jesús resucitado, y Pablo consuela a los creyentes en duelo con la promesa de reunirse con quienes murieron en Cristo (1 Tesalonicenses 4:13–18). Nuestra identidad no se borra, sino que es redimida.",
       },
       {
-        q: "Will heaven be boring?",
-        a: "The Bible pictures the final state as a renewed creation where God's servants \"will serve him\" and \"see his face\" (Revelation 22:3–4). It is a life of worship, meaningful work, relationships, and endless discovery of God, not floating on clouds.",
+        q: "¿Será aburrido el cielo?",
+        a: "La Biblia presenta el estado final como una creación renovada donde los siervos de Dios «le servirán» y «verán su cara» (Apocalipsis 22:3–4). Es una vida de adoración, trabajo significativo, relaciones y descubrimiento interminable de Dios, no de flotar sobre las nubes.",
       },
       {
-        q: "Who goes to heaven?",
-        a: "Protestants teach that eternal life is God's gift received through faith in Jesus Christ, not earned by good works. Those who trust in Christ are forgiven and welcomed into God's presence because of his death and resurrection.",
+        q: "¿Quién va al cielo?",
+        a: "Los protestantes enseñan que la vida eterna es un regalo de Dios que se recibe por la fe en Jesucristo, no algo que se gana con buenas obras. Quienes confían en Cristo son perdonados y recibidos en la presencia de Dios gracias a su muerte y resurrección.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Encyclopaedia Britannica — Heaven",
+        label: "Encyclopaedia Britannica — Cielo",
         url: "https://www.britannica.com/topic/heaven",
       },
       {
-        label: "Heidelberg Catechism (Q&A 57–58) — resurrection and life everlasting",
+        label: "Catecismo de Heidelberg (preguntas 57–58) — la resurrección y la vida eterna",
         url: "https://www.crcna.org/welcome/beliefs/confessions/heidelberg-catechism",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Ask a group of people what heaven is like and you will hear a mix of images: clouds and harps, pearly gates, departed loved ones watching from above, or simply a vague sense of peace. Many of these pictures owe more to cartoons and greeting cards than to the Bible. Scripture's teaching is both more modest and far more thrilling. It speaks of being with Christ the moment a believer dies, and then of something even greater: the resurrection of the body and a renewed creation where God lives with his people forever. This guide sets out what the Bible says about heaven as a doctrine, so that Christian hope rests on God's promises rather than on guesswork.",
+        text: "Pregúntale a un grupo de personas cómo es el cielo y escucharás una mezcla de imágenes: nubes y arpas, puertas de perla, seres queridos que nos miran desde arriba o simplemente una vaga sensación de paz. Muchas de estas imágenes deben más a las caricaturas y a las tarjetas de felicitación que a la Biblia. La enseñanza de la Escritura es a la vez más modesta y mucho más emocionante. Habla de estar con Cristo en el momento en que el creyente muere y, luego, de algo todavía mayor: la resurrección del cuerpo y una creación renovada donde Dios vive con su pueblo para siempre. Esta guía expone lo que dice la Biblia sobre el cielo como doctrina, para que la esperanza cristiana descanse en las promesas de Dios y no en suposiciones.",
       },
       {
         type: "h2",
-        text: "What \"heaven\" means in Scripture",
+        text: "Qué significa «cielo» en la Escritura",
       },
       {
         type: "p",
-        text: "The Bible uses the word heaven in several ways. Sometimes it means the sky, where birds fly and rain falls. Sometimes it refers to the realm of stars. Most importantly, it names the dwelling place of God, the unseen reality where his rule is perfectly obeyed. That is why Jesus taught his disciples to pray that God's will be done \"on earth as it is in heaven.\" Heaven is first of all where God is, and the Christian hope is to be where he is.",
+        text: "La Biblia usa la palabra cielo de varias maneras. A veces significa el firmamento, donde vuelan las aves y cae la lluvia. A veces se refiere a la región de las estrellas. Lo más importante es que nombra la morada de Dios, la realidad invisible donde su gobierno se obedece perfectamente. Por eso Jesús enseñó a sus discípulos a orar para que la voluntad de Dios se haga «como en el cielo, así también en la tierra». El cielo es, ante todo, donde está Dios, y la esperanza cristiana es estar donde él está.",
       },
       {
         type: "p",
-        text: "Jesus described his Father's house as a place of welcome: \"In my Father's house are many homes. If it weren't so, I would have told you. I am going to prepare a place for you\" (John 14:2). Notice that the heart of the promise is relational. He continues, \"I will come again, and will receive you to myself; that where I am, you may be there also\" (John 14:3). Heaven without Jesus would not be heaven at all.",
+        text: "Jesús describió la casa de su Padre como un lugar de bienvenida: «En la casa de mi Padre muchas moradas hay: de otra manera os lo hubiera dicho: voy, pues, a preparar lugar para vosotros» (Juan 14:2). Fíjate en que el corazón de la promesa es relacional. Él continúa: «vendré otra vez, y os tomaré a mí mismo: para que donde yo estoy, vosotros también estéis» (Juan 14:3). Un cielo sin Jesús no sería cielo en absoluto.",
       },
       {
         type: "h2",
-        text: "Stage one: with Christ at death",
+        text: "Primera etapa: con Cristo al morir",
       },
       {
         type: "p",
-        text: "Theologians call the period between a person's death and the final resurrection the \"intermediate state.\" The New Testament says that believers who die go immediately into the presence of the Lord. Jesus told the dying thief, \"today you will be with me in Paradise\" (Luke 23:43). Paul, facing possible execution, wrote, \"to me to live is Christ, and to die is gain,\" and he described his desire \"to depart and be with Christ, which is far better\" (Philippians 1:21, 23). Elsewhere he said Christians are willing \"to be absent from the body and to be at home with the Lord\" (2 Corinthians 5:8).",
+        text: "Los teólogos llaman «estado intermedio» al período entre la muerte de una persona y la resurrección final. El Nuevo Testamento dice que los creyentes que mueren van de inmediato a la presencia del Señor. Jesús le dijo al ladrón moribundo: «hoy estarás conmigo en el paraíso» (Lucas 23:43). Pablo, ante una posible ejecución, escribió: «para mí el vivir es Cristo, y el morir es ganancia», y describió su deseo de «ser desatado, y estar con Cristo, lo cual es mucho mejor» (Filipenses 1:21, 23). En otro lugar dijo que los cristianos «más quisiéramos partir del cuerpo, y estar presentes al Señor» (2 Corintios 5:8).",
       },
       {
         type: "p",
-        text: "This state is conscious and blessed. Hebrews describes \"the spirits of just men made perfect\" gathered in \"the heavenly Jerusalem\" (Hebrews 12:22–23). The Westminster Confession says the souls of the righteous are received into the highest heavens, where they behold the face of God while waiting for the full redemption of their bodies. Most Protestants hold this view. A minority, including some who speak of \"soul sleep,\" understand death as an unconscious rest until the resurrection; Luther himself sometimes used the language of sleep, though he did not mean the dead were simply gone. Either way, the believer's next conscious moment is with Christ.",
+        text: "Este estado es consciente y bienaventurado. Hebreos describe «los espíritus de los justos hechos perfectos» reunidos en «Jerusalem la celestial» (Hebreos 12:22–23). La Confesión de Westminster dice que las almas de los justos son recibidas en los cielos más altos, donde contemplan el rostro de Dios mientras esperan la plena redención de sus cuerpos. La mayoría de los protestantes sostiene esta postura. Una minoría, incluidos algunos que hablan del «sueño del alma», entiende la muerte como un descanso inconsciente hasta la resurrección; el mismo Lutero usaba a veces el lenguaje del sueño, aunque no quería decir que los muertos simplemente dejaban de existir. En cualquier caso, el siguiente momento consciente del creyente es con Cristo.",
       },
       {
         type: "p",
-        text: "Yet this stage is not the end. Being with Christ without a body is wonderful, but Scripture calls it incomplete. The final hope is bigger.",
+        text: "Sin embargo, esta etapa no es el final. Estar con Cristo sin un cuerpo es maravilloso, pero la Escritura lo presenta como algo incompleto. La esperanza final es más grande.",
       },
       {
         type: "h2",
-        text: "Stage two: the resurrection of the body",
+        text: "Segunda etapa: la resurrección del cuerpo",
       },
       {
         type: "p",
-        text: "Christianity does not teach that souls escape their bodies forever. The Apostles' Creed confesses belief in \"the resurrection of the body.\" Jesus's own resurrection is the model. He invited his disciples, \"See my hands and my feet, that it is truly me. Touch me and see, for a spirit doesn't have flesh and bones, as you see that I have\" (Luke 24:39). Paul calls the risen Christ \"the first fruits of those who are asleep\" (1 Corinthians 15:20), meaning his resurrection is the first portion of a harvest to come.",
+        text: "El cristianismo no enseña que las almas escapen de sus cuerpos para siempre. El Credo de los Apóstoles confiesa la fe en «la resurrección de la carne». La propia resurrección de Jesús es el modelo. Él invitó a sus discípulos: «Mirad mis manos y mis pies, que yo mismo soy: palpad, y ved; que el espíritu ni tiene carne ni huesos, como veis que yo tengo» (Lucas 24:39). Pablo llama al Cristo resucitado «primicias de los que durmieron» (1 Corintios 15:20), es decir, su resurrección es la primera porción de una cosecha que vendrá.",
       },
       {
         type: "p",
-        text: "What will that body be like? Paul answers with contrasts: \"The body is sown perishable; it is raised imperishable. It is sown in dishonor; it is raised in glory. It is sown in weakness; it is raised in power. It is sown a natural body; it is raised a spiritual body\" (1 Corinthians 15:42–44). \"Spiritual\" here does not mean ghostly; it means fully animated by God's Spirit. Christ \"will change the body of our humiliation to be conformed to the body of his glory\" (Philippians 3:21). The same person will rise, healed and transformed, with no more sickness, aging, or decay. As John admits, \"It is not yet revealed what we will be; but we know that when he is revealed, we will be like him; for we will see him just as he is\" (1 John 3:2).",
+        text: "¿Cómo será ese cuerpo? Pablo responde con contrastes: «Se siembra en corrupción, se levantará en incorrupción; se siembra en vergüenza, se levantará con gloria; se siembra en flaqueza, se levantará con potencia; se siembra cuerpo animal, resucitará espiritual cuerpo» (1 Corintios 15:42–44). «Espiritual» aquí no significa fantasmal; significa plenamente animado por el Espíritu de Dios. Cristo «transformará el cuerpo de nuestra bajeza, para ser semejante al cuerpo de su gloria» (Filipenses 3:21). La misma persona resucitará, sanada y transformada, sin más enfermedad, envejecimiento ni deterioro. Como reconoce Juan: «aun no se ha manifestado lo que hemos de ser; pero sabemos que cuando él apareciere, seremos semejantes a él, porque le veremos como él es» (1 Juan 3:2).",
       },
       {
         type: "h2",
-        text: "Stage three: new heavens and a new earth",
+        text: "Tercera etapa: cielos nuevos y tierra nueva",
       },
       {
         type: "p",
-        text: "The Bible's last chapters do not show believers leaving earth for a distant spiritual realm. They show heaven coming down. Isaiah heard God promise, \"behold, I create new heavens and a new earth\" (Isaiah 65:17), and Peter wrote that \"we look for new heavens and a new earth, in which righteousness dwells\" (2 Peter 3:13). Paul says creation itself \"will be delivered from the bondage of decay into the liberty of the glory of the children of God\" (Romans 8:21).",
+        text: "Los últimos capítulos de la Biblia no muestran a los creyentes dejando la tierra para ir a un reino espiritual lejano. Muestran al cielo descendiendo. Isaías oyó a Dios prometer: «he aquí que yo crío nuevos cielos y nueva tierra» (Isaías 65:17), y Pedro escribió: «esperamos cielos nuevos y tierra nueva, según sus promesas, en los cuales mora la justicia» (2 Pedro 3:13). Pablo dice que la creación misma «será librada de la servidumbre de corrupción en la libertad gloriosa de los hijos de Dios» (Romanos 8:21).",
       },
       {
         type: "p",
-        text: "John's vision in [Revelation 21](/bible/revelation/21) gathers these threads: \"I saw a new heaven and a new earth\" (Revelation 21:1), and a voice announced, \"Behold, God's dwelling is with people, and he will dwell with them\" (21:3). Then comes the promise that has comforted countless mourners: \"He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more\" (21:4). The story that began in a garden ends in a garden city, with the curse lifted and God present without any barrier.",
+        text: "La visión de Juan en [Apocalipsis 21](/biblia/apocalipsis/21) reúne estos hilos: «Y vi un cielo nuevo, y una tierra nueva» (Apocalipsis 21:1), y una voz anunció: «He aquí el tabernáculo de Dios con los hombres, y morará con ellos» (21:3). Luego viene la promesa que ha consolado a innumerables personas en duelo: «Y limpiará Dios toda lágrima de los ojos de ellos; y la muerte no será más; y no habrá más llanto, ni clamor, ni dolor» (21:4). La historia que comenzó en un huerto termina en una ciudad jardín, con la maldición quitada y Dios presente sin ninguna barrera.",
       },
       {
         type: "h2",
-        text: "What is heaven like?",
+        text: "¿Cómo es el cielo?",
       },
       {
         type: "ul",
         items: [
-          "God is seen. \"They will see his face\" (Revelation 22:4). Christians have long called this the beatific vision, the deepest joy of the redeemed.",
-          "Evil is gone. \"There will be no curse any more\" (Revelation 22:3). No sin, injustice, or death will spoil the new creation.",
-          "Life is active. \"His servants will serve him\" and \"reign forever and ever\" (Revelation 22:3, 5). Rest is not idleness but work without frustration.",
-          "God's people are diverse. John saw \"a great multitude... out of every nation and of all tribes, peoples, and languages\" (Revelation 7:9).",
-          "It surpasses imagination. Things \"which an eye didn't see, and an ear didn't hear\" are what \"God has prepared for those who love him\" (1 Corinthians 2:9).",
+          "Dios es visto. «Y verán su cara» (Apocalipsis 22:4). Desde hace siglos los cristianos llaman a esto la visión beatífica, el gozo más profundo de los redimidos.",
+          "El mal desaparece. «Y no habrá más maldición» (Apocalipsis 22:3). Ningún pecado, injusticia ni muerte estropeará la nueva creación.",
+          "La vida es activa. «Sus siervos le servirán» y «reinarán para siempre jamás» (Apocalipsis 22:3, 5). El descanso no es ociosidad, sino trabajo sin frustración.",
+          "El pueblo de Dios es diverso. Juan vio «una gran compañía... de todas gentes y linajes y pueblos y lenguas» (Apocalipsis 7:9).",
+          "Supera la imaginación. «Cosas que ojo no vio, ni oreja oyó» son «las que ha Dios preparado para aquellos que le aman» (1 Corintios 2:9).",
         ],
       },
       {
         type: "p",
-        text: "Some questions Scripture leaves open, such as exactly what our daily activities will be or how time will work. Wise teachers avoid filling these gaps with speculation or with stories of near-death visits, which cannot carry the weight of God's Word.",
+        text: "La Escritura deja abiertas algunas preguntas, como cuáles serán exactamente nuestras actividades diarias o cómo funcionará el tiempo. Los maestros sabios evitan llenar esos vacíos con especulaciones o con relatos de experiencias cercanas a la muerte, que no pueden cargar con el peso de la Palabra de Dios.",
       },
       {
         type: "h2",
-        text: "How heaven shapes life now",
+        text: "Cómo moldea el cielo la vida actual",
       },
       {
         type: "p",
-        text: "Paul reminds believers that \"our citizenship is in heaven, from where we also wait for a Savior, the Lord Jesus Christ\" (Philippians 3:20). That hope does not make Christians careless about this world; it does the opposite. If God will renew creation and raise the body, then caring for people, bodies, and the earth matters now. The Heidelberg Catechism draws comfort from this, teaching that believers already taste the beginning of eternal joy in their hearts. Grief is real, but Christians do not \"grieve like the rest, who have no hope\" (1 Thessalonians 4:13). Heaven is not earned by good deeds; it is received as a gift through faith in Jesus. Read [What Is the Gospel?](/protestantism/what-is-the-gospel) to see how that gift is offered, and our guide to the [rapture and end times](/protestantism/rapture-and-end-times) for how Christ's return fits the story.",
+        text: "Pablo recuerda a los creyentes: «nuestra vivienda es en los cielos; de donde también esperamos al Salvador, al Señor Jesucristo» (Filipenses 3:20). Esa esperanza no hace a los cristianos descuidados con este mundo; produce lo contrario. Si Dios renovará la creación y resucitará el cuerpo, entonces cuidar de las personas, de los cuerpos y de la tierra importa ahora. El Catecismo de Heidelberg encuentra consuelo en esto y enseña que los creyentes ya gustan en su corazón el comienzo del gozo eterno. El duelo es real, pero los cristianos no se entristecen «como los otros que no tienen esperanza» (1 Tesalonicenses 4:13). El cielo no se gana con buenas obras; se recibe como un regalo por la fe en Jesús. Lee [¿Qué es el evangelio?](/protestantismo/que-es-el-evangelio) para ver cómo se ofrece ese regalo, y nuestra guía sobre [el rapto y los últimos tiempos](/protestantismo/el-rapto-y-los-ultimos-tiempos) para ver cómo encaja el regreso de Cristo en la historia.",
       },
       {
         type: "h2",
-        text: "A prayer of hope",
+        text: "Una oración de esperanza",
       },
       {
         type: "p",
-        text: "Lord Jesus, thank you for going ahead to prepare a place for me. When I grieve, remind me that death is not the end. When I am weary, lift my eyes to the day you make all things new. Until then, help me live as a citizen of your kingdom, and keep me close to you, now and forever. Amen.",
+        text: "Señor Jesús, gracias por adelantarte a preparar un lugar para mí. Cuando esté de duelo, recuérdame que la muerte no es el final. Cuando esté cansado, levanta mis ojos hacia el día en que harás nuevas todas las cosas. Hasta entonces, ayúdame a vivir como ciudadano de tu reino y guárdame cerca de ti, ahora y para siempre. Amén.",
       },
     ],
   },
   {
-    pillar: "protestantism",
-    slug: "rapture-and-end-times",
-    title: "The Rapture and End Times: Protestant Views",
+    pillar: "protestantismo",
+    slug: "el-rapto-y-los-ultimos-tiempos",
+    title: "El rapto y los últimos tiempos: posturas protestantes",
     description:
-      "What is the rapture? Pre-, mid-, and post-tribulation views, the three millennial positions, dispensationalism, and what all orthodox Protestants agree on.",
+      "¿Qué es el rapto? Las posturas pre, media y postribulacionista, las tres posiciones sobre el milenio, el dispensacionalismo y aquello en lo que todos los protestantes ortodoxos coinciden.",
     keywords:
-      "rapture and end times, what is the rapture, pre tribulation rapture, premillennialism vs amillennialism, dispensationalism explained, second coming of christ",
+      "el rapto y los últimos tiempos, qué es el rapto, rapto pretribulacional, premilenialismo y amilenialismo, dispensacionalismo explicado, segunda venida de Cristo",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide comparing Protestant views of the rapture, the millennium, and Christ's return.",
+    updateNote: "Nueva guía que compara las posturas protestantes sobre el rapto, el milenio y el regreso de Cristo.",
     readMinutes: 11,
     faq: [
       {
-        q: "Is the word \"rapture\" in the Bible?",
-        a: "Not in English. It comes from the Latin rapiemur, used in the Vulgate for \"we will be caught up\" in 1 Thessalonians 4:17. All Christians believe believers will be caught up to meet the Lord; they disagree about when this happens and whether it is separate from the second coming.",
+        q: "¿Aparece la palabra «rapto» en la Biblia?",
+        a: "No como tal en nuestras traducciones. Viene del latín rapiemur, usado en la Vulgata para «seremos arrebatados» en 1 Tesalonicenses 4:17. Todos los cristianos creen que los creyentes serán arrebatados para recibir al Señor; difieren en cuándo sucede y si es un acontecimiento separado de la segunda venida.",
       },
       {
-        q: "What is the pre-tribulation rapture?",
-        a: "It is the view, popular among dispensational evangelicals, that Christ will remove believers from the earth before a seven-year tribulation, then return visibly with them afterward. Others place the rapture in the middle or at the end of the tribulation.",
+        q: "¿Qué es el rapto pretribulacional?",
+        a: "Es la postura, popular entre los evangélicos dispensacionalistas, de que Cristo sacará a los creyentes de la tierra antes de una tribulación de siete años y luego regresará visiblemente con ellos. Otros sitúan el rapto a mitad o al final de la tribulación.",
       },
       {
-        q: "Can we know when Jesus will return?",
-        a: "No. Jesus said, \"no one knows of that day and hour, not even the angels of heaven, but my Father only\" (Matthew 24:36). Every attempt to set a date has failed, and Scripture calls believers to readiness rather than calculation.",
+        q: "¿Podemos saber cuándo regresará Jesús?",
+        a: "No. Jesús dijo: «Empero del día y hora nadie sabe, ni aun los ángeles de los cielos, sino mi Padre solo» (Mateo 24:36). Todos los intentos de fijar una fecha han fracasado, y la Escritura llama a los creyentes a estar preparados, no a hacer cálculos.",
       },
       {
-        q: "Is belief in the rapture required to be a Christian?",
-        a: "Belief in Christ's personal return, the resurrection, and final judgment is part of historic Christian faith. Specific views about the timing of the rapture or the nature of the millennium are secondary matters on which faithful Protestants differ.",
+        q: "¿Hay que creer en el rapto para ser cristiano?",
+        a: "Creer en el regreso personal de Cristo, la resurrección y el juicio final forma parte de la fe cristiana histórica. Las posturas específicas sobre el momento del rapto o la naturaleza del milenio son asuntos secundarios en los que protestantes fieles difieren.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Encyclopaedia Britannica — Dispensationalism",
+        label: "Encyclopaedia Britannica — Dispensacionalismo",
         url: "https://www.britannica.com/topic/dispensationalism",
       },
       {
-        label: "Westminster Confession of Faith (chapters 32–33) — the resurrection and last judgment",
+        label: "Confesión de Fe de Westminster (capítulos 32–33) — la resurrección y el juicio final",
         url: "https://www.opc.org/wcf.html",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Few topics generate more books, sermon series, and late-night debates than the end times. Novels and films have made the rapture a household word, and every war in the Middle East seems to bring a new wave of charts and predictions. At the same time, many churchgoers feel confused. Is the rapture the same as the second coming? What is the tribulation? Why does one pastor talk about a thousand-year reign while another says we are in the millennium now? This guide lays out the main Protestant positions as fairly as possible, explains the vocabulary, and then highlights the far larger ground that all orthodox Christians share.",
+        text: "Pocos temas generan más libros, series de sermones y debates hasta altas horas de la noche que los últimos tiempos. Novelas y películas han hecho del rapto una palabra conocida en todos los hogares, y cada guerra en Oriente Medio parece traer una nueva ola de gráficas y predicciones. Al mismo tiempo, muchos asistentes a la iglesia se sienten confundidos. ¿El rapto es lo mismo que la segunda venida? ¿Qué es la tribulación? ¿Por qué un pastor habla de un reinado de mil años mientras otro dice que ya estamos en el milenio? Esta guía expone las principales posturas protestantes con la mayor justicia posible, explica el vocabulario y luego destaca el terreno mucho más amplio que comparten todos los cristianos ortodoxos.",
       },
       {
         type: "h2",
-        text: "What every orthodox Protestant agrees on",
+        text: "En qué coinciden todos los protestantes ortodoxos",
       },
       {
         type: "p",
-        text: "Before looking at disagreements, it helps to see the common foundation. The Apostles' Creed confesses that Christ \"will come to judge the living and the dead,\" and every major Protestant confession affirms it. When Jesus ascended, angels told the disciples, \"This Jesus, who was received up from you into the sky, will come back in the same way as you saw him going into the sky\" (Acts 1:11). His return will be personal, bodily, and visible.",
+        text: "Antes de ver los desacuerdos, conviene ver el fundamento común. El Credo de los Apóstoles confiesa que Cristo «vendrá a juzgar a los vivos y a los muertos», y todas las principales confesiones protestantes lo afirman. Cuando Jesús ascendió, los ángeles dijeron a los discípulos: «este mismo Jesús que ha sido tomado desde vosotros arriba en el cielo, así vendrá como le habéis visto ir al cielo» (Hechos 1:11). Su regreso será personal, corporal y visible.",
       },
       {
         type: "ul",
         items: [
-          "Christ will return in glory: they \"will see the Son of Man coming on the clouds of the sky with power and great glory\" (Matthew 24:30).",
-          "The dead will be raised: \"all who are in the tombs will hear his voice, and will come out\" (John 5:28–29).",
-          "There will be a final judgment: \"we must all be revealed before the judgment seat of Christ\" (2 Corinthians 5:10), and God \"has appointed a day in which he will judge the world in righteousness\" (Acts 17:31).",
-          "God will make all things new, bringing a new heavens and new earth where his people live with him forever. See [What Is Heaven?](/protestantism/what-is-heaven).",
-          "No one knows the date, and believers are called to be ready, faithful, and hopeful.",
+          "Cristo volverá en gloria: «verán al Hijo del hombre que vendrá sobre las nubes del cielo, con grande poder y gloria» (Mateo 24:30).",
+          "Los muertos resucitarán: «todos los que están en los sepulcros oirán su voz; y los que hicieron bien, saldrán a resurrección de vida» (Juan 5:28–29).",
+          "Habrá un juicio final: «es menester que todos nosotros parezcamos ante el tribunal de Cristo» (2 Corintios 5:10), y Dios «ha establecido un día, en el cual ha de juzgar al mundo con justicia» (Hechos 17:31).",
+          "Dios hará nuevas todas las cosas y traerá cielos nuevos y tierra nueva, donde su pueblo vivirá con él para siempre. Consulta [¿Qué es el cielo?](/protestantismo/que-es-el-cielo).",
+          "Nadie sabe la fecha, y los creyentes están llamados a estar preparados, a ser fieles y a vivir con esperanza.",
         ],
       },
       {
         type: "h2",
-        text: "What is the rapture?",
+        text: "¿Qué es el rapto?",
       },
       {
         type: "p",
-        text: "The key passage is [1 Thessalonians 4](/bible/1-thessalonians/4): \"For the Lord himself will descend from heaven with a shout, with the voice of the archangel and with God's trumpet. The dead in Christ will rise first, then we who are alive, who are left, will be caught up together with them in the clouds, to meet the Lord in the air. So we will be with the Lord forever\" (1 Thessalonians 4:16–17). Paul adds in 1 Corinthians 15:52 that this will happen \"in a moment, in the twinkling of an eye, at the last trumpet.\"",
+        text: "El pasaje clave es [1 Tesalonicenses 4](/biblia/1-tesalonicenses/4): «Porque el mismo Señor con aclamación, con voz de arcángel, y con trompeta de Dios, descenderá del cielo; y los muertos en Cristo resucitarán primero: Luego nosotros, los que vivimos, los que quedamos, juntamente con ellos seremos arrebatados en las nubes a recibir al Señor en el aire, y así estaremos siempre con el Señor» (1 Tesalonicenses 4:16–17). Pablo añade en 1 Corintios 15:52 que esto sucederá «en un momento, en un abrir de ojo, a la final trompeta».",
       },
       {
         type: "p",
-        text: "The English word rapture comes from the Latin rapiemur, \"we will be caught up.\" Every Bible-believing Christian affirms that living believers will be caught up to meet Christ. The debate is about timing: is this a separate event before Christ's visible return, or is it part of that single return? That question is bound up with how one understands the \"tribulation,\" a period of intense distress Jesus described as \"great suffering, such as has not been from the beginning of the world until now\" (Matthew 24:21).",
+        text: "La palabra rapto viene del latín rapiemur, «seremos arrebatados». Todo cristiano que cree en la Biblia afirma que los creyentes vivos serán arrebatados para recibir a Cristo. El debate es sobre el momento: ¿es un acontecimiento separado antes del regreso visible de Cristo, o forma parte de ese único regreso? Esa pregunta está ligada a cómo se entiende la «tribulación», un período de intensa angustia que Jesús describió como «grande aflicción, cual no fue desde el principio del mundo hasta ahora, ni será» (Mateo 24:21).",
       },
       {
         type: "h2",
-        text: "Pre-, mid-, and post-tribulation views",
+        text: "Posturas pretribulacionista, mesotribulacionista y postribulacionista",
       },
       {
         type: "ul",
         items: [
-          "Pre-tribulation: Christ removes the church before a seven-year tribulation, often linked to the \"one week\" of Daniel 9:27. Supporters point to promises such as \"God didn't appoint us to wrath\" (1 Thessalonians 5:9) and \"I also will keep you from the hour of testing\" (Revelation 3:10). They see the rapture as a coming for his saints and the second coming as a coming with them.",
-          "Mid-tribulation: believers are caught up halfway through the seven years, before the most severe judgments. Some link this to the \"middle of the week\" in Daniel 9:27 or to the last trumpet. This view has fewer advocates today.",
-          "Pre-wrath: a related view places the rapture later in the tribulation but before the outpouring of God's final wrath.",
-          "Post-tribulation: the church passes through the tribulation, and the catching up happens at Christ's single, visible return. Believers rise to meet him in the air and accompany him back to earth, the way citizens went out to welcome an arriving king. Supporters note that Matthew 24:31 places the gathering of the elect after the tribulation and that 2 Thessalonians 2:3 says the rebellion comes first.",
+          "Pretribulacionista: Cristo saca a la iglesia antes de una tribulación de siete años, a menudo relacionada con la «otra semana» de Daniel 9:27. Sus defensores señalan promesas como «no nos ha puesto Dios para ira» (1 Tesalonicenses 5:9) y «yo también te guardaré de la hora de la tentación» (Apocalipsis 3:10). Ven el rapto como una venida por sus santos y la segunda venida como una venida con ellos.",
+          "Mesotribulacionista: los creyentes son arrebatados a mitad de los siete años, antes de los juicios más severos. Algunos lo relacionan con «la mitad de la semana» de Daniel 9:27 o con la final trompeta. Esta postura tiene hoy menos defensores.",
+          "Preira: una postura relacionada sitúa el rapto más adelante en la tribulación, pero antes del derramamiento de la ira final de Dios.",
+          "Postribulacionista: la iglesia pasa por la tribulación, y el arrebatamiento ocurre en el único regreso visible de Cristo. Los creyentes suben a recibirlo en el aire y lo acompañan de vuelta a la tierra, como los ciudadanos que salían a dar la bienvenida a un rey que llegaba. Sus defensores señalan que Mateo 24:31 sitúa la reunión de los escogidos después de la tribulación y que 2 Tesalonicenses 2:3 dice que primero viene la apostasía.",
         ],
       },
       {
         type: "p",
-        text: "Many amillennial and postmillennial Christians do not use the rapture category at all in the popular sense, seeing 1 Thessalonians 4 as describing the general resurrection at the one second coming.",
+        text: "Muchos cristianos amilenialistas y postmilenialistas ni siquiera usan la categoría del rapto en su sentido popular, pues ven en 1 Tesalonicenses 4 una descripción de la resurrección general en la única segunda venida.",
       },
       {
         type: "h2",
-        text: "Three views of the millennium",
+        text: "Tres posturas sobre el milenio",
       },
       {
         type: "p",
-        text: "[Revelation 20](/bible/revelation/20) describes saints who \"lived and reigned with Christ for a thousand years\" (Revelation 20:4). How to read that passage divides Protestants into three main camps.",
+        text: "[Apocalipsis 20](/biblia/apocalipsis/20) describe a santos que «vivieron y reinaron con Cristo mil años» (Apocalipsis 20:4). La manera de leer ese pasaje divide a los protestantes en tres campos principales.",
       },
       {
         type: "h3",
-        text: "Premillennialism",
+        text: "Premilenialismo",
       },
       {
         type: "p",
-        text: "Christ returns before (pre-) the millennium and reigns on earth for a literal or extended period before the final judgment. Historic premillennialism, represented by some church fathers and by twentieth-century scholars such as George Eldon Ladd, generally places the rapture at the end of the tribulation. Dispensational premillennialism usually holds a pre-tribulation rapture.",
+        text: "Cristo regresa antes (pre-) del milenio y reina en la tierra durante un período literal o extenso antes del juicio final. El premilenialismo histórico, representado por algunos padres de la Iglesia y por eruditos del siglo XX como George Eldon Ladd, suele situar el rapto al final de la tribulación. El premilenialismo dispensacionalista generalmente sostiene un rapto pretribulacional.",
       },
       {
         type: "h3",
-        text: "Amillennialism",
+        text: "Amilenialismo",
       },
       {
         type: "p",
-        text: "The thousand years is symbolic of the present age between Christ's first and second comings, during which Christ reigns from heaven and the souls of departed believers reign with him. Shaped by Augustine's City of God, this view has been common among Lutheran, Reformed, and Anglican churches. The Augsburg Confession (1530), Article 17, rejects the idea of an earthly kingdom of the saints before the resurrection of the dead.",
+        text: "Los mil años simbolizan la era presente entre la primera y la segunda venida de Cristo, durante la cual Cristo reina desde el cielo y las almas de los creyentes que han partido reinan con él. Moldeada por La ciudad de Dios de Agustín, esta postura ha sido común en las iglesias luteranas, reformadas y anglicanas. La Confesión de Augsburgo (1530), en su artículo 17, rechaza la idea de un reino terrenal de los santos antes de la resurrección de los muertos.",
       },
       {
         type: "h3",
-        text: "Postmillennialism",
+        text: "Postmilenialismo",
       },
       {
         type: "p",
-        text: "Christ returns after (post-) a long era in which the gospel spreads and the world is widely transformed by Christian faith. Many Puritans held this hopeful outlook, as did Jonathan Edwards and numerous nineteenth-century American evangelicals who linked it to missions and social reform. It declined after the world wars but still has advocates in some Reformed circles.",
+        text: "Cristo regresa después (post-) de una larga era en la que el evangelio se extiende y el mundo es ampliamente transformado por la fe cristiana. Muchos puritanos sostenían esta perspectiva esperanzada, al igual que Jonathan Edwards y numerosos evangélicos estadounidenses del siglo XIX que la vincularon con las misiones y la reforma social. Decayó después de las guerras mundiales, pero todavía tiene defensores en algunos círculos reformados.",
       },
       {
         type: "h2",
-        text: "Dispensationalism explained",
+        text: "El dispensacionalismo explicado",
       },
       {
         type: "p",
-        text: "Dispensationalism is a system of interpretation developed by John Nelson Darby, a leader among the Plymouth Brethren, in the 1830s. It divides history into distinct eras, or dispensations, and keeps a strong distinction between God's purposes for Israel and for the church. It spread in America through Bible conferences and especially the Scofield Reference Bible of 1909. Later, Hal Lindsey's The Late Great Planet Earth (1970) and the Left Behind novels beginning in 1995 brought pre-tribulation teaching to a mass audience. Today it is widespread among Baptist, Bible church, and many Pentecostal congregations, though some evangelicals hold modified \"progressive dispensational\" positions. Covenant theology, held by Reformed and Presbyterian churches, sees more continuity between Israel and the church. Our article on [Calvinism vs Arminianism](/protestantism/calvinism-vs-arminianism) touches on related Reformed distinctives.",
+        text: "El dispensacionalismo es un sistema de interpretación desarrollado en la década de 1830 por John Nelson Darby, un líder de los Hermanos de Plymouth. Divide la historia en eras distintas, o dispensaciones, y mantiene una fuerte distinción entre los propósitos de Dios para Israel y para la iglesia. Se difundió en Estados Unidos mediante conferencias bíblicas y, sobre todo, la Biblia de Referencia Scofield de 1909. Más tarde, La agonía del gran planeta Tierra de Hal Lindsey (1970) y las novelas de la serie Dejados atrás, iniciadas en 1995, llevaron la enseñanza pretribulacionista a un público masivo. Hoy está muy extendido en congregaciones bautistas, iglesias bíblicas y muchas pentecostales, también en América Latina, aunque algunos evangélicos sostienen posturas modificadas de «dispensacionalismo progresivo». La teología del pacto, sostenida por las iglesias reformadas y presbiterianas, ve más continuidad entre Israel y la iglesia. Nuestro artículo sobre [calvinismo y arminianismo](/protestantismo/calvinismo-vs-arminianismo) aborda distintivos reformados relacionados.",
       },
       {
         type: "h2",
-        text: "A warning against date-setting",
+        text: "Una advertencia contra fijar fechas",
       },
       {
         type: "p",
-        text: "Jesus could not have been clearer: \"no one knows of that day and hour, not even the angels of heaven, but my Father only\" (Matthew 24:36). Before ascending he told the apostles, \"It isn't for you to know times or seasons which the Father has set within his own authority\" (Acts 1:7). History is littered with failed predictions. William Miller's followers expected Christ in 1843 and then on October 22, 1844, a day remembered as the Great Disappointment. Radio broadcaster Harold Camping announced May 21, 2011, and was wrong again. Such predictions damage faith, mislead the vulnerable, and give unbelievers reason to mock.",
+        text: "Jesús no pudo haber sido más claro: «del día y hora nadie sabe, ni aun los ángeles de los cielos, sino mi Padre solo» (Mateo 24:36). Antes de ascender, les dijo a los apóstoles: «No toca a vosotros saber los tiempos ó las sazones que el Padre puso en su sola potestad» (Hechos 1:7). La historia está llena de predicciones fallidas. Los seguidores de William Miller esperaban a Cristo en 1843 y luego el 22 de octubre de 1844, un día recordado como el Gran Chasco. El locutor de radio Harold Camping anunció el 21 de mayo de 2011 y volvió a equivocarse. Esas predicciones dañan la fe, engañan a los vulnerables y dan a los incrédulos motivos para burlarse.",
       },
       {
         type: "p",
-        text: "Scripture's emphasis is readiness, not speculation: \"be ready, for in an hour that you don't expect, the Son of Man will come\" (Matthew 24:44). The delay is itself an act of mercy, for the Lord \"is patient with us, not wishing that anyone should perish, but that all should come to repentance\" (2 Peter 3:9).",
+        text: "El énfasis de la Escritura es la preparación, no la especulación: «estad apercibidos; porque el Hijo del hombre ha de venir a la hora que no pensáis» (Mateo 24:44). La demora misma es un acto de misericordia, pues el Señor «es paciente para con nosotros, no queriendo que ninguno perezca, sino que todos procedan al arrepentimiento» (2 Pedro 3:9).",
       },
       {
         type: "h2",
-        text: "Living in hope",
+        text: "Vivir con esperanza",
       },
       {
         type: "p",
-        text: "Paul ended his teaching on the catching up of believers not with a timeline but with pastoral care: \"comfort one another with these words\" (1 Thessalonians 4:18). Christians of every eschatological view can share that comfort, along with the church's oldest prayer, the cry at the close of the Bible: \"Yes, come, Lord Jesus\" (Revelation 22:20). Hold your convictions humbly, love those who read the details differently, and keep your eyes on \"the blessed hope and appearing of the glory of our great God and Savior, Jesus Christ\" (Titus 2:13).",
+        text: "Pablo terminó su enseñanza sobre el arrebatamiento de los creyentes no con una cronología, sino con cuidado pastoral: «consolaos los unos a los otros en estas palabras» (1 Tesalonicenses 4:18). Los cristianos de todas las posturas escatológicas pueden compartir ese consuelo, junto con la oración más antigua de la iglesia, el clamor al final de la Biblia: «Ven, Señor Jesús» (Apocalipsis 22:20). Mantén tus convicciones con humildad, ama a quienes leen los detalles de otra manera y mantén los ojos puestos en «aquella esperanza bienaventurada, y la manifestación gloriosa del gran Dios y Salvador nuestro Jesucristo» (Tito 2:13).",
       },
       {
         type: "h2",
-        text: "A prayer for the Lord's return",
+        text: "Una oración por el regreso del Señor",
       },
       {
         type: "p",
-        text: "Lord Jesus, I believe you are coming again. Keep me awake and faithful, not anxious about dates or headlines, but busy with the work you have given me. Comfort those who grieve with the hope of the resurrection, and make me ready to meet you with joy. Come, Lord Jesus. Amen.",
+        text: "Señor Jesús, creo que vendrás otra vez. Mantenme despierto y fiel, sin ansiedad por fechas o titulares, ocupado en la obra que me has dado. Consuela a los que están de duelo con la esperanza de la resurrección y prepárame para recibirte con gozo. Ven, Señor Jesús. Amén.",
       },
     ],
   },

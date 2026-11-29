@@ -3,129 +3,129 @@ import type { ArticleFaqItem } from "@/lib/articleEeat";
 /** Visible FAQ + FAQPage schema for the Bible Verses discovery tools. */
 export const DAILY_VERSE_PAGE_FAQS: ArticleFaqItem[] = [
   {
-    question: "What is the Verse of the Day on Faith&Bible?",
+    question: "¿Qué es el versículo del día en Fe y Biblia?",
     answer:
-      "It is one passage from the Protestant Bible, shown in the World English Bible (WEB), chosen for the current calendar date. The page prints the quotation, the reference, and a link into the full chapter so prayer starts with Scripture instead of a paraphrase.",
+      "Es un pasaje de la Biblia protestante, mostrado en la Reina-Valera 1909 (RV1909), elegido para la fecha del calendario. La página muestra la cita, la referencia y un enlace al capítulo completo, para que la oración comience con la Escritura y no con una paráfrasis.",
   },
   {
-    question: "When does today's Bible verse change?",
+    question: "¿Cuándo cambia el versículo bíblico de hoy?",
     answer:
-      "The verse follows the day of the year on your device. After midnight local time, the next date in the 365-day pool appears. Refresh the page if you left it open overnight.",
+      "El versículo sigue el día del año de tu dispositivo. Después de la medianoche, hora local, aparece la siguiente fecha del conjunto de 365 pasajes. Actualiza la página si la dejaste abierta durante la noche.",
   },
   {
-    question: "Does everyone see the same daily verse?",
+    question: "¿Todos ven el mismo versículo del día?",
     answer:
-      "Yes, for the same calendar date. Churches, families, and small groups can read one shared text, then discuss it without hunting for a new quote each morning.",
+      "Sí, para la misma fecha del calendario. Iglesias, familias y grupos pequeños pueden leer un mismo texto y luego conversar sobre él sin tener que buscar una cita nueva cada mañana.",
   },
   {
-    question: "Which Bible translation is used?",
+    question: "¿Qué traducción de la Biblia se usa?",
     answer:
-      "The Verse of the Day quotes the World English Bible, a public-domain Protestant translation of the 66-book canon. Chapter links open that same WEB text in the Holy Bible reader.",
+      "El versículo del día cita la Reina-Valera 1909, una traducción protestante de dominio público del canon de 66 libros. Los enlaces a los capítulos abren ese mismo texto RV1909 en el lector de la Santa Biblia.",
   },
   {
-    question: "How is the daily verse chosen?",
+    question: "¿Cómo se elige el versículo del día?",
     answer:
-      "Faith&Bible keeps a fixed pool of 365 passages, one for each day of the year, drawn from across the Old and New Testaments. It is a reading rhythm, not a private revelation or a verse assigned to your name.",
+      "Fe y Biblia mantiene un conjunto fijo de 365 pasajes, uno para cada día del año, tomados de todo el Antiguo y el Nuevo Testamento. Es un ritmo de lectura, no una revelación privada ni un versículo asignado a tu nombre.",
   },
   {
-    question: "How should I pray with today's verse?",
+    question: "¿Cómo puedo orar con el versículo de hoy?",
     answer:
-      "Read the line aloud, name what it says about God, ask for help to obey it, and thank him for Christ. Then open the chapter so the sentence is not cut off from its story. The [prayer and meditation guide](/devotionals/bible-verse-of-the-day) walks through that pattern.",
+      "Lee la frase en voz alta, nombra lo que dice acerca de Dios, pídele ayuda para obedecerla y dale gracias por Cristo. Luego abre el capítulo para que la frase no quede separada de su historia. La [guía de oración y meditación](/devocionales/versiculo-biblico-del-dia) recorre ese patrón paso a paso.",
   },
   {
-    question: "Is one verse enough Bible reading for the day?",
+    question: "¿Basta un versículo como lectura bíblica del día?",
     answer:
-      "It is a faithful start, not the whole meal. Use it to begin, then read the paragraph or chapter around it. The [daily Bible verse guide](/devotionals/daily-bible-verse-guide) explains how a short text grows into a habit.",
+      "Es un buen comienzo, no la comida completa. Úsalo para empezar y luego lee el párrafo o el capítulo que lo rodea. La [guía del versículo diario](/devocionales/guia-del-versiculo-diario) explica cómo un texto breve puede convertirse en un hábito.",
   },
   {
-    question: "How is this different from a random Bible verse?",
+    question: "¿En qué se diferencia de un versículo bíblico aleatorio?",
     answer:
-      "The daily verse stays put for the whole date so you can return to the same words. The [random Bible verse](/random-bible-verse) tool draws a new passage when you ask for one. Both live in the [Bible Verses hub](/bible-verses).",
+      "El versículo del día se mantiene durante toda la fecha, para que puedas volver a las mismas palabras. La herramienta de [versículo bíblico aleatorio](/versiculo-aleatorio) te muestra un pasaje nuevo cuando lo pides. Ambas están en la [sección de versículos de la Biblia](/versiculos-biblicos).",
   },
 ];
 
 export const RANDOM_VERSE_PAGE_FAQS: ArticleFaqItem[] = [
   {
-    question: "What does the random Bible verse tool do?",
+    question: "¿Qué hace la herramienta de versículo bíblico aleatorio?",
     answer:
-      "It shows one passage from Faith&Bible's Protestant Scripture pool and lets you request another. Each result includes the WEB wording, the reference, and a button to open that chapter in the Holy Bible.",
+      "Muestra un pasaje del conjunto de Escrituras protestantes de Fe y Biblia y te permite pedir otro. Cada resultado incluye el texto de la RV1909, la referencia y un botón para abrir ese capítulo en la Santa Biblia.",
   },
   {
-    question: "Is a random verse a way to get a personal prophecy?",
+    question: "¿Un versículo aleatorio es una forma de recibir una profecía personal?",
     answer:
-      "No. Scripture is God's Word for the church, not a coin flip about your afternoon. Read the verse in its chapter, and do not treat a surprise text as a secret message about a decision. Compare this with the [random versus daily verse guide](/devotionals/random-vs-daily-bible-verse).",
+      "No. La Escritura es la Palabra de Dios para la iglesia, no un volado sobre lo que harás esta tarde. Lee el versículo en su capítulo y no trates un texto sorpresa como un mensaje secreto sobre una decisión. Compáralo con la [guía de versículo aleatorio frente a versículo del día](/devocionales/versiculo-aleatorio-vs-versiculo-diario).",
   },
   {
-    question: "Which books can appear?",
+    question: "¿De qué libros pueden salir los versículos?",
     answer:
-      "Draws come from the 66-book Protestant canon—Law, Prophets, Writings, Gospels, and Epistles—using the same curated WEB pool as the Verse of the Day. The tool does not pull from apocryphal books.",
+      "Los pasajes provienen del canon protestante de 66 libros (Ley, Profetas, Escritos, Evangelios y Epístolas) y usan el mismo conjunto seleccionado de la RV1909 que el versículo del día. La herramienta no toma textos de los libros apócrifos.",
   },
   {
-    question: "Can I get another verse right away?",
+    question: "¿Puedo obtener otro versículo enseguida?",
     answer:
-      "Yes. Use New random verse. The page stays in place and replaces the quotation. If a line is hard, stay with it and open the chapter instead of skipping until a softer sentence appears.",
+      "Sí. Usa el botón Nuevo versículo aleatorio. La página se queda en su lugar y reemplaza la cita. Si una frase te resulta difícil, quédate con ella y abre el capítulo en lugar de saltar hasta que aparezca una más suave.",
   },
   {
-    question: "Will the same verse show up twice?",
+    question: "¿Puede aparecer el mismo versículo dos veces?",
     answer:
-      "It can. The pool is large, but a new draw is independent. Repeats are a chance to slow down, not a sign that the tool failed.",
+      "Sí, puede pasar. El conjunto es grande, pero cada nuevo pasaje es independiente. Las repeticiones son una oportunidad para ir más despacio, no una señal de que la herramienta falló.",
   },
   {
-    question: "How should I use a surprise passage?",
+    question: "¿Cómo debo usar un pasaje sorpresa?",
     answer:
-      "Read it twice, write the reference, and ask what the nearby verses are doing. Memorize a short line only after you have seen its context. Then pray in your own words about what the text actually says.",
+      "Léelo dos veces, anota la referencia y pregúntate qué están haciendo los versículos cercanos. Memoriza una frase corta solo después de haber visto su contexto. Luego ora con tus propias palabras sobre lo que el texto realmente dice.",
   },
   {
-    question: "Where do I read the rest of the chapter?",
+    question: "¿Dónde leo el resto del capítulo?",
     answer:
-      "Select the reference or Read this chapter. That opens the WEB chapter in the [Holy Bible](/bible) so the verse is not stranded as a slogan.",
+      "Selecciona la referencia o Leer este capítulo. Eso abre el capítulo de la RV1909 en la [Santa Biblia](/biblia), para que el versículo no quede aislado como un eslogan.",
   },
   {
-    question: "When is the Verse of the Day a better choice?",
+    question: "¿Cuándo es mejor elegir el versículo del día?",
     answer:
-      "Use today's verse when you want one shared text for the date—family breakfast, a group chat, or a journal you can revisit tonight. Use random verse when you want a fresh prompt. Start from the [Bible Verses hub](/bible-verses) if you are unsure.",
+      "Usa el versículo de hoy cuando quieras un mismo texto compartido para la fecha: el desayuno en familia, un chat de grupo o un diario que puedas retomar por la noche. Usa el versículo aleatorio cuando quieras una idea nueva. Si no estás seguro, empieza en la [sección de versículos de la Biblia](/versiculos-biblicos).",
   },
 ];
 
 export const BIBLE_VERSES_HUB_FAQS: ArticleFaqItem[] = [
   {
-    question: "What is the Bible Verses section?",
+    question: "¿Qué es la sección de versículos de la Biblia?",
     answer:
-      "It is Faith&Bible's front door for Scripture discovery: [Verse of the Day](/daily-verse), a [random Bible verse](/random-bible-verse), topical verse guides, and short Psalm studies. Every path points back to the Protestant canon rather than loose quotations.",
+      "Es la puerta de entrada de Fe y Biblia para descubrir la Escritura: el [versículo del día](/versiculo-del-dia), un [versículo bíblico aleatorio](/versiculo-aleatorio), guías de versículos por tema y breves estudios de salmos. Cada camino lleva de vuelta al canon protestante en lugar de a citas sueltas.",
   },
   {
-    question: "Which topics have their own verse guides?",
+    question: "¿Qué temas tienen su propia guía de versículos?",
     answer:
-      "Hope, strength, anxiety and worry, healing, God's promises, forgiveness, grief, and love and marriage. Each guide collects passages with context so a topic search does not collapse into a poster of single lines.",
+      "La esperanza, la fortaleza, la ansiedad y la preocupación, la sanidad, las promesas de Dios, el perdón, el duelo, y el amor y el matrimonio. Cada guía reúne pasajes con su contexto para que una búsqueda por tema no se reduzca a un póster de frases aisladas.",
   },
   {
-    question: "Are these pages full Bible studies?",
+    question: "¿Estas páginas son estudios bíblicos completos?",
     answer:
-      "The hub itself is a map. Topic and Psalm links open longer articles with explanations you can read slowly. The daily and random tools are short on purpose: they hand you a text and send you into the chapter.",
+      "La sección en sí es un mapa. Los enlaces de temas y salmos abren artículos más extensos con explicaciones para leer con calma. Las herramientas diaria y aleatoria son breves a propósito: te entregan un texto y te envían al capítulo.",
   },
   {
-    question: "Which Psalms have dedicated guides here?",
+    question: "¿Qué salmos tienen guías dedicadas aquí?",
     answer:
-      "Psalm 23 (the shepherd study), Psalm 91 (protection), and Psalm 121 (help on the road) are listed on this page. Other Psalms are read chapter by chapter in the Holy Bible.",
+      "El Salmo 23 (el estudio del pastor), el Salmo 91 (la protección) y el Salmo 121 (la ayuda en el camino) aparecen en esta página. Los demás salmos se leen capítulo por capítulo en la Santa Biblia.",
   },
   {
-    question: "What translation do the verse tools use?",
+    question: "¿Qué traducción usan las herramientas de versículos?",
     answer:
-      "Verse of the Day and Random Bible Verse quote the World English Bible (WEB). Topic articles may discuss familiar English wording and still link you to the chapter reader.",
+      "El versículo del día y el versículo bíblico aleatorio citan la Reina-Valera 1909 (RV1909). Los artículos temáticos pueden comentar expresiones conocidas de otras versiones y aun así te enlazan al lector de capítulos.",
   },
   {
-    question: "Where should a new Bible reader start?",
+    question: "¿Por dónde debería empezar alguien que recién comienza a leer la Biblia?",
     answer:
-      "Open today's verse, read the chapter it comes from, and pick one topic that matches a real question—anxiety, hope, or grief. Then keep a book going, such as Mark or Psalms, in the [Holy Bible](/bible).",
+      "Abre el versículo de hoy, lee el capítulo del que proviene y elige un tema que responda a una pregunta real: la ansiedad, la esperanza o el duelo. Luego sigue leyendo un libro de corrido, como Marcos o Salmos, en la [Santa Biblia](/biblia).",
   },
   {
-    question: "How do these guides relate to the online Bible?",
+    question: "¿Qué relación tienen estas guías con la Biblia en línea?",
     answer:
-      "Guides explain and gather texts. The Holy Bible reader is where you read whole chapters in order. Use both: a topic page to find a trail, the reader to walk it.",
+      "Las guías explican y reúnen textos. El lector de la Santa Biblia es donde lees capítulos completos en orden. Usa ambos: una página temática para encontrar el sendero y el lector para recorrerlo.",
   },
   {
-    question: "Who prepares Faith&Bible verse pages?",
+    question: "¿Quién prepara las páginas de versículos de Fe y Biblia?",
     answer:
-      "The Faith&Bible editorial team writes and reviews guides for Scripture accuracy and plain English. The daily pool is a published reading list, not an unsigned feed of trending quotes.",
+      "El equipo editorial de Fe y Biblia escribe y revisa las guías para cuidar la fidelidad a la Escritura y un español claro. El conjunto de versículos diarios es una lista de lectura publicada, no un flujo anónimo de citas de moda.",
   },
 ];

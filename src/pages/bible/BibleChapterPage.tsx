@@ -34,50 +34,50 @@ export default function BibleChapterPage() {
   return (
     <>
       <PageSEO
-        title={`${book.name} ${chapterNumber} — WEB | Faith&Bible`}
-        description={`Read ${book.name} chapter ${chapterNumber} online in the World English Bible (Protestant canon).`}
+        title={`${book.name} ${chapterNumber} — RV1909 | Fe y Biblia`}
+        description={`Lee ${book.name} capítulo ${chapterNumber} en línea en la Reina-Valera 1909 (canon protestante).`}
         path={bibleChapterPath(book.slug, chapterNumber)}
         keywords={bibleChapterPageKeywords(book, chapterNumber)}
       />
       <SiteShell mainClassName="mx-auto w-full max-w-3xl px-4 py-10 md:py-14">
         <BibleBreadcrumbs
           items={[
-            { label: "Home", to: "/" },
-            { label: "Bible", to: SITE_ROUTES.bible },
+            { label: "Inicio", to: "/" },
+            { label: "Biblia", to: SITE_ROUTES.bible },
             { label: book.name, to: bibleBookPath(book.slug) },
-            { label: `Chapter ${chapterNumber}` },
+            { label: `Capítulo ${chapterNumber}` },
           ]}
         />
 
         <header className="mb-8 text-center">
           <h1 className="font-display text-2xl font-bold text-primary md:text-3xl">
-            {book.name} — Chapter {chapterNumber}
+            {book.name} — Capítulo {chapterNumber}
           </h1>
           <p className="mt-2 text-sm text-text-muted">
             {testament}
-            {data ? ` · ${data.verses.length} verses · ${data.translation}` : ""}
+            {data ? ` · ${data.verses.length} versículos · ${data.translation}` : ""}
           </p>
         </header>
 
         {isLoading && (
           <div className="flex flex-col items-center gap-3 py-16 text-text-muted">
             <Loader2 className="h-10 w-10 animate-spin text-primary" aria-hidden />
-            <p>Loading Scripture…</p>
+            <p>Cargando las Escrituras…</p>
           </div>
         )}
 
         {isError && (
           <div className="rounded-xl border border-error/30 bg-error/5 p-6 text-center">
-            <p className="text-sm text-text">We couldn&apos;t load this chapter. Check your connection and try again.</p>
+            <p className="text-sm text-text">No pudimos cargar este capítulo. Revisa tu conexión e inténtalo de nuevo.</p>
             <Button type="button" variant="outline" className="mt-4 rounded-full" onClick={() => refetch()}>
-              Retry
+              Reintentar
             </Button>
           </div>
         )}
 
         {data && (
           <article className="rounded-2xl border border-border bg-surface p-6 md:p-8 shadow-soft">
-            <h2 className="sr-only">Scripture text (WEB)</h2>
+            <h2 className="sr-only">Texto bíblico (RV1909)</h2>
             {data.verses.map((v) => (
               <p key={v.verse} className="mb-4 whitespace-pre-line text-base leading-relaxed text-text">
                 <sup className="mr-1.5 font-bold text-accent">{v.verse}</sup>
@@ -88,26 +88,26 @@ export default function BibleChapterPage() {
         )}
 
         <nav
-          aria-label="Chapter navigation"
+          aria-label="Navegación entre capítulos"
           className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-border pt-8"
         >
           {hasPrev ? (
             <Button asChild variant="outline" className="rounded-full">
               <Link to={bibleChapterPath(book.slug, chapterNumber - 1)}>
                 <ChevronLeft className="mr-1 h-4 w-4" />
-                Chapter {chapterNumber - 1}
+                Capítulo {chapterNumber - 1}
               </Link>
             </Button>
           ) : (
             <span />
           )}
           <Button asChild variant="ghost" className="rounded-full">
-            <Link to={bibleBookPath(book.slug)}>All chapters</Link>
+            <Link to={bibleBookPath(book.slug)}>Todos los capítulos</Link>
           </Button>
           {hasNext ? (
             <Button asChild className="rounded-full">
               <Link to={bibleChapterPath(book.slug, chapterNumber + 1)}>
-                Chapter {chapterNumber + 1}
+                Capítulo {chapterNumber + 1}
                 <ChevronRight className="ml-1 h-4 w-4" />
               </Link>
             </Button>

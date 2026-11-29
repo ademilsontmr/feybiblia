@@ -1,55 +1,55 @@
 import type { ContentBlock } from "../../articleTypes";
 
 export const ARTICLE_DEPTH_MICRO7: Record<string, ContentBlock[]> = {
-  "morning-prayer-to-start-the-day": [
-    { type: "p", text: "Bookmark this guide; return each January to reset rhythm without shame." },
+  "oracion-de-la-manana-para-empezar-el-dia": [
+    { type: "p", text: "Guarda esta guía en favoritos y vuelve a ella cada enero para retomar el ritmo sin culpa." },
   ],
-  "daily-reflection-messages-scripture": [
-    { type: "p", text: "Share one reflection monthly in testimony time so church hears lay voices, not only staff." },
+  "reflexiones-diarias-de-la-biblia": [
+    { type: "p", text: "Comparte una reflexión al mes en el tiempo de testimonios, para que la iglesia escuche voces de los miembros y no solo del equipo pastoral." },
   ],
-  "weekly-biblical-messages-for-life": [
+  "mensajes-biblicos-semanales-para-la-vida": [
     {
       type: "p",
-      text: "Rotate teachers quarterly; fresh voices prevent one personality from owning theology taste for entire congregation.",
+      text: "Rota a los maestros cada trimestre; las voces nuevas evitan que una sola personalidad defina el gusto teológico de toda la congregación.",
     },
   ],
-  "90-day-new-testament-devotional": [
+  "devocional-nuevo-testamento-90-dias": [
     {
       type: "p",
-      text: "Day thirty-seven checkpoint: if behind, skip to Gospel halfway rather than quitting entirely—grace over abandoned guilt.",
+      text: "Punto de control del día treinta y siete: si vas atrasado, salta a la mitad del evangelio en lugar de abandonarlo todo; la gracia vale más que la culpa del abandono.",
     },
   ],
-  "daily-bible-verse-habit": [
+  "habito-de-versiculo-diario": [
     {
       type: "p",
-      text: "Couples text each other the day's verse at lunch; marriage becomes mini liturgy bridging morning and evening.",
+      text: "Los esposos pueden enviarse el versículo del día a la hora del almuerzo; el matrimonio se vuelve una pequeña liturgia que une la mañana con la noche.",
     },
   ],
-  "one-year-bible-reading-plan": [
-    { type: "p", text: "December testimonies invite one story from plan finishers to recruit next year's cohort." },
+  "plan-de-lectura-biblica-en-un-ano": [
+    { type: "p", text: "En diciembre, invita a alguien que terminó el plan a contar su testimonio para animar al grupo del año siguiente." },
   ],
-  "evening-devotional-reflection": [
+  "devocional-de-la-noche": [
     {
       type: "p",
-      text: "Rainy evenings suit lamp-lit Psalm; weather becomes cue so habit survives sunny distractions.",
+      text: "Las noches lluviosas se prestan para leer un salmo a la luz de una lámpara; el clima se vuelve una señal y el hábito sobrevive a las distracciones de los días soleados.",
     },
   ],
-  "chapter-by-chapter-bible-study-method": [
-    { type: "p", text: "Photograph outline pages quarterly; progress album motivates more than abstract good intentions." },
+  "metodo-de-estudio-biblico-capitulo-por-capitulo": [
+    { type: "p", text: "Fotografía tus páginas de bosquejos cada trimestre; un álbum de progreso motiva más que las buenas intenciones abstractas." },
   ],
-  "major-bible-characters-study-guide": [
-    { type: "p", text: "Link each character study to one faithful person in church history locally known to your assembly." },
+  "guia-de-personajes-biblicos": [
+    { type: "p", text: "Relaciona cada estudio de un personaje con una persona fiel de la historia de la iglesia que tu congregación conozca de cerca." },
   ],
-  "how-to-study-a-bible-passage": [
-    { type: "p", text: "Teach this method at new members class as required skill alongside baptism and covenant vows." },
+  "como-estudiar-un-pasaje-biblico": [
+    { type: "p", text: "Enseña este método en la clase de nuevos miembros como una habilidad esencial, junto al bautismo y el pacto de membresía." },
   ],
-  "topical-bible-study-themes": [
-    { type: "p", text: "End topical series with congregational prayer list generated from texts studied, not generic requests." },
+  "estudio-biblico-por-temas": [
+    { type: "p", text: "Termina cada serie temática con una lista de oración congregacional basada en los textos estudiados, no con peticiones genéricas." },
   ],
-  "what-is-sola-scriptura": [
-    { type: "p", text: "Translate article summary for immigrant members in their heart language during leadership training." },
+  "que-es-sola-scriptura": [
+    { type: "p", text: "Durante la capacitación de líderes, traduce el resumen de este artículo para los miembros que hablan otra lengua materna." },
   ],
-  "fruit-of-the-spirit-study": [
-    { type: "p", text: "Celebrate visible fruit in membership meeting; honor quiet saints whose gentleness rarely trends online." },
+  "estudio-del-fruto-del-espiritu": [
+    { type: "p", text: "Celebra el fruto visible en la reunión de miembros; honra a los santos discretos cuya mansedumbre rara vez se vuelve tendencia en internet." },
   ],
 };

@@ -1,6 +1,6 @@
 import type { ContentBlock, ProtestantArticle } from "@/data/articleTypes";
 
-/** Typical adult reading speed for informational English (~200–230 wpm). */
+/** Typical adult reading speed for informational Spanish (~200–230 wpm). */
 const WORDS_PER_MINUTE = 215;
 
 export function countWordsInBlocks(blocks: ContentBlock[]): number {

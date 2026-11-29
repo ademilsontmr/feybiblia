@@ -1,6 +1,6 @@
-export const SITE_NAME = "Faith&Bible";
-export const SITE_DOMAIN = "faithandbible.com";
-export const SITE_URL = "https://faithandbible.com";
+export const SITE_NAME = "Fe y Biblia";
+export const SITE_DOMAIN = "feybiblia.com";
+export const SITE_URL = "https://feybiblia.com";
 export const SITE_EMAIL = "smartxdigitalx@gmail.com";
 
 /** True for asset paths like `/favicon.svg` (no trailing slash in canonical URLs). */

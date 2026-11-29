@@ -13,7 +13,7 @@ const root = process.cwd();
 const xml = fs.readFileSync(path.join(root, "public/sitemap.xml"), "utf8");
 const robots = fs.readFileSync(path.join(root, "public/robots.txt"), "utf8");
 
-const locs = new Set([...xml.matchAll(/<loc>https:\/\/faithandbible\.com([^<]+)<\/loc>/g)].map((m) => m[1]));
+const locs = new Set([...xml.matchAll(/<loc>https:\/\/feybiblia\.com([^<]+)<\/loc>/g)].map((m) => m[1]));
 
 const sitemapPath = (p) => {
   if (p === "/") return "/";
@@ -27,38 +27,38 @@ const missingArticles = articlePaths.filter((p) => !locs.has(sitemapPath(p)));
 const staticExpect = [
   "/",
   "/blog",
-  "/bible",
-  "/quiz",
-  "/prayers",
-  "/devotionals",
-  "/bible-study",
-  "/protestantism",
-  "/christian-living",
-  "/terms",
-  "/privacy",
-  "/contact",
-  "/donate",
-  "/about",
-  "/daily-verse",
-  "/random-bible-verse",
-  "/bible-verses",
+  "/biblia",
+  "/test",
+  "/oraciones",
+  "/devocionales",
+  "/estudio-biblico",
+  "/protestantismo",
+  "/vida-cristiana",
+  "/terminos",
+  "/privacidad",
+  "/contacto",
+  "/donar",
+  "/acerca-de",
+  "/versiculo-del-dia",
+  "/versiculo-aleatorio",
+  "/versiculos-biblicos",
 ];
 const missingStatic = staticExpect.filter((p) => !locs.has(sitemapPath(p)));
 
-const noindexShouldOmit = ["/checkout", "/payment-success", "/quiz-results", "/404"];
+const noindexShouldOmit = ["/pago", "/pago-exitoso", "/resultados-del-test", "/404"];
 const wronglyIndexed = noindexShouldOmit.filter((p) => locs.has(p));
 
 let books = 0;
 let chapters = 0;
 for (const book of listBibleBooks()) {
-  const bookPath = `/bible/${book.slug}`;
+  const bookPath = `/biblia/${book.slug}`;
   books++;
   if (!locs.has(sitemapPath(bookPath))) {
     console.error("Missing bible book in sitemap:", bookPath);
   }
   for (let c = 1; c <= book.chapters; c++) {
     chapters++;
-    const chPath = `/bible/${book.slug}/${c}`;
+    const chPath = `/biblia/${book.slug}/${c}`;
     if (!locs.has(sitemapPath(chPath))) {
       console.error("Missing chapter:", chPath);
     }
@@ -89,7 +89,7 @@ const report = {
     wronglyIndexed.length === 0 &&
     headingIssues.length === 0 &&
     keywordNotInSitemap.length === 0 &&
-    robots.includes("Sitemap: https://faithandbible.com/sitemap.xml"),
+    robots.includes("Sitemap: https://feybiblia.com/sitemap.xml"),
   sitemapUrlCount: locs.size,
   articlesInSitemap: articlePaths.length - missingArticles.length,
   articlesTotal: articlePaths.length,

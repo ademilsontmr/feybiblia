@@ -35,7 +35,6 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 import { generateProtestantGuidePDF } from "@/utils/generateCatholicGuidePDF";
-import type { AreaKey } from "@/data/quizResultContent";
 import { Link } from "react-router-dom";
 
 interface ResultScreenProps {
@@ -82,24 +81,24 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
         practices,
         quote: reformerQuote,
       });
-      toast.success("Your growth guide was saved. Check your downloads.");
+      toast.success("Tu guía de crecimiento se guardó. Revisa tus descargas.");
     } catch (error) {
       console.error(error);
-      toast.error("Could not generate PDF. Try again.");
+      toast.error("No se pudo generar el PDF. Inténtalo de nuevo.");
     }
   };
 
   const handleShare = async () => {
-    const text = `I took the Faith&Bible Christian walk quiz and scored ${score}% — ${level.title}. Try it!`;
+    const text = `Hice el test de caminar cristiano de Fe y Biblia y obtuve ${score}% — ${level.title}. ¡Haz la prueba!`;
     if (navigator.share) {
       try {
-        await navigator.share({ title: "Faith&Bible Quiz", text, url: window.location.origin + "/quiz" });
+        await navigator.share({ title: "Test de Fe y Biblia", text, url: window.location.origin + "/test" });
       } catch {
         /* cancelled */
       }
     } else {
       await navigator.clipboard.writeText(text);
-      toast.success("Copied to clipboard.");
+      toast.success("Copiado al portapapeles.");
     }
   };
 
@@ -116,11 +115,11 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
   };
 
   const areas: { key: AreaKey; label: string; icon: typeof Church; score: number }[] = [
-    { key: "worship", label: "Worship & Church", icon: Church, score: areaScores.worship },
-    { key: "prayer", label: "Prayer Life", icon: HandHeart, score: areaScores.prayer },
-    { key: "doctrine", label: "Doctrine & Bible", icon: BookOpen, score: areaScores.doctrine },
-    { key: "habits", label: "Christian Habits", icon: Heart, score: areaScores.habits },
-    { key: "witness", label: "Witness", icon: Star, score: areaScores.witness },
+    { key: "worship", label: "Adoración e iglesia", icon: Church, score: areaScores.worship },
+    { key: "prayer", label: "Vida de oración", icon: HandHeart, score: areaScores.prayer },
+    { key: "doctrine", label: "Doctrina y Biblia", icon: BookOpen, score: areaScores.doctrine },
+    { key: "habits", label: "Hábitos cristianos", icon: Heart, score: areaScores.habits },
+    { key: "witness", label: "Testimonio", icon: Star, score: areaScores.witness },
   ];
 
   return (
@@ -128,7 +127,7 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
       <div className="bg-card rounded-2xl shadow-sacred p-6 md:p-8 border border-border/50 mb-6">
         <div className="text-center mb-8">
           <div className="text-6xl mb-4">{level.emoji}</div>
-          <h2 className="font-display text-xl text-muted-foreground mb-2">Well done, {firstName}!</h2>
+          <h2 className="font-display text-xl text-muted-foreground mb-2">¡Bien hecho, {firstName}!</h2>
           <h3 className="font-display text-2xl md:text-3xl text-primary mb-4">{level.title}</h3>
 
           <div className="relative w-36 h-36 mx-auto mb-6">
@@ -154,7 +153,7 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
             </svg>
             <div className="absolute inset-0 flex flex-col items-center justify-center">
               <span className={`text-4xl font-bold ${getScoreColor()}`}>{score}%</span>
-              <span className="text-sm text-muted-foreground">score</span>
+              <span className="text-sm text-muted-foreground">puntuación</span>
             </div>
           </div>
 
@@ -164,52 +163,52 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
         <div className="grid grid-cols-3 gap-4 mb-6">
           <div className="bg-secondary/50 rounded-xl p-4 text-center">
             <Trophy className="w-6 h-6 text-accent mx-auto mb-2" />
-            <span className="text-sm text-muted-foreground">Level</span>
+            <span className="text-sm text-muted-foreground">Nivel</span>
             <p className="font-semibold text-foreground text-sm">{level.title}</p>
           </div>
           <div className="bg-secondary/50 rounded-xl p-4 text-center">
             <Target className="w-6 h-6 text-primary mx-auto mb-2" />
-            <span className="text-sm text-muted-foreground">Questions</span>
+            <span className="text-sm text-muted-foreground">Preguntas</span>
             <p className="font-semibold text-foreground">30/30</p>
           </div>
           <div className="bg-secondary/50 rounded-xl p-4 text-center">
             <BookOpen className="w-6 h-6 text-accent mx-auto mb-2" />
-            <span className="text-sm text-muted-foreground">Points</span>
+            <span className="text-sm text-muted-foreground">Puntos</span>
             <p className="font-semibold text-foreground">{Math.round(score * 0.9)}/90</p>
           </div>
         </div>
       </div>
 
       <div className="mb-6 rounded-2xl border border-accent/40 bg-card p-5 shadow-sacred md:p-6">
-        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">Included with your results</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">Incluido con tus resultados</p>
         <h3 className="mt-2 font-display text-xl text-primary md:text-2xl">
-          Your Protestant growth guide is waiting at the end of this page
+          Tu guía protestante de crecimiento te espera al final de esta página
         </h3>
         <p className="mt-3 leading-relaxed text-foreground/85">
-          {firstName}, keep reading your scores below. When you reach the bottom, download a personal PDF of at
-          least 15 pages, written from this {score}% result as a {level.title}. It opens the gospel, the Five
-          Solas, Scripture, the church, prayer, holiness, and witness, then gives you a plan for the pillar that
-          needs the most care.
+          {firstName}, sigue leyendo tus puntuaciones abajo. Al llegar al final, descarga un PDF personal de al
+          menos 15 páginas, escrito a partir de este resultado de {score}% como {level.title}. Explica el evangelio, las Cinco
+          Solas, la Escritura, la iglesia, la oración, la santidad y el testimonio, y luego te da un plan para el pilar que
+          más cuidado necesita.
         </p>
         <a
           href="#download-guide"
           className="mt-4 inline-flex text-sm font-semibold text-primary underline underline-offset-4"
         >
-          Go to the PDF download
+          Ir a la descarga del PDF
         </a>
       </div>
 
       <div className="bg-gradient-to-br from-primary/10 via-accent/5 to-primary/10 rounded-2xl p-6 md:p-8 border border-primary/20 mb-6 relative overflow-hidden">
         <Quote className="absolute top-4 right-4 w-16 h-16 text-primary/10" />
         <div className="relative z-10">
-          <SectionHeading icon={Crown} title="Word from church history" subtitle={reformerQuote.santo} />
+          <SectionHeading icon={Crown} title="Una palabra de la historia de la iglesia" subtitle={reformerQuote.santo} />
           <blockquote className="text-xl italic text-foreground mb-4 leading-relaxed">"{reformerQuote.citacao}"</blockquote>
           <p className="text-muted-foreground text-sm bg-background/50 rounded-lg p-3">💡 {reformerQuote.reflexao}</p>
         </div>
       </div>
 
       <div className="bg-card rounded-2xl shadow-sacred p-6 md:p-8 border border-border/50 mb-6">
-        <SectionHeading icon={Target} title="Full diagnosis" subtitle="Your Protestant Christian walk" />
+        <SectionHeading icon={Target} title="Diagnóstico completo" subtitle="Tu caminar cristiano protestante" />
         <div className="space-y-4 mb-8">
           {areas.map((area) => (
             <div key={area.key}>
@@ -233,7 +232,7 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
       </div>
 
       <div className="bg-card rounded-2xl shadow-sacred p-6 md:p-8 border border-border/50 mb-6">
-        <SectionHeading icon={Shield} title="Reformer to learn from" subtitle="Model for your weakest area" />
+        <SectionHeading icon={Shield} title="Un reformador de quien aprender" subtitle="Modelo para tu área más débil" />
         <div className="bg-gradient-to-r from-primary/10 to-accent/10 rounded-xl p-6 text-center mb-4">
           <Users className="w-10 h-10 text-accent mx-auto mb-4" />
           <h4 className="font-display text-2xl text-primary mb-1">{mentor.nome}</h4>
@@ -242,28 +241,28 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
         <div className="bg-secondary/30 rounded-xl p-4">
           <h5 className="font-semibold text-foreground mb-2 flex items-center gap-2">
             <Cross className="w-4 h-4 text-primary" />
-            Prayer
+            Oración
           </h5>
           <p className="text-muted-foreground italic leading-relaxed">{mentor.oracao}</p>
         </div>
       </div>
 
       <div className="bg-card rounded-2xl shadow-sacred p-6 md:p-8 border border-border/50 mb-6">
-        <SectionHeading icon={Flame} title="Virtues to grow" subtitle="Focus for spiritual growth" />
+        <SectionHeading icon={Flame} title="Virtudes para cultivar" subtitle="Enfoque para tu crecimiento espiritual" />
         <VirtueGrid virtues={virtues} />
       </div>
 
       <div className="bg-card rounded-2xl shadow-sacred p-6 md:p-8 border border-border/50 mb-6">
         <SectionHeading
           icon={Calendar}
-          title={`7-day plan for ${firstName}`}
-          subtitle="Personal challenge rooted in Scripture"
+          title={`Plan de 7 días para ${firstName}`}
+          subtitle="Un desafío personal arraigado en la Escritura"
         />
         <div className="space-y-3">
           {sevenDayPlan.map((day, index) => (
             <div key={index} className="flex items-center gap-4 bg-secondary/30 rounded-xl p-4">
               <div className="w-16 h-16 rounded-xl bg-primary/10 flex flex-col items-center justify-center shrink-0">
-                <span className="text-xs text-muted-foreground uppercase">Day</span>
+                <span className="text-xs text-muted-foreground uppercase">Día</span>
                 <span className="text-2xl font-bold text-primary">{index + 1}</span>
               </div>
               <div className="flex-1">
@@ -281,11 +280,11 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
       <VerseBlock verse={verse} />
 
       <div className="bg-card rounded-2xl shadow-sacred p-6 md:p-8 border border-border/50 mb-6">
-        <SectionHeading icon={Star} title="Your level" subtitle="Where you are on the journey" />
+        <SectionHeading icon={Star} title="Tu nivel" subtitle="Dónde estás en el camino" />
         <div className="bg-gradient-to-r from-primary/10 to-accent/10 rounded-xl p-6 mb-6 text-center">
           <span className="text-5xl mb-3 block">{level.emoji}</span>
           <h4 className="font-display text-2xl text-primary mb-2">{level.title}</h4>
-          <p className="text-muted-foreground">{firstName}, your current level:</p>
+          <p className="text-muted-foreground">{firstName}, tu nivel actual:</p>
         </div>
         <div className="space-y-2 mb-6">
           {resultLevels.map((lvl) => (
@@ -312,19 +311,19 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
         <div className="relative z-10">
           <div className="text-center">
             <Download className="w-8 h-8 mx-auto mb-4" />
-            <h4 className="font-display text-2xl mb-2">Your Protestant growth guide (PDF)</h4>
+            <h4 className="font-display text-2xl mb-2">Tu guía protestante de crecimiento (PDF)</h4>
             <p className="text-primary-foreground/85 mb-6 max-w-xl mx-auto">
-              At least 15 pages, written for {firstName} from this quiz: the gospel, the Five Solas, and a plan
-              aimed at the pillar that needs the most care.
+              Al menos 15 páginas, escritas para {firstName} a partir de este test: el evangelio, las Cinco Solas y un plan
+              enfocado en el pilar que más cuidado necesita.
             </p>
           </div>
           <ul className="mx-auto mb-6 grid max-w-xl gap-2 text-sm text-primary-foreground/90 sm:grid-cols-2">
-            <li>Your five pillar scores, explained</li>
-            <li>Justification, grace, and faith</li>
-            <li>How Protestants read the Bible</li>
-            <li>Church, baptism, and the Supper</li>
-            <li>Prayer, holiness, and witness</li>
-            <li>Your reformer, plus 7 and 30 days</li>
+            <li>Tus puntuaciones en los cinco pilares, explicadas</li>
+            <li>Justificación, gracia y fe</li>
+            <li>Cómo leen la Biblia los protestantes</li>
+            <li>La iglesia, el bautismo y la Santa Cena</li>
+            <li>Oración, santidad y testimonio</li>
+            <li>Tu reformador, más planes de 7 y 30 días</li>
           </ul>
           <div className="text-center">
             <Button
@@ -332,7 +331,7 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
               className="h-12 px-10 bg-white text-primary hover:bg-white/90 font-semibold"
             >
               <Download className="w-5 h-5 mr-2" />
-              Download PDF
+              Descargar PDF
             </Button>
           </div>
         </div>
@@ -341,21 +340,21 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
       <div className="flex flex-col sm:flex-row gap-3 mb-6">
         <Button onClick={handleShare} variant="outline" className="flex-1 h-12">
           <Share2 className="w-4 h-4 mr-2" />
-          Share result
+          Compartir resultado
         </Button>
         <Button onClick={onRestart} variant="outline" className="flex-1 h-12">
           <RotateCcw className="w-4 h-4 mr-2" />
-          Retake quiz
+          Repetir el test
         </Button>
       </div>
 
       <div className="bg-primary text-primary-foreground rounded-2xl p-6 text-center">
-        <h4 className="font-display text-xl mb-2">Keep growing, {firstName}</h4>
+        <h4 className="font-display text-xl mb-2">Sigue creciendo, {firstName}</h4>
         <p className="text-primary-foreground/80 text-sm mb-4">
-          Explore Bible study, prayers, and devotionals on Faith&amp;Bible.
+          Explora estudios bíblicos, oraciones y devocionales en Fe y Biblia.
         </p>
         <Button asChild variant="secondary" className="bg-accent text-accent-foreground hover:bg-accent/90">
-          <Link to="/bible">Explore Holy Bible</Link>
+          <Link to="/biblia">Explorar la Santa Biblia</Link>
         </Button>
       </div>
     </div>
@@ -428,7 +427,7 @@ function VirtueGrid({ virtues }: { virtues: { nome: string; descricao: string }[
 function VerseBlock({ verse }: { verse: { texto: string; referencia: string } }) {
   return (
     <div className="bg-gradient-to-r from-accent/20 to-primary/20 rounded-2xl p-6 md:p-8 border border-accent/30 mb-6">
-      <SectionHeading icon={Scroll} title="God's Word for you" subtitle="Meditate this week" />
+      <SectionHeading icon={Scroll} title="La Palabra de Dios para ti" subtitle="Medita en ella esta semana" />
       <div className="bg-background/50 rounded-xl p-6 text-center">
         <Cross className="w-10 h-10 text-primary mx-auto mb-4" />
         <blockquote className="text-xl italic text-foreground mb-3 leading-relaxed">"{verse.texto}"</blockquote>
@@ -449,10 +448,10 @@ function GuideSection({
 }) {
   return (
     <div className="bg-card rounded-2xl shadow-sacred p-6 md:p-8 border border-border/50 mb-6">
-      <SectionHeading icon={BookOpen} title={`Guide for ${firstName}`} subtitle="Personal next steps" />
+      <SectionHeading icon={BookOpen} title={`Guía para ${firstName}`} subtitle="Tus próximos pasos" />
       <h4 className="font-semibold text-foreground mb-4 flex items-center gap-2">
         <Sparkles className="w-5 h-5 text-accent" />
-        Recommendations
+        Recomendaciones
       </h4>
       <ul className="space-y-3 mb-8">
         {recomendacoes.map((rec, index) => (
@@ -466,7 +465,7 @@ function GuideSection({
       </ul>
       <h4 className="font-semibold text-foreground mb-4 flex items-center gap-2">
         <Cross className="w-5 h-5 text-primary" />
-        Spiritual practices for your level
+        Prácticas espirituales para tu nivel
       </h4>
       <div className="grid md:grid-cols-2 gap-3">
         {practices.map((item) => (

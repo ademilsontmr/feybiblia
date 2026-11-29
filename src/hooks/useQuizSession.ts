@@ -30,7 +30,7 @@ export function useQuizSession() {
       return newSession;
     } catch (err) {
       console.error("Error creating session:", err);
-      setError("Could not start quiz session.");
+      setError("No se pudo iniciar la sesión del test.");
       return null;
     } finally {
       setLoading(false);

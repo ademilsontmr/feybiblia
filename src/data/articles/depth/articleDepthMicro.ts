@@ -2,166 +2,166 @@ import type { ContentBlock } from "../../articleTypes";
 
 /** Short unique addenda to push sub-600 articles over the editorial threshold. */
 export const ARTICLE_DEPTH_MICRO: Record<string, ContentBlock[]> = {
-  "bible-verses-about-strength": [
+  "versiculos-biblicos-sobre-la-fortaleza": [
     {
       type: "p",
-      text: "Share this article with a veteran or first responder in your church—they often receive shallow thanks without biblical strength language that honors limping faith.",
+      text: "Comparte este artículo con un veterano o un rescatista de tu iglesia: a menudo reciben agradecimientos superficiales sin un lenguaje bíblico de fortaleza que honre la fe que cojea.",
     },
   ],
-  "prayer-for-family-unity": [
+  "oracion-por-la-unidad-familiar": [
     {
       type: "p",
-      text: "Schedule quarterly family meetings with opener prayer and written agenda so spiritual unity includes logistics, not only feelings.",
+      text: "Programa reuniones familiares cada trimestre, con una oración de apertura y una agenda escrita, para que la unidad espiritual incluya también la logística y no solo los sentimientos.",
     },
   ],
-  "prayer-of-gratitude-and-thanksgiving": [
+  "oracion-de-gratitud-y-accion-de-gracias": [
     {
       type: "p",
-      text: "Keep a running gratitude list on the refrigerator so children see Protestant thankfulness as daily habit, not holiday performance.",
+      text: "Mantén una lista de gratitud a la vista en el refrigerador para que los niños vean la gratitud cristiana como un hábito diario y no como una actuación de días festivos.",
     },
   ],
-  "prayers-to-strengthen-faith": [
+  "oraciones-para-fortalecer-la-fe": [
     {
       type: "p",
-      text: "Ask your pastor which doctrinal book matches your doubt; reading with prayer beats anonymous forums that profit from outrage.",
+      text: "Pregúntale a tu pastor qué libro doctrinal responde a tu duda; leer con oración vale más que los foros anónimos que se alimentan de la indignación.",
     },
   ],
-  "prayer-for-anxiety-and-peace": [
+  "oracion-para-la-ansiedad-y-la-paz": [
     {
       type: "p",
-      text: "Church nurseries can post Philippians 4 near rocking chairs as reminder to volunteers that anxious parents need tangible peace, not platitudes.",
+      text: "Las salas cuna de la iglesia pueden colocar Filipenses 4 junto a las mecedoras para recordar a los voluntarios que los padres ansiosos necesitan una paz tangible, no frases hechas.",
     },
   ],
-  "morning-prayer-to-start-the-day": [
+  "oracion-de-la-manana-para-empezar-el-dia": [
     {
       type: "p",
-      text: "Lay leaders pray the same short litany before elder meetings so business sessions begin under Christ, not Robert's Rules alone.",
+      text: "Los líderes laicos oran la misma letanía breve antes de las reuniones de ancianos, para que las sesiones administrativas comiencen bajo Cristo y no solo bajo el reglamento parlamentario.",
     },
   ],
-  "daily-reflection-messages-scripture": [
+  "reflexiones-diarias-de-la-biblia": [
     {
       type: "p",
-      text: "Photograph journal pages quarterly; image backup preserves insight when notebooks travel or flood.",
+      text: "Fotografía las páginas de tu diario cada trimestre; una copia en imagen conserva lo aprendido si el cuaderno se pierde de viaje o se moja.",
     },
   ],
-  "weekly-biblical-messages-for-life": [
+  "mensajes-biblicos-semanales-para-la-vida": [
     {
       type: "p",
-      text: "Publish weekly theme in church newsletter so absent members continue meditation and arrive prepared for discussion.",
+      text: "Publica el tema semanal en el boletín de la iglesia para que los miembros ausentes sigan meditando y lleguen preparados a la conversación.",
     },
   ],
-  "90-day-new-testament-devotional": [
+  "devocional-nuevo-testamento-90-dias": [
     {
       type: "p",
-      text: "Pair reading with Acts map handout so geography cements memory better than chapter numbers alone.",
+      text: "Acompaña la lectura con un mapa impreso de Hechos; la geografía fija la memoria mejor que los números de capítulo por sí solos.",
     },
   ],
-  "daily-bible-verse-habit": [
+  "habito-de-versiculo-diario": [
     {
       type: "p",
-      text: "Seniors without smartphones post printed verse on bathroom mirror; technology is optional, Scripture exposure is not.",
+      text: "Los adultos mayores sin teléfono inteligente pueden pegar un versículo impreso en el espejo del baño; la tecnología es opcional, la exposición a la Escritura no.",
     },
   ],
-  "one-year-bible-reading-plan": [
+  "plan-de-lectura-biblica-en-un-ano": [
     {
       type: "p",
-      text: "Midyear review Sunday lets congregation confess neglect without shame and restart together, embodying grace over streak pride.",
+      text: "Un domingo de repaso a mitad de año permite a la congregación confesar el descuido sin vergüenza y volver a empezar juntos, encarnando la gracia por encima del orgullo de las rachas.",
     },
   ],
-  "evening-devotional-reflection": [
+  "devocional-de-la-noche": [
     {
       type: "p",
-      text: "Campers recite even one psalm stanza around fire before tents zip; wilderness still preaches when Wi-Fi is absent.",
+      text: "En un campamento, reciten aunque sea una estrofa de un salmo junto a la fogata antes de cerrar las carpas; la naturaleza sigue predicando cuando no hay wifi.",
     },
   ],
-  "how-to-study-bible-by-book": [
+  "como-estudiar-la-biblia-por-libros": [
     {
       type: "p",
-      text: "Record yourself teaching the book outline and send to missions partner overseas—teaching deepens your grasp while serving the body.",
+      text: "Grábate enseñando el bosquejo del libro y envíaselo a un misionero aliado en otro país: enseñar profundiza tu comprensión mientras sirves al cuerpo.",
     },
   ],
-  "chapter-by-chapter-bible-study-method": [
+  "metodo-de-estudio-biblico-capitulo-por-capitulo": [
     {
       type: "p",
-      text: "Label journal spine with book name and year finished; future you will thank the habit when counseling others through same book.",
+      text: "Rotula el lomo de tu diario con el nombre del libro y el año en que lo terminaste; tu yo futuro agradecerá el hábito cuando acompañe a otros por ese mismo libro.",
     },
   ],
-  "major-bible-characters-study-guide": [
+  "guia-de-personajes-biblicos": [
     {
       type: "p",
-      text: "Invite shut-ins to suggest character next series; their wisdom often picks Deborah when curricula default to obvious males only.",
+      text: "Invita a los hermanos que no pueden salir de casa a sugerir el personaje de la próxima serie; su sabiduría a menudo elige a Débora cuando los materiales solo proponen a los varones más obvios.",
     },
   ],
-  "how-to-study-a-bible-passage": [
+  "como-estudiar-un-pasaje-biblico": [
     {
       type: "p",
-      text: "Email completed observation notes to accountability partner monthly; external eyes catch blind spots in interpretation swiftly.",
+      text: "Envía cada mes tus notas de observación a un compañero de rendición de cuentas; otros ojos detectan pronto los puntos ciegos de la interpretación.",
     },
   ],
-  "topical-bible-study-themes": [
+  "estudio-biblico-por-temas": [
     {
       type: "p",
-      text: "Close topical series with communion if Lord's Supper texts appeared—worship seals study in gospel sign, not notebook only.",
+      text: "Cierra la serie temática con la Santa Cena si aparecieron textos sobre la Cena del Señor: la adoración sella el estudio con una señal del evangelio, no solo con un cuaderno.",
     },
   ],
-  "book-of-john-study-guide": [
+  "estudio-del-evangelio-de-juan": [
     {
       type: "p",
-      text: "Baptism candidates read John with mentor before class; narrative Christology prepares questions better than abstract lectures alone.",
+      text: "Los candidatos al bautismo leen Juan con un mentor antes de la clase; la cristología narrativa prepara mejores preguntas que las conferencias abstractas por sí solas.",
     },
   ],
-  "what-is-sola-scriptura": [
+  "que-es-sola-scriptura": [
     {
       type: "p",
-      text: "Session on sola Scriptura belongs in membership class slide deck with real examples of tradition corrected by text.",
+      text: "Una sesión sobre Sola Scriptura merece un lugar en las diapositivas de la clase de membresía, con ejemplos reales de tradiciones corregidas por el texto.",
     },
   ],
-  "fruit-of-the-spirit-study": [
+  "estudio-del-fruto-del-espiritu": [
     {
       type: "p",
-      text: "Deacons visit nursing homes exhibiting gentleness fruit; members see sanctification modeled outside Sunday hour.",
+      text: "Los diáconos visitan asilos mostrando el fruto de la mansedumbre; los miembros ven la santificación modelada fuera de la hora del domingo.",
     },
   ],
-  "core-protestant-doctrines": [
+  "doctrinas-protestantes-fundamentales": [
     {
       type: "p",
-      text: "Doctrine class ends each night rehearsing Apostles' Creed aloud so Protestant orthodoxy lives in voice, not binder.",
+      text: "La clase de doctrina termina cada noche recitando en voz alta el Credo de los Apóstoles, para que la ortodoxia protestante viva en la voz y no solo en la carpeta.",
     },
   ],
-  "key-reformation-leaders-beyond-luther": [
+  "lideres-de-la-reforma-ademas-de-lutero": [
     {
       type: "p",
-      text: "Biography pairings with primary source quotes beat hagiography films; assign one letter from Calvin or Knox per week.",
+      text: "Combinar biografías con citas de fuentes primarias supera a las películas hagiográficas; asigna una carta de Calvino o de Knox por semana.",
     },
   ],
-  "psalm-121-meaning": [
+  "salmo-121-significado": [
     {
       type: "p",
-      text: "Missionary sending liturgy may include responsive reading of 121 before commissioning prayer—congregation participates in sending theology.",
+      text: "La liturgia de envío misionero puede incluir la lectura responsiva del Salmo 121 antes de la oración de comisión: la congregación participa en la teología del envío.",
     },
   ],
-  "bible-verses-about-gods-promises": [
+  "versiculos-biblicos-sobre-las-promesas-de-dios": [
     {
       type: "p",
-      text: "Premarital counseling can trace promise texts with couples planning covenant, not consumer wedding aesthetics alone.",
+      text: "La consejería prematrimonial puede recorrer los textos de promesa con parejas que planean un pacto, no solo la estética de una boda de consumo.",
     },
   ],
-  "bible-verses-about-hope": [
+  "versiculos-biblicos-sobre-la-esperanza": [
     {
       type: "p",
-      text: "Hospice volunteers carry hope cards drawn from this guide; dying saints need eschatological hope beyond pain management vocabulary.",
+      text: "Los voluntarios de cuidados paliativos llevan tarjetas de esperanza tomadas de esta guía; los santos que están muriendo necesitan una esperanza eterna más allá del vocabulario del manejo del dolor.",
     },
   ],
-  "prayer-for-finances": [
+  "oracion-por-las-finanzas": [
     {
       type: "p",
-      text: "Church benevolence teams pray before distributing funds so mercy remains worship, not bureaucracy only.",
+      text: "Los equipos de benevolencia de la iglesia oran antes de repartir fondos, para que la misericordia siga siendo adoración y no mera burocracia.",
     },
   ],
-  "armor-of-god-ephesians-6": [
+  "armadura-de-dios-efesios-6": [
     {
       type: "p",
-      text: "Sunday school can craft cardboard armor while teachers explain each piece—the tactile lesson sticks with tactile learners decades later.",
+      text: "La escuela dominical puede fabricar una armadura de cartón mientras los maestros explican cada pieza: la lección táctil se queda grabada en los niños que aprenden con las manos por décadas.",
     },
   ],
 };

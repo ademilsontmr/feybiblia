@@ -40,12 +40,21 @@ function checkFile(routePath, minTextLen) {
     const count = html.split(tag).length - 1;
     if (count !== 1) return { routePath, ok: false, issue: `duplicate_or_missing:${tag}:${count}` };
   }
+  if (!/<html lang="es"/.test(html)) {
+    return { routePath, ok: false, issue: "lang_not_es" };
+  }
+  if (/World English Bible/.test(rootChunk)) {
+    return { routePath, ok: false, issue: "mentions_world_english_bible" };
+  }
+  if (/^\/biblia\/[^/]+\/\d+$/.test(routePath) && !/Reina-Valera 1909|RV1909/.test(html)) {
+    return { routePath, ok: false, issue: "chapter_missing_rv1909_label" };
+  }
   return { routePath, ok: true, textLen: text.length };
 }
 
 /** 404.html and client-only routes must be the empty SPA shell, never the prerendered home. */
 function checkShells() {
-  const files = ["404.html", "checkout/index.html", "payment-success/index.html", "quiz-results/index.html"];
+  const files = ["404.html", "pago/index.html", "pago-exitoso/index.html", "resultados-del-test/index.html"];
   return files.map((rel) => {
     const fp = path.join(dist, rel);
     if (!fs.existsSync(fp)) return { routePath: rel, ok: false, issue: "missing_file" };
@@ -57,30 +66,30 @@ function checkShells() {
 
 const samples = [
   ...PROTESTANT_ARTICLES.slice(0, 3).map(articlePath),
-  articlePath(PROTESTANT_ARTICLES.find((a) => a.slug === "seventh-day-adventist-tradition")),
-  articlePath(PROTESTANT_ARTICLES.find((a) => a.slug === "main-protestant-denominations-explained")),
+  articlePath(PROTESTANT_ARTICLES.find((a) => a.slug === "iglesia-adventista-del-septimo-dia")),
+  articlePath(PROTESTANT_ARTICLES.find((a) => a.slug === "principales-denominaciones-protestantes")),
   ...PILLARS.map((p) => p.path),
-  "/daily-verse",
-  "/random-bible-verse",
-  "/bible-verses",
+  "/versiculo-del-dia",
+  "/versiculo-aleatorio",
+  "/versiculos-biblicos",
   "/",
   "/blog",
-  "/about",
-  "/terms",
-  "/privacy",
-  "/contact",
-  "/donate",
-  "/bible/genesis",
-  "/bible/revelation",
-  "/bible/genesis/1",
-  "/bible/john/3",
-  "/bible/revelation/22",
+  "/acerca-de",
+  "/terminos",
+  "/privacidad",
+  "/contacto",
+  "/donar",
+  "/biblia/genesis",
+  "/biblia/apocalipsis",
+  "/biblia/genesis/1",
+  "/biblia/juan/3",
+  "/biblia/apocalipsis/22",
 ];
 
 const missing = [];
 for (const route of samples) {
   if (!route) continue;
-  const min = route.startsWith("/bible/") && route.split("/").length > 3 ? 80 : 200;
+  const min = route.startsWith("/biblia/") && route.split("/").length > 3 ? 80 : 200;
   const r = checkFile(route, min);
   if (!r.ok) missing.push(r);
 }

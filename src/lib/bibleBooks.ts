@@ -13,7 +13,7 @@ export function listBibleBooks(): BibleBookMeta[] {
 }
 
 export function testamentLabel(testament: BibleBookMeta["testament"]): string {
-  return testament === "old" ? "Old Testament" : "New Testament";
+  return testament === "old" ? "Antiguo Testamento" : "Nuevo Testamento";
 }
 
 export function totalBibleChapters(): number {

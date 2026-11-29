@@ -27,29 +27,29 @@ export function getDiagnostico(area: AreaKey, percent: number, userName: string)
 
   const copy: Record<AreaKey, Record<string, string>> = {
     worship: {
-      high: `${firstName}, worship and church life are central for you. Keep prioritizing the gathering of believers and active participation.`,
-      medium: `${firstName}, you attend church but could go deeper—arrive ready to worship, join a group, and serve where you can.`,
-      low: `${firstName}, Hebrews 10:25 urges us not to neglect meeting together. Choose one church and commit to Sundays this month.`,
+      high: `${firstName}, la adoración y la vida de iglesia son centrales para ti. Sigue dando prioridad a la reunión de los creyentes y a la participación activa.`,
+      medium: `${firstName}, asistes a la iglesia pero podrías profundizar más: llega con disposición de adorar, únete a un grupo y sirve donde puedas.`,
+      low: `${firstName}, Hebreos 10:25 nos exhorta a no dejar de congregarnos. Elige una iglesia y comprométete con los domingos este mes.`,
     },
     prayer: {
-      high: `${firstName}, you maintain a strong prayer life. Stay consistent and teach others to pray Scripture.`,
-      medium: `${firstName}, set a fixed daily quiet time—even 10 minutes with the Bible and the Lord's Prayer.`,
-      low: `${firstName}, start small: one Psalm in the morning and thanksgiving at night. "Pray without ceasing" (1 Thess. 5:17).`,
+      high: `${firstName}, mantienes una vida de oración sólida. Sé constante y enseña a otros a orar con la Escritura.`,
+      medium: `${firstName}, fija un tiempo devocional diario, aunque sean 10 minutos con la Biblia y el Padre Nuestro.`,
+      low: `${firstName}, comienza poco a poco: un salmo por la mañana y acción de gracias por la noche. "Orad sin cesar" (1 Tesalonicenses 5:17).`,
     },
     doctrine: {
-      high: `${firstName}, you know the gospel and build on Scripture. Keep studying book by book.`,
-      medium: `${firstName}, read Romans or a gospel with a study guide. Memorize one verse about grace each week.`,
-      low: `${firstName}, faith grows by hearing God's Word (Rom. 10:17). Start our Sola Scriptura article and read John.`,
+      high: `${firstName}, conoces el evangelio y edificas sobre la Escritura. Sigue estudiando libro por libro.`,
+      medium: `${firstName}, lee Romanos o uno de los Evangelios con una guía de estudio. Memoriza un versículo sobre la gracia cada semana.`,
+      low: `${firstName}, la fe crece al oír la Palabra de Dios (Romanos 10:17). Empieza con nuestro artículo sobre Sola Scriptura y lee el Evangelio de Juan.`,
     },
     habits: {
-      high: `${firstName}, your daily habits reflect Christ. Guard sabbath rest, generosity, and holiness.`,
-      medium: `${firstName}, pick one habit—giving, forgiveness, or rest on Sunday—and practice it intentionally for 30 days.`,
-      low: `${firstName}, ask the Spirit for help to flee sin. Confess quickly and find an accountability partner.`,
+      high: `${firstName}, tus hábitos diarios reflejan a Cristo. Cuida el descanso del día del Señor, la generosidad y la santidad.`,
+      medium: `${firstName}, elige un hábito (ofrendar, perdonar o descansar el domingo) y practícalo con intención durante 30 días.`,
+      low: `${firstName}, pídele al Espíritu ayuda para huir del pecado. Confiesa pronto y busca a alguien que te acompañe y te pida cuentas.`,
     },
     witness: {
-      high: `${firstName}, you live as salt and light. Keep evangelizing with grace and truth.`,
-      medium: `${firstName}, invite one person to church or share how Jesus changed you in a natural conversation.`,
-      low: `${firstName}, witness starts at home. Live the gospel openly and pray for one lost friend by name.`,
+      high: `${firstName}, vives como sal y luz. Sigue evangelizando con gracia y verdad.`,
+      medium: `${firstName}, invita a una persona a la iglesia o cuenta en una conversación natural cómo Jesús te cambió.`,
+      low: `${firstName}, el testimonio comienza en casa. Vive el evangelio abiertamente y ora por un amigo que no conoce a Cristo, por su nombre.`,
     },
   };
 
@@ -59,29 +59,29 @@ export function getDiagnostico(area: AreaKey, percent: number, userName: string)
 export function getRecomendacoes(areaScores: AreaScores): string[] {
   const list: string[] = [];
   if (areaScores.worship < 60) {
-    list.push("Commit to weekly Sunday worship and one midweek gathering.");
-    list.push("Read https://faithandbible.com/bible/how-to-read-the-bible-for-beginners/");
+    list.push("Comprométete con el culto dominical cada semana y con una reunión entre semana.");
+    list.push("Read https://feybiblia.com/biblia/como-leer-la-biblia-para-principiantes/");
   }
   if (areaScores.prayer < 60) {
-    list.push("Block 10 minutes daily for Bible reading and prayer.");
-    list.push("Practice the Lord's Prayer slowly each morning.");
+    list.push("Aparta 10 minutos diarios para la lectura bíblica y la oración.");
+    list.push("Ora el Padre Nuestro despacio cada mañana.");
   }
   if (areaScores.doctrine < 60) {
-    list.push("Study the Five Solas and the gospel in Romans 3–5.");
-    list.push("Use a Protestant study Bible or trusted commentary.");
+    list.push("Estudia las Cinco Solas y el evangelio en Romanos 3–5.");
+    list.push("Usa una Biblia de estudio protestante o un comentario confiable.");
   }
   if (areaScores.habits < 60) {
-    list.push("Practice generous giving and keep the Lord's Day for rest and worship.");
-    list.push("Confess sin to God promptly and pursue holiness in one area.");
+    list.push("Ofrenda con generosidad y guarda el día del Señor para el descanso y la adoración.");
+    list.push("Confiesa tu pecado a Dios sin demora y busca la santidad en un área concreta.");
   }
   if (areaScores.witness < 60) {
-    list.push("Pray for three people who need Christ and look for one invite to church.");
-    list.push("Share a Bible verse on social media with brief testimony.");
+    list.push("Ora por tres personas que necesitan a Cristo y busca la ocasión de invitar a una a la iglesia.");
+    list.push("Comparte un versículo bíblico en redes sociales con un breve testimonio.");
   }
   if (list.length === 0) {
-    list.push("Mentor a newer believer in Scripture reading.");
-    list.push("Take a Bible book challenge (e.g., Gospel of John in two weeks).");
-    list.push("Lead family devotions once a week.");
+    list.push("Acompaña a un creyente nuevo en la lectura de la Escritura.");
+    list.push("Haz un reto de lectura de un libro bíblico (por ejemplo, el Evangelio de Juan en dos semanas).");
+    list.push("Dirige un devocional familiar una vez por semana.");
   }
   return list.slice(0, 5);
 }
@@ -89,57 +89,57 @@ export function getRecomendacoes(areaScores: AreaScores): string[] {
 export function getSuggestedPractices(score: number): string[] {
   if (score >= 75) {
     return [
-      "Lectio-style Bible meditation daily",
-      "Intercessory prayer list",
-      "Memorize Romans 8 or Psalm 23",
-      "Fasting monthly with prayer",
-      "Teach in small group",
+      "Meditación bíblica diaria al estilo lectio",
+      "Lista de oración intercesora",
+      "Memorizar Romanos 8 o el Salmo 23",
+      "Ayuno mensual con oración",
+      "Enseñar en un grupo pequeño",
     ];
   }
   if (score >= 50) {
     return [
-      "Morning Lord's Prayer",
-      "One chapter Bible reading daily",
-      "Gratitude journal",
-      "Worship playlist + Scripture",
-      "Serve one hour at church monthly",
+      "El Padre Nuestro por la mañana",
+      "Leer un capítulo de la Biblia al día",
+      "Diario de gratitud",
+      "Lista de alabanza + Escritura",
+      "Servir una hora al mes en la iglesia",
     ];
   }
   return [
-    "Lord's Prayer morning and night",
-    "Pray before meals",
-    "Read one Psalm per day",
-    "Attend Sunday service",
-    "Listen to one sermon podcast weekly",
+    "El Padre Nuestro mañana y noche",
+    "Orar antes de las comidas",
+    "Leer un salmo al día",
+    "Asistir al culto dominical",
+    "Escuchar un pódcast de sermones cada semana",
   ];
 }
 
 export function getReformerQuote(score: number) {
   if (score >= 75) {
     return {
-      citacao: "The Bible is the cradle wherein Christ is laid.",
-      santo: "Martin Luther",
-      reflexao: "Keep Christ at the center of every page you read.",
+      citacao: "La Biblia es el pesebre en el que yace Cristo.",
+      santo: "Martín Lutero",
+      reflexao: "Mantén a Cristo en el centro de cada página que leas.",
     };
   }
   if (score >= 60) {
     return {
-      citacao: "Faith is a living, daring confidence in God's grace.",
-      santo: "Martin Luther",
-      reflexao: "Growth is gradual—God finishes what He starts in you.",
+      citacao: "La fe es una confianza viva y audaz en la gracia de Dios.",
+      santo: "Martín Lutero",
+      reflexao: "El crecimiento es gradual: Dios termina lo que comienza en ti.",
     };
   }
   if (score >= 40) {
     return {
-      citacao: "We are saved by faith alone, but the faith that saves is never alone.",
-      santo: "Martin Luther",
-      reflexao: "Small obedient steps honor God.",
+      citacao: "Somos salvos solo por la fe, pero la fe que salva nunca está sola.",
+      santo: "Martín Lutero",
+      reflexao: "Los pequeños pasos de obediencia honran a Dios.",
     };
   }
   return {
-    citacao: "For by grace you have been saved through faith.",
-    santo: "Ephesians 2:8",
-    reflexao: "Come to Christ as you are; He transforms His people.",
+    citacao: "Porque por gracia sois salvos por la fe.",
+    santo: "Efesios 2:8",
+    reflexao: "Ven a Cristo tal como eres; Él transforma a su pueblo.",
   };
 }
 
@@ -147,24 +147,24 @@ export function getPersonalizedVerse(areaScores: AreaScores) {
   const weakest = Object.entries(areaScores).reduce((a, b) => (a[1] < b[1] ? a : b))[0] as AreaKey;
   const verses: Record<AreaKey, { texto: string; referencia: string }> = {
     worship: {
-      texto: "Let us consider how to stir up one another to love and good works.",
-      referencia: "Hebrews 10:24 (ESV)",
+      texto: "Y considerémonos los unos a los otros para provocarnos al amor y a las buenas obras.",
+      referencia: "Hebreos 10:24 (RV1909)",
     },
     prayer: {
-      texto: "Ask, and it will be given to you; seek, and you will find.",
-      referencia: "Matthew 7:7 (ESV)",
+      texto: "Pedid, y se os dará; buscad, y hallaréis; llamad, y se os abrirá.",
+      referencia: "Mateo 7:7 (RV1909)",
     },
     doctrine: {
-      texto: "All Scripture is breathed out by God and profitable for teaching.",
-      referencia: "2 Timothy 3:16 (ESV)",
+      texto: "Toda Escritura es inspirada divinamente y útil para enseñar.",
+      referencia: "2 Timoteo 3:16 (RV1909)",
     },
     habits: {
-      texto: "Put on the new self, created after the likeness of God in true righteousness.",
-      referencia: "Ephesians 4:24 (ESV)",
+      texto: "Y vestir el nuevo hombre que es criado conforme a Dios en justicia y en santidad de verdad.",
+      referencia: "Efesios 4:24 (RV1909)",
     },
     witness: {
-      texto: "You are the light of the world. A city set on a hill cannot be hidden.",
-      referencia: "Matthew 5:14 (ESV)",
+      texto: "Vosotros sois la luz del mundo: una ciudad asentada sobre un monte no se puede esconder.",
+      referencia: "Mateo 5:14 (RV1909)",
     },
   };
   return verses[weakest];
@@ -174,49 +174,49 @@ export function getSevenDayPlan(areaScores: AreaScores) {
   const weakest = Object.entries(areaScores).reduce((a, b) => (a[1] < b[1] ? a : b))[0] as AreaKey;
   const plans: Record<AreaKey, Array<{ dia: string; acao: string; tempo: string }>> = {
     worship: [
-      { dia: "Sunday", acao: "Attend worship prepared to sing and listen", tempo: "1h" },
-      { dia: "Monday", acao: "Read one chapter of the Bible", tempo: "15min" },
-      { dia: "Tuesday", acao: "Message someone from church to encourage them", tempo: "5min" },
-      { dia: "Wednesday", acao: "Join or plan to visit a small group", tempo: "30min" },
-      { dia: "Thursday", acao: "Listen to last Sunday's sermon again", tempo: "25min" },
-      { dia: "Friday", acao: "Pray for your pastors and volunteers", tempo: "10min" },
-      { dia: "Saturday", acao: "Rest and preview tomorrow's Scripture reading", tempo: "15min" },
+      { dia: "Domingo", acao: "Asiste al culto con disposición para cantar y escuchar", tempo: "1h" },
+      { dia: "Lunes", acao: "Lee un capítulo de la Biblia", tempo: "15min" },
+      { dia: "Martes", acao: "Escríbele a alguien de la iglesia para animarlo", tempo: "5min" },
+      { dia: "Miércoles", acao: "Únete a un grupo pequeño o planea visitarlo", tempo: "30min" },
+      { dia: "Jueves", acao: "Vuelve a escuchar el sermón del domingo pasado", tempo: "25min" },
+      { dia: "Viernes", acao: "Ora por tus pastores y voluntarios", tempo: "10min" },
+      { dia: "Sábado", acao: "Descansa y lee de antemano la Escritura de mañana", tempo: "15min" },
     ],
     prayer: [
-      { dia: "Sunday", acao: "Pray before and after the service", tempo: "10min" },
-      { dia: "Monday", acao: "Morning quiet time: Psalm + Lord's Prayer", tempo: "15min" },
-      { dia: "Tuesday", acao: "Pray for three family members by name", tempo: "10min" },
-      { dia: "Wednesday", acao: "Write a gratitude list in prayer", tempo: "10min" },
-      { dia: "Thursday", acao: "Confess sins and claim 1 John 1:9", tempo: "10min" },
-      { dia: "Friday", acao: "Intercede for the persecuted church", tempo: "10min" },
-      { dia: "Saturday", acao: "Walk and pray without your phone", tempo: "20min" },
+      { dia: "Domingo", acao: "Ora antes y después del culto", tempo: "10min" },
+      { dia: "Lunes", acao: "Tiempo devocional matutino: un salmo + el Padre Nuestro", tempo: "15min" },
+      { dia: "Martes", acao: "Ora por tres familiares por su nombre", tempo: "10min" },
+      { dia: "Miércoles", acao: "Escribe una lista de gratitud en oración", tempo: "10min" },
+      { dia: "Jueves", acao: "Confiesa tus pecados y aférrate a 1 Juan 1:9", tempo: "10min" },
+      { dia: "Viernes", acao: "Intercede por la iglesia perseguida", tempo: "10min" },
+      { dia: "Sábado", acao: "Sal a caminar y ora sin tu teléfono", tempo: "20min" },
     ],
     doctrine: [
-      { dia: "Sunday", acao: "Read the sermon text in context", tempo: "20min" },
-      { dia: "Monday", acao: "Study Faith&Bible: Five Solas", tempo: "15min" },
-      { dia: "Tuesday", acao: "Memorize Romans 3:23–24", tempo: "10min" },
-      { dia: "Wednesday", acao: "Read Gospel of John chapter 1", tempo: "20min" },
-      { dia: "Thursday", acao: "Write your gospel summary in 5 sentences", tempo: "15min" },
-      { dia: "Friday", acao: "Read Apostles' Creed aloud", tempo: "5min" },
-      { dia: "Saturday", acao: "Discuss one doctrine with a mature believer", tempo: "30min" },
+      { dia: "Domingo", acao: "Lee el texto del sermón en su contexto", tempo: "20min" },
+      { dia: "Lunes", acao: "Estudia en Fe y Biblia: las Cinco Solas", tempo: "15min" },
+      { dia: "Martes", acao: "Memoriza Romanos 3:23–24", tempo: "10min" },
+      { dia: "Miércoles", acao: "Lee el capítulo 1 del Evangelio de Juan", tempo: "20min" },
+      { dia: "Jueves", acao: "Escribe tu resumen del evangelio en 5 oraciones", tempo: "15min" },
+      { dia: "Viernes", acao: "Lee en voz alta el Credo de los Apóstoles", tempo: "5min" },
+      { dia: "Sábado", acao: "Conversa sobre una doctrina con un creyente maduro", tempo: "30min" },
     ],
     habits: [
-      { dia: "Sunday", acao: "Keep the day for worship and rest", tempo: "all day" },
-      { dia: "Monday", acao: "Practice honesty in one hard conversation", tempo: "varies" },
-      { dia: "Tuesday", acao: "Give generously (church or charity)", tempo: "10min" },
-      { dia: "Wednesday", acao: "Forgive someone in prayer", tempo: "10min" },
-      { dia: "Thursday", acao: "Fast one meal and pray", tempo: "varies" },
-      { dia: "Friday", acao: "Choose media that honors God", tempo: "ongoing" },
-      { dia: "Saturday", acao: "Serve a neighbor practically", tempo: "30min" },
+      { dia: "Domingo", acao: "Guarda el día para la adoración y el descanso", tempo: "todo el día" },
+      { dia: "Lunes", acao: "Practica la honestidad en una conversación difícil", tempo: "variable" },
+      { dia: "Martes", acao: "Ofrenda con generosidad (iglesia u obra benéfica)", tempo: "10min" },
+      { dia: "Miércoles", acao: "Perdona a alguien en oración", tempo: "10min" },
+      { dia: "Jueves", acao: "Ayuna una comida y ora", tempo: "variable" },
+      { dia: "Viernes", acao: "Elige contenidos que honren a Dios", tempo: "continuo" },
+      { dia: "Sábado", acao: "Sirve a un vecino de forma práctica", tempo: "30min" },
     ],
     witness: [
-      { dia: "Sunday", acao: "Invite a friend to church next week", tempo: "5min" },
-      { dia: "Monday", acao: "Share one Bible verse online", tempo: "5min" },
-      { dia: "Tuesday", acao: "Pray for one non-believing friend", tempo: "10min" },
-      { dia: "Wednesday", acao: "Look for a kindness witness at work", tempo: "varies" },
-      { dia: "Thursday", acao: "Read evangelism tips in Christian Living hub", tempo: "15min" },
-      { dia: "Friday", acao: "Give a Christian book or tract (with love)", tempo: "varies" },
-      { dia: "Saturday", acao: "Review your testimony in 2 minutes", tempo: "10min" },
+      { dia: "Domingo", acao: "Invita a un amigo a la iglesia la próxima semana", tempo: "5min" },
+      { dia: "Lunes", acao: "Comparte un versículo bíblico en internet", tempo: "5min" },
+      { dia: "Martes", acao: "Ora por un amigo que no cree", tempo: "10min" },
+      { dia: "Miércoles", acao: "Busca dar testimonio con un acto de bondad en el trabajo", tempo: "variable" },
+      { dia: "Jueves", acao: "Lee consejos de evangelismo en la sección de Vida cristiana", tempo: "15min" },
+      { dia: "Viernes", acao: "Regala un libro o folleto cristiano (con amor)", tempo: "variable" },
+      { dia: "Sábado", acao: "Repasa tu testimonio en 2 minutos", tempo: "10min" },
     ],
   };
   return plans[weakest];
@@ -227,33 +227,33 @@ export function getReformerMentor(areaScores: AreaScores) {
   const mentors: Record<AreaKey, { nome: string; titulo: string; oracao: string }> = {
     worship: {
       nome: "Charles Spurgeon",
-      titulo: "Prince of Preachers",
+      titulo: "Príncipe de los predicadores",
       oracao:
-        "Lord, as Spurgeon loved Your Word proclaimed, make me faithful in church and hungry for Christ each Lord's Day. Amen.",
+        "Señor, así como Spurgeon amó tu Palabra predicada, hazme fiel en la iglesia y dame hambre de Cristo cada día del Señor. Amén.",
     },
     prayer: {
-      nome: "Martin Luther",
-      titulo: "Teacher of Prayer",
+      nome: "Martín Lutero",
+      titulo: "Maestro de la oración",
       oracao:
-        "Heavenly Father, teach me to pray like Luther—honest, bold, and grounded in Scripture. Amen.",
+        "Padre celestial, enséñame a orar como Lutero: con sinceridad, con valentía y arraigado en la Escritura. Amén.",
     },
     doctrine: {
-      nome: "John Calvin",
-      titulo: "Teacher of Scripture",
+      nome: "Juan Calvino",
+      titulo: "Maestro de la Escritura",
       oracao:
-        "Holy Spirit, open my mind to understand the Bible and guard me in sound doctrine for Your glory. Amen.",
+        "Espíritu Santo, abre mi mente para entender la Biblia y guárdame en la sana doctrina para tu gloria. Amén.",
     },
     habits: {
       nome: "Jonathan Edwards",
-      titulo: "Pastor of Holiness",
+      titulo: "Pastor de la santidad",
       oracao:
-        "Lord, form Christlike habits in me—true repentance, love, and self-control by Your Spirit. Amen.",
+        "Señor, forma en mí hábitos semejantes a Cristo: verdadero arrepentimiento, amor y dominio propio por tu Espíritu. Amén.",
     },
     witness: {
       nome: "Billy Graham",
-      titulo: "Evangelist",
+      titulo: "Evangelista",
       oracao:
-        "Father, give me courage and love to point others to Jesus Christ alone. Amen.",
+        "Padre, dame valor y amor para señalar a otros solo a Jesucristo. Amén.",
     },
   };
   return mentors[weakest];
@@ -261,16 +261,16 @@ export function getReformerMentor(areaScores: AreaScores) {
 
 export function getVirtues(score: number, areaScores: AreaScores) {
   const virtues: { nome: string; descricao: string }[] = [];
-  if (areaScores.worship < 60) virtues.push({ nome: "Faithfulness", descricao: "Keep covenant with the church" });
-  if (areaScores.prayer < 60) virtues.push({ nome: "Perseverance", descricao: "Stay in conversation with God" });
-  if (areaScores.doctrine < 60) virtues.push({ nome: "Discernment", descricao: "Test all things by Scripture" });
-  if (areaScores.habits < 60) virtues.push({ nome: "Self-control", descricao: "Bear fruit of the Spirit" });
-  if (areaScores.witness < 60) virtues.push({ nome: "Bold love", descricao: "Speak truth with grace" });
+  if (areaScores.worship < 60) virtues.push({ nome: "Fidelidad", descricao: "Sé fiel a tu compromiso con la iglesia" });
+  if (areaScores.prayer < 60) virtues.push({ nome: "Perseverancia", descricao: "Permanece en conversación con Dios" });
+  if (areaScores.doctrine < 60) virtues.push({ nome: "Discernimiento", descricao: "Examina todo a la luz de la Escritura" });
+  if (areaScores.habits < 60) virtues.push({ nome: "Dominio propio", descricao: "Da el fruto del Espíritu" });
+  if (areaScores.witness < 60) virtues.push({ nome: "Amor valiente", descricao: "Habla la verdad con gracia" });
   if (virtues.length === 0) {
     virtues.push(
-      { nome: "Humility", descricao: "All grace comes from God" },
-      { nome: "Hope", descricao: "Anchor in Christ's promises" },
-      { nome: "Joy", descricao: "Rejoice in the Lord always" }
+      { nome: "Humildad", descricao: "Toda gracia viene de Dios" },
+      { nome: "Esperanza", descricao: "Ánclate en las promesas de Cristo" },
+      { nome: "Gozo", descricao: "Gózate en el Señor siempre" }
     );
   }
   return virtues.slice(0, 3);

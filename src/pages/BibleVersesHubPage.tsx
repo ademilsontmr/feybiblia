@@ -18,29 +18,29 @@ export default function BibleVersesHubPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Bible Verses",
+    name: "Versículos de la Biblia",
     description:
-      "Verse of the day, random Scripture, and topical Bible verse guides for hope, strength, anxiety, healing, and more.",
+      "Versículo del día, versículo bíblico aleatorio y guías de versículos de la Biblia por tema: esperanza, fortaleza, ansiedad, sanidad y más.",
     url: absoluteUrl(BIBLE_VERSES_HUB_PATH),
-    inLanguage: "en-US",
+    inLanguage: "es",
   };
 
   return (
   <>
     <PageSEO
-      title="Bible Verses: Verse of the Day, Random Verse & Topics | Faith&Bible"
-      description="Verse of the day, random Bible verse generator, and curated Protestant guides—hope, strength, anxiety, healing, promises, and Psalms."
+      title="Versículos de la Biblia: versículo del día, aleatorio y por tema | Fe y Biblia"
+      description="Versículo del día, generador de versículos bíblicos aleatorios y guías protestantes seleccionadas: esperanza, fortaleza, ansiedad, sanidad, promesas y Salmos."
       path={BIBLE_VERSES_HUB_PATH}
       keywords={getStaticPageKeywords(BIBLE_VERSES_HUB_PATH)}
       jsonLd={[jsonLd, faqPageJsonLd(BIBLE_VERSES_HUB_FAQS)]}
     />
     <SiteShell mainClassName="mx-auto w-full max-w-5xl px-4 py-10 md:py-14">
       <header className="mb-10 text-center">
-        <p className="text-xs font-semibold uppercase tracking-widest text-accent">Scripture discovery</p>
-        <h1 className="font-display mt-2 text-3xl font-bold text-primary md:text-4xl">Bible Verses</h1>
+        <p className="text-xs font-semibold uppercase tracking-widest text-accent">Descubre las Escrituras</p>
+        <h1 className="font-display mt-2 text-3xl font-bold text-primary md:text-4xl">Versículos de la Biblia</h1>
         <p className="mx-auto mt-3 max-w-2xl text-text-muted leading-relaxed">
-          Like a daily verse site—start with today&apos;s passage or a surprise random verse, then explore topical guides
-          rooted in the Protestant Bible (WEB).
+          Comienza con el pasaje de hoy o con un versículo aleatorio sorpresa, y luego explora guías por tema
+          basadas en la Biblia Reina-Valera 1909 (RV1909).
         </p>
       </header>
 
@@ -48,21 +48,21 @@ export default function BibleVersesHubPage() {
         <VerseToolCard
           to={SITE_ROUTES.dailyVerse}
           icon={Calendar}
-          title="Verse of the Day"
-          text="Fresh Scripture each day for prayer, journaling, and sharing."
-          cta="Open today's verse"
+          title="Versículo del día"
+          text="Un nuevo pasaje de las Escrituras cada día para orar, escribir en tu diario y compartir."
+          cta="Ver el versículo de hoy"
         />
         <VerseToolCard
           to={SITE_ROUTES.randomVerse}
           icon={RefreshCw}
-          title="Random Bible Verse"
-          text="Let God surprise you—ideal for meditation or memorization starters."
-          cta="Get random verse"
+          title="Versículo bíblico aleatorio"
+          text="Deja que Dios te sorprenda: ideal para comenzar a meditar o memorizar."
+          cta="Obtener un versículo aleatorio"
         />
       </section>
 
       <section className="mb-12">
-        <h2 className="font-display mb-4 text-xl font-semibold text-text">Bible verses by topic</h2>
+        <h2 className="font-display mb-4 text-xl font-semibold text-text">Versículos de la Biblia por tema</h2>
         <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
           {BIBLE_VERSES_TOPIC_LINKS.map((item) => (
             <Link
@@ -77,17 +77,17 @@ export default function BibleVersesHubPage() {
       </section>
 
       <section className="mb-12">
-        <h2 className="font-display mb-4 text-xl font-semibold text-text">Daily Bible verse guides</h2>
+        <h2 className="font-display mb-4 text-xl font-semibold text-text">Guías del versículo del día</h2>
         <p className="mb-4 max-w-2xl text-sm text-text-muted leading-relaxed">
-          Long-form articles for searchers and new believers—pair today&apos;s verse with prayer, habits, and the random
-          verse tool.
+          Artículos extensos para quienes buscan y para nuevos creyentes: acompaña el versículo de hoy con oración,
+          buenos hábitos y la herramienta de versículo aleatorio.
         </p>
         <ul className="grid gap-2 sm:grid-cols-2">
           {[
-            { to: "/devotionals/daily-bible-verse-guide", label: "Daily Bible Verse: complete guide" },
-            { to: "/devotionals/bible-verse-of-the-day", label: "Bible Verse of the Day: pray & meditate" },
-            { to: "/devotionals/random-vs-daily-bible-verse", label: "Random vs daily verse" },
-            { to: "/devotionals/daily-bible-verse-habit", label: "Build a daily verse habit" },
+            { to: "/devocionales/guia-del-versiculo-diario", label: "Versículo del día: guía completa" },
+            { to: "/devocionales/versiculo-biblico-del-dia", label: "Versículo bíblico del día: ora y medita" },
+            { to: "/devocionales/versiculo-aleatorio-vs-versiculo-diario", label: "Versículo aleatorio vs. versículo del día" },
+            { to: "/devocionales/habito-de-versiculo-diario", label: "Crea el hábito del versículo diario" },
           ].map((item) => (
             <li key={item.to}>
               <Link
@@ -102,7 +102,7 @@ export default function BibleVersesHubPage() {
       </section>
 
       <section className="mb-12">
-        <h2 className="font-display mb-4 text-xl font-semibold text-text">Psalm guides</h2>
+        <h2 className="font-display mb-4 text-xl font-semibold text-text">Guías de los Salmos</h2>
         <ul className="space-y-2">
           {BIBLE_VERSES_PSALM_LINKS.map((item) => (
             <li key={item.to}>
@@ -116,12 +116,12 @@ export default function BibleVersesHubPage() {
 
       <section className="rounded-2xl border border-border bg-gradient-to-br from-primary/5 to-accent/5 p-8 text-center">
         <Sparkles className="mx-auto h-8 w-8 text-accent" aria-hidden />
-        <h2 className="font-display mt-3 text-xl font-bold text-primary">Read chapter by chapter</h2>
+        <h2 className="font-display mt-3 text-xl font-bold text-primary">Lee capítulo por capítulo</h2>
         <p className="mt-2 text-sm text-text-muted">
-          Topical verses point to Christ; read full books online in the Holy Bible (66 books, WEB).
+          Los versículos por tema apuntan a Cristo; lee libros completos en línea en la Santa Biblia (66 libros, RV1909).
         </p>
         <Button asChild className="mt-5 rounded-full">
-          <Link to={SITE_ROUTES.bible}>Open Holy Bible</Link>
+          <Link to={SITE_ROUTES.bible}>Abrir la Santa Biblia</Link>
         </Button>
       </section>
 

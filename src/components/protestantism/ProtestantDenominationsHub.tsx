@@ -30,7 +30,7 @@ function FamilyGrid({
       <div className="mb-5 flex items-start gap-3">
         <Icon className="mt-1 h-7 w-7 shrink-0 text-primary" aria-hidden />
         <div>
-          <p className="text-xs font-semibold uppercase tracking-widest text-accent">Section {sectionNumber}</p>
+          <p className="text-xs font-semibold uppercase tracking-widest text-accent">Sección {sectionNumber}</p>
           <h2 id={headingId} className="font-display text-2xl font-bold text-text">
             {title}
           </h2>
@@ -48,7 +48,7 @@ function FamilyGrid({
                 className="group flex h-full flex-col rounded-2xl border border-border bg-surface p-5 shadow-soft transition hover:border-accent/50 hover:shadow-md"
               >
                 <span className="text-xs font-semibold uppercase tracking-widest text-accent">
-                  Guide {String(globalIndex).padStart(2, "0")} · {family.shortLabel}
+                  Guía {String(globalIndex).padStart(2, "0")} · {family.shortLabel}
                 </span>
                 <h3 className="font-display mt-2 text-lg font-semibold text-primary group-hover:underline">
                   {family.label}
@@ -58,7 +58,7 @@ function FamilyGrid({
                 )}
                 <p className="mt-2 flex-1 text-sm leading-relaxed text-text-muted">{family.description}</p>
                 <p className="mt-3 text-xs text-text-muted">
-                  <span className="font-medium text-text">Examples: </span>
+                  <span className="font-medium text-text">Ejemplos: </span>
                   {family.examples}
                 </p>
               </Link>
@@ -70,54 +70,54 @@ function FamilyGrid({
   );
 }
 
-/** Rich hub grid on main-protestant-denominations-explained. */
+/** Rich hub grid on principales-denominaciones-protestantes. */
 export function ProtestantDenominationsHub() {
   return (
     <nav
       className="not-prose my-10 rounded-2xl border border-border bg-gradient-to-br from-primary/5 via-surface to-accent/5 p-6 md:p-8"
-      aria-label="Protestant denomination family guides"
+      aria-label="Guías de las familias denominacionales protestantes"
     >
-      <p className="text-xs font-semibold uppercase tracking-widest text-accent">Denomination hub</p>
+      <p className="text-xs font-semibold uppercase tracking-widest text-accent">Centro de denominaciones</p>
       <p className="mt-2 max-w-2xl text-sm leading-relaxed text-text-muted">
-        Nineteen full guides organized like Pew Research&apos;s U.S. taxonomy: historical families (including Pietist),
-        renewal movements, Historically Black Protestant tradition, and independent churches. Pages are editorial entries,
-        not mutually exclusive boxes—Presbyterians are Reformed cousins; charismatics may worship in Lutheran parishes.
+        Diecinueve guías completas organizadas según la clasificación de Pew Research para Estados Unidos: familias históricas (incluido el pietismo),
+        movimientos de renovación, la tradición protestante históricamente afroamericana e iglesias independientes. Las páginas son entradas editoriales,
+        no compartimentos estancos: los presbiterianos son primos de los reformados y los carismáticos pueden congregarse en parroquias luteranas.
       </p>
 
       <FamilyGrid
         sectionNumber="I"
-        title="Historical Protestant families"
-        subtitle="Thirteen Reformation-era and post-Reformation families—with confessions, liturgies, and enduring polity (including Pietist roots of evangelicalism)."
+        title="Familias protestantes históricas"
+        subtitle="Trece familias de la época de la Reforma y posteriores, con confesiones, liturgias y formas de gobierno duraderas (incluidas las raíces pietistas del evangelicalismo)."
         icon={Layers}
         families={PROTESTANT_DENOMINATIONS_HISTORICAL}
       />
 
       <FamilyGrid
         sectionNumber="II"
-        title="Renewal and revival movements"
-        subtitle="Pentecostal (family + movement), historical holiness, transdenominational charismatic renewal, and contemporary neo-Pentecostal networks."
+        title="Movimientos de renovación y avivamiento"
+        subtitle="El pentecostalismo (familia y movimiento), la santidad histórica, la renovación carismática transdenominacional y las redes neopentecostales contemporáneas."
         icon={Sparkles}
         families={PROTESTANT_DENOMINATIONS_MOVEMENTS}
       />
 
       <FamilyGrid
         sectionNumber="III"
-        title="Historically Black Protestant tradition (United States)"
-        subtitle="A cross-cutting stream in American life—Methodist, Baptist, and Pentecostal heritage in African-American churches. Not a single denomination."
+        title="Tradición protestante históricamente afroamericana (Estados Unidos)"
+        subtitle="Una corriente transversal en la vida estadounidense: herencia metodista, bautista y pentecostal en las iglesias afroamericanas. No es una sola denominación."
         icon={Users}
         families={PROTESTANT_DENOMINATIONS_BLACK}
       />
 
       <FamilyGrid
         sectionNumber="IV"
-        title="Independent and nondenominational churches"
-        subtitle="Bible churches, Plymouth Brethren, and congregations that reject historic denominational labels while remaining Protestant in doctrine."
+        title="Iglesias independientes y no denominacionales"
+        subtitle="Iglesias bíblicas, Hermanos de Plymouth y congregaciones que rechazan las etiquetas denominacionales históricas sin dejar de ser protestantes en su doctrina."
         icon={Church}
         families={PROTESTANT_DENOMINATIONS_INDEPENDENT}
       />
 
       <aside className="mt-8 rounded-xl border border-border bg-surface/80 p-5 text-sm text-text-muted">
-        <p className="font-semibold text-text">Sources for classification</p>
+        <p className="font-semibold text-text">Fuentes de la clasificación</p>
         <ul className="mt-2 list-disc space-y-1 pl-5">
           {PROTESTANT_HUB_SOURCES.map((s) => (
             <li key={s.url}>

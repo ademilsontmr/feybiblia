@@ -13,8 +13,8 @@ const NotFound = () => {
   return (
     <>
       <PageSEO
-        title="Page not found | Faith&Bible"
-        description="The page you are looking for does not exist or may have moved."
+        title="Página no encontrada | Fe y Biblia"
+        description="La página que buscas no existe o pudo haberse movido."
         path="/404"
         noindex
         keywords={getStaticPageKeywords("/404")}
@@ -22,9 +22,9 @@ const NotFound = () => {
       <div className="flex min-h-screen items-center justify-center bg-background-muted">
         <div className="text-center px-4">
           <h1 className="mb-4 text-4xl font-bold">404</h1>
-          <p className="mb-4 text-xl text-text-muted">Page not found</p>
+          <p className="mb-4 text-xl text-text-muted">Página no encontrada</p>
           <Link to="/" className="text-accent underline hover:text-accent/90">
-            Back to home
+            Volver al inicio
           </Link>
         </div>
       </div>

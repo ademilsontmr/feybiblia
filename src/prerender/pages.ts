@@ -4,7 +4,7 @@ import { PROTESTANT_ARTICLES, getArticlesByPillar, getArticle } from "@/data/pro
 import type { Pillar } from "@/lib/pillars";
 import { PILLARS } from "@/lib/pillars";
 import { PILLAR_TOPICS } from "@/data/pillarTopics";
-import { getArticleFaq, withCatholicContext, getArticleUpdated } from "@/lib/articleEeat";
+import { getArticleFaq, withCatholicContext, getArticleUpdated, formatArticleDate } from "@/lib/articleEeat";
 import { articleJsonLd, faqPageJsonLd } from "@/lib/structuredData";
 import { PROTESTANT_DENOMINATIONS_HUB_SLUG } from "@/lib/protestantDenominationsNav";
 import { protestantDenominationsHubItemListJsonLd } from "@/lib/denominationsHubJsonLd";
@@ -48,7 +48,7 @@ function faqToHtml(faq: { question: string; answer: string }[], ctx?: PhraseLink
         `<div><dt><strong>${escapeHtml(f.question)}</strong></dt><dd>${richTextToHtml(f.answer, ctx)}</dd></div>`
     )
     .join("\n");
-  return `<section id="article-faq"><h2>Frequently asked questions</h2><dl>${items}</dl></section>`;
+  return `<section id="article-faq"><h2>Preguntas frecuentes</h2><dl>${items}</dl></section>`;
 }
 
 export function prerenderArticle(article: ProtestantArticle): { head: PrerenderHead; bodyHtml: string } {
@@ -57,10 +57,10 @@ export function prerenderArticle(article: ProtestantArticle): { head: PrerenderH
   const blocks = withCatholicContext(article.blocks, article);
   const updated = getArticleUpdated(article);
   const isDenominationsHub =
-    article.pillar === "protestantism" && article.slug === PROTESTANT_DENOMINATIONS_HUB_SLUG;
+    article.pillar === "protestantismo" && article.slug === PROTESTANT_DENOMINATIONS_HUB_SLUG;
   const pillar = getPillar(article.pillar);
   const crumbs = [
-    { name: "Home", path: "/" },
+    { name: "Inicio", path: "/" },
     ...(pillar ? [{ name: pillar.navLabel, path: pillar.path }] : []),
     { name: article.title, path },
   ];
@@ -68,7 +68,7 @@ export function prerenderArticle(article: ProtestantArticle): { head: PrerenderH
   const related = getRelatedArticles(article, 4);
   const cross = getCrossPillarSuggestion(article);
   const relatedHtml = related.length
-    ? `<section aria-labelledby="related-heading"><h2 id="related-heading">Related articles</h2><ul>${related
+    ? `<section aria-labelledby="related-heading"><h2 id="related-heading">Artículos relacionados</h2><ul>${related
         .map(
           (r) =>
             `<li><a href="${articlePath(r)}">${escapeHtml(r.title)}</a><p>${escapeHtml(r.description)}</p></li>`
@@ -76,7 +76,7 @@ export function prerenderArticle(article: ProtestantArticle): { head: PrerenderH
         .join("")}</ul></section>`
     : "";
   const crossHtml = cross
-    ? `<aside><p>Continue in <a href="${escapeHtml(cross.pillarPath.endsWith("/") ? cross.pillarPath : `${cross.pillarPath}/`)}">${escapeHtml(cross.pillarLabel)}</a>: <a href="${articlePath(cross.article)}">${escapeHtml(cross.article.title)}</a></p></aside>`
+    ? `<aside><p>Continúa en <a href="${escapeHtml(cross.pillarPath.endsWith("/") ? cross.pillarPath : `${cross.pillarPath}/`)}">${escapeHtml(cross.pillarLabel)}</a>: <a href="${articlePath(cross.article)}">${escapeHtml(cross.article.title)}</a></p></aside>`
     : "";
 
   const jsonLd: Record<string, unknown>[] = [
@@ -98,7 +98,7 @@ export function prerenderArticle(article: ProtestantArticle): { head: PrerenderH
         name: article.title,
         description: article.description,
         url: absoluteUrl(path),
-        inLanguage: "en-US",
+        inLanguage: "es",
       },
       protestantDenominationsHubItemListJsonLd()
     );
@@ -110,7 +110,7 @@ ${breadcrumbsHtml(crumbs)}
 <header>
 <h1>${escapeHtml(article.title)}</h1>
 <p class="lead">${escapeHtml(article.description)}</p>
-<p><small>${computeReadMinutes(blocks)} min read · ${SITE_NAME} · Updated <time datetime="${updated}">${updated}</time></small></p>
+<p><small>${computeReadMinutes(blocks)} min de lectura · ${SITE_NAME} · Actualizado <time datetime="${updated}">${escapeHtml(formatArticleDate(updated))}</time></small></p>
 </header>
 ${blocksToHtml(blocks, ctx)}
 ${faqToHtml(faq, ctx)}
@@ -121,7 +121,7 @@ ${crossHtml}
 
   return {
     head: {
-      title: `${article.title} | Faith&Bible`,
+      title: `${article.title} | Fe y Biblia`,
       description: article.description,
       keywords: article.keywords,
       path,
@@ -160,7 +160,7 @@ export function prerenderPillarHub(pillar: Pillar): { head: PrerenderHead; bodyH
   const itemListJsonLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: `${pillar.h1} guides`,
+    name: `Guías de ${pillar.h1}`,
     numberOfItems: articles.length,
     itemListElement: articles.map((article, index) => ({
       "@type": "ListItem",
@@ -171,7 +171,7 @@ export function prerenderPillarHub(pillar: Pillar): { head: PrerenderHead; bodyH
   };
 
   const bodyHtml = `<main class="prerender-main" data-prerender-route="${escapeHtml(pillar.path)}">
-${breadcrumbsHtml([{ name: "Home", path: "/" }, { name: pillar.navLabel, path: pillar.path }])}
+${breadcrumbsHtml([{ name: "Inicio", path: "/" }, { name: pillar.navLabel, path: pillar.path }])}
 <article>
 <header>
 <h1>${escapeHtml(pillar.h1)}</h1>
@@ -180,7 +180,7 @@ ${breadcrumbsHtml([{ name: "Home", path: "/" }, { name: pillar.navLabel, path: p
 </header>
 ${topicSections}
 ${faqToHtml(hubFaq)}
-<nav aria-label="Other pillars"><h2>Explore all pillars</h2><ul>${otherPillars}</ul></nav>
+<nav aria-label="Otros pilares"><h2>Explora todos los pilares</h2><ul>${otherPillars}</ul></nav>
 </article>
 </main>`;
 
@@ -197,11 +197,11 @@ ${faqToHtml(hubFaq)}
           name: pillar.h1,
           description: pillar.seoDescription,
           url: absoluteUrl(pillar.path),
-          inLanguage: "en-US",
+          inLanguage: "es",
           keywords: pillar.keywords,
         },
         itemListJsonLd,
-        breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: pillar.navLabel, path: pillar.path }]),
+        breadcrumbJsonLd([{ name: "Inicio", path: "/" }, { name: pillar.navLabel, path: pillar.path }]),
       ],
     },
     bodyHtml,
@@ -214,7 +214,7 @@ export function prerenderBibleChapter(
   data: BibleChapterResponse
 ): { head: PrerenderHead; bodyHtml: string } {
   const path = bibleChapterPath(book.slug, chapter);
-  const description = `Read ${book.name} chapter ${chapter} online in the World English Bible (Protestant canon).`;
+  const description = `Lee ${book.name} capítulo ${chapter} en línea en la Biblia Reina-Valera 1909 (canon protestante).`;
   const books = listBibleBooks();
   const bookIndex = books.findIndex((b) => b.slug === book.slug);
   const prev =
@@ -233,15 +233,15 @@ export function prerenderBibleChapter(
         ? { label: `${books[bookIndex + 1].name} 1`, path: bibleChapterPath(books[bookIndex + 1].slug, 1) }
         : null;
   const crumbs = [
-    { name: "Home", path: "/" },
-    { name: "Holy Bible", path: "/bible" },
+    { name: "Inicio", path: "/" },
+    { name: "Santa Biblia", path: "/biblia" },
     { name: book.name, path: bibleBookPath(book.slug) },
-    { name: `Chapter ${chapter}`, path },
+    { name: `Capítulo ${chapter}`, path },
   ];
-  const chapterNav = `<nav aria-label="Chapter navigation"><ul>${
-    prev ? `<li><a href="${escapeHtml(prev.path)}" rel="prev">Previous: ${escapeHtml(prev.label)}</a></li>` : ""
-  }<li><a href="${escapeHtml(bibleBookPath(book.slug))}">All ${escapeHtml(book.name)} chapters</a></li>${
-    next ? `<li><a href="${escapeHtml(next.path)}" rel="next">Next: ${escapeHtml(next.label)}</a></li>` : ""
+  const chapterNav = `<nav aria-label="Navegación de capítulos"><ul>${
+    prev ? `<li><a href="${escapeHtml(prev.path)}" rel="prev">Anterior: ${escapeHtml(prev.label)}</a></li>` : ""
+  }<li><a href="${escapeHtml(bibleBookPath(book.slug))}">Todos los capítulos de ${escapeHtml(book.name)}</a></li>${
+    next ? `<li><a href="${escapeHtml(next.path)}" rel="next">Siguiente: ${escapeHtml(next.label)}</a></li>` : ""
   }</ul></nav>`;
   const verses = data.verses
     .map((v) => `<p><sup>${v.verse}</sup> ${escapeHtml(v.text).replace(/\n/g, "<br>")}</p>`)
@@ -251,11 +251,11 @@ export function prerenderBibleChapter(
 ${breadcrumbsHtml(crumbs)}
 <article>
 <header>
-<h1>${escapeHtml(book.name)} — Chapter ${chapter}</h1>
-<p>${escapeHtml(testamentLabel(book.testament))} · ${data.verses.length} verses · ${escapeHtml(data.translation)}</p>
+<h1>${escapeHtml(book.name)} — Capítulo ${chapter}</h1>
+<p>${escapeHtml(testamentLabel(book.testament))} · ${data.verses.length} versículos · ${escapeHtml(data.translation)}</p>
 </header>
 <div class="scripture-text">
-<h2 class="sr-only">Scripture text (WEB)</h2>
+<h2 class="sr-only">Texto bíblico (RV1909)</h2>
 ${verses}
 </div>
 ${chapterNav}
@@ -264,7 +264,7 @@ ${chapterNav}
 
   return {
     head: {
-      title: `${book.name} ${chapter} — WEB | Faith&Bible`,
+      title: `${book.name} ${chapter} — Reina-Valera 1909 | Fe y Biblia`,
       description,
       path,
       jsonLd: [
@@ -274,7 +274,7 @@ ${chapterNav}
           headline: `${book.name} ${chapter}`,
           description,
           mainEntityOfPage: { "@type": "WebPage", "@id": absoluteUrl(path) },
-          inLanguage: "en-US",
+          inLanguage: "es",
         },
         breadcrumbJsonLd(crumbs),
       ],
@@ -294,38 +294,38 @@ export function prerenderBibleVerseDiscoveryPages(): { head: PrerenderHead; body
     extraJsonLd?: Record<string, unknown>;
   }[] = [
     {
-      path: "/daily-verse",
-      title: "Daily Bible Verse | Faith&Bible",
+      path: "/versiculo-del-dia",
+      title: "Versículo del día | Fe y Biblia",
       description:
-        "Today's daily Bible verse for prayer and meditation—Protestant Scripture (WEB) with guides on habits, meditation, and the Bible Verses hub.",
-      h1: "Today's Bible verse",
-      lead: "One Protestant passage for this calendar date, quoted in the World English Bible, with the chapter a click away.",
+        "El versículo bíblico de hoy para orar y meditar, en la Reina-Valera 1909, con guías sobre hábitos, meditación y la sección de versículos bíblicos.",
+      h1: "El versículo bíblico de hoy",
+      lead: "Un pasaje de las Escrituras para la fecha de hoy, citado en la Reina-Valera 1909, con el capítulo completo a un clic.",
       faqs: DAILY_VERSE_PAGE_FAQS,
     },
     {
-      path: "/random-bible-verse",
-      title: "Random Bible Verse | Faith&Bible",
-      description: "Discover a random Scripture verse from the Protestant Bible for prayer, meditation, or memorization.",
-      h1: "Random Bible verse",
-      lead: "Draw another passage from the Protestant canon when you want a fresh text for prayer or memorization.",
+      path: "/versiculo-aleatorio",
+      title: "Versículo bíblico aleatorio | Fe y Biblia",
+      description: "Descubre un versículo bíblico al azar de la Biblia protestante para orar, meditar o memorizar.",
+      h1: "Versículo bíblico aleatorio",
+      lead: "Saca otro pasaje del canon protestante cuando quieras un texto nuevo para orar o memorizar.",
       faqs: RANDOM_VERSE_PAGE_FAQS,
     },
     {
-      path: "/bible-verses",
-      title: "Bible Verses: Verse of the Day, Random Verse & Topics | Faith&Bible",
+      path: "/versiculos-biblicos",
+      title: "Versículos bíblicos: versículo del día, aleatorio y por tema | Fe y Biblia",
       description:
-        "Verse of the day, random Bible verse generator, and curated Protestant guides—hope, strength, anxiety, healing, promises, and Psalms.",
-      h1: "Bible Verses",
-      lead: "Start with today's passage or a surprise verse, then open topical guides and Psalm studies rooted in the Protestant Bible.",
+        "Versículo del día, generador de versículos bíblicos aleatorios y guías protestantes seleccionadas: esperanza, fortaleza, ansiedad, sanidad, promesas y Salmos.",
+      h1: "Versículos bíblicos",
+      lead: "Empieza con el pasaje de hoy o con un versículo sorpresa, y luego abre guías temáticas y estudios de los Salmos basados en la Biblia protestante.",
       faqs: BIBLE_VERSES_HUB_FAQS,
       extraJsonLd: {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
-        name: "Bible Verses",
+        name: "Versículos bíblicos",
         description:
-          "Verse of the day, random Scripture, and topical Bible verse guides for hope, strength, anxiety, healing, and more.",
-        url: absoluteUrl("/bible-verses"),
-        inLanguage: "en-US",
+          "Versículo del día, Escritura aleatoria y guías de versículos bíblicos por tema: esperanza, fortaleza, ansiedad, sanidad y más.",
+        url: absoluteUrl("/versiculos-biblicos"),
+        inLanguage: "es",
       },
     },
   ];
@@ -344,7 +344,7 @@ export function prerenderBibleVerseDiscoveryPages(): { head: PrerenderHead; body
 <h1>${escapeHtml(page.h1)}</h1>
 <p class="lead">${escapeHtml(page.lead)}</p>
 </header>
-${page.path === "/bible-verses" ? verseHubLinksHtml() : ""}
+${page.path === "/versiculos-biblicos" ? verseHubLinksHtml() : ""}
 ${faqToHtml(page.faqs)}
 </article>
 </main>`,
@@ -366,5 +366,5 @@ export function listPrerenderArticlePaths(): string[] {
 }
 
 export function listPrerenderHubPaths(): string[] {
-  return PILLARS.filter((p) => p.id !== "bible").map((p) => p.path).concat(["/bible"]);
+  return PILLARS.filter((p) => p.id !== "biblia").map((p) => p.path).concat(["/biblia"]);
 }

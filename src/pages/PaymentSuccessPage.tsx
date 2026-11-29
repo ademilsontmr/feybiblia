@@ -28,7 +28,7 @@ const PaymentSuccessPage = () => {
       }
 
       if (!sessionId) {
-        setPaymentError("Stripe did not return a payment session. Complete checkout again on this device.");
+        setPaymentError("Stripe no devolvió una sesión de pago. Completa el pago de nuevo en este dispositivo.");
         setReady(true);
         return;
       }
@@ -36,14 +36,14 @@ const PaymentSuccessPage = () => {
       const res = await fetch(`/api/verify-checkout?session_id=${encodeURIComponent(sessionId)}`);
       const data = (await res.json()) as { paid?: boolean; error?: string };
       if (!res.ok || !data.paid) {
-        setPaymentError(data.error || "Payment is not confirmed yet.");
+        setPaymentError(data.error || "El pago aún no está confirmado.");
         setReady(true);
         return;
       }
 
       markQuizPaid();
       setReady(true);
-      timer = window.setTimeout(() => navigate("/quiz-results", { replace: true }), 1200);
+      timer = window.setTimeout(() => navigate("/resultados-del-test", { replace: true }), 1200);
     }
 
     void unlock();
@@ -53,13 +53,13 @@ const PaymentSuccessPage = () => {
   return (
     <>
       <PageSEO
-        title="Payment Confirmation | Faith&Bible"
-        description="Your payment was received. Access your full Protestant faith quiz results."
-        path="/payment-success"
+        title="Confirmación de pago | Fe y Biblia"
+        description="Recibimos tu pago. Accede a los resultados completos de tu test de fe protestante."
+        path="/pago-exitoso"
         noindex
-        keywords={getStaticPageKeywords("/payment-success")}
+        keywords={getStaticPageKeywords("/pago-exitoso")}
       />
-      <h1 className="sr-only">Payment confirmation | Faith&Bible</h1>
+      <h1 className="sr-only">Confirmación de pago | Fe y Biblia</h1>
       <div className="flex min-h-screen flex-col bg-background">
         <div className="fixed inset-0 overflow-hidden pointer-events-none">
           <div className="absolute top-0 right-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2" />
@@ -72,7 +72,7 @@ const PaymentSuccessPage = () => {
             {!ready && (
               <>
                 <Loader2 className="w-12 h-12 animate-spin text-primary mx-auto mb-4" />
-                <CardTitle>Confirming payment…</CardTitle>
+                <CardTitle>Confirmando el pago…</CardTitle>
               </>
             )}
 
@@ -81,7 +81,7 @@ const PaymentSuccessPage = () => {
                 <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-green-100 mx-auto mb-4">
                   <CheckCircle2 className="w-8 h-8 text-green-600" />
                 </div>
-                <CardTitle>Payment confirmed!</CardTitle>
+                <CardTitle>¡Pago confirmado!</CardTitle>
               </>
             )}
 
@@ -90,7 +90,7 @@ const PaymentSuccessPage = () => {
                 <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-red-100 mx-auto mb-4">
                   <XCircle className="w-8 h-8 text-red-600" />
                 </div>
-                <CardTitle>Payment not confirmed</CardTitle>
+                <CardTitle>Pago no confirmado</CardTitle>
               </>
             )}
 
@@ -99,21 +99,21 @@ const PaymentSuccessPage = () => {
                 <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-red-100 mx-auto mb-4">
                   <XCircle className="w-8 h-8 text-red-600" />
                 </div>
-                <CardTitle>Quiz data not found</CardTitle>
+                <CardTitle>No se encontraron los datos del test</CardTitle>
               </>
             )}
           </CardHeader>
 
           <CardContent className="text-center space-y-4">
             {!ready && (
-              <p className="text-muted-foreground">Unlocking your full results on this device…</p>
+              <p className="text-muted-foreground">Desbloqueando tus resultados completos en este dispositivo…</p>
             )}
 
             {ready && !missingQuiz && !paymentError && (
               <>
-                <p className="text-muted-foreground">Redirecting to your full results…</p>
-                <Button onClick={() => navigate("/quiz-results", { replace: true })} className="w-full">
-                  View full results
+                <p className="text-muted-foreground">Redirigiendo a tus resultados completos…</p>
+                <Button onClick={() => navigate("/resultados-del-test", { replace: true })} className="w-full">
+                  Ver resultados completos
                 </Button>
               </>
             )}
@@ -121,8 +121,8 @@ const PaymentSuccessPage = () => {
             {ready && !missingQuiz && paymentError && (
               <>
                 <p className="text-muted-foreground">{paymentError}</p>
-                <Button onClick={() => navigate("/checkout")} className="w-full">
-                  Return to checkout
+                <Button onClick={() => navigate("/pago")} className="w-full">
+                  Volver al pago
                 </Button>
               </>
             )}
@@ -130,11 +130,11 @@ const PaymentSuccessPage = () => {
             {ready && missingQuiz && (
               <>
                 <p className="text-muted-foreground">
-                  Complete the quiz on the same browser where you paid, or take the quiz again and
-                  contact {SITE_EMAIL} if you were charged.
+                  Completa el test en el mismo navegador donde pagaste, o vuelve a hacer el test y
+                  escribe a {SITE_EMAIL} si se te hizo el cobro.
                 </p>
-                <Button onClick={() => navigate("/quiz")} className="w-full">
-                  Take the quiz
+                <Button onClick={() => navigate("/test")} className="w-full">
+                  Hacer el test
                 </Button>
               </>
             )}

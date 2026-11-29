@@ -2,154 +2,154 @@ import type { ContentBlock } from "../articleTypes";
 
 /** Google Trends–aligned sections (unique H2/body per slug). */
 export const PROTESTANTISM_TRENDS_SUPPLEMENT: Partial<Record<string, ContentBlock[]>> = {
-  "what-is-protestantism": [
+  "que-es-el-protestantismo": [
     {
       type: "h2",
-      text: "Protestantism meaning in plain English",
+      text: "El significado del protestantismo en palabras sencillas",
     },
     {
       type: "p",
-      text: "When searchers ask for \"protestantism meaning,\" they usually want a label—not a denomination name. Protestantism names the family of churches born from the 16th-century call to reform Western Christianity by Scripture and the gospel. It is not synonymous with \"non-Catholic\"; Eastern Orthodox churches are neither Catholic nor Protestant. Protestants typically confess salvation by grace through faith in Christ, final authority in the 66-book Bible, and preaching accessible in everyday language.",
+      text: "Cuando alguien busca «qué significa protestantismo», normalmente quiere una definición, no el nombre de una denominación. El protestantismo designa a la familia de iglesias nacidas del llamado del siglo XVI a reformar el cristianismo occidental según la Escritura y el evangelio. No es sinónimo de «no católico»: las iglesias ortodoxas orientales no son ni católicas ni protestantes. Los protestantes suelen confesar la salvación por gracia mediante la fe en Cristo, la autoridad final de la Biblia de 66 libros y una predicación accesible en el idioma cotidiano.",
     },
     {
       type: "h2",
-      text: "When was Protestantism founded?",
+      text: "¿Cuándo se fundó el protestantismo?",
     },
     {
       type: "p",
-      text: "There is no single birthday. Historians often start the public crisis with Martin Luther's 95 Theses (1517), the 1529 protest at Speyer that gave the name \"Protestant,\" or regional breakaways in the 1520s–1530s. Spiritually, Protestants point to the apostolic gospel recovered—not a brand-new religion invented in Germany. For the founder question in one article, read [Who Founded Protestantism?](/protestantism/who-founded-protestantism); for dates, see the [Martin Luther timeline](/protestantism/martin-luther-reformation-timeline) and [Reformation history guide](/protestantism/protestant-reformation-history-guide).",
+      text: "No existe una sola fecha de nacimiento. Los historiadores suelen situar el inicio de la crisis pública en las 95 tesis de Martín Lutero (1517), en la protesta de Espira de 1529 que dio origen al nombre «protestante» o en las rupturas regionales de las décadas de 1520 y 1530. Espiritualmente, los protestantes señalan la recuperación del evangelio apostólico, no una religión nueva inventada en Alemania. Para la pregunta del fundador en un solo artículo, lee [¿Quién fundó el protestantismo?](/protestantismo/quien-fundo-el-protestantismo); para las fechas, consulta la [cronología de Martín Lutero](/protestantismo/martin-lutero-cronologia-de-la-reforma) y la [guía de historia de la Reforma](/protestantismo/historia-de-la-reforma-protestante).",
     },
     {
       type: "h2",
-      text: "How did Protestantism start?",
+      text: "¿Cómo comenzó el protestantismo?",
     },
     {
       type: "p",
-      text: "A chain of pressures—indulgence fundraising, Bible starvation in the pew, Renaissance humanist scholarship, and printing technology—met Luther's conscience crisis over Romans 1:17. Reform spread when nobles protected preachers, merchants read pamphlets, and translators put Scripture into plowboys' dialects. Expansion was messy: peasants revolted, emperors banned books, and Catholic leaders answered with their own renewal. Read the full [Counter-Reformation and Council of Trent guide](/protestantism/counter-reformation-council-of-trent) for Rome's response.",
+      text: "Una cadena de presiones —la recaudación mediante indulgencias, el hambre de la Biblia en las bancas, la erudición humanista del Renacimiento y la imprenta— se encontró con la crisis de conciencia de Lutero en torno a Romanos 1:17. La Reforma se extendió cuando los nobles protegieron a los predicadores, los comerciantes leyeron panfletos y los traductores pusieron la Escritura en la lengua del campesino. La expansión fue turbulenta: los campesinos se rebelaron, los emperadores prohibieron libros y los líderes católicos respondieron con su propia renovación. Lee la [guía completa de la Contrarreforma y el Concilio de Trento](/protestantismo/contrarreforma-concilio-de-trento) para conocer la respuesta de Roma.",
     },
   ],
-  "protestant-reformation-history-guide": [
+  "historia-de-la-reforma-protestante": [
     {
       type: "h2",
-      text: "Reformation definition for students",
+      text: "Definición de la Reforma para estudiantes",
     },
     {
       type: "p",
-      text: "\"Reformation definition\" searches spike each fall. Historically, the Protestant Reformation was a 16th-century movement to reform doctrine, worship, and church life according to Scripture—especially justification by faith and access to the Bible in common tongues. It was not only politics or nationalism, though rulers and cities shaped outcomes. Catholics speak of the era's \"Catholic Reform\" too; Protestants distinguish gospel recovery from institutional repair.",
+      text: "Las búsquedas de «definición de la Reforma» se disparan cada temporada escolar. Históricamente, la Reforma protestante fue un movimiento del siglo XVI para reformar la doctrina, la adoración y la vida de la iglesia conforme a la Escritura, en especial la justificación por la fe y el acceso a la Biblia en lenguas comunes. No fue solo política o nacionalismo, aunque gobernantes y ciudades influyeron en los resultados. Los católicos también hablan de la «Reforma católica» de esa época; los protestantes distinguen la recuperación del evangelio de una simple reparación institucional.",
     },
     {
       type: "h2",
-      text: "Indulgences definition (why Luther protested)",
+      text: "Qué eran las indulgencias (por qué protestó Lutero)",
     },
     {
       type: "p",
-      text: "An indulgence in late medieval practice was a church declaration relaxing temporal penalties after confession. Preachers sometimes implied money could help souls—blurring repentance, Christ's merit, and charity. Luther's theses argued true repentance and the cross matter more than fundraising mechanics. Indulgences were the spark; the fuel was authority: who speaks finally for God? See [95 Theses context on Luther's timeline](/protestantism/martin-luther-reformation-timeline).",
+      text: "En la práctica de la Baja Edad Media, una indulgencia era una declaración de la Iglesia que atenuaba las penas temporales después de la confesión. Algunos predicadores daban a entender que el dinero podía ayudar a las almas, confundiendo el arrepentimiento, los méritos de Cristo y la caridad. Las tesis de Lutero sostenían que el verdadero arrepentimiento y la cruz importan más que los mecanismos de recaudación. Las indulgencias fueron la chispa; el combustible fue la autoridad: ¿quién habla en última instancia por Dios? Consulta el [contexto de las 95 tesis en la cronología de Lutero](/protestantismo/martin-lutero-cronologia-de-la-reforma).",
     },
     {
       type: "h2",
-      text: "Printing press and humanism (1500s context)",
+      text: "La imprenta y el humanismo (contexto del siglo XVI)",
     },
     {
       type: "p",
-      text: "Gutenberg's press let Reformation ideas travel faster than any previous heresy trial could contain. Christian humanists such as Erasmus edited Greek New Testaments and pleaded for moral reform, preparing literate elites to test teaching by text. Reformers were not secular humanists—they wanted Christ-centered Scripture, not autonomous reason. Yet the same decade that saw Luther post theses also saw students define humanism as \"return to sources.\" Both trends fed Bible hunger.",
+      text: "La imprenta de Gutenberg permitió que las ideas de la Reforma viajaran más rápido de lo que cualquier juicio por herejía podía contener. Humanistas cristianos como Erasmo editaron el Nuevo Testamento griego y clamaron por una reforma moral, preparando a élites letradas para examinar la enseñanza a la luz del texto. Los reformadores no eran humanistas seculares: querían una Escritura centrada en Cristo, no una razón autónoma. Sin embargo, la misma década en que Lutero publicó sus tesis vio a estudiantes definir el humanismo como un «regreso a las fuentes». Ambas corrientes alimentaron el hambre de la Biblia.",
     },
     {
       type: "h2",
-      text: "Peace of Augsburg in one paragraph",
+      text: "La Paz de Augsburgo en un párrafo",
     },
     {
       type: "p",
-      text: "The 1555 Peace of Augsburg paused religious war in the Holy Roman Empire with a pragmatic rule: cuius regio, eius religio (the prince's religion sets the territory's). It legalized Lutheran estates alongside Catholic ones but did not yet protect Calvinists or Anabaptists. For Protestants, it shows how gospel movements became embedded in law—not only pulpits.",
+      text: "La Paz de Augsburgo de 1555 detuvo la guerra religiosa en el Sacro Imperio Romano Germánico con una regla pragmática: cuius regio, eius religio (la religión del príncipe determina la del territorio). Legalizó los estados luteranos junto a los católicos, pero aún no protegía a calvinistas ni anabaptistas. Para los protestantes, muestra cómo los movimientos del evangelio quedaron integrados en la ley, no solo en los púlpitos.",
     },
   ],
-  "martin-luther-reformation-timeline": [
+  "martin-lutero-cronologia-de-la-reforma": [
     {
       type: "h2",
-      text: "95 Theses definition",
+      text: "Qué son las 95 tesis",
     },
     {
       type: "p",
-      text: "Luther's \"95 Theses\" (1517) were short debate points in Latin, aimed at indulgence preaching—not a manifesto to leave Rome. Thesis 1 insists gospel repentance is lifelong; later theses challenge money over neighborly love. \"95 theses definition\" searches want the genre: academic theses posted for university discussion, amplified by print into a European argument.",
+      text: "Las «95 tesis» de Lutero (1517) eran breves puntos de debate en latín, dirigidos contra la predicación de indulgencias, no un manifiesto para abandonar Roma. La tesis 1 insiste en que el arrepentimiento evangélico dura toda la vida; tesis posteriores cuestionan que se prefiera el dinero al amor al prójimo. Quien busca «qué son las 95 tesis» quiere conocer el género: tesis académicas publicadas para la discusión universitaria, amplificadas por la imprenta hasta convertirse en un debate europeo.",
     },
     {
       type: "h2",
-      text: "Indulgences definition Luther challenged",
+      text: "Las indulgencias que Lutero cuestionó",
     },
     {
       type: "p",
-      text: "Indulgences promised relief from penalties God or the church had assigned after absolution. Luther feared lazy repentance and Christ dishonored. His pastoral goal was assurance in Christ, not controversy for sport. Pair this section with the [Reformation history guide](/protestantism/protestant-reformation-history-guide) on medieval anxiety about punishment after death.",
+      text: "Las indulgencias prometían alivio de las penas que Dios o la Iglesia habían asignado después de la absolución. Lutero temía un arrepentimiento perezoso y que Cristo fuera deshonrado. Su meta pastoral era la seguridad en Cristo, no la controversia por deporte. Acompaña esta sección con la [guía de historia de la Reforma](/protestantismo/historia-de-la-reforma-protestante) sobre la angustia medieval por el castigo después de la muerte.",
     },
   ],
-  "main-protestant-denominations-explained": [
+  "principales-denominaciones-protestantes": [
     {
       type: "h2",
-      text: "Types of Protestantism (quick map)",
+      text: "Tipos de protestantismo (mapa rápido)",
     },
     {
       type: "p",
-      text: "Searchers asking \"types of protestantism\" need a family tree, not insults. Major streams: Lutheran (Word and sacrament, Augsburg lineage), Reformed/Presbyterian (covenant, sovereignty, elders), Anglican (liturgical via media), Baptist (believer's baptism, congregational), Methodist/Wesleyan (holiness and Arminian emphasis), Pentecostal/charismatic (Spirit empowerment, global growth). Nondenominational churches often resemble Baptist governance with contemporary worship. Compare [Baptist, Methodist, and Lutheran differences](/protestantism/baptist-methodist-lutheran-differences).",
+      text: "Quien pregunta por los «tipos de protestantismo» necesita un árbol genealógico, no insultos. Corrientes principales: luterana (Palabra y sacramento, linaje de Augsburgo), reformada/presbiteriana (pacto, soberanía, ancianos), anglicana (vía media litúrgica), bautista (bautismo de creyentes, gobierno congregacional), metodista/wesleyana (énfasis en la santidad y arminiano) y pentecostal/carismática (poder del Espíritu, crecimiento mundial). Las iglesias no denominacionales suelen parecerse al gobierno bautista con adoración contemporánea. Compara las [diferencias entre bautistas, metodistas y luteranos](/protestantismo/diferencias-entre-bautistas-metodistas-y-luteranos).",
     },
     {
       type: "h2",
-      text: "Types of Christianity: where Protestants fit",
+      text: "Tipos de cristianismo: dónde encajan los protestantes",
     },
     {
       type: "p",
-      text: "\"Types of Christianity\" is broader: Catholic, Orthodox, Protestant, and independent movements. Protestants stand in the Western Latin stream, confessing the ecumenical creeds while rejecting papal infallibility and medieval treasury doctrines. Global Christianity today is majority Protestant only in certain regions; African Pentecostals, Korean Presbyterians, and Brazilian charismatics reshape statistics yearly.",
+      text: "«Tipos de cristianismo» es una categoría más amplia: católicos, ortodoxos, protestantes y movimientos independientes. Los protestantes pertenecen a la corriente latina occidental, confiesan los credos ecuménicos y rechazan la infalibilidad papal y las doctrinas medievales del tesoro de méritos. Hoy el cristianismo mundial es mayoritariamente protestante solo en ciertas regiones; los pentecostales africanos, los presbiterianos coreanos y los carismáticos brasileños transforman las estadísticas cada año, y América Latina vive un crecimiento evangélico sostenido.",
     },
     {
       type: "h2",
-      text: "Lutheranism, Pentecostalism, and evangelical Protestantism",
+      text: "Luteranismo, pentecostalismo y protestantismo evangélico",
     },
     {
       type: "p",
-      text: "Lutheranism retains Reformation hymns, catechisms, and liturgical Word-sacrament balance—still strong in northern Europe and America. Pentecostalism arose in early 20th-century revival, stressing baptism in the Spirit and gifts; it is Protestant but not Reformation-era. Evangelical Protestantism crosses denominations, stressing conversion, Bible authority, cross-centered preaching, and mission—the label many U.S. megachurches use regardless of historic pedigree.",
+      text: "El luteranismo conserva los himnos de la Reforma, los catecismos y el equilibrio litúrgico entre Palabra y sacramento; sigue siendo fuerte en el norte de Europa y en Norteamérica. El pentecostalismo surgió en los avivamientos de principios del siglo XX, con énfasis en el bautismo en el Espíritu y los dones; es protestante, pero no de la época de la Reforma. El protestantismo evangélico atraviesa las denominaciones y subraya la conversión, la autoridad bíblica, la predicación centrada en la cruz y la misión: es la etiqueta que usan muchas iglesias evangélicas de habla hispana, sin importar su linaje histórico.",
     },
   ],
-  "five-solas-explained": [
+  "las-cinco-solas": [
     {
       type: "h2",
-      text: "Sola Scriptura meaning today",
+      text: "Qué significa hoy Sola Scriptura",
     },
     {
       type: "p",
-      text: "\"Sola scriptura\" searches rose sharply—students and seekers want a phrase definition. It means Scripture alone is the supreme judge of doctrine and life, not Scripture alone as the only book Christians may read. Protestants use confessions, hymnody, and teachers, but submit them to biblical correction. Deeper study: [What is Sola Scriptura?](/bible-study/what-is-sola-scriptura) and [core Protestant doctrines](/protestantism/core-protestant-doctrines).",
+      text: "Las búsquedas de «sola scriptura» han aumentado mucho: estudiantes y buscadores quieren la definición de la frase. Significa que solo la Escritura es el juez supremo de la doctrina y de la vida, no que la Escritura sea el único libro que los cristianos pueden leer. Los protestantes usan confesiones, himnos y maestros, pero los someten a la corrección bíblica. Para profundizar: [¿Qué es Sola Scriptura?](/estudio-biblico/que-es-sola-scriptura) y [doctrinas protestantes fundamentales](/protestantismo/doctrinas-protestantes-fundamentales).",
     },
   ],
-  "who-founded-protestantism": [
+  "quien-fundo-el-protestantismo": [
     {
       type: "h2",
-      text: "Who founded Protestantism? (exam answer)",
+      text: "¿Quién fundó el protestantismo? (respuesta de examen)",
     },
     {
       type: "p",
-      text: "Standard essay format: (1) Luther triggers the public crisis in 1517; (2) other reformers adapt teaching in Switzerland, France, England, Scotland; (3) rulers and printers spread it; (4) Protestants confess Christ and Scripture as authority, not Luther's personality. Mention the 1529 Speyer protest for the name. Avoid saying Luther founded a denomination called Protestantism—that label came later.",
+      text: "Formato estándar de ensayo: (1) Lutero desencadena la crisis pública en 1517; (2) otros reformadores adaptan la enseñanza en Suiza, Francia, Inglaterra y Escocia; (3) gobernantes e impresores la difunden; (4) los protestantes confiesan a Cristo y la Escritura como autoridad, no la personalidad de Lutero. Menciona la protesta de Espira de 1529 como origen del nombre. Evita decir que Lutero fundó una denominación llamada protestantismo: esa etiqueta llegó después.",
     },
     {
       type: "h2",
-      text: "Martin Luther founder myth vs history",
+      text: "El mito de Martín Lutero como fundador frente a la historia",
     },
     {
       type: "p",
-      text: "Luther biographies sometimes cast him as Protestant CEO. He was an Augustinian professor whose conscience would not bow to indulgence sales. Calvin never met Luther; Cranmer burned under Mary; global Pentecostalism arrived centuries later. Founder language helps beginners; nuance keeps scholarship honest.",
+      text: "Algunas biografías de Lutero lo presentan como el director general del protestantismo. Era un profesor agustino cuya conciencia no se inclinaría ante la venta de indulgencias. Calvino nunca conoció a Lutero; Cranmer murió en la hoguera bajo María; el pentecostalismo mundial llegó siglos después. El lenguaje de «fundador» ayuda a los principiantes; los matices mantienen honesta la investigación.",
     },
     {
       type: "h2",
-      text: "Protestantism founded and the American classroom",
+      text: "La fundación del protestantismo en el salón de clases",
     },
     {
       type: "p",
-      text: "AP World and U.S. history units tie Reformation to exploration, pluralism, and literacy. Teachers ask who founded Protestantism to see if students can separate Luther from Henry VIII or Elizabeth I. Pair this article with the [Reformation history guide](/protestantism/protestant-reformation-history-guide) and [Catholic vs Protestant differences](/protestantism/protestant-vs-catholic-key-differences) for compare-contrast prompts.",
+      text: "Los cursos de historia universal vinculan la Reforma con la exploración, el pluralismo y la alfabetización. Los maestros preguntan quién fundó el protestantismo para ver si los estudiantes saben distinguir a Lutero de Enrique VIII o de Isabel I. Acompaña este artículo con la [guía de historia de la Reforma](/protestantismo/historia-de-la-reforma-protestante) y las [diferencias entre católicos y protestantes](/protestantismo/diferencias-entre-protestantes-y-catolicos) para ejercicios de comparación.",
     },
   ],
-  "protestant-vs-catholic-key-differences": [
+  "diferencias-entre-protestantes-y-catolicos": [
     {
       type: "h2",
-      text: "Catholicism and Protestantism: fair comparison",
+      text: "Catolicismo y protestantismo: una comparación justa",
     },
     {
       type: "p",
-      text: "Americans type \"catholicism and protestantism\" together—not to troll, but to decide classrooms, weddings, or church membership. Both honor Jesus Christ historically; divides run through authority (Scripture and tradition), justification (merit and faith), and mediation (priesthood and saints). Protestants invite dialogue without pretending differences are cosmetic. Start gospel clarity with [What is the gospel?](/protestantism/what-is-the-gospel).",
+      text: "Muchos hispanohablantes escriben «catolicismo y protestantismo» juntos, no para provocar, sino para decidir sobre escuelas, bodas o membresía en una iglesia. Ambos honran históricamente a Jesucristo; las divisiones pasan por la autoridad (Escritura y tradición), la justificación (méritos y fe) y la mediación (sacerdocio y santos). Los protestantes invitan al diálogo sin fingir que las diferencias son cosméticas. Empieza a aclarar el evangelio con [¿Qué es el evangelio?](/protestantismo/que-es-el-evangelio).",
     },
   ],
 };

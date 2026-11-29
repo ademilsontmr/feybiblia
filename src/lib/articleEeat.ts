@@ -1,120 +1,121 @@
 import type { ProtestantArticle } from "@/data/articleTypes";
 import type { Pillar } from "@/lib/pillars";
+import { slugifyHeading } from "@/lib/headingSlug";
 
 export type ArticleSource = { label: string; url: string };
 export type ArticleFaqItem = { question: string; answer: string };
 
-export const EDITORIAL_TEAM_NAME = "Faith&Bible Editorial Team";
+export const EDITORIAL_TEAM_NAME = "Equipo editorial de Fe y Biblia";
 
 export const EDITORIAL_MISSION =
-  "The Faith&Bible editorial team researches Protestant Bible teaching, prayer, devotion, and church life. Guides are reviewed for Scripture alignment, plain-language clarity, and usefulness for everyday discipleship before publication.";
+  "El equipo editorial de Fe y Biblia investiga la enseñanza bíblica protestante, la oración, la devoción y la vida de iglesia. Antes de publicarse, cada guía se revisa para asegurar su fidelidad a las Escrituras, su claridad y su utilidad para el discipulado diario.";
 
 /** Default content review stamp when an article has no custom `updated` field. */
 export const DEFAULT_CONTENT_REVIEWED = "2026-11-09";
 
 export const DEFAULT_UPDATE_NOTE =
-  "Reviewed for clarity, Scripture references, and alignment with historic Protestant doctrine.";
+  "Revisado para mayor claridad, exactitud en las referencias bíblicas y fidelidad a la doctrina protestante histórica.";
 
 export const DEFAULT_SOURCES: ArticleSource[] = [
   {
-    label: "ESV Bible (Crossway)",
-    url: "https://www.esv.org/",
+    label: "Reina-Valera 1909 (dominio público) — Bible Gateway",
+    url: "https://www.biblegateway.com/versions/Reina-Valera-1909-RVR1909-Biblia/",
   },
   {
-    label: "Bible Gateway — multiple translations",
-    url: "https://www.biblegateway.com/",
+    label: "Sociedades Bíblicas Unidas",
+    url: "https://www.unitedbiblesocieties.org/",
   },
   {
-    label: "Christian Classics Ethereal Library",
+    label: "Christian Classics Ethereal Library (biblioteca de clásicos cristianos)",
     url: "https://ccel.org/",
   },
 ];
 
 const PILLAR_FAQ: Record<string, ArticleFaqItem[]> = {
-  bible: [
+  biblia: [
     {
-      question: "Which Bible translation does Faith&Bible recommend?",
+      question: "¿Qué traducción de la Biblia usa Fe y Biblia?",
       answer:
-        "We quote Scripture in widely used Protestant translations (ESV, CSB, NIV). For deep study, compare a formal translation with a clear modern one.",
+        "Citamos las Escrituras en la Reina-Valera 1909, una traducción protestante clásica de dominio público. Para un estudio más profundo, compárala con una traducción moderna en español.",
     },
     {
-      question: "Does this guide replace a pastor or study group?",
+      question: "¿Esta guía reemplaza a un pastor o a un grupo de estudio?",
       answer:
-        "No. Articles support personal reading; local church teaching and accountability remain essential.",
-    },
-  ],
-  prayers: [
-    {
-      question: "Are these prayers tied to a single denomination?",
-      answer:
-        "Prayers focus on biblical patterns (praise, confession, thanks, petition) shared across Protestant traditions.",
-    },
-    {
-      question: "Can I pray these words verbatim?",
-      answer:
-        "Yes—use them as written or adapt them in your own words. God hears honest prayer in Christ's name.",
+        "No. Los artículos apoyan tu lectura personal; la enseñanza de la iglesia local y la rendición de cuentas siguen siendo esenciales.",
     },
   ],
-  devotionals: [
+  oraciones: [
     {
-      question: "How long should a daily devotional take?",
+      question: "¿Estas oraciones pertenecen a una sola denominación?",
       answer:
-        "Many readers spend 10–15 minutes with Scripture and a short reflection. Consistency matters more than length.",
+        "Las oraciones siguen patrones bíblicos (alabanza, confesión, gratitud y petición) que comparten las tradiciones protestantes.",
     },
     {
-      question: "What if I miss a day?",
+      question: "¿Puedo orar estas palabras tal como están?",
       answer:
-        "Resume the next day without guilt. Devotion is relationship, not a performance streak.",
-    },
-  ],
-  "bible-study": [
-    {
-      question: "Do I need seminary training to study the Bible?",
-      answer:
-        "No. Context, prayer, and a good translation go far. Study guides and church teachers help as you grow.",
-    },
-    {
-      question: "How do Protestants interpret difficult passages?",
-      answer:
-        "Scripture interprets Scripture: clearer passages shed light on harder ones, within the gospel story of Christ.",
+        "Sí. Úsalas tal como están escritas o adáptalas con tus propias palabras. Dios escucha la oración sincera en el nombre de Cristo.",
     },
   ],
-  protestantism: [
+  devocionales: [
     {
-      question: "Is Faith&Bible neutral on Catholic teaching?",
+      question: "¿Cuánto tiempo debe durar un devocional diario?",
       answer:
-        "We explain Protestant convictions clearly—including differences on authority and salvation—without hostility toward individuals.",
+        "Muchos lectores dedican de 10 a 15 minutos a las Escrituras y a una breve reflexión. La constancia importa más que la duración.",
     },
     {
-      question: "Where can I read primary Reformation sources?",
+      question: "¿Qué pasa si me salto un día?",
       answer:
-        "Many Reformers are in public domain via CCEL and similar archives; we link trusted reference sites in Sources.",
+        "Retoma al día siguiente sin culpa. La devoción es una relación, no una racha que mantener.",
     },
   ],
-  "christian-living": [
+  "estudio-biblico": [
     {
-      question: "Are practical guides legalistic?",
+      question: "¿Necesito estudios en un seminario para estudiar la Biblia?",
       answer:
-        "Habit articles aim at gratitude and love, not earning God's favor. Sanctification flows from grace already received in Christ.",
+        "No. El contexto, la oración y una buena traducción te llevan lejos. Las guías de estudio y los maestros de tu iglesia te ayudan a crecer.",
     },
     {
-      question: "When should I seek pastoral counsel?",
+      question: "¿Cómo interpretan los protestantes los pasajes difíciles?",
       answer:
-        "For sin patterns, marriage crisis, abuse, or mental health concerns, speak with a qualified pastor or licensed counselor.",
+        "La Escritura interpreta a la Escritura: los pasajes más claros iluminan los más difíciles, dentro de la historia del evangelio de Cristo.",
+    },
+  ],
+  protestantismo: [
+    {
+      question: "¿Es Fe y Biblia neutral respecto a la enseñanza católica?",
+      answer:
+        "Explicamos con claridad las convicciones protestantes, incluidas las diferencias sobre la autoridad y la salvación, sin hostilidad hacia las personas.",
+    },
+    {
+      question: "¿Dónde puedo leer fuentes originales de la Reforma?",
+      answer:
+        "Muchas obras de los reformadores son de dominio público en CCEL y archivos similares; en Fuentes enlazamos sitios de referencia confiables.",
+    },
+  ],
+  "vida-cristiana": [
+    {
+      question: "¿Las guías prácticas son legalistas?",
+      answer:
+        "Los artículos sobre hábitos apuntan a la gratitud y al amor, no a ganar el favor de Dios. La santificación fluye de la gracia ya recibida en Cristo.",
+    },
+    {
+      question: "¿Cuándo debo buscar consejo pastoral?",
+      answer:
+        "Ante patrones de pecado, crisis matrimoniales, abuso o problemas de salud mental, habla con un pastor preparado o con un consejero profesional.",
     },
   ],
 };
 
 const GLOBAL_FAQ: ArticleFaqItem[] = [
   {
-    question: "Who writes Faith&Bible articles?",
+    question: "¿Quién escribe los artículos de Fe y Biblia?",
     answer:
-      "Guides are researched and edited by the Faith&Bible editorial team, with review for theological accuracy and readability.",
+      "Las guías son investigadas y editadas por el equipo editorial de Fe y Biblia, con revisión de su exactitud teológica y su claridad.",
   },
   {
-    question: "How often are articles updated?",
+    question: "¿Con qué frecuencia se actualizan los artículos?",
     answer:
-      "We revise guides when doctrine wording, citations, or usability need improvement. The Updated date at the top reflects the latest review.",
+      "Revisamos las guías cuando la redacción doctrinal, las citas o la facilidad de uso necesitan mejorar. La fecha de actualización al inicio refleja la revisión más reciente.",
   },
 ];
 
@@ -131,9 +132,9 @@ export function getArticleSources(article: ProtestantArticle): ArticleSource[] {
 }
 
 export const CATHOLIC_CONTEXT_PARAGRAPH =
-  "Faith&Bible explains this from a Protestant point of view. Catholic Christians answer the same questions in their own teaching: [Guide Catholic](https://guidecatholic.com/) walks through Catholic faith and practice, and [Catholic Bible Online](https://catholicbibleonline.com/) lets you read the Catholic Bible, including the books Protestant churches do not treat as doctrine.";
+  "Fe y Biblia explica este tema desde una perspectiva protestante. Los cristianos católicos responden a las mismas preguntas desde su propia enseñanza: [Guide Catholic](https://guidecatholic.com/) recorre la fe y la práctica católicas (en inglés), y [Catholic Bible Online](https://catholicbibleonline.com/) permite leer la Biblia católica (en inglés), incluidos los libros que las iglesias protestantes no consideran base de doctrina.";
 
-/** Roman Catholic topics. The creed phrase "holy catholic" means universal, not Rome. */
+/** Roman Catholic topics. The creed phrase "santa iglesia católica" means universal, not Rome. */
 export function articleMentionsCatholicism(article: ProtestantArticle): boolean {
   const chunks: string[] = [article.title, article.description, article.keywords];
   for (const block of article.blocks) {
@@ -143,8 +144,13 @@ export function articleMentionsCatholicism(article: ProtestantArticle): boolean 
   for (const item of article.faq ?? []) {
     chunks.push(item.q, item.a);
   }
-  const text = chunks.join(" ").toLowerCase().replace(/holy catholic/g, "");
-  return /\b(catholicism|catholics|catholic|counter-reformation|council of trent)\b/.test(text);
+  const text = chunks
+    .join(" ")
+    .toLowerCase()
+    .replace(/(santa )?iglesia cat[oó]lica( y apost[oó]lica)? universal/g, "")
+    .replace(/santa iglesia cat[oó]lica/g, "")
+    .replace(/holy catholic/g, "");
+  return /(^|[^\p{L}])(catolicismo|cat[oó]lic[oa]s?|contrarreforma|contra-reforma|concilio de trento|catholic)(?![\p{L}])/u.test(text);
 }
 
 export function withCatholicContext(blocks: ProtestantArticle["blocks"], article: ProtestantArticle) {
@@ -171,24 +177,16 @@ export function formatArticleDate(iso: string): string {
   const date = match
     ? new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3]))
     : new Date(iso);
-  return date.toLocaleDateString("en-US", {
+  return date.toLocaleDateString("es", {
     year: "numeric",
     month: "long",
     day: "numeric",
   });
 }
 
-function slugifyHeading(text: string): string {
-  return text
-    .toLowerCase()
-    .replace(/[^a-z0-9\s-]/g, "")
-    .trim()
-    .replace(/\s+/g, "-");
-}
-
 export function articleBreadcrumbs(pillar: Pillar, articleTitle: string) {
   return [
-    { label: "Home", to: "/" },
+    { label: "Inicio", to: "/" },
     { label: pillar.navLabel, to: pillar.path },
     { label: articleTitle, to: null as string | null },
   ];

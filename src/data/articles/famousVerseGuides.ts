@@ -1,693 +1,693 @@
 import type { ProtestantArticle } from "../articleTypes";
 
 /**
- * Single-verse explainers for the highest-volume English verse searches
- * (John 3:16, Jeremiah 29:11, Isaiah 41:10, Philippians 4:6–7, John 10:10).
- * Scripture quotations: World English Bible (public domain).
+ * Single-verse explainers for the highest-volume verse searches
+ * (Juan 3:16, Jeremías 29:11, Isaías 41:10, Filipenses 4:6–7, Juan 10:10).
+ * Scripture quotations: Reina-Valera 1909 (public domain).
  */
 
 const WEB_SOURCE = {
-  label: "World English Bible (public domain) — eBible.org",
-  url: "https://ebible.org/web/",
+  label: "Reina-Valera 1909 (dominio público) — eBible.org",
+  url: "https://ebible.org/find/details.php?id=spaRV1909",
 };
 
 export const famousVerseArticles: ProtestantArticle[] = [
   {
-    pillar: "bible",
-    slug: "john-3-16-meaning",
-    title: "John 3:16 Meaning: God So Loved the World",
+    pillar: "biblia",
+    slug: "juan-3-16-significado",
+    title: "Juan 3:16 significado: de tal manera amó Dios al mundo",
     description:
-      "What John 3:16 really means: Jesus and Nicodemus, the word \"so,\" eternal life, and why verses 17–18 matter—explained in plain Protestant language.",
+      "Qué significa realmente Juan 3:16: Jesús y Nicodemo, la expresión «de tal manera», la vida eterna y por qué importan los versículos 17–18, explicado en un lenguaje protestante sencillo.",
     keywords:
-      "john 3:16 meaning, for god so loved the world, john 3 16 explained, john 3:16 context nicodemus",
+      "Juan 3:16 significado, porque de tal manera amó Dios al mundo, Juan 3 16 explicación, Juan 3:16 contexto Nicodemo",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New verse guide for the most searched Bible verse in the world.",
+    updateNote: "Nueva guía sobre el versículo bíblico más buscado del mundo.",
     readMinutes: 9,
     faq: [
       {
-        q: "What does John 3:16 say?",
-        a: "In the World English Bible: \"For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life.\"",
+        q: "¿Qué dice Juan 3:16?",
+        a: "En la Reina-Valera 1909: “Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.”",
       },
       {
-        q: "Who said John 3:16?",
-        a: "Most Protestant scholars read verses 16–21 either as the continuation of Jesus's words to Nicodemus or as John's own reflection on that conversation. Either way, it summarizes the meaning of Jesus's teaching that night.",
+        q: "¿Quién dijo Juan 3:16?",
+        a: "La mayoría de los eruditos protestantes leen los versículos 16–21 como la continuación de las palabras de Jesús a Nicodemo o como la reflexión del propio Juan sobre esa conversación. En cualquier caso, resume el sentido de lo que Jesús enseñó aquella noche.",
       },
       {
-        q: "What does \"so loved\" mean in John 3:16?",
-        a: "The Greek word houtōs usually means \"in this way.\" The verse explains how God loved the world: by giving his Son. It describes the manner of love before its size.",
+        q: "¿Qué significa «de tal manera» en Juan 3:16?",
+        a: "La palabra griega houtōs suele significar «de esta manera» o «así». El versículo explica cómo amó Dios al mundo: dando a su Hijo. Describe la forma del amor antes que su tamaño, algo que la Reina-Valera recoge bien con «de tal manera».",
       },
       {
-        q: "Why is John 3:16 called the gospel in a nutshell?",
-        a: "Because it holds the whole message in one sentence: God's love, the gift of the Son, faith as the way to receive him, rescue from perishing, and eternal life as the result.",
+        q: "¿Por qué se dice que Juan 3:16 es el evangelio en pocas palabras?",
+        a: "Porque contiene todo el mensaje en una sola frase: el amor de Dios, el regalo del Hijo, la fe como el camino para recibirlo, el rescate de perderse y la vida eterna como resultado.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — John 3 in multiple translations",
-        url: "https://www.biblegateway.com/passage/?search=John+3&version=WEB",
+        label: "Bible Gateway — Juan 3 (Reina-Valera 1909)",
+        url: "https://www.biblegateway.com/passage/?search=Juan+3&version=RVA",
       },
       {
-        label: "Westminster Shorter Catechism (Q&A 20–21) — the Redeemer",
+        label: "Catecismo Menor de Westminster (preguntas 20–21): el Redentor",
         url: "https://www.opc.org/sc.html",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "John 3:16 is the most searched Bible verse on the internet, and it has been for as long as anyone has measured. It shows up on football signs, roadside billboards, and fast-food cups. That familiarity is a gift, because millions of people already know one sentence of the gospel by heart. It is also a risk, because a verse everyone has seen can become a verse nobody really reads. This guide slows John 3:16 down, places it back in its chapter, and explains what each phrase meant to its first hearers and what it means for you today.",
+        text: "Juan 3:16 es el versículo bíblico más buscado en internet, y lo ha sido desde que alguien empezó a medirlo. Aparece en carteles de estadios, en vallas publicitarias junto a la carretera y en vasos de comida rápida. Esa familiaridad es un regalo, porque millones de personas ya saben de memoria una frase del evangelio. También es un riesgo, porque un versículo que todos han visto puede convertirse en un versículo que nadie lee de verdad. Esta guía lee Juan 3:16 despacio, lo devuelve a su capítulo y explica qué significó cada frase para sus primeros oyentes y qué significa para ti hoy.",
       },
       {
         type: "p",
-        text: "In the public-domain World English Bible the verse reads: \"For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life.\"",
+        text: "En la Reina-Valera 1909, de dominio público, el versículo dice: “Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.”",
       },
       {
         type: "h2",
-        text: "The setting: a night conversation with Nicodemus",
+        text: "El escenario: una conversación nocturna con Nicodemo",
       },
       {
         type: "p",
-        text: "John 3 opens with Nicodemus, a Pharisee and a member of Israel's ruling council, coming to Jesus at night. He is respectful and curious. Jesus answers with something that unsettles him: unless a person is born again, or born from above, he cannot see the Kingdom of God. Nicodemus is not a pagan outsider. He is a Bible teacher who prays, fasts, and keeps the law, and Jesus tells him he needs a new birth that only the Spirit can give. John 3:16 comes at the end of that exchange, as the explanation of how such a new birth is possible.",
+        text: "Juan 3 comienza con Nicodemo, un fariseo y miembro del consejo gobernante de Israel, que viene a Jesús de noche. Es respetuoso y curioso. Jesús le responde con algo que lo desconcierta: el que no naciere otra vez, o de lo alto, no puede ver el reino de Dios. Nicodemo no es un pagano de afuera. Es un maestro de la Biblia que ora, ayuna y guarda la ley, y Jesús le dice que necesita un nuevo nacimiento que solo el Espíritu puede dar. Juan 3:16 llega al final de ese intercambio, como explicación de cómo es posible ese nuevo nacimiento.",
       },
       {
         type: "p",
-        text: "Just before it, in verses 14–15, Jesus points back to Numbers 21. When Israel was dying from snake bites in the wilderness, God told Moses to lift a bronze serpent on a pole, and anyone who looked at it lived. \"Even so must the Son of Man be lifted up,\" Jesus says, \"that whoever believes in him should not perish, but have eternal life.\" The lifting up is the cross. John 3:16 restates the same promise and tells us the motive behind it: love.",
+        text: "Justo antes, en los versículos 14–15, Jesús remite a Números 21. Cuando Israel moría por las mordeduras de serpientes en el desierto, Dios mandó a Moisés levantar una serpiente de bronce sobre un asta, y cualquiera que la miraba vivía. “Y como Moisés levantó la serpiente en el desierto, así es necesario que el Hijo del hombre sea levantado; Para que todo aquel que en él creyere, no se pierda, sino que tenga vida eterna.” Ser levantado es la cruz. Juan 3:16 repite la misma promesa y nos dice el motivo que hay detrás: el amor.",
       },
       {
         type: "h2",
-        text: "Phrase by phrase",
+        text: "Frase por frase",
       },
       {
         type: "h3",
-        text: "\"For God so loved\"",
+        text: "“Porque de tal manera amó Dios”",
       },
       {
         type: "p",
-        text: "English readers usually hear \"so\" as \"so much.\" The Greek word houtōs more often means \"in this way\" or \"like this.\" The verse is less a measurement of how big God's love feels and more a description of what his love did. That does not shrink the love; it anchors it. God's love is not a vague mood you have to take on trust. It has a date, a place, and a name.",
+        text: "Muchos lectores oyen «de tal manera» como «tanto». La palabra griega houtōs significa más a menudo «de esta manera» o «así». El versículo no mide tanto lo grande que se siente el amor de Dios como describe lo que su amor hizo. Eso no reduce el amor; lo ancla. El amor de Dios no es un estado de ánimo vago que hay que aceptar a ciegas. Tiene una fecha, un lugar y un nombre.",
       },
       {
         type: "h3",
-        text: "\"The world\"",
+        text: "“Al mundo”",
       },
       {
         type: "p",
-        text: "In John's Gospel, \"the world\" is rarely a compliment. It usually means humanity organized in rebellion against God: the world that \"didn't recognize him\" in John 1:10 and that later hates his disciples. That makes John 3:16 astonishing. God does not love the world because it is lovely. He loves a hostile, darkened world and moves toward it with a gift.",
+        text: "En el Evangelio de Juan, «el mundo» rara vez es un elogio. Suele significar la humanidad organizada en rebelión contra Dios: el mundo que “no le conoció” en Juan 1:10 y que más tarde aborrece a sus discípulos. Eso hace asombroso a Juan 3:16. Dios no ama al mundo porque sea amable. Ama a un mundo hostil y entenebrecido, y se acerca a él con un regalo.",
       },
       {
         type: "h3",
-        text: "\"He gave his one and only Son\"",
+        text: "“Que ha dado a su Hijo unigénito”",
       },
       {
         type: "p",
-        text: "The giving includes the incarnation, when the eternal Son took on flesh, and reaches its climax at the cross. Older translations say \"only begotten,\" which can sound as if the Son had a beginning. The word monogenēs stresses uniqueness: there is no other Son like this one. Christians have always read the verse alongside Genesis 22, where Abraham is told to offer his only son Isaac and God provides a substitute. At Calvary the Father does not spare his own Son.",
+        text: "Este dar incluye la encarnación, cuando el Hijo eterno tomó carne, y llega a su punto culminante en la cruz. La palabra «unigénito» puede sonar como si el Hijo hubiera tenido un comienzo. El término griego monogenēs subraya que es único: no hay otro Hijo como este. Los cristianos siempre han leído este versículo junto a Génesis 22, donde se le pide a Abraham que ofrezca a su único hijo Isaac y Dios provee un sustituto. En el Calvario, el Padre no perdona a su propio Hijo.",
       },
       {
         type: "h3",
-        text: "\"That whoever believes in him\"",
+        text: "“Para que todo aquel que en él cree”",
       },
       {
         type: "p",
-        text: "\"Whoever\" is wide open. No ethnic, moral, or religious qualification is attached. The one condition is believing in him, and in John's Gospel believing is more than agreeing with facts. It means trusting, receiving, and coming to Jesus. John 1:12 explains it this way: to as many as received him, he gave the right to become God's children. This is the heart of the Reformation conviction of justification by faith alone: we are not saved by achieving, but by receiving.",
+        text: "«Todo aquel» está abierto de par en par. No se añade ningún requisito étnico, moral ni religioso. La única condición es creer en él, y en el Evangelio de Juan creer es más que estar de acuerdo con unos hechos. Significa confiar, recibir y venir a Jesús. Juan 1:12 lo explica así: “Mas a todos los que le recibieron, dióles potestad de ser hechos hijos de Dios, a los que creen en su nombre”. Este es el corazón de la convicción de la Reforma sobre la justificación solo por la fe: no somos salvos por lo que logramos, sino por lo que recibimos.",
       },
       {
         type: "h3",
-        text: "\"Should not perish, but have eternal life\"",
+        text: "“No se pierda, mas tenga vida eterna”",
       },
       {
         type: "p",
-        text: "The verse names two destinies. Perishing is the ruin that sin brings, a final loss of the life God intended. Eternal life is more than endless time. In John 17:3 Jesus defines it as knowing the only true God and Jesus Christ whom he sent. It begins the moment a person trusts Christ and continues beyond death into the resurrection.",
+        text: "El versículo nombra dos destinos. Perderse es la ruina que trae el pecado, una pérdida definitiva de la vida que Dios quiso dar. La vida eterna es más que un tiempo sin fin. En Juan 17:3 Jesús la define así: “que te conozcan el solo Dios verdadero, y a Jesucristo, al cual has enviado”. Comienza en el momento en que una persona confía en Cristo y continúa más allá de la muerte, hasta la resurrección.",
       },
       {
         type: "h2",
-        text: "Why verses 17 and 18 belong with it",
+        text: "Por qué los versículos 17 y 18 van con él",
       },
       {
         type: "p",
-        text: "Many people stop reading at verse 16. Verse 17 adds: \"For God didn't send his Son into the world to judge the world, but that the world should be saved through him.\" The purpose of the Son's coming was rescue, not condemnation. Verse 18 then explains that the person who believes is not judged, while the one who refuses has been judged already. Judgment is not something God invents to punish people after offering love. It is the condition people are already in, and Christ is the way out. Read together, these verses keep John 3:16 from becoming either a sentimental slogan or a threat.",
+        text: "Mucha gente deja de leer en el versículo 16. El versículo 17 añade: “Porque no envió Dios a su Hijo al mundo para que condene al mundo, mas para que el mundo sea salvo por él.” El propósito de la venida del Hijo fue el rescate, no la condenación. Luego el versículo 18 explica que el que cree no es condenado, mientras que el que no cree ya es condenado. El juicio no es algo que Dios inventa para castigar a la gente después de ofrecerle amor. Es la condición en la que la gente ya está, y Cristo es la salida. Leídos juntos, estos versículos impiden que Juan 3:16 se convierta en un eslogan sentimental o en una amenaza.",
       },
       {
         type: "h2",
-        text: "Common misreadings to avoid",
+        text: "Malas interpretaciones comunes que debes evitar",
       },
       {
         type: "ul",
         items: [
-          "Treating the verse as proof that everyone is automatically saved; the promise is tied to believing in the Son.",
-          "Reading love as approval of everything; the same chapter speaks of people loving darkness rather than light.",
-          "Using it as a stand-alone argument without the cross; the lifted-up serpent in verse 14 shows how the gift was given.",
-          "Thinking faith is a work that earns the gift; faith is the empty hand that receives it.",
+          "Tratar el versículo como prueba de que todos se salvan automáticamente; la promesa está ligada a creer en el Hijo.",
+          "Leer el amor como aprobación de todo; el mismo capítulo habla de personas que amaron más las tinieblas que la luz.",
+          "Usarlo como argumento aislado sin la cruz; la serpiente levantada del versículo 14 muestra cómo se entregó el regalo.",
+          "Pensar que la fe es una obra que gana el regalo; la fe es la mano vacía que lo recibe.",
         ],
       },
       {
         type: "h2",
-        text: "Related verses that echo John 3:16",
+        text: "Versículos relacionados que hacen eco de Juan 3:16",
       },
       {
         type: "ul",
         items: [
-          "Romans 5:8 — God shows his love in that Christ died for us while we were still sinners.",
-          "1 John 4:9–10 — love is defined by God sending his Son as the atoning sacrifice for our sins.",
-          "Ephesians 2:8–9 — salvation is by grace through faith, not from works.",
-          "John 10:11 — the good shepherd lays down his life for the sheep.",
+          "Romanos 5:8: Dios muestra su amor en que Cristo murió por nosotros siendo aún pecadores.",
+          "1 Juan 4:9–10: el amor se define por Dios que envió a su Hijo en propiciación por nuestros pecados.",
+          "Efesios 2:8–9: la salvación es por gracia por medio de la fe, no por obras.",
+          "Juan 10:11: el buen pastor da su vida por las ovejas.",
         ],
       },
       {
         type: "p",
-        text: "For a longer collection of passages on the same theme, see our guide to Bible verses about love, and for a clear summary of the message itself read What Is the Gospel?",
+        text: "Para una colección más amplia de pasajes sobre el mismo tema, consulta nuestra guía de versículos de la Biblia sobre el amor, y para un resumen claro del mensaje en sí lee ¿Qué es el evangelio?",
       },
       {
         type: "h2",
-        text: "How to respond to John 3:16 today",
+        text: "Cómo responder hoy a Juan 3:16",
       },
       {
         type: "p",
-        text: "The verse is written to be believed, not just admired. If you have never trusted Christ, the invitation is direct: turn from relying on yourself and receive the Son God gave. You can tell him so in your own words. If you have believed for years, read all of [John 3](/bible/john/3) slowly this week, memorize verses 16 and 17 together, and ask God for one person to whom you can explain them with patience and context rather than as a slogan.",
+        text: "El versículo está escrito para ser creído, no solo admirado. Si nunca has confiado en Cristo, la invitación es directa: deja de depender de ti mismo y recibe al Hijo que Dios dio. Puedes decírselo con tus propias palabras. Si llevas años creyendo, lee despacio todo [Juan 3](/biblia/juan/3) esta semana, memoriza juntos los versículos 16 y 17, y pídele a Dios una persona a quien puedas explicárselos con paciencia y contexto, no como un eslogan.",
       },
       {
         type: "h2",
-        text: "A short prayer from John 3:16",
+        text: "Una oración breve a partir de Juan 3:16",
       },
       {
         type: "p",
-        text: "Father, thank you that you loved a world that did not love you, and that you showed it by giving your only Son. I believe in him. Keep me from perishing and give me the life that is found in knowing you. Make me as willing to give as you were. In Jesus's name, amen.",
+        text: "Padre, gracias porque amaste a un mundo que no te amaba, y lo mostraste dando a tu Hijo unigénito. Creo en él. Guárdame de perderme y dame la vida que se encuentra en conocerte. Hazme tan dispuesto a dar como tú lo fuiste. En el nombre de Jesús, amén.",
       },
     ],
   },
   {
-    pillar: "bible",
-    slug: "jeremiah-29-11-meaning",
-    title: "Jeremiah 29:11 Meaning: Plans, Hope, and Exile",
+    pillar: "biblia",
+    slug: "jeremias-29-11-significado",
+    title: "Jeremías 29:11 significado: planes, esperanza y exilio",
     description:
-      "Jeremiah 29:11 in context: a letter to exiles in Babylon, seventy years of waiting, and what God's plans to give you hope and a future mean for Christians today.",
+      "Jeremías 29:11 en contexto: una carta a los exiliados en Babilonia, setenta años de espera y lo que significan hoy para los cristianos los pensamientos de paz de Dios.",
     keywords:
-      "jeremiah 29:11 meaning, for i know the plans i have for you, jeremiah 29 11 context, plans to give you hope and a future",
+      "Jeremías 29:11 significado, porque yo sé los pensamientos que tengo acerca de vosotros, Jeremías 29 11 contexto, yo sé los planes que tengo para ustedes",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New verse guide placing Jeremiah 29:11 in its Babylonian exile setting.",
+    updateNote: "Nueva guía que sitúa Jeremías 29:11 en el contexto del exilio babilónico.",
     readMinutes: 9,
     faq: [
       {
-        q: "What does Jeremiah 29:11 say?",
-        a: "In the World English Bible: \"For I know the thoughts that I think toward you,\" says Yahweh, \"thoughts of peace, and not of evil, to give you hope and a future.\" Many modern translations render \"thoughts\" as \"plans.\"",
+        q: "¿Qué dice Jeremías 29:11?",
+        a: "En la Reina-Valera 1909: “Porque yo sé los pensamientos que tengo acerca de vosotros, dice Jehová, pensamientos de paz, y no de mal, para daros el fin que esperáis.” Muchas traducciones modernas traducen «pensamientos» como «planes».",
       },
       {
-        q: "Was Jeremiah 29:11 written to me?",
-        a: "It was written first to Jewish exiles in Babylon. Christians may take comfort from it because the same faithful God now keeps his promises in Christ, but it is not a guarantee of a specific career, relationship, or quick rescue.",
+        q: "¿Jeremías 29:11 fue escrito para mí?",
+        a: "Se escribió primero para los judíos exiliados en Babilonia. Los cristianos pueden encontrar consuelo en él porque el mismo Dios fiel cumple ahora sus promesas en Cristo, pero no es una garantía de una carrera, una relación o un rescate rápido en particular.",
       },
       {
-        q: "Does Jeremiah 29:11 promise prosperity?",
-        a: "No. The word often translated \"prosper\" or \"peace\" is shalom—wholeness under God. The exiles were told to wait seventy years, so most of the first hearers died before the return.",
+        q: "¿Jeremías 29:11 promete prosperidad?",
+        a: "No. La palabra que a menudo se traduce «prosperidad» o «paz» es shalom: plenitud bajo Dios. A los exiliados se les dijo que esperaran setenta años, así que la mayoría de los primeros oyentes murió antes del regreso.",
       },
       {
-        q: "What verses come after Jeremiah 29:11?",
-        a: "Verses 12–13 promise that when God's people call on him and seek him with all their heart, they will find him. The promise of a future leads straight into prayer.",
+        q: "¿Qué versículos vienen después de Jeremías 29:11?",
+        a: "Los versículos 12–13 prometen que cuando el pueblo de Dios lo invoque y lo busque de todo corazón, lo hallará. La promesa de un futuro conduce directamente a la oración.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — Jeremiah 29",
-        url: "https://www.biblegateway.com/passage/?search=Jeremiah+29&version=WEB",
+        label: "Bible Gateway — Jeremías 29 (Reina-Valera 1909)",
+        url: "https://www.biblegateway.com/passage/?search=Jerem%C3%ADas+29&version=RVA",
       },
       {
-        label: "Encyclopaedia Britannica — Babylonian Exile",
+        label: "Encyclopaedia Britannica: el exilio babilónico",
         url: "https://www.britannica.com/event/Babylonian-Exile",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Jeremiah 29:11 hangs on graduation banners, nursery walls, and hospital whiteboards. It is one of the most searched verses in English, and it usually appears with a modern translation: \"For I know the plans I have for you.\" People reach for it when they are starting something new or when life has fallen apart. The verse can carry that weight, but only when it is read in the setting God gave it. That setting is not a celebration. It is a refugee camp.",
+        text: "Jeremías 29:11 cuelga en pancartas de graduación, en paredes de cuartos infantiles y en pizarras de hospital. Es uno de los versículos más buscados, y suele aparecer en una traducción moderna: «Porque yo sé muy bien los planes que tengo para ustedes». La gente lo busca cuando empieza algo nuevo o cuando la vida se ha derrumbado. El versículo puede soportar ese peso, pero solo cuando se lee en el escenario que Dios le dio. Ese escenario no es una celebración. Es un campo de refugiados.",
       },
       {
         type: "p",
-        text: "In the World English Bible the verse reads: \"For I know the thoughts that I think toward you,\" says Yahweh, \"thoughts of peace, and not of evil, to give you hope and a future.\"",
+        text: "En la Reina-Valera 1909 el versículo dice: “Porque yo sé los pensamientos que tengo acerca de vosotros, dice Jehová, pensamientos de paz, y no de mal, para daros el fin que esperáis.”",
       },
       {
         type: "h2",
-        text: "A letter to people who lost everything",
+        text: "Una carta a personas que lo perdieron todo",
       },
       {
         type: "p",
-        text: "Around 597 BC the Babylonian army took King Jehoiachin, the royal family, craftsmen, and many leading citizens of Jerusalem into exile. Jeremiah stayed behind and wrote them a letter, which is chapter 29. The exiles were hoping for a quick return. False prophets in Babylon were promising that the captivity would be over in two years. Jeremiah's letter crushed that hope before offering a better one.",
+        text: "Hacia el año 597 a. C., el ejército babilónico llevó al exilio al rey Joaquín, a la familia real, a los artesanos y a muchos ciudadanos principales de Jerusalén. Jeremías se quedó y les escribió una carta, que es el capítulo 29. Los exiliados esperaban un regreso rápido. Falsos profetas en Babilonia prometían que el cautiverio terminaría en dos años. La carta de Jeremías aplastó esa esperanza antes de ofrecer una mejor.",
       },
       {
         type: "p",
-        text: "Read verses 4–7 first. God tells the captives to build houses, plant gardens, marry, have children, and \"seek the peace of the city\" where he had sent them, praying to the Lord for Babylon itself. Then verse 10 sets the timetable: after seventy years are completed, God will visit them and bring them home. Only then does verse 11 explain why. God's thoughts toward them were not abandonment but peace, even while they waited.",
+        text: "Lee primero los versículos 4–7. Dios dice a los cautivos que edifiquen casas, planten huertos, se casen, tengan hijos y “procurad la paz de la ciudad” a la cual los había enviado, rogando a Jehová por la misma Babilonia. Luego el versículo 10 fija el calendario: cuando se cumplan los setenta años, Dios los visitará y los hará volver. Solo entonces el versículo 11 explica el porqué. Los pensamientos de Dios hacia ellos no eran de abandono, sino de paz, incluso mientras esperaban.",
       },
       {
         type: "h2",
-        text: "What the key words mean",
+        text: "Qué significan las palabras clave",
       },
       {
         type: "ul",
         items: [
-          "Thoughts or plans (machashavot) — God's settled intentions, not a detailed personal schedule handed out in advance.",
-          "Peace (shalom) — wholeness, restored relationship, and well-being under God's rule, not only comfort or wealth.",
-          "Not of evil — God was not plotting their destruction, even though the exile was a real judgment for idolatry.",
-          "Hope and a future — literally \"a future and a hope,\" an end to the story that God himself would write.",
+          "Pensamientos o planes (majashavot): las intenciones firmes de Dios, no un horario personal detallado entregado por adelantado.",
+          "Paz (shalom): plenitud, relación restaurada y bienestar bajo el gobierno de Dios, no solo comodidad o riqueza.",
+          "No de mal: Dios no tramaba su destrucción, aunque el exilio era un juicio real por la idolatría.",
+          "El fin que esperáis: literalmente «un futuro y una esperanza», un final de la historia que Dios mismo escribiría.",
         ],
       },
       {
         type: "h2",
-        text: "Seventy years is the part people skip",
+        text: "Los setenta años: la parte que muchos se saltan",
       },
       {
         type: "p",
-        text: "The promise came with a long wait. Many adults who first heard Jeremiah's letter would die in Babylon. Their children or grandchildren would see the return under Cyrus of Persia in 538 BC. That is why the verse does not mean God will fix your problem by next month. It means God's purpose is good even when you will not see its end in your lifetime. Faith in Jeremiah 29 looks like planting a garden in a foreign land because you trust the One who holds the calendar.",
+        text: "La promesa vino con una larga espera. Muchos adultos que oyeron por primera vez la carta de Jeremías morirían en Babilonia. Sus hijos o nietos verían el regreso bajo Ciro de Persia en el año 538 a. C. Por eso el versículo no significa que Dios resolverá tu problema el mes que viene. Significa que el propósito de Dios es bueno incluso cuando no verás su final en tu vida. La fe en Jeremías 29 se parece a plantar un huerto en tierra extranjera porque confías en Aquel que tiene el calendario.",
       },
       {
         type: "p",
-        text: "This also protects the verse from a popular distortion. Jeremiah's opponents were the ones offering quick, comfortable promises. Verses 8–9 warn against prophets and dreamers who \"prophesy falsely\" in God's name. Using Jeremiah 29:11 to promise someone an easy outcome repeats the very error the chapter condemns.",
+        text: "Esto también protege al versículo de una distorsión popular. Los adversarios de Jeremías eran los que ofrecían promesas rápidas y cómodas. Los versículos 8–9 advierten contra los profetas y soñadores que “falsamente os profetizan ellos en mi nombre”. Usar Jeremías 29:11 para prometerle a alguien un resultado fácil repite el mismo error que el capítulo condena.",
       },
       {
         type: "h2",
-        text: "Verses 12–14: the promise leads to prayer",
+        text: "Versículos 12–14: la promesa conduce a la oración",
       },
       {
         type: "p",
-        text: "The verses right after 29:11 are just as important: \"You shall call on me, and you shall go and pray to me, and I will listen to you. You shall seek me, and find me, when you search for me with all your heart.\" The greatest gift in the letter is not the return to Jerusalem but God himself. Exile became a school of prayer. Daniel, who lived through those years, read Jeremiah's prophecy of seventy years and responded by confessing sin and seeking God (Daniel 9:2–3).",
+        text: "Los versículos que siguen a 29:11 son igual de importantes: “Entonces me invocaréis, é iréis y oraréis a mí, y yo os oiré: Y me buscaréis y hallaréis, porque me buscaréis de todo vuestro corazón.” El mayor regalo de la carta no es el regreso a Jerusalén, sino Dios mismo. El exilio se convirtió en una escuela de oración. Daniel, que vivió esos años, leyó la profecía de Jeremías sobre los setenta años y respondió confesando el pecado y buscando a Dios (Daniel 9:2–3).",
       },
       {
         type: "h2",
-        text: "Can Christians claim Jeremiah 29:11?",
+        text: "¿Pueden los cristianos reclamar Jeremías 29:11?",
       },
       {
         type: "p",
-        text: "Yes, carefully. The verse was addressed to Israel, not to individual modern readers, but the God who spoke it has not changed. In Christ, all of God's promises find their \"yes\" (2 Corinthians 1:20). Christians share the exiles' position in a real sense: 1 Peter calls believers \"foreigners\" scattered in a world that is not yet home. So we can read Jeremiah 29:11 as a window into God's character. He is not indifferent or hostile toward his people. His intentions are peace, and the future he has promised ends in resurrection and a renewed creation.",
+        text: "Sí, con cuidado. El versículo se dirigió a Israel, no a lectores modernos individuales, pero el Dios que lo pronunció no ha cambiado. En Cristo, “todas las promesas de Dios son en él Sí” (2 Corintios 1:20). Los cristianos comparten en un sentido real la posición de los exiliados: 1 Pedro llama a los creyentes extranjeros esparcidos en un mundo que todavía no es su hogar. Así que podemos leer Jeremías 29:11 como una ventana al carácter de Dios. No es indiferente ni hostil hacia su pueblo. Sus intenciones son de paz, y el futuro que ha prometido termina en la resurrección y en una creación renovada.",
       },
       {
         type: "p",
-        text: "Romans 8:28 makes a similar point for the church: all things work together for good for those who love God. Neither verse promises that everything will feel good. Both promise that nothing is wasted in the hands of a faithful God.",
+        text: "Romanos 8:28 dice algo parecido a la iglesia: a los que aman a Dios, todas las cosas les ayudan a bien. Ninguno de los dos versículos promete que todo se sentirá bien. Ambos prometen que nada se desperdicia en las manos de un Dios fiel.",
       },
       {
         type: "h2",
-        text: "How to pray with Jeremiah 29:11",
+        text: "Cómo orar con Jeremías 29:11",
       },
       {
         type: "ul",
         items: [
-          "Read all of [Jeremiah 29](/bible/jeremiah/29) before you claim verse 11, so the waiting is part of your prayer.",
-          "Name the place that feels like Babylon for you right now: a job, a diagnosis, a city you did not choose.",
-          "Ask what it would look like to seek the peace of that place instead of only praying to escape it.",
-          "Thank God that his thoughts toward you in Christ are peace, even if the timetable is longer than you hoped.",
-          "Pray verses 12–13 back to him and ask to find him, not only answers.",
+          "Lee todo [Jeremías 29](/biblia/jeremias/29) antes de reclamar el versículo 11, para que la espera forme parte de tu oración.",
+          "Nombra el lugar que hoy se siente como Babilonia para ti: un trabajo, un diagnóstico, una ciudad que no elegiste.",
+          "Pregúntate cómo sería procurar la paz de ese lugar en lugar de solo orar para escapar de él.",
+          "Da gracias a Dios porque sus pensamientos hacia ti en Cristo son de paz, aunque el calendario sea más largo de lo que esperabas.",
+          "Ora de vuelta los versículos 12–13 y pídele encontrarlo a él, no solo respuestas.",
         ],
       },
       {
         type: "p",
-        text: "If you are walking through a hard season, our guide to Bible verses about hope gathers other promises written for people who were waiting, and growing faith in hard seasons offers practical next steps.",
+        text: "Si estás atravesando una temporada difícil, nuestra guía de versículos de la Biblia sobre la esperanza reúne otras promesas escritas para personas que esperaban, y crecer en la fe en tiempos difíciles ofrece pasos prácticos.",
       },
       {
         type: "h2",
-        text: "A prayer from Jeremiah 29",
+        text: "Una oración a partir de Jeremías 29",
       },
       {
         type: "p",
-        text: "Lord, you know the thoughts you think toward me, and they are thoughts of peace. When I feel far from home, help me to build, plant, and pray where you have placed me. Keep me from false hopes and quick promises. Teach me to seek you with my whole heart, and give me patience for your timing and confidence in the future you have prepared in Christ. Amen.",
+        text: "Señor, tú sabes los pensamientos que tienes acerca de mí, y son pensamientos de paz. Cuando me siento lejos de casa, ayúdame a edificar, plantar y orar donde me has puesto. Guárdame de las falsas esperanzas y de las promesas rápidas. Enséñame a buscarte de todo corazón, y dame paciencia para tus tiempos y confianza en el futuro que has preparado en Cristo. Amén.",
       },
     ],
   },
   {
-    pillar: "bible",
-    slug: "isaiah-41-10-meaning",
-    title: "Isaiah 41:10 Meaning: Fear Not, for I Am With You",
+    pillar: "biblia",
+    slug: "isaias-41-10-significado",
+    title: "Isaías 41:10 significado: no temas, que yo soy contigo",
     description:
-      "Isaiah 41:10 explained: God's five promises to a fearful people, the servant Israel, the right hand of righteousness, and how to hold this verse in fear and grief.",
+      "Isaías 41:10 explicado: las cinco promesas de Dios a un pueblo con miedo, el siervo Israel, la diestra de su justicia y cómo aferrarse a este versículo en el temor y el duelo.",
     keywords:
-      "isaiah 41:10 meaning, fear not for i am with you, isaiah 41 10 explained, do not be afraid bible verse",
+      "Isaías 41:10 significado, no temas que yo soy contigo, Isaías 41 10 explicación, versículo bíblico no tengas miedo",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New verse guide for one of the most read verses in times of fear.",
+    updateNote: "Nueva guía sobre uno de los versículos más leídos en tiempos de temor.",
     readMinutes: 8,
     faq: [
       {
-        q: "What does Isaiah 41:10 say?",
-        a: "In the World English Bible: \"Don't you be afraid, for I am with you. Don't be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.\"",
+        q: "¿Qué dice Isaías 41:10?",
+        a: "En la Reina-Valera 1909: “No temas, que yo soy contigo; no desmayes, que yo soy tu Dios que te esfuerzo: siempre te ayudaré, siempre te sustentaré con la diestra de mi justicia.”",
       },
       {
-        q: "Who was Isaiah 41:10 written to?",
-        a: "To Israel, called God's servant and the offspring of Abraham (Isaiah 41:8–9), at a time when nations were rising and God's people felt small and threatened.",
+        q: "¿A quién se escribió Isaías 41:10?",
+        a: "A Israel, llamado siervo de Dios y simiente de Abraham (Isaías 41:8–9), en un tiempo en que las naciones se levantaban y el pueblo de Dios se sentía pequeño y amenazado.",
       },
       {
-        q: "What does \"the right hand of my righteousness\" mean?",
-        a: "The right hand is a biblical image of strength and action. God promises to hold his people with the hand that always acts rightly and keeps covenant faithfully.",
+        q: "¿Qué significa «la diestra de mi justicia»?",
+        a: "La mano derecha es una imagen bíblica de fuerza y acción. Dios promete sostener a su pueblo con la mano que siempre actúa con rectitud y guarda fielmente el pacto.",
       },
       {
-        q: "Is it wrong for a Christian to feel afraid?",
-        a: "No. \"Don't be afraid\" is a comfort, not a scolding. God speaks it because his people do feel fear, and he answers that fear with his presence rather than shame.",
+        q: "¿Está mal que un cristiano sienta miedo?",
+        a: "No. «No temas» es un consuelo, no un regaño. Dios lo dice porque su pueblo sí siente miedo, y responde a ese miedo con su presencia, no con vergüenza.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — Isaiah 41",
-        url: "https://www.biblegateway.com/passage/?search=Isaiah+41&version=WEB",
+        label: "Bible Gateway — Isaías 41 (Reina-Valera 1909)",
+        url: "https://www.biblegateway.com/passage/?search=Isa%C3%ADas+41&version=RVA",
       },
       {
-        label: "YouVersion — most popular verses and searches (annual reports)",
+        label: "YouVersion: versículos y búsquedas más populares (informes anuales)",
         url: "https://www.youversion.com/",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Isaiah 41:10 was the most read verse in the YouVersion Bible App in 2020, and interest in it rises every time the world feels unstable. That year, as the pandemic spread, \"fear\" became one of the app's top search terms and readers kept returning to this verse. It speaks directly, in short lines, to a frightened person: do not be afraid, I am with you. Here is what it meant for the people who first heard it and why it still holds.",
+        text: "Isaías 41:10 fue el versículo más leído en la aplicación bíblica YouVersion en 2020, y el interés por él crece cada vez que el mundo se siente inestable. Ese año, mientras se extendía la pandemia, «miedo» se convirtió en uno de los términos más buscados de la aplicación y los lectores volvían una y otra vez a este versículo. Habla directamente, en líneas breves, a una persona asustada: no temas, yo soy contigo. Esto es lo que significó para quienes lo oyeron primero y por qué sigue firme.",
       },
       {
         type: "p",
-        text: "In the World English Bible it reads: \"Don't you be afraid, for I am with you. Don't be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.\"",
+        text: "En la Reina-Valera 1909 dice: “No temas, que yo soy contigo; no desmayes, que yo soy tu Dios que te esfuerzo: siempre te ayudaré, siempre te sustentaré con la diestra de mi justicia.”",
       },
       {
         type: "h2",
-        text: "The setting: nations trembling, Israel afraid",
+        text: "El escenario: naciones que tiemblan, Israel con miedo",
       },
       {
         type: "p",
-        text: "Isaiah 40–48 speaks to God's people facing the power of empire and the shame of exile. Chapter 41 opens like a courtroom. God summons the nations and describes a conqueror rising from the east, and the coastlands shake. Their response is to build more idols and tell each other to be strong (41:5–7). Then the tone changes completely. \"But you, Israel, my servant,\" God says in verse 8. While the nations rely on gods they nail together, Israel is reminded that the living God chose them, called them from the ends of the earth, and has not cast them away.",
+        text: "Isaías 40–48 habla al pueblo de Dios frente al poder del imperio y la vergüenza del exilio. El capítulo 41 se abre como un tribunal. Dios convoca a las naciones y describe a un conquistador que se levanta del oriente, y las islas tiemblan. Su respuesta es fabricar más ídolos y decirse unos a otros: “Esfuérzate” (41:5–7). Luego el tono cambia por completo. “Mas tú, Israel, siervo mío eres”, dice Dios en el versículo 8. Mientras las naciones confían en dioses que aseguran con clavos, a Israel se le recuerda que el Dios vivo lo escogió, lo llamó desde los extremos de la tierra y no lo desechó.",
       },
       {
         type: "h2",
-        text: "Two reasons and three promises",
+        text: "Dos razones y tres promesas",
       },
       {
         type: "p",
-        text: "The verse has a clear structure. It gives two commands, each with a reason, and then three promises.",
+        text: "El versículo tiene una estructura clara. Da dos mandatos, cada uno con su razón, y luego tres promesas.",
       },
       {
         type: "ul",
         items: [
-          "Don't be afraid — because \"I am with you.\" The answer to fear is a presence, not a technique.",
-          "Don't be dismayed — because \"I am your God.\" The word for dismayed pictures someone looking around anxiously for help; God tells them to stop scanning the horizon.",
-          "I will strengthen you — God supplies courage the person does not have in themselves.",
-          "I will help you — he acts on their behalf in the situation itself.",
-          "I will uphold you with the right hand of my righteousness — he holds them up when they cannot stand, with a grip that is faithful and just.",
+          "No temas: porque “yo soy contigo”. La respuesta al miedo es una presencia, no una técnica.",
+          "No desmayes: porque “yo soy tu Dios”. La palabra hebrea describe a alguien que mira a su alrededor con ansiedad buscando ayuda; Dios le dice que deje de escudriñar el horizonte.",
+          "Te esfuerzo: Dios da la valentía que la persona no tiene en sí misma.",
+          "Siempre te ayudaré: él actúa a su favor en la situación misma.",
+          "Siempre te sustentaré con la diestra de mi justicia: los sostiene cuando no pueden mantenerse en pie, con un agarre fiel y justo.",
         ],
       },
       {
         type: "p",
-        text: "Notice that the promises are about God's action, not the removal of every threat. The nations are still moving. What changes is who is holding Israel.",
+        text: "Observa que las promesas tratan de la acción de Dios, no de la desaparición de toda amenaza. Las naciones siguen moviéndose. Lo que cambia es quién sostiene a Israel.",
       },
       {
         type: "h2",
-        text: "Verses 13–14: God holds your hand",
+        text: "Versículos 13–14: Dios te toma de la mano",
       },
       {
         type: "p",
-        text: "Isaiah keeps the theme going. Verse 13 is even more personal: \"For I, Yahweh your God, will hold your right hand, saying to you, 'Don't be afraid. I will help you.'\" Then verse 14 calls Israel \"you worm Jacob\" and promises help from \"your Redeemer, the Holy One of Israel.\" God does not pretend his people are powerful. He admits they feel tiny and helpless, and he attaches his name and his role as Redeemer to their weakness.",
+        text: "Isaías continúa con el tema. El versículo 13 es todavía más personal: “Porque yo Jehová soy tu Dios, que te ase de tu mano derecha, y te dice: No temas, yo te ayudé.” Luego el versículo 14 llama a Israel “gusano de Jacob” y promete el socorro de “tu Redentor el Santo de Israel”. Dios no finge que su pueblo es poderoso. Reconoce que se siente diminuto e indefenso, y une su nombre y su papel de Redentor a esa debilidad.",
       },
       {
         type: "h2",
-        text: "How Christians read Isaiah 41:10",
+        text: "Cómo leen los cristianos Isaías 41:10",
       },
       {
         type: "p",
-        text: "The phrase \"I am with you\" runs through the whole Bible. God spoke it to Isaac, Jacob, Moses, Joshua, and Jeremiah. It reaches its fullest meaning in Jesus, who is called Immanuel, \"God with us\" (Matthew 1:23), and whose last words in Matthew are \"I am with you always, even to the end of the age\" (Matthew 28:20). Christians read Isaiah 41:10 through that lens. The servant who was chosen and upheld is ultimately Christ himself (Isaiah 42:1), and those who belong to him share in the same promise. In Hebrews 13:5–6 the church is told that God will never leave or forsake his people, so they can say with confidence that the Lord is their helper.",
+        text: "La frase «yo soy contigo» recorre toda la Biblia. Dios se la dijo a Isaac, a Jacob, a Moisés, a Josué y a Jeremías. Alcanza su sentido más pleno en Jesús, llamado Emmanuel, “Con nosotros Dios” (Mateo 1:23), cuyas últimas palabras en Mateo son “he aquí, yo estoy con vosotros todos los días, hasta el fin del mundo” (Mateo 28:20). Los cristianos leen Isaías 41:10 a través de ese lente. El siervo escogido y sostenido es, en última instancia, Cristo mismo (Isaías 42:1), y quienes le pertenecen participan de la misma promesa. En Hebreos 13:5–6 se le dice a la iglesia que Dios nunca dejará ni desamparará a su pueblo, de modo que puede decir con confianza que el Señor es su ayudador.",
       },
       {
         type: "h2",
-        text: "Using this verse in anxiety and grief",
+        text: "Usar este versículo en la ansiedad y el duelo",
       },
       {
         type: "p",
-        text: "Isaiah 41:10 is not a demand to feel brave on command. It is a reason to stop carrying fear alone. When panic rises at night, many believers find it helpful to say the verse slowly, one line per breath, and to answer each line with a short prayer. It pairs well with medical care, counseling, and the support of a local church; Scripture does not compete with those gifts. For more passages written for anxious moments, see our Bible verses about anxiety and worry and the guide to a prayer for anxiety.",
+        text: "Isaías 41:10 no es una exigencia de sentirse valiente por mandato. Es una razón para dejar de cargar el miedo a solas. Cuando el pánico sube de noche, muchos creyentes encuentran útil decir el versículo despacio, una línea por respiración, y responder a cada línea con una oración breve. Combina bien con la atención médica, la consejería y el apoyo de una iglesia local; la Escritura no compite con esos regalos. Para más pasajes escritos para momentos de ansiedad, consulta nuestros versículos de la Biblia sobre la ansiedad y la preocupación y la guía de oración para la ansiedad.",
       },
       {
         type: "ul",
         items: [
-          "Memorize it in its five lines, as it appears in poetry, rather than as one long sentence.",
-          "Read [Isaiah 41](/bible/isaiah/41) from verse 1 to see what the people feared and how God answered.",
-          "Write down the specific fear you are facing and place each promise beside it.",
-          "Pair it with Isaiah 43:1–2, where God promises to be with his people through waters and fire.",
+          "Memorízalo en sus cinco líneas, como aparece en la poesía, en lugar de como una sola frase larga.",
+          "Lee [Isaías 41](/biblia/isaias/41) desde el versículo 1 para ver qué temía el pueblo y cómo respondió Dios.",
+          "Escribe el miedo concreto que enfrentas y coloca cada promesa a su lado.",
+          "Combínalo con Isaías 43:1–2, donde Dios promete estar con su pueblo en las aguas y en el fuego.",
         ],
       },
       {
         type: "h2",
-        text: "A prayer from Isaiah 41:10",
+        text: "Una oración a partir de Isaías 41:10",
       },
       {
         type: "p",
-        text: "Lord, I am afraid, and you already know it. Thank you that you are with me and that you are my God. Strengthen me where I am weak, help me in the situation I cannot fix, and hold me up with your righteous right hand. When I start looking around for something else to save me, turn my eyes back to you. Through Jesus, Immanuel, amen.",
+        text: "Señor, tengo miedo, y tú ya lo sabes. Gracias porque estás conmigo y porque eres mi Dios. Esfuérzame donde soy débil, ayúdame en la situación que no puedo arreglar y sostenme con la diestra de tu justicia. Cuando empiece a mirar a mi alrededor buscando otra cosa que me salve, vuelve mis ojos hacia ti. Por Jesús, Emmanuel, amén.",
       },
     ],
   },
   {
-    pillar: "bible",
-    slug: "philippians-4-6-7-meaning",
-    title: "Philippians 4:6–7 Meaning: Prayer Over Anxiety",
+    pillar: "biblia",
+    slug: "filipenses-4-6-7-significado",
+    title: "Filipenses 4:6–7 significado: la oración frente a la ansiedad",
     description:
-      "Philippians 4:6–7 explained: why Paul says \"in nothing be anxious,\" how prayer with thanksgiving works, and how the peace of God guards your heart and mind.",
+      "Filipenses 4:6–7 explicado: por qué Pablo dice «por nada estéis afanosos», cómo funciona la oración con acción de gracias y cómo la paz de Dios guarda tu corazón y tu mente.",
     keywords:
-      "philippians 4:6-7 meaning, do not be anxious about anything, peace of god which surpasses all understanding, philippians 4 6 explained",
+      "Filipenses 4:6-7 significado, por nada estéis afanosos, la paz de Dios que sobrepasa todo entendimiento, Filipenses 4 6 explicación",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New verse guide on Paul's prayer remedy for anxiety.",
+    updateNote: "Nueva guía sobre el remedio de oración que Pablo da para la ansiedad.",
     readMinutes: 9,
     faq: [
       {
-        q: "What does Philippians 4:6–7 say?",
-        a: "In the World English Bible: \"In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.\"",
+        q: "¿Qué dice Filipenses 4:6–7?",
+        a: "En la Reina-Valera 1909: “Por nada estéis afanosos; sino sean notorias vuestras peticiones delante de Dios en toda oración y ruego, con hacimiento de gracias. Y la paz de Dios, que sobrepuja todo entendimiento, guardará vuestros corazones y vuestros entendimientos en Cristo Jesús.”",
       },
       {
-        q: "Is it a sin to have anxiety?",
-        a: "Paul is not condemning people who struggle with anxiety. He is directing anxious people to bring every worry to God. Clinical anxiety is a real condition, and seeking medical or counseling help is consistent with trusting God.",
+        q: "¿Es pecado tener ansiedad?",
+        a: "Pablo no condena a quienes luchan con la ansiedad. Dirige a las personas ansiosas a llevar cada preocupación a Dios. La ansiedad clínica es una condición real, y buscar ayuda médica o de consejería es coherente con confiar en Dios.",
       },
       {
-        q: "What does \"peace that surpasses all understanding\" mean?",
-        a: "It is a peace God gives that goes beyond what our circumstances or reasoning can explain. It can be present even before the situation changes.",
+        q: "¿Qué significa «la paz que sobrepuja todo entendimiento»?",
+        a: "Es una paz que Dios da y que va más allá de lo que nuestras circunstancias o nuestro razonamiento pueden explicar. Puede estar presente incluso antes de que la situación cambie.",
       },
       {
-        q: "How is Philippians 4:6–7 related to Philippians 4:13?",
-        a: "They are in the same paragraph. Verses 6–7 teach how to receive God's peace through prayer; verse 13 describes Christ's strength to be content in every circumstance.",
+        q: "¿Qué relación tiene Filipenses 4:6–7 con Filipenses 4:13?",
+        a: "Están en el mismo pasaje. Los versículos 6–7 enseñan cómo recibir la paz de Dios por medio de la oración; el versículo 13 describe la fuerza de Cristo para estar contento en toda circunstancia.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — Philippians 4",
-        url: "https://www.biblegateway.com/passage/?search=Philippians+4&version=WEB",
+        label: "Bible Gateway — Filipenses 4 (Reina-Valera 1909)",
+        url: "https://www.biblegateway.com/passage/?search=Filipenses+4&version=RVA",
       },
       {
-        label: "Heidelberg Catechism (Q&A 116) — why Christians pray",
+        label: "Catecismo de Heidelberg (pregunta 116): por qué oran los cristianos",
         url: "https://www.crcna.org/welcome/beliefs/confessions/heidelberg-catechism",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Philippians 4:6–7 is the passage Christians reach for most when anxiety takes over. YouVersion has reported it as one of the most searched passages in its Bible App, and it often appears right beside Isaiah 41:10 in lists of verses for hard times. The words are simple enough for a child to memorize and deep enough to carry an adult through a sleepless night. They do not tell anxious people to try harder. They tell them where to take what they are carrying.",
+        text: "Filipenses 4:6–7 es el pasaje que los cristianos buscan con más frecuencia cuando la ansiedad toma el control. YouVersion lo ha señalado como uno de los pasajes más buscados en su aplicación bíblica, y a menudo aparece junto a Isaías 41:10 en las listas de versículos para tiempos difíciles. Sus palabras son lo bastante sencillas para que un niño las memorice y lo bastante profundas para sostener a un adulto en una noche de insomnio. No les dicen a las personas ansiosas que se esfuercen más. Les dicen adónde llevar lo que cargan.",
       },
       {
         type: "p",
-        text: "In the World English Bible: \"In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.\"",
+        text: "En la Reina-Valera 1909: “Por nada estéis afanosos; sino sean notorias vuestras peticiones delante de Dios en toda oración y ruego, con hacimiento de gracias. Y la paz de Dios, que sobrepuja todo entendimiento, guardará vuestros corazones y vuestros entendimientos en Cristo Jesús.”",
       },
       {
         type: "h2",
-        text: "Written from custody, not comfort",
+        text: "Escrito desde la prisión, no desde la comodidad",
       },
       {
         type: "p",
-        text: "Paul wrote Philippians while under arrest, probably in Rome, uncertain whether he would be released or executed (Philippians 1:20–23). The church at Philippi was facing opposition and some internal conflict; in 4:2 he urges two women, Euodia and Syntyche, to agree in the Lord. So when Paul says \"in nothing be anxious,\" he is not speaking from an easy life. He is a prisoner teaching worried believers what he himself practiced.",
+        text: "Pablo escribió Filipenses estando preso, probablemente en Roma, sin saber si sería liberado o ejecutado (Filipenses 1:20–23). La iglesia de Filipos enfrentaba oposición y algunos conflictos internos; en 4:2 ruega a dos mujeres, Evodia y Síntique, que sientan lo mismo en el Señor. Así que cuando Pablo dice “Por nada estéis afanosos”, no habla desde una vida fácil. Es un prisionero que enseña a creyentes preocupados lo que él mismo practicaba.",
       },
       {
         type: "p",
-        text: "The verses just before set the tone: \"Rejoice in the Lord always!\" and \"The Lord is at hand\" (4:4–5). That last phrase can mean the Lord is near in presence, or his return is near, and both are true. Anxiety shrinks when we remember that the Lord is close.",
+        text: "Los versículos anteriores marcan el tono: “Gozaos en el Señor siempre” y “El Señor está cerca” (4:4–5). Esa última frase puede significar que el Señor está cerca en su presencia o que su regreso está cerca, y ambas cosas son verdad. La ansiedad se encoge cuando recordamos que el Señor está cerca.",
       },
       {
         type: "h2",
-        text: "The structure of Paul's remedy",
+        text: "La estructura del remedio de Pablo",
       },
       {
         type: "ul",
         items: [
-          "\"In nothing be anxious\" — the same word Jesus uses in Matthew 6:25–34 for worrying about food, clothing, and tomorrow.",
-          "\"But in everything\" — no worry is too small or too large to bring to God; the scope of prayer matches the scope of anxiety.",
-          "\"By prayer and petition\" — prayer is the general word for talking with God; petition is the specific request.",
-          "\"With thanksgiving\" — gratitude for what God has already done keeps requests from turning into complaints.",
-          "\"Let your requests be made known to God\" — not because he is uninformed, but because handing them over changes who is holding them.",
+          "“Por nada estéis afanosos”: es el mismo verbo griego que Jesús usa en Mateo 6:25–34 al hablar de preocuparse por la comida, el vestido y el día de mañana.",
+          "“En toda oración”: ninguna preocupación es demasiado pequeña ni demasiado grande para llevarla a Dios; el alcance de la oración coincide con el alcance de la ansiedad.",
+          "“Oración y ruego”: oración es la palabra general para hablar con Dios; ruego es la petición concreta.",
+          "“Con hacimiento de gracias”: la gratitud por lo que Dios ya ha hecho impide que las peticiones se conviertan en quejas.",
+          "“Sean notorias vuestras peticiones delante de Dios”: no porque él no esté informado, sino porque entregarlas cambia quién las sostiene.",
         ],
       },
       {
         type: "h2",
-        text: "The promise: peace standing guard",
+        text: "La promesa: una paz que monta guardia",
       },
       {
         type: "p",
-        text: "Verse 7 does not promise that God will give us exactly what we asked for. It promises something better and more certain: the peace of God. Philippi was a Roman colony with retired soldiers living in it, and Paul uses a military word, \"guard,\" for what this peace does. God's peace stands sentry at the door of the heart, which in Scripture is the center of desire and will, and of the mind, where anxious thoughts circle. The location of that guard post is \"in Christ Jesus.\" Peace is not a technique you produce; it is a gift you receive in union with Christ.",
+        text: "El versículo 7 no promete que Dios nos dará exactamente lo que pedimos. Promete algo mejor y más seguro: la paz de Dios. Filipos era una colonia romana donde vivían soldados retirados, y Pablo usa una palabra militar, «guardará», para describir lo que hace esta paz. La paz de Dios hace guardia a la puerta del corazón, que en la Escritura es el centro del deseo y la voluntad, y de los entendimientos, donde giran los pensamientos ansiosos. El lugar de ese puesto de guardia es “en Cristo Jesús”. La paz no es una técnica que tú produces; es un regalo que recibes en unión con Cristo.",
       },
       {
         type: "p",
-        text: "Paul calls this a peace \"which surpasses all understanding.\" It can arrive before the problem is solved, which is why it often surprises people. Believers in hospital waiting rooms and at gravesides describe a calm that makes no sense on paper. Romans 5:1 adds the foundation beneath it: being justified by faith, we have peace with God. Peace with God makes the peace of God possible.",
+        text: "Pablo la llama una paz “que sobrepuja todo entendimiento”. Puede llegar antes de que el problema se resuelva, y por eso a menudo sorprende. Creyentes en salas de espera de hospitales y junto a las tumbas describen una calma que no tiene sentido sobre el papel. Romanos 5:1 añade el fundamento que está debajo: justificados por la fe, tenemos paz para con Dios. La paz con Dios hace posible la paz de Dios.",
       },
       {
         type: "h2",
-        text: "What comes next: guarding your thoughts",
+        text: "Lo que sigue: guardar tus pensamientos",
       },
       {
         type: "p",
-        text: "Verse 8 continues the thought: \"whatever things are true, whatever things are honorable, whatever things are just, whatever things are pure, whatever things are lovely, whatever things are of good report... think about these things.\" After you hand your worries to God, you choose what to dwell on. Verse 9 then promises that \"the God of peace will be with you.\" First the peace of God, then the God of peace himself. A few verses later comes [Philippians 4:13](/bible-study/philippians-4-13-meaning), Paul's statement that he can face every circumstance through Christ who strengthens him.",
+        text: "El versículo 8 continúa la idea: “todo lo que es verdadero, todo lo honesto, todo lo justo, todo lo puro, todo lo amable, todo lo que es de buen nombre; si hay virtud alguna, si alguna alabanza, en esto pensad.” Después de entregar tus preocupaciones a Dios, eliges en qué detenerte. Luego el versículo 9 promete que “el Dios de paz será con vosotros”. Primero la paz de Dios, luego el Dios de paz mismo. Unos versículos más adelante viene [Filipenses 4:13](/estudio-biblico/filipenses-4-13-significado), donde Pablo afirma que puede enfrentar toda circunstancia en Cristo que lo fortalece.",
       },
       {
         type: "h2",
-        text: "Anxiety, faith, and getting help",
+        text: "Ansiedad, fe y buscar ayuda",
       },
       {
         type: "p",
-        text: "Some Christians hear Philippians 4:6 as a rebuke: if you were really trusting God, you would not feel anxious. That is not how Paul writes. He is a pastor giving a remedy, not a judge giving a verdict. Anxiety disorders are real health conditions, and seeing a doctor or counselor is a way of using the gifts God provides. Prayer and professional care work together. Our article on faith and mental health covers that balance in more depth, and the prayer for anxiety and peace offers words for days when your own words run out.",
+        text: "Algunos cristianos oyen Filipenses 4:6 como un reproche: si de verdad confiaras en Dios, no sentirías ansiedad. Pablo no escribe así. Es un pastor que da un remedio, no un juez que dicta un veredicto. Los trastornos de ansiedad son condiciones de salud reales, y ver a un médico o a un consejero es una manera de usar los regalos que Dios provee. La oración y la atención profesional trabajan juntas. Nuestro artículo sobre fe y salud mental trata ese equilibrio con más profundidad, y la oración para la ansiedad y la paz ofrece palabras para los días en que se te acaban las tuyas.",
       },
       {
         type: "h2",
-        text: "A simple practice for anxious moments",
+        text: "Una práctica sencilla para los momentos de ansiedad",
       },
       {
         type: "ul",
         items: [
-          "Write down every worry on your mind, even the ones that seem silly.",
-          "Beside each one, write one specific thing you can thank God for that relates to it.",
-          "Pray through the list out loud, turning each worry into a request.",
-          "End by reading verse 7 and asking God to guard your heart and thoughts.",
-          "Choose one true and lovely thing from verse 8 to think about for the next hour.",
+          "Escribe cada preocupación que tengas en mente, incluso las que parecen tontas.",
+          "Junto a cada una, escribe algo concreto por lo que puedes dar gracias a Dios relacionado con ella.",
+          "Ora la lista en voz alta, convirtiendo cada preocupación en una petición.",
+          "Termina leyendo el versículo 7 y pidiendo a Dios que guarde tu corazón y tus pensamientos.",
+          "Elige algo verdadero y amable del versículo 8 para pensar en ello durante la próxima hora.",
         ],
       },
       {
         type: "h2",
-        text: "A prayer from Philippians 4:6–7",
+        text: "Una oración a partir de Filipenses 4:6–7",
       },
       {
         type: "p",
-        text: "Lord, you are near. I bring you everything that is making me anxious today. Thank you for the ways you have already provided and for the peace I have with you through Christ. Here are my requests; I place them in your hands. Guard my heart and my thoughts with your peace, the peace I cannot explain, and fix my mind on what is true and good. In Jesus's name, amen.",
+        text: "Señor, tú estás cerca. Te traigo todo lo que hoy me causa ansiedad. Gracias por las maneras en que ya has provisto y por la paz que tengo contigo por medio de Cristo. Aquí están mis peticiones; las pongo en tus manos. Guarda mi corazón y mis pensamientos con tu paz, esa paz que no puedo explicar, y fija mi mente en lo que es verdadero y bueno. En el nombre de Jesús, amén.",
       },
     ],
   },
   {
-    pillar: "bible",
-    slug: "john-10-10-meaning",
-    title: "John 10:10 Meaning: Abundant Life in Christ",
+    pillar: "biblia",
+    slug: "juan-10-10-significado",
+    title: "Juan 10:10 significado: vida en abundancia en Cristo",
     description:
-      "John 10:10 explained: who the thief is, what Jesus meant by life \"abundantly,\" the good shepherd context, and why abundant life is not the prosperity gospel.",
+      "Juan 10:10 explicado: quién es el ladrón, qué quiso decir Jesús con vida «en abundancia», el contexto del buen pastor y por qué la vida abundante no es el evangelio de la prosperidad.",
     keywords:
-      "john 10:10 meaning, i came that they may have life abundantly, the thief comes to steal kill and destroy, abundant life bible",
+      "Juan 10:10 significado, he venido para que tengan vida y vida en abundancia, el ladrón no viene sino para hurtar matar y destruir, vida abundante en la Biblia",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New verse guide on the good shepherd and abundant life.",
+    updateNote: "Nueva guía sobre el buen pastor y la vida en abundancia.",
     readMinutes: 8,
     faq: [
       {
-        q: "What does John 10:10 say?",
-        a: "In the World English Bible: \"The thief only comes to steal, kill, and destroy. I came that they may have life, and may have it abundantly.\"",
+        q: "¿Qué dice Juan 10:10?",
+        a: "En la Reina-Valera 1909: “El ladrón no viene sino para hurtar, y matar, y destruir: yo he venido para que tengan vida, y para que la tengan en abundancia.”",
       },
       {
-        q: "Who is the thief in John 10:10?",
-        a: "In context, the thief refers to false leaders who exploit God's people, like the religious authorities who had just thrown out the man born blind in John 9. Many Christians also apply it to Satan, whose aim is always to destroy.",
+        q: "¿Quién es el ladrón en Juan 10:10?",
+        a: "En su contexto, el ladrón se refiere a los falsos líderes que explotan al pueblo de Dios, como las autoridades religiosas que acababan de expulsar al hombre que nació ciego en Juan 9. Muchos cristianos también lo aplican a Satanás, cuyo objetivo siempre es destruir.",
       },
       {
-        q: "Does abundant life mean wealth and health?",
-        a: "No. Jesus describes the abundant life in terms of knowing him, being kept by him, and receiving eternal life. He laid down his life to give it, and his followers often suffered.",
+        q: "¿La vida abundante significa riqueza y salud?",
+        a: "No. Jesús describe la vida abundante en términos de conocerlo, ser guardado por él y recibir la vida eterna. Él dio su vida para darla, y sus seguidores a menudo sufrieron.",
       },
       {
-        q: "What is the abundant life in the Bible?",
-        a: "It is life with God that is full, overflowing, and secure: forgiveness, the Shepherd's care, the Spirit's presence, and a future resurrection, beginning now and lasting forever.",
+        q: "¿Qué es la vida abundante en la Biblia?",
+        a: "Es una vida con Dios plena, desbordante y segura: perdón, el cuidado del Pastor, la presencia del Espíritu y una resurrección futura, que comienza ahora y dura para siempre.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — John 10",
-        url: "https://www.biblegateway.com/passage/?search=John+10&version=WEB",
+        label: "Bible Gateway — Juan 10 (Reina-Valera 1909)",
+        url: "https://www.biblegateway.com/passage/?search=Juan+10&version=RVA",
       },
       {
-        label: "Lausanne Movement — Cape Town Commitment on the prosperity gospel",
+        label: "Movimiento de Lausana: el Compromiso de Ciudad del Cabo sobre el evangelio de la prosperidad",
         url: "https://lausanne.org/statement/ctcommitment",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "John 10:10 is one of the most searched Bible verses in English, listed near the top in widely shared search studies alongside John 3:16, Jeremiah 29:11, and Philippians 4:13. Its second half is often printed alone: \"I came that they may have life, and may have it abundantly.\" That line has been used to promise everything from emotional fulfillment to bigger houses. Jesus meant something far richer and far more costly. To see it, we have to read the whole verse and the shepherd story around it.",
+        text: "Juan 10:10 es uno de los versículos bíblicos más buscados, y aparece cerca de los primeros lugares en estudios de búsqueda ampliamente difundidos junto a Juan 3:16, Jeremías 29:11 y Filipenses 4:13. Su segunda mitad suele imprimirse sola: “yo he venido para que tengan vida, y para que la tengan en abundancia”. Esa línea se ha usado para prometer de todo, desde realización emocional hasta casas más grandes. Jesús quiso decir algo mucho más rico y mucho más costoso. Para verlo, hay que leer el versículo completo y la historia del pastor que lo rodea.",
       },
       {
         type: "p",
-        text: "In the World English Bible: \"The thief only comes to steal, kill, and destroy. I came that they may have life, and may have it abundantly.\"",
+        text: "En la Reina-Valera 1909: “El ladrón no viene sino para hurtar, y matar, y destruir: yo he venido para que tengan vida, y para que la tengan en abundancia.”",
       },
       {
         type: "h2",
-        text: "The context: a blind man thrown out",
+        text: "El contexto: un ciego expulsado",
       },
       {
         type: "p",
-        text: "John 10 continues directly from John 9. Jesus had healed a man born blind, and the religious leaders, instead of rejoicing, interrogated him and threw him out of the synagogue. Jesus then found the man, and the man worshiped him. Right after this, Jesus begins speaking about shepherds, sheep, thieves, and hired hands. The contrast is obvious to anyone who just watched chapter 9: leaders who should have cared for the sheep drove one away, and the true Shepherd went looking for him.",
+        text: "Juan 10 continúa directamente desde Juan 9. Jesús había sanado a un hombre que nació ciego, y los líderes religiosos, en lugar de alegrarse, lo interrogaron y lo expulsaron de la sinagoga. Entonces Jesús buscó al hombre, y el hombre lo adoró. Justo después, Jesús comienza a hablar de pastores, ovejas, ladrones y asalariados. El contraste es evidente para cualquiera que acaba de leer el capítulo 9: los líderes que debían cuidar a las ovejas echaron a una, y el verdadero Pastor salió a buscarla.",
       },
       {
         type: "h2",
-        text: "The door and the shepherd",
+        text: "La puerta y el pastor",
       },
       {
         type: "p",
-        text: "Jesus uses two images. First he says, \"I am the sheep's door\" (10:7). In some Middle Eastern sheepfolds the shepherd slept across the opening, so he literally became the gate. \"If anyone enters in by me, he will be saved, and will go in and go out, and will find pasture\" (10:9). Then he says, \"I am the good shepherd. The good shepherd lays down his life for the sheep\" (10:11). The Old Testament background is Ezekiel 34, where God condemns Israel's selfish shepherds and promises to shepherd his flock himself. Jesus is claiming to be that promised Shepherd.",
+        text: "Jesús usa dos imágenes. Primero dice: “Yo soy la puerta de las ovejas” (10:7). En algunos rediles del Oriente Medio, el pastor dormía atravesado en la entrada, de modo que literalmente se convertía en la puerta. “El que por mí entrare, será salvo; y entrará, y saldrá, y hallará pastos” (10:9). Luego dice: “Yo soy el buen pastor: el buen pastor su vida da por las ovejas” (10:11). El trasfondo del Antiguo Testamento es Ezequiel 34, donde Dios condena a los pastores egoístas de Israel y promete apacentar él mismo su rebaño. Jesús afirma ser ese Pastor prometido.",
       },
       {
         type: "h2",
-        text: "Who is the thief?",
+        text: "¿Quién es el ladrón?",
       },
       {
         type: "p",
-        text: "In context, the thieves and robbers are false leaders who came before Jesus and used the people for their own gain (10:8). The pattern is the same as the hired hand in verse 12, who runs when the wolf comes because he does not own the sheep. Christians have also rightly seen Satan behind every such destroyer, since Jesus calls him \"a murderer from the beginning\" in John 8:44. The thief's agenda is always the same three verbs: steal, kill, destroy. He takes what is not his and leaves people emptier than he found them.",
+        text: "En su contexto, los ladrones y robadores son los falsos líderes que vinieron antes de Jesús y usaron al pueblo para su propio beneficio (10:8). El patrón es el mismo que el del asalariado del versículo 12, que huye cuando viene el lobo porque las ovejas no son suyas. Los cristianos también han visto con razón a Satanás detrás de todo destructor así, ya que Jesús dice de él que “homicida ha sido desde el principio” en Juan 8:44. La agenda del ladrón siempre son los mismos tres verbos: hurtar, matar, destruir. Toma lo que no es suyo y deja a las personas más vacías de lo que las encontró.",
       },
       {
         type: "h2",
-        text: "What \"abundantly\" means",
+        text: "Qué significa «en abundancia»",
       },
       {
         type: "p",
-        text: "The Greek word perissos describes something more than enough, overflowing past the brim. In John, \"life\" is not just biological existence; it is the life of God shared with people, the eternal life mentioned more than thirty times in this Gospel. Abundant life therefore means life with God that is full and secure. Verses 27–28 describe it: the sheep hear the Shepherd's voice, he knows them, they follow him, he gives them eternal life, and no one will snatch them out of his hand.",
+        text: "La palabra griega perissos describe algo que es más que suficiente, que rebosa por encima del borde. En Juan, la «vida» no es solo existencia biológica; es la vida de Dios compartida con las personas, la vida eterna que se menciona más de treinta veces en este Evangelio. Por lo tanto, la vida en abundancia significa una vida con Dios plena y segura. Los versículos 27–28 la describen: “Mis ovejas oyen mi voz, y yo las conozco, y me siguen; Y yo les doy vida eterna: y no perecerán para siempre, ni nadie las arrebatará de mi mano.”",
       },
       {
         type: "ul",
         items: [
-          "Rescue — entering through the door means being saved (10:9).",
-          "Provision — the sheep \"find pasture\" under the Shepherd's care.",
-          "Relationship — \"I know my own, and I'm known by my own\" (10:14).",
-          "Security — no one can snatch the sheep from his hand (10:28).",
-          "Sacrifice — the Shepherd gives his own life to make theirs possible (10:11, 15).",
+          "Rescate: entrar por la puerta significa ser salvo (10:9).",
+          "Provisión: bajo el cuidado del Pastor, quien entra por él “hallará pastos”.",
+          "Relación: “conozco mis ovejas, y las mías me conocen” (10:14).",
+          "Seguridad: nadie puede arrebatar las ovejas de su mano (10:28).",
+          "Sacrificio: el Pastor da su propia vida para hacer posible la de ellas (10:11, 15).",
         ],
       },
       {
         type: "h2",
-        text: "Abundant life is not the prosperity gospel",
+        text: "La vida abundante no es el evangelio de la prosperidad",
       },
       {
         type: "p",
-        text: "Some preachers read John 10:10 as a promise of financial success and perfect health for anyone with enough faith. The chapter itself points the other way. The abundant life comes through a Shepherd who dies. The man in John 9 gained sight but lost his place in the synagogue. Jesus later told his disciples that in the world they would have trouble (John 16:33), and almost all of them died as martyrs. Evangelical leaders worldwide, including in the Lausanne Movement's Cape Town Commitment, have warned that the prosperity gospel distorts Scripture. Abundance in John 10 is measured by the Shepherd's presence, not by possessions.",
+        text: "Algunos predicadores leen Juan 10:10 como una promesa de éxito financiero y salud perfecta para cualquiera que tenga suficiente fe. El capítulo mismo apunta en la dirección contraria. La vida abundante viene por medio de un Pastor que muere. El hombre de Juan 9 recibió la vista, pero perdió su lugar en la sinagoga. Más tarde Jesús les dijo a sus discípulos: “En el mundo tendréis aflicción” (Juan 16:33), y casi todos murieron como mártires. Líderes evangélicos de todo el mundo, incluido el Compromiso de Ciudad del Cabo del Movimiento de Lausana, han advertido que el evangelio de la prosperidad distorsiona la Escritura. La abundancia de Juan 10 se mide por la presencia del Pastor, no por las posesiones.",
       },
       {
         type: "p",
-        text: "That does not make the promise less practical. People who know they are held by the Shepherd can be generous, honest, and unafraid in ways that thieves never are. The abundant life shows up in forgiven guilt, steady hope, a church family, and courage to serve others, whether your bank account is full or empty.",
+        text: "Eso no hace la promesa menos práctica. Las personas que saben que el Pastor las sostiene pueden ser generosas, honestas y valientes como los ladrones nunca lo son. La vida abundante se ve en la culpa perdonada, en una esperanza firme, en una familia de la iglesia y en la valentía para servir a otros, ya sea que tu cuenta bancaria esté llena o vacía.",
       },
       {
         type: "h2",
-        text: "How to live John 10:10 this week",
+        text: "Cómo vivir Juan 10:10 esta semana",
       },
       {
         type: "ul",
         items: [
-          "Read [John 10](/bible/john/10) together with John 9 in one sitting to feel the contrast between the leaders and the Shepherd.",
-          "Ask where something has been stealing your joy, killing your hope, or destroying relationships, and bring it to Christ.",
-          "Pray Psalm 23 as a response; it is the Old Testament portrait of the same Shepherd.",
-          "Listen for his voice in Scripture each day, since the sheep know him by hearing him.",
+          "Lee [Juan 10](/biblia/juan/10) junto con Juan 9 de una sola vez para sentir el contraste entre los líderes y el Pastor.",
+          "Pregúntate dónde algo te ha estado robando el gozo, matando la esperanza o destruyendo relaciones, y llévalo a Cristo.",
+          "Ora el Salmo 23 como respuesta; es el retrato del mismo Pastor en el Antiguo Testamento.",
+          "Escucha su voz en la Escritura cada día, ya que las ovejas lo conocen al oírlo.",
         ],
       },
       {
         type: "p",
-        text: "For more on the Shepherd image, read our Psalm 23 study guide, and for the cross behind this promise see What Is the Gospel?",
+        text: "Para profundizar en la imagen del Pastor, lee nuestra guía de estudio del Salmo 23, y para ver la cruz detrás de esta promesa consulta ¿Qué es el evangelio?",
       },
       {
         type: "h2",
-        text: "A prayer from John 10:10",
+        text: "Una oración a partir de Juan 10:10",
       },
       {
         type: "p",
-        text: "Lord Jesus, good Shepherd, you laid down your life so that I could have life to the full. Protect me from everything that steals, kills, and destroys. Help me to hear your voice and follow you. Keep me in your hand, and let my life overflow with your grace toward the people around me. Amen.",
+        text: "Señor Jesús, buen Pastor, diste tu vida para que yo tuviera vida en abundancia. Protégeme de todo lo que hurta, mata y destruye. Ayúdame a oír tu voz y a seguirte. Guárdame en tu mano, y haz que mi vida rebose de tu gracia hacia las personas que me rodean. Amén.",
       },
     ],
   },

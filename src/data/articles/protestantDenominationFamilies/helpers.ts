@@ -1,7 +1,7 @@
 import type { ContentBlock, ProtestantArticle } from "../../articleTypes";
 import { DENOMINATION_LEADS } from "./denominationLeads";
 
-export const DENOM_HUB_PATH = "/protestantism/main-protestant-denominations-explained";
+export const DENOM_HUB_PATH = "/protestantismo/principales-denominaciones-protestantes";
 
 export type FamilySpec = {
   slug: string;
@@ -22,14 +22,14 @@ export function toFamilyArticle(spec: FamilySpec): ProtestantArticle {
     throw new Error(`Missing lead for denomination guide: ${spec.slug}`);
   }
   return {
-    pillar: "protestantism",
+    pillar: "protestantismo",
     slug: spec.slug,
     title: spec.title,
     description: spec.description,
     keywords: spec.keywords,
     published: "2026-11-10",
     updated: "2026-11-10",
-    updateNote: "Expanded denomination guide—unique history, doctrine, and worship detail.",
+    updateNote: "Guía de denominación ampliada: historia, doctrina y detalles de adoración propios.",
     readMinutes: spec.readMinutes,
     faq: spec.faq,
     sources: spec.sources,

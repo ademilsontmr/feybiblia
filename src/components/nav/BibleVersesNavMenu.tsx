@@ -10,10 +10,10 @@ import {
   NavigationMenuTrigger,
 } from "@/components/ui/navigation-menu";
 import { cn } from "@/lib/utils";
-import { BIBLE_VERSES_FEATURED, BIBLE_VERSES_NAV_LABEL } from "@/lib/bibleVersesNav";
+import { BIBLE_VERSES_FEATURED, BIBLE_VERSES_NAV_LABEL, BIBLE_VERSES_NAV_SHORT_LABEL } from "@/lib/bibleVersesNav";
 
 const triggerClass =
-  "inline-flex h-auto items-center gap-0.5 bg-transparent px-0 py-0 text-xs font-medium text-foreground/80 shadow-none hover:bg-transparent hover:text-primary focus:bg-transparent data-[state=open]:bg-transparent data-[state=open]:text-primary xl:text-sm";
+  "inline-flex h-auto items-center gap-0.5 whitespace-nowrap rounded-md bg-transparent px-2.5 py-2 text-sm font-medium text-foreground/80 shadow-none hover:bg-primary/5 hover:text-primary focus:bg-primary/5 data-[state=open]:bg-primary/5 data-[state=open]:text-primary";
 
 function MegaMenuLink({
   to,
@@ -51,7 +51,9 @@ export function BibleVersesNavMenuDesktop() {
     <NavigationMenu>
       <NavigationMenuList>
         <NavigationMenuItem>
-          <NavigationMenuTrigger className={triggerClass}>{BIBLE_VERSES_NAV_LABEL}</NavigationMenuTrigger>
+          <NavigationMenuTrigger className={triggerClass} aria-label={BIBLE_VERSES_NAV_LABEL}>
+            {BIBLE_VERSES_NAV_SHORT_LABEL}
+          </NavigationMenuTrigger>
           <NavigationMenuContent>
             <BibleVersesMegaPanel />
           </NavigationMenuContent>
@@ -64,7 +66,7 @@ export function BibleVersesNavMenuDesktop() {
 export function BibleVersesMegaPanel({ onNavigate }: { onNavigate?: () => void }) {
   return (
     <div className="w-[min(100vw-2rem,17rem)] p-3">
-      <h3 className="mb-2 text-xs font-semibold uppercase tracking-wide text-text-muted">Discover</h3>
+      <h3 className="mb-2 text-xs font-semibold uppercase tracking-wide text-text-muted">Descubre</h3>
       <ul className="space-y-0.5">
         {BIBLE_VERSES_FEATURED.map((link) => (
           <li key={link.to}>

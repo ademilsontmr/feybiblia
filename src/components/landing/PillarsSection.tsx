@@ -5,12 +5,12 @@ import { PILLARS } from "@/lib/pillars";
 import type { PillarId } from "@/lib/pillars";
 
 const PILLAR_ICONS: Record<PillarId, typeof BookOpen> = {
-  bible: BookOpen,
-  prayers: Heart,
-  devotionals: Sun,
-  "bible-study": Scroll,
-  protestantism: Church,
-  "christian-living": Heart,
+  biblia: BookOpen,
+  oraciones: Heart,
+  devocionales: Sun,
+  "estudio-biblico": Scroll,
+  protestantismo: Church,
+  "vida-cristiana": Heart,
 };
 
 export function PillarsSection() {
@@ -19,11 +19,11 @@ export function PillarsSection() {
       <div className="mx-auto max-w-6xl">
         <div className="mx-auto mb-12 max-w-2xl text-center">
           <h2 className="font-display text-3xl font-bold text-primary md:text-4xl">
-            Six pillars of the site
+            Los seis pilares del sitio
           </h2>
           <p className="mt-3 text-text-muted">
-            Every guide is organized for search engines and real readers—English-first, Protestant,
-            and rooted in the 66-book canon.
+            Cada guía está organizada para buscadores y lectores reales: en español, protestante
+            y arraigada en el canon de 66 libros.
           </p>
         </div>
 
@@ -51,7 +51,7 @@ export function PillarsSection() {
                   to={linkTo(pillar.path)}
                   className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-accent hover:underline"
                 >
-                  Open {pillar.navLabel}
+                  Abrir {pillar.navLabel}
                   <ChevronRight className="h-4 w-4" />
                 </Link>
               </article>

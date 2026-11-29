@@ -13,20 +13,20 @@ export function DonateCta() {
         <div className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full bg-primary text-gold">
           <Heart className="h-7 w-7 fill-gold" aria-hidden />
         </div>
-        <p className="text-xs font-semibold uppercase tracking-widest text-accent">Keep Scripture free</p>
+        <p className="text-xs font-semibold uppercase tracking-widest text-accent">Mantén la Escritura gratuita</p>
         <h2 id="donate-cta-heading" className="font-display mt-3 text-3xl font-bold text-primary md:text-4xl">
-          Help someone else open the Bible tomorrow
+          Ayuda a que alguien más abra la Biblia mañana
         </h2>
         <p className="mx-auto mt-4 max-w-xl text-text-muted leading-relaxed">
-          Faith&amp;Bible stays free because readers give. A gift keeps Bible guides, prayers, and daily
-          verses online for the next person who needs them.
+          Fe y Biblia sigue siendo gratuito gracias a las ofrendas de sus lectores. Tu donativo mantiene
+          en línea guías bíblicas, oraciones y el versículo del día para la próxima persona que los necesite.
         </p>
         <Link
           to={SITE_ROUTES.donate}
           className="mt-8 inline-flex h-12 items-center gap-2 rounded-full bg-primary px-8 text-base font-semibold text-primary-foreground shadow-soft transition hover:bg-button-hover"
         >
           <Heart className="h-4 w-4" aria-hidden />
-          Donate to Faith&amp;Bible
+          Donar a Fe y Biblia
         </Link>
       </div>
     </section>

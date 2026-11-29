@@ -1,141 +1,141 @@
 import type { ContentBlock } from "../../articleTypes";
 
 export const BIBLE_DEPTH: Record<string, ContentBlock[]> = {
-  "bible-verses-about-hope": [
-    { type: "h2", text: "Hope that anchors (Hebrews 6)" },
+  "versiculos-biblicos-sobre-la-esperanza": [
+    { type: "h2", text: "Una esperanza que sirve de ancla (Hebreos 6)" },
     {
       type: "p",
-      text: "Biblical hope is not optimism—it is sure expectation rooted in God's oath and resurrection. Protestants read hope verses with Romans 5 sufferings producing endurance, and 1 Peter 1 living hope through Christ's birth. When America searches hope during job loss or diagnosis, anchor them in person of Jesus, not vibes.",
+      text: "La esperanza bíblica no es optimismo: es una expectativa segura arraigada en el juramento de Dios y en la resurrección. Los protestantes leen los versículos sobre la esperanza junto con Romanos 5, donde las tribulaciones producen paciencia, y con 1 Pedro 1, que habla de una esperanza viva por la resurrección de Cristo. Cuando alguien busca esperanza tras perder el empleo o recibir un diagnóstico, anclémoslo en la persona de Jesús, no en buenas vibras.",
     },
-    { type: "h2", text: "Old Testament anchors" },
+    { type: "h2", text: "Anclas del Antiguo Testamento" },
     {
       type: "p",
-      text: "Lament Psalms turn toward trust—Psalm 42, 62, 130. Jeremiah's new covenant hope (31) fuels weary exiles. Isaiah's servant songs preview resurrection politics beyond empire spin.",
+      text: "Los salmos de lamento giran hacia la confianza: Salmo 42, 62 y 130. La esperanza del nuevo pacto en Jeremías (cap. 31) sostiene a exiliados cansados. Los cánticos del siervo en Isaías anticipan una resurrección que va más allá de la propaganda de los imperios.",
     },
-    { type: "h2", text: "New Testament climax" },
+    { type: "h2", text: "El clímax del Nuevo Testamento" },
     {
       type: "p",
-      text: "1 Thessalonians 4, Romans 8, Revelation 21—God will wipe tears. Hope motivates sanctification today; we purify ourselves as He is pure (1 John 3).",
+      text: "1 Tesalonicenses 4, Romanos 8, Apocalipsis 21: Dios enjugará toda lágrima. La esperanza impulsa la santificación hoy; nos purificamos así como Él es limpio (1 Juan 3).",
     },
-    { type: "h2", text: "Prayer response" },
+    { type: "h2", text: "Respuesta en oración" },
     {
       type: "p",
-      text: "Memorize Romans 15:13. Visit [hope in the reader](/bible/romans/15) after listing verses in this guide.",
-    },
-  ],
-  "bible-verses-about-strength": [
-    { type: "h2", text: "Strength in weakness (Pauline core)" },
-    {
-      type: "p",
-      text: "American readers quote Philippians 4:13 and Isaiah 40:31—both must be read in context. Strength is endurance for gospel mission while fragile, not superhuman denial of limits. 2 Corinthians 12:9–10 crowns the theme: power perfected in weakness.",
-    },
-    { type: "h2", text: "Joshua and pastoral courage" },
-    {
-      type: "p",
-      text: "Joshua 1:9 for new leaders; 1 Chronicles 16:11 for worship warriors. Strength ties to God's presence, not self-help.",
-    },
-    { type: "h2", text: "Avoid prosperity misread" },
-    {
-      type: "p",
-      text: "Strength verses are not contracts for painless life. Honor chronic illness saints whose faithfulness shines when bodies fail.",
-    },
-    { type: "h2", text: "Study link" },
-    {
-      type: "p",
-      text: "Deep dive [Philippians 4:13](/bible-study/philippians-4-13-meaning) with full letter context.",
+      text: "Memoriza Romanos 15:13. Visita [la esperanza en el lector bíblico](/biblia/romanos/15) después de anotar los versículos de esta guía.",
     },
   ],
-  "psalm-121-meaning": [
-    { type: "h2", text: "Song of ascents on the road" },
+  "versiculos-biblicos-sobre-la-fortaleza": [
+    { type: "h2", text: "Fortaleza en la debilidad (el núcleo paulino)" },
     {
       type: "p",
-      text: "Pilgrims climbed toward Jerusalem singing help from hills—then correcting themselves: help from Yahweh who made hills. Travel anxiety, bandits, and heat evoke the psalm still for commuters and missionaries.",
+      text: "Muchos lectores citan Filipenses 4:13 e Isaías 40:31; ambos deben leerse en contexto. La fortaleza es perseverancia en la misión del evangelio aun en la fragilidad, no una negación sobrehumana de los límites. 2 Corintios 12:9–10 corona el tema: el poder se perfecciona en la flaqueza.",
     },
-    { type: "h2", text: "Keeper theology" },
+    { type: "h2", text: "Josué y la valentía pastoral" },
     {
       type: "p",
-      text: "God keeps Israel without slumber; He guards going out and coming in—for believers, entire lifecycle under watch. This is not guarantee against martyrdom but promise of Fatherly presence.",
+      text: "Josué 1:9 para nuevos líderes; 1 Crónicas 16:11 para quienes sirven en la adoración. La fortaleza está ligada a la presencia de Dios, no a la autoayuda.",
     },
-    { type: "h2", text: "Christ the keeper" },
+    { type: "h2", text: "Evita la lectura de la prosperidad" },
     {
       type: "p",
-      text: "Jesus promises angels and Spirit with you to age's end. Protestants apply psalm to church sent in mission, not private bunker mentality.",
+      text: "Los versículos sobre la fortaleza no son contratos para una vida sin dolor. Honra a los santos con enfermedades crónicas cuya fidelidad brilla cuando el cuerpo falla.",
     },
-    { type: "h2", text: "Read and pray" },
+    { type: "h2", text: "Enlace de estudio" },
     {
       type: "p",
-      text: "Chant [Psalm 121](/bible/psalms/121) before travel. Pair with [protection prayer](/prayers/prayer-for-protection-and-safety).",
-    },
-  ],
-  "bible-verses-about-gods-promises": [
-    { type: "h2", text: "Corporate and personal promises" },
-    {
-      type: "p",
-      text: "Jeremiah 29:11 addressed exiled Judah, not solo entrepreneurs. 2 Peter links promises to participating in divine nature—ethical transformation, not lottery. Protestants list promises with audience tags to avoid prosperity abuse.",
-    },
-    { type: "h2", text: "Covenant structure" },
-    {
-      type: "p",
-      text: "Abrahamic, Mosaic, Davidic, new covenant in Christ—read promises along that storyline. Fulfillment is yes in Christ (2 Corinthians 1:20).",
-    },
-    { type: "h2", text: "When God seems slow" },
-    {
-      type: "p",
-      text: "Habakkuk and Revelation admit delay. Faith holds promise when paychecks do not.",
-    },
-    { type: "h2", text: "Cross to gospel article" },
-    {
-      type: "p",
-      text: "See [what is the gospel](/protestantism/what-is-the-gospel) for foundation beneath every promise list.",
+      text: "Profundiza en [Filipenses 4:13](/estudio-biblico/filipenses-4-13-significado) con el contexto completo de la carta.",
     },
   ],
-  "how-to-read-the-bible-for-beginners": [
-    { type: "h2", text: "Genre roadmap for beginners" },
+  "salmo-121-significado": [
+    { type: "h2", text: "Un cántico gradual para el camino" },
     {
       type: "p",
-      text: "Law, history, poetry, prophecy, gospel, epistle, apocalypse—each obeys different rules. Beginners who treat Revelation like a timeline app fracture quickly. Spend first month in Mark, Psalms, and one epistle.",
+      text: "Los peregrinos subían a Jerusalén cantando sobre el socorro de los montes, y luego se corregían: el socorro viene de Jehová, que hizo los montes. La ansiedad del viaje, los salteadores y el calor siguen haciendo que este salmo hable a viajeros y misioneros.",
     },
-    { type: "h2", text: "Questions each session" },
+    { type: "h2", text: "La teología del Guardador" },
+    {
+      type: "p",
+      text: "Dios guarda a Israel sin dormirse; guarda la salida y la entrada; para los creyentes, toda la vida está bajo su cuidado. No es una garantía contra el martirio, sino la promesa de la presencia del Padre.",
+    },
+    { type: "h2", text: "Cristo, el que guarda" },
+    {
+      type: "p",
+      text: "Jesús promete ángeles y su Espíritu con nosotros hasta el fin del mundo. Los protestantes aplican el salmo a la iglesia enviada en misión, no a una mentalidad de búnker privado.",
+    },
+    { type: "h2", text: "Lee y ora" },
+    {
+      type: "p",
+      text: "Recita el [Salmo 121](/biblia/salmos/121) antes de viajar. Acompáñalo con la [oración de protección](/oraciones/oracion-de-proteccion).",
+    },
+  ],
+  "versiculos-biblicos-sobre-las-promesas-de-dios": [
+    { type: "h2", text: "Promesas comunitarias y personales" },
+    {
+      type: "p",
+      text: "Jeremías 29:11 se dirigió a Judá en el exilio, no a emprendedores solitarios. 2 Pedro vincula las promesas con ser participantes de la naturaleza divina: una transformación ética, no una lotería. Los protestantes leen las promesas fijándose en a quién se dirigen para evitar el abuso de la teología de la prosperidad.",
+    },
+    { type: "h2", text: "La estructura de los pactos" },
+    {
+      type: "p",
+      text: "El pacto con Abraham, el de Moisés, el de David y el nuevo pacto en Cristo: lee las promesas a lo largo de esa historia. Su cumplimiento es «sí» en Cristo (2 Corintios 1:20).",
+    },
+    { type: "h2", text: "Cuando Dios parece tardar" },
+    {
+      type: "p",
+      text: "Habacuc y Apocalipsis reconocen la espera. La fe se aferra a la promesa aun cuando el salario no alcanza.",
+    },
+    { type: "h2", text: "Conexión con el artículo del evangelio" },
+    {
+      type: "p",
+      text: "Consulta [qué es el evangelio](/protestantismo/que-es-el-evangelio) para conocer el fundamento de toda lista de promesas.",
+    },
+  ],
+  "como-leer-la-biblia-para-principiantes": [
+    { type: "h2", text: "Mapa de géneros para principiantes" },
+    {
+      type: "p",
+      text: "Ley, historia, poesía, profecía, evangelio, epístola y apocalipsis: cada género sigue reglas distintas. Los principiantes que leen Apocalipsis como si fuera una aplicación de cronologías se desaniman pronto. Dedica el primer mes a Marcos, Salmos y una epístola.",
+    },
+    { type: "h2", text: "Preguntas para cada lectura" },
     {
       type: "ul",
       items: [
-        "What did I learn about God?",
-        "What sin or idol surfaced?",
-        "What promise or command applies?",
-        "How does Christ light this text?",
+        "¿Qué aprendí acerca de Dios?",
+        "¿Qué pecado o ídolo salió a la luz?",
+        "¿Qué promesa o mandamiento se aplica?",
+        "¿Cómo ilumina Cristo este texto?",
       ],
     },
-    { type: "h2", text: "Church required" },
+    { type: "h2", text: "La iglesia es indispensable" },
     {
       type: "p",
-      text: "Solo reading is gift, not kingdom. Join preaching where text is expounded. Ask where visitors can plug in.",
+      text: "La lectura personal es un regalo, pero no lo es todo. Únete a una iglesia donde se exponga el texto bíblico. Pregunta cómo pueden integrarse los visitantes.",
     },
-    { type: "h2", text: "Next tools" },
+    { type: "h2", text: "Siguientes herramientas" },
     {
       type: "p",
-      text: "Advance to [study by book](/bible-study/how-to-study-bible-by-book) after thirty days consistent in the [WEB reader](/bible).",
+      text: "Avanza a [estudiar la Biblia por libros](/estudio-biblico/como-estudiar-la-biblia-por-libros) después de treinta días constantes en el [lector de la Reina-Valera 1909](/biblia).",
     },
   ],
-  "66-books-of-the-bible": [
-    { type: "h2", text: "Old Testament storyline in seven moves" },
+  "66-libros-de-la-biblia": [
+    { type: "h2", text: "La historia del Antiguo Testamento en siete movimientos" },
     {
       type: "p",
-      text: "Creation, fall, flood, patriarchs, exodus, monarchy, exile, return—maps sixty-six books to one drama. Prophets interpret history; writings worship amid pain.",
+      text: "Creación, caída, diluvio, patriarcas, éxodo, monarquía, exilio y regreso: así se ordenan sesenta y seis libros en un solo drama. Los profetas interpretan la historia; los escritos adoran en medio del dolor.",
     },
-    { type: "h2", text: "New Testament fireworks" },
+    { type: "h2", text: "El esplendor del Nuevo Testamento" },
     {
       type: "p",
-      text: "Gospels present Christ; Acts spreads church; epistles debug doctrine; Revelation unveils finale. Protestant canon excludes deuterocanonical books for doctrine; historical reading still permitted.",
+      text: "Los Evangelios presentan a Cristo; Hechos extiende la iglesia; las epístolas corrigen la doctrina; Apocalipsis revela el desenlace. El canon protestante excluye los libros deuterocanónicos como fuente de doctrina, aunque se permite su lectura histórica.",
     },
-    { type: "h2", text: "Memorize the table of contents" },
+    { type: "h2", text: "Memoriza el índice" },
     {
       type: "p",
-      text: "Children's songs, hand motions, and one-minute recitations build confidence. Adults ashamed of Bible illiteracy start here without shame.",
+      text: "Cantos infantiles, gestos con las manos y recitaciones de un minuto generan confianza. Los adultos avergonzados por no conocer la Biblia pueden empezar aquí sin vergüenza.",
     },
-    { type: "h2", text: "Read online" },
+    { type: "h2", text: "Lee en línea" },
     {
       type: "p",
-      text: "Jump into [Genesis 1](/bible/genesis/1) or [Matthew 1](/bible/matthew/1) after scanning lists in this article.",
+      text: "Empieza por [Génesis 1](/biblia/genesis/1) o [Mateo 1](/biblia/mateo/1) después de repasar las listas de este artículo.",
     },
   ],
 };

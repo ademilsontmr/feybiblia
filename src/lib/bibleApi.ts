@@ -1,4 +1,3 @@
-import { BIBLE_TRANSLATION_LABEL } from "@/data/bibleIndex";
 import type { BibleBookMeta } from "@/data/bibleIndex";
 
 export type BibleVerse = {
@@ -13,40 +12,16 @@ export type BibleChapterResponse = {
   translation: string;
 };
 
-/** Same WEB text the prerendered chapter HTML was built from (emitted at build time). */
+/** Same Reina-Valera 1909 text the prerendered chapter HTML was built from (emitted at build time). */
 async function fetchFromSite(book: BibleBookMeta, chapter: number): Promise<BibleChapterResponse> {
-  const res = await fetch(`/bible-data/web/${book.slug}/${chapter}.json`);
+  const res = await fetch(`/bible-data/rv1909/${book.slug}/${chapter}.json`);
   if (!res.ok || !res.headers.get("content-type")?.includes("json")) {
     throw new Error(`No local chapter ${book.slug}/${chapter}`);
   }
   return (await res.json()) as BibleChapterResponse;
 }
 
-async function fetchFromBibleApi(book: BibleBookMeta, chapter: number): Promise<BibleChapterResponse> {
-  const ref = encodeURIComponent(`${book.name} ${chapter}`);
-  const res = await fetch(`https://bible-api.com/${ref}?translation=web`);
-  if (!res.ok) {
-    throw new Error(`Could not load ${book.name} ${chapter}.`);
-  }
-  const data = (await res.json()) as {
-    reference: string;
-    verses: { verse: number; text: string }[];
-  };
-  return {
-    reference: data.reference,
-    verses: data.verses.map((v) => ({ verse: v.verse, text: v.text.trim() })),
-    translation: BIBLE_TRANSLATION_LABEL,
-  };
-}
-
-/**
- * Loads a chapter of the public-domain World English Bible from this site, falling back to
- * bible-api.com (dev server, or a deploy without the generated /bible-data/ files).
- */
+/** Loads a chapter of the public-domain Reina-Valera 1909 from this site (/bible-data/, emitted at build; served by Vite in dev). */
 export async function fetchBibleChapter(book: BibleBookMeta, chapter: number): Promise<BibleChapterResponse> {
-  try {
-    return await fetchFromSite(book, chapter);
-  } catch {
-    return fetchFromBibleApi(book, chapter);
-  }
+  return fetchFromSite(book, chapter);
 }

@@ -46,7 +46,7 @@ export function QuizJourneyScreen({
 
           <div className="flex items-center justify-center gap-2 rounded-xl bg-secondary/50 py-3 px-4 text-sm text-text-muted">
             <TrendingUp className="w-4 h-4 text-primary shrink-0" />
-            <span>Stay with it — your personalized results are worth the next few minutes.</span>
+            <span>Sigue adelante: tus resultados personalizados valen estos pocos minutos.</span>
           </div>
 
           <Button

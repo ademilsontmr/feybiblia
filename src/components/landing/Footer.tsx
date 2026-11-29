@@ -45,7 +45,7 @@ export function Footer() {
           </div>
 
           <div className="grid w-full grid-cols-2 items-stretch gap-x-12 gap-y-10 sm:max-w-2xl sm:gap-x-16 md:ml-auto md:w-auto md:max-w-none md:grid-cols-2 lg:grid-cols-4 md:gap-x-10 lg:gap-x-12 lg:pr-2">
-            <FooterLinkColumn title="Explore">
+            <FooterLinkColumn title="Explorar">
               {FOOTER_EXPLORE_LINKS.map((item) => (
                 <li key={item.label}>
                   <Link to={item.to} className="hover:text-button-text">
@@ -65,7 +65,7 @@ export function Footer() {
               ))}
             </FooterLinkColumn>
 
-            <FooterLinkColumn title="Quiz">
+            <FooterLinkColumn title="Test">
               {FOOTER_QUIZ_LINKS.map((item) => (
                 <li key={item.label}>
                   <Link
@@ -96,10 +96,10 @@ export function Footer() {
 
         <div className="mt-12 border-t border-button-text/15 pt-8 text-center text-sm text-button-text/55">
           <p>
-            © {new Date().getFullYear()} {SITE_NAME}. All rights reserved.
+            © {new Date().getFullYear()} {SITE_NAME}. Todos los derechos reservados.
           </p>
           <p className="mt-2 inline-flex items-center justify-center gap-1.5">
-            Made with <Heart className="h-3.5 w-3.5 fill-accent text-accent" aria-hidden /> for the glory of God
+            Hecho con <Heart className="h-3.5 w-3.5 fill-accent text-accent" aria-hidden /> para la gloria de Dios
           </p>
         </div>
       </div>

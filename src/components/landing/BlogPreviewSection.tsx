@@ -4,52 +4,52 @@ import { BookOpen } from "lucide-react";
 /** Static cards so the homepage does not download the full article corpus. */
 const featured = [
   {
-    slug: "66-books-of-the-bible",
-    pillar: "Holy Bible",
-    title: "66 Books of the Bible: Protestant Canon Explained",
+    slug: "66-libros-de-la-biblia",
+    pillar: "Santa Biblia",
+    title: "Los 66 libros de la Biblia: el canon protestante explicado",
     description:
-      "Why Protestants confess 66 inspired books, how the Old and New Testaments fit together, and a practical reading map.",
-    to: "/bible/66-books-of-the-bible/",
+      "Por qué los protestantes confiesan 66 libros inspirados, cómo se relacionan el Antiguo y el Nuevo Testamento, y un mapa de lectura práctico.",
+    to: "/biblia/66-libros-de-la-biblia/",
   },
   {
-    slug: "lords-prayer-meaning",
-    pillar: "Prayers",
-    title: "The Lord's Prayer: Meaning Line by Line",
+    slug: "padre-nuestro-significado",
+    pillar: "Oraciones",
+    title: "El Padre Nuestro: significado frase por frase",
     description:
-      "Jesus' model prayer in Matthew 6—worship, submission, daily bread, forgiveness, and victory over evil.",
-    to: "/prayers/lords-prayer-meaning/",
+      "La oración modelo de Jesús en Mateo 6: adoración, sumisión, el pan de cada día, perdón y victoria sobre el mal.",
+    to: "/oraciones/padre-nuestro-significado/",
   },
   {
-    slug: "what-is-protestantism",
-    pillar: "Protestantism",
-    title: "What Is Protestantism? Beliefs and History",
+    slug: "que-es-el-protestantismo",
+    pillar: "Protestantismo",
+    title: "¿Qué es el protestantismo? Creencias e historia",
     description:
-      "The Reformation, core beliefs, and how Protestant teaching differs on authority and salvation.",
-    to: "/protestantism/what-is-protestantism/",
+      "La Reforma, las creencias centrales y en qué se distingue la enseñanza protestante sobre la autoridad y la salvación.",
+    to: "/protestantismo/que-es-el-protestantismo/",
   },
   {
-    slug: "one-year-bible-reading-plan",
-    pillar: "Devotionals",
-    title: "One-Year Bible Reading Plan (Protestant)",
+    slug: "plan-de-lectura-biblica-en-un-ano",
+    pillar: "Devocionales",
+    title: "Plan de lectura bíblica en un año (protestante)",
     description:
-      "A balanced 365-day plan through the Old and New Testaments, with Psalms and Proverbs each week.",
-    to: "/devotionals/one-year-bible-reading-plan/",
+      "Un plan equilibrado de 365 días por el Antiguo y el Nuevo Testamento, con Salmos y Proverbios cada semana.",
+    to: "/devocionales/plan-de-lectura-biblica-en-un-ano/",
   },
   {
-    slug: "book-of-john-study-guide",
-    pillar: "Bible Study",
-    title: "Gospel of John Study Guide",
+    slug: "estudio-del-evangelio-de-juan",
+    pillar: "Estudio bíblico",
+    title: "Guía de estudio del Evangelio de Juan",
     description:
-      "Key themes, outline, and discussion questions for John—useful for small groups and new believers.",
-    to: "/bible-study/book-of-john-study-guide/",
+      "Temas clave, bosquejo y preguntas de diálogo sobre Juan, útil para grupos pequeños y nuevos creyentes.",
+    to: "/estudio-biblico/estudio-del-evangelio-de-juan/",
   },
   {
-    slug: "faith-and-mental-health",
-    pillar: "Christian Living",
-    title: "Faith and Mental Health: A Biblical Balance",
+    slug: "fe-y-salud-mental",
+    pillar: "Vida cristiana",
+    title: "Fe y salud mental: un equilibrio bíblico",
     description:
-      "Hope for anxiety or depression—Spirit, community, prayer, and professional help without shame.",
-    to: "/christian-living/faith-and-mental-health/",
+      "Esperanza ante la ansiedad o la depresión: el Espíritu, la comunidad, la oración y la ayuda profesional sin vergüenza.",
+    to: "/vida-cristiana/fe-y-salud-mental/",
   },
 ];
 
@@ -60,14 +60,14 @@ export function BlogPreviewSection() {
         <div className="mx-auto mb-12 max-w-2xl text-center">
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-border bg-secondary/70 px-4 py-1.5 text-sm text-primary">
             <BookOpen className="h-4 w-4" />
-            Popular guides
+            Guías populares
           </div>
           <h2 className="font-display text-3xl font-bold text-primary md:text-4xl">
-            Protestant teaching people search for
+            Enseñanza protestante que la gente busca
           </h2>
           <p className="mt-3 text-text-muted">
-            High-intent topics for Google and Bing—Bible overview, prayer, Reformation faith, and
-            daily discipleship.
+            Los temas más buscados: panorama de la Biblia, oración, la fe de la Reforma y el
+            discipulado diario.
           </p>
         </div>
 
@@ -76,7 +76,7 @@ export function BlogPreviewSection() {
             to="/blog/"
             className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-5 py-2.5 text-sm font-semibold text-primary hover:border-primary"
           >
-            View all guides on the blog
+            Ver todas las guías en el blog
           </Link>
         </div>
 
@@ -105,7 +105,7 @@ export function BlogPreviewSection() {
                   to={post.to}
                   className="mt-4 inline-flex text-sm font-semibold text-accent hover:underline"
                 >
-                  Read article →
+                  Leer artículo →
                 </Link>
               </div>
             </article>

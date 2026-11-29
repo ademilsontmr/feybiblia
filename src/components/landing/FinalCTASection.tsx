@@ -12,11 +12,11 @@ export function FinalCTASection() {
           </div>
 
           <h2 className="font-display text-3xl font-bold text-primary md:text-4xl">
-            Put the Holy Bible at the center
+            Pon la Santa Biblia en el centro
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-text-muted">
-            Explore 66 books, daily devotionals, and Protestant study guides—or take our optional
-            faith quiz when you want a personal check-in.
+            Explora los 66 libros, devocionales diarios y guías de estudio protestantes, o haz nuestro
+            test de fe opcional cuando quieras hacer una pausa personal.
           </p>
 
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -25,14 +25,14 @@ export function FinalCTASection() {
               className="inline-flex h-14 items-center gap-2 rounded-full bg-primary px-10 text-lg font-semibold text-button-text shadow-soft transition hover:bg-button-hover"
             >
               <BookOpen className="h-5 w-5" />
-              Open Holy Bible
+              Abrir la Santa Biblia
             </Link>
             <Link
               to={QUIZ_CTA.to}
               state={{ startFresh: true }}
               className="inline-flex h-14 items-center gap-2 rounded-full border border-border px-8 text-base font-semibold text-primary transition hover:bg-secondary"
             >
-              Faith quiz
+              Test de fe
               <ChevronRight className="h-5 w-5" />
             </Link>
           </div>

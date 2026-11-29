@@ -19,30 +19,30 @@ export default function BibleBookPage() {
   return (
     <>
       <PageSEO
-        title={`${book.name} — All Chapters | Faith&Bible`}
-        description={`Read the book of ${book.name} online. ${book.chapters} chapters in the Protestant Bible (WEB).`}
+        title={`${book.name} — Todos los capítulos | Fe y Biblia`}
+        description={`Lee el libro de ${book.name} en línea. ${book.chapters} ${book.chapters === 1 ? "capítulo" : "capítulos"} en la Biblia Reina-Valera 1909 (RV1909).`}
         path={bibleBookPath(book.slug)}
         keywords={bibleBookPageKeywords(book)}
         jsonLd={breadcrumbJsonLd([
-          { name: "Home", path: "/" },
-          { name: "Holy Bible", path: SITE_ROUTES.bible },
+          { name: "Inicio", path: "/" },
+          { name: "Santa Biblia", path: SITE_ROUTES.bible },
           { name: book.name, path: bibleBookPath(book.slug) },
         ])}
       />
       <SiteShell mainClassName="mx-auto w-full max-w-4xl px-4 py-10 md:py-14">
         <BibleBreadcrumbs
-          items={[{ label: "Home", to: "/" }, { label: "Bible", to: SITE_ROUTES.bible }, { label: book.name }]}
+          items={[{ label: "Inicio", to: "/" }, { label: "Biblia", to: SITE_ROUTES.bible }, { label: book.name }]}
         />
 
         <header className="mb-10 text-center">
           <h1 className="font-display text-3xl font-bold text-primary md:text-4xl">{book.name}</h1>
           <p className="mt-2 text-text-muted">
-            {testament} · {book.chapters} chapter{book.chapters === 1 ? "" : "s"}
+            {testament} · {book.chapters} {book.chapters === 1 ? "capítulo" : "capítulos"}
           </p>
         </header>
 
         <h2 className="mb-6 text-center font-display text-xl font-semibold text-text" id="chapters">
-          Chapters
+          Capítulos
         </h2>
         <div className="grid grid-cols-3 gap-3 sm:grid-cols-4 md:grid-cols-6">
           {Array.from({ length: book.chapters }, (_, i) => i + 1).map((chapter) => (
@@ -58,10 +58,10 @@ export default function BibleBookPage() {
 
         <div className="mt-10 flex flex-wrap justify-center gap-3">
           <Button asChild variant="outline" className="rounded-full">
-            <Link to={SITE_ROUTES.bible}>← Bible index</Link>
+            <Link to={SITE_ROUTES.bible}>← Índice de la Biblia</Link>
           </Button>
           <Button asChild className="rounded-full">
-            <Link to={bibleChapterPath(book.slug, 1)}>Read chapter 1 →</Link>
+            <Link to={bibleChapterPath(book.slug, 1)}>Leer el capítulo 1 →</Link>
           </Button>
         </div>
       </SiteShell>

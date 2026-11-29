@@ -13,7 +13,7 @@ type BreadcrumbItem = { label: string; to: string | null };
 
 export function ArticleBreadcrumbs({ items }: { items: BreadcrumbItem[] }) {
   return (
-    <nav aria-label="Breadcrumb" className="mb-6 text-sm text-text-muted">
+    <nav aria-label="Ruta de navegación" className="mb-6 text-sm text-text-muted">
       <ol className="flex flex-wrap items-center gap-1.5">
         {items.map((item, i) => (
           <li key={item.label} className="flex items-center gap-1.5">
@@ -59,11 +59,11 @@ export function ArticleEditorialBox({
           <h2 id="editorial-byline" className="font-display text-lg font-semibold text-primary">
             {EDITORIAL_TEAM_NAME}
           </h2>
-          <p className="text-xs font-medium uppercase tracking-wide text-text-muted">Editorial Team</p>
+          <p className="text-xs font-medium uppercase tracking-wide text-text-muted">Equipo editorial</p>
           <p className="mt-3 text-sm text-text-muted">
-            <span className="font-medium text-text">Published</span> {formatArticleDate(published)}
+            <span className="font-medium text-text">Publicado</span> {formatArticleDate(published)}
             <span className="mx-2 text-border">·</span>
-            <span className="font-medium text-text">Updated</span> {formatArticleDate(updated)}
+            <span className="font-medium text-text">Actualizado</span> {formatArticleDate(updated)}
           </p>
           <p className="mt-3 text-sm leading-relaxed text-text-muted">{EDITORIAL_MISSION}</p>
         </div>
@@ -81,7 +81,7 @@ export function ArticleUpdateBanner({
 }) {
   return (
     <div className="mb-8 rounded-lg border border-accent/25 bg-accent/10 px-4 py-3 text-sm leading-relaxed text-text">
-      <strong className="text-primary">Updated {formatArticleDate(updated)}:</strong> {note}
+      <strong className="text-primary">Actualizado el {formatArticleDate(updated)}:</strong> {note}
     </div>
   );
 }
@@ -96,8 +96,8 @@ export function ArticleTableOfContents({
   if (!items.length) return null;
 
   return (
-    <nav aria-label="On this page" className={className}>
-      <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-text-muted">On this page</p>
+    <nav aria-label="En esta página" className={className}>
+      <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-text-muted">En esta página</p>
       <ul className="space-y-2 text-sm">
         {items.map((item) => (
           <li key={item.id}>
@@ -108,12 +108,12 @@ export function ArticleTableOfContents({
         ))}
         <li>
           <a href="#article-faq" className="text-text-muted transition hover:text-primary">
-            FAQ
+            Preguntas frecuentes
           </a>
         </li>
         <li>
           <a href="#article-sources" className="text-text-muted transition hover:text-primary">
-            Sources
+            Fuentes
           </a>
         </li>
       </ul>
@@ -125,7 +125,7 @@ export function ArticleFaqSection({ items }: { items: ArticleFaqItem[] }) {
   return (
     <section id="article-faq" className="mt-14 border-t border-border pt-10" aria-labelledby="faq-heading">
       <h2 id="faq-heading" className="font-display text-2xl font-bold text-primary mb-6">
-        Frequently asked questions
+        Preguntas frecuentes
       </h2>
       <dl className="space-y-6">
         {items.map((item) => (
@@ -149,10 +149,10 @@ export function ArticleSourcesSection({ sources }: { sources: ArticleSource[] })
       aria-labelledby="sources-heading"
     >
       <h2 id="sources-heading" className="font-display text-2xl font-bold text-primary mb-4">
-        Sources
+        Fuentes
       </h2>
       <p className="text-sm text-text-muted mb-4">
-        Primary references we consult for Scripture text, historical context, and Protestant doctrine.
+        Referencias principales que consultamos para el texto bíblico, el contexto histórico y la doctrina protestante.
       </p>
       <ul className="space-y-2 text-sm">
         {sources.map((s) => (

@@ -2,34 +2,34 @@ import { Quote, Star } from "lucide-react";
 
 const testimonials = [
   {
-    name: "Rachel M.",
-    location: "Texas, USA",
-    text: "Finally a site that explains the Protestant Bible without extra books—clear and searchable.",
+    name: "Raquel M.",
+    location: "Texas, EE. UU.",
+    text: "Por fin un sitio que explica la Biblia protestante sin libros añadidos: claro y fácil de encontrar.",
   },
   {
-    name: "David K.",
-    location: "Georgia, USA",
-    text: "The Lord's Prayer breakdown helped our small group. Great for newcomers.",
+    name: "David G.",
+    location: "Guadalajara, México",
+    text: "La explicación del Padre Nuestro ayudó mucho a nuestro grupo pequeño. Ideal para los que recién llegan.",
   },
   {
-    name: "Emily S.",
-    location: "Ohio, USA",
-    text: "Daily devotional articles are short enough for breakfast and still Scripture-heavy.",
+    name: "Emilia S.",
+    location: "Bogotá, Colombia",
+    text: "Los devocionales diarios son lo bastante breves para el desayuno y siguen llenos de Escritura.",
   },
   {
-    name: "James T.",
-    location: "North Carolina, USA",
-    text: "Five Solas page answered what I was googling after visiting a Reformed church.",
+    name: "Santiago T.",
+    location: "Lima, Perú",
+    text: "La página de las Cinco Solas respondió lo que buscaba en Google después de visitar una iglesia reformada.",
   },
   {
-    name: "Michelle A.",
-    location: "Florida, USA",
-    text: "John study guide saved me hours prepping youth lesson outlines.",
+    name: "Mónica A.",
+    location: "Florida, EE. UU.",
+    text: "La guía de estudio de Juan me ahorró horas preparando los bosquejos para el grupo de jóvenes.",
   },
   {
-    name: "Brian L.",
-    location: "Tennessee, USA",
-    text: "Christian living section on anxiety felt honest—faith plus real life.",
+    name: "Andrés L.",
+    location: "Santiago, Chile",
+    text: "La sección de vida cristiana sobre la ansiedad se sintió honesta: fe y vida real juntas.",
   },
 ];
 
@@ -38,12 +38,12 @@ export function TestimonialsSection() {
     <section id="testimonials" className="bg-primary px-4 py-16 text-button-text md:py-24">
       <div className="mx-auto max-w-6xl">
         <div className="mx-auto mb-14 max-w-2xl text-center">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">Readers</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">Lectores</p>
           <h2 className="mt-3 font-display text-3xl font-bold md:text-4xl">
-            What visitors are saying
+            Lo que dicen nuestros visitantes
           </h2>
           <p className="mt-3 text-button-text/75">
-            Protestant believers using Faith&amp;Bible for Bible search and daily growth.
+            Creyentes evangélicos de habla hispana que usan Fe y Biblia para estudiar la Biblia y crecer cada día.
           </p>
         </div>
 

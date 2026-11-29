@@ -14,7 +14,7 @@ import { parseScriptureReference } from "@/lib/bibleReferenceLink";
 export default function DailyVersePage() {
   const verse = getDailyVerse();
   const chapterLink = parseScriptureReference(verse.reference);
-  const today = new Date().toLocaleDateString("en-US", {
+  const today = new Date().toLocaleDateString("es", {
     weekday: "long",
     year: "numeric",
     month: "long",
@@ -24,17 +24,17 @@ export default function DailyVersePage() {
   return (
     <>
       <PageSEO
-        title="Daily Bible Verse | Faith&Bible"
-        description="Today's daily Bible verse for prayer and meditation—Protestant Scripture (WEB) with guides on habits, meditation, and the Bible Verses hub."
-        path="/daily-verse"
-        keywords={getStaticPageKeywords("/daily-verse")}
+        title="Versículo del día | Fe y Biblia"
+        description="El versículo del día de hoy para orar y meditar, en la Reina-Valera 1909 (RV1909), con guías sobre hábitos, meditación y el centro de versículos bíblicos."
+        path="/versiculo-del-dia"
+        keywords={getStaticPageKeywords("/versiculo-del-dia")}
         jsonLd={faqPageJsonLd(DAILY_VERSE_PAGE_FAQS)}
       />
       <div className="min-h-screen bg-background">
         <Navbar />
         <main className="mx-auto max-w-2xl px-4 py-12 md:py-16 text-center">
-          <p className="text-xs font-semibold uppercase tracking-widest text-primary">Daily Verse</p>
-          <h1 className="font-display mt-2 text-3xl font-bold text-text">Today&apos;s Bible verse</h1>
+          <p className="text-xs font-semibold uppercase tracking-widest text-primary">Versículo del día</p>
+          <h1 className="font-display mt-2 text-3xl font-bold text-text">El versículo bíblico de hoy</h1>
           <p className="mt-2 text-sm text-text-muted">{today}</p>
 
           <blockquote className="mt-10 rounded-2xl border border-border bg-surface p-8 shadow-soft">
@@ -54,36 +54,36 @@ export default function DailyVersePage() {
             </div>
           </blockquote>
 
-          <motionLinkRow />
+          <MotionLinkRow />
 
           <section className="mt-14 text-left" aria-labelledby="daily-verse-guides">
             <h2 id="daily-verse-guides" className="font-display text-lg font-semibold text-text">
-              Go deeper with daily Bible verse guides
+              Profundiza con guías sobre el versículo del día
             </h2>
             <ul className="mt-4 space-y-2 text-sm text-text-muted">
               <li>
-                <Link to="/devotionals/daily-bible-verse-guide" className="text-accent hover:underline">
-                  Daily Bible Verse: complete guide
+                <Link to="/devocionales/guia-del-versiculo-diario" className="text-accent hover:underline">
+                  Versículo del día: guía completa
                 </Link>
-                {" — meaning, rhythm, and topical verses."}
+                {" — significado, ritmo y versículos por tema."}
               </li>
               <li>
-                <Link to="/devotionals/bible-verse-of-the-day" className="text-accent hover:underline">
-                  Bible Verse of the Day: prayer &amp; meditation
+                <Link to="/devocionales/versiculo-biblico-del-dia" className="text-accent hover:underline">
+                  Versículo bíblico del día: oración y meditación
                 </Link>
-                {" — four-step Lectio-style workflow."}
+                {" — un método de cuatro pasos al estilo lectio."}
               </li>
               <li>
-                <Link to="/devotionals/random-vs-daily-bible-verse" className="text-accent hover:underline">
-                  Random vs daily verse
+                <Link to="/devocionales/versiculo-aleatorio-vs-versiculo-diario" className="text-accent hover:underline">
+                  Versículo aleatorio vs. versículo del día
                 </Link>
-                {" — when to use each tool."}
+                {" — cuándo usar cada herramienta."}
               </li>
               <li>
-                <Link to="/bible-verses" className="text-accent hover:underline">
-                  Bible Verses hub
+                <Link to="/versiculos-biblicos" className="text-accent hover:underline">
+                  Centro de versículos bíblicos
                 </Link>
-                {" — topics, Psalms, and more discovery."}
+                {" — temas, Salmos y mucho más por descubrir."}
               </li>
             </ul>
           </section>
@@ -98,17 +98,17 @@ export default function DailyVersePage() {
   );
 }
 
-function motionLinkRow() {
+function MotionLinkRow() {
   return (
     <div className="mt-10 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
       <Button asChild variant="outline" className="rounded-full">
-        <Link to="/random-bible-verse">
+        <Link to="/versiculo-aleatorio">
           <RefreshCw className="mr-2 h-4 w-4" />
-          Random verse
+          Versículo aleatorio
         </Link>
       </Button>
       <Button asChild className="rounded-full">
-        <Link to="/bible">Read more in Holy Bible</Link>
+        <Link to="/biblia">Leer más en la Santa Biblia</Link>
       </Button>
     </div>
   );

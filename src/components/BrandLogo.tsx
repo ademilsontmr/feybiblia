@@ -37,7 +37,7 @@ export function BrandLogo({ variant = "default", size = "md", className }: Brand
     <Link
       to="/"
       className={cn("flex items-center gap-2", className)}
-      aria-label={`${SITE_NAME} home`}
+      aria-label={`${SITE_NAME}, inicio`}
     >
       <span
         className={cn(
@@ -47,7 +47,7 @@ export function BrandLogo({ variant = "default", size = "md", className }: Brand
         <LogoMark size={markSize} />
       </span>
       <span className={cn("font-display font-semibold tracking-tight", textSize, wordmark)}>
-        Faith<span className="text-gold">&</span>Bible
+        Fe <span className="text-gold">y</span> Biblia
       </span>
     </Link>
   );

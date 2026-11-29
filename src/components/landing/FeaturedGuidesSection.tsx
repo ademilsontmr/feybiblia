@@ -3,21 +3,21 @@ import { BookOpen, Church, Scroll, Sparkles } from "lucide-react";
 
 const guides = [
   {
-    title: "66 Books of the Bible",
-    description: "Protestant canon overview—Old and New Testaments with a reading roadmap.",
-    to: "/bible/66-books-of-the-bible/",
+    title: "Los 66 libros de la Biblia",
+    description: "Panorama del canon protestante: Antiguo y Nuevo Testamento con una ruta de lectura.",
+    to: "/biblia/66-libros-de-la-biblia/",
     icon: BookOpen,
   },
   {
-    title: "The Five Solas",
-    description: "Core Reformation truths every Protestant searcher should know.",
-    to: "/protestantism/five-solas-explained/",
+    title: "Las Cinco Solas",
+    description: "Las verdades centrales de la Reforma que todo protestante debería conocer.",
+    to: "/protestantismo/las-cinco-solas/",
     icon: Church,
   },
   {
-    title: "Gospel of John Study",
-    description: "Outline, themes, and group questions for one of the most searched Bible books.",
-    to: "/bible-study/book-of-john-study-guide/",
+    title: "Estudio del Evangelio de Juan",
+    description: "Bosquejo, temas y preguntas para grupos sobre uno de los libros bíblicos más buscados.",
+    to: "/estudio-biblico/estudio-del-evangelio-de-juan/",
     icon: Scroll,
   },
 ];
@@ -28,21 +28,21 @@ export function FeaturedGuidesSection() {
       <div className="mx-auto max-w-6xl">
         <div className="mx-auto mb-12 max-w-3xl text-center">
           <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-primary">
-            Free Protestant resources
+            Recursos protestantes gratuitos
           </p>
           <h2 className="font-display text-3xl font-bold text-primary md:text-4xl">
-            Guides built for Bible search intent
+            Guías para lo que buscas en la Biblia
           </h2>
           <p className="mt-4 text-text-muted leading-relaxed">
-            Start with the{" "}
-            <Link to="/bible/" className="font-medium text-primary underline-offset-2 hover:underline">
-              Holy Bible hub
+            Empieza por la{" "}
+            <Link to="/biblia/" className="font-medium text-primary underline-offset-2 hover:underline">
+              sección de la Santa Biblia
             </Link>{" "}
-            or browse{" "}
-            <Link to="/bible-study/" className="font-medium text-primary underline-offset-2 hover:underline">
-              Bible study
+            o explora{" "}
+            <Link to="/estudio-biblico/" className="font-medium text-primary underline-offset-2 hover:underline">
+              estudio bíblico
             </Link>{" "}
-            for book-by-book help.
+            para recibir ayuda libro por libro.
           </p>
         </div>
 
@@ -61,7 +61,7 @@ export function FeaturedGuidesSection() {
                 to={guide.to}
                 className="mt-5 inline-flex text-sm font-semibold text-primary hover:underline"
               >
-                Read guide →
+                Leer guía →
               </Link>
             </article>
           ))}
@@ -70,7 +70,7 @@ export function FeaturedGuidesSection() {
         <div className="mt-10 flex justify-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-4 py-2 text-sm text-text-muted">
             <Sparkles className="h-4 w-4 text-gold" />
-            New English guides added regularly
+            Agregamos nuevas guías en español con regularidad
           </div>
         </div>
       </div>

@@ -1,15 +1,17 @@
 export type PillarId =
-  | "bible"
-  | "prayers"
-  | "devotionals"
-  | "bible-study"
-  | "protestantism"
-  | "christian-living";
+  | "biblia"
+  | "oraciones"
+  | "devocionales"
+  | "estudio-biblico"
+  | "protestantismo"
+  | "vida-cristiana";
 
 export type Pillar = {
   id: PillarId;
   path: `/${string}`;
   navLabel: string;
+  /** Compact label for the desktop header. */
+  navShort: string;
   badge?: string;
   seoTitle: string;
   seoDescription: string;
@@ -20,79 +22,85 @@ export type Pillar = {
 
 export const PILLARS: Pillar[] = [
   {
-    id: "bible",
-    path: "/bible",
-    navLabel: "Holy Bible",
-    badge: "Core pillar",
-    seoTitle: "Holy Bible Online: 66 Books, Verses & Study Tools | Faith&Bible",
+    id: "biblia",
+    path: "/biblia",
+    navLabel: "Santa Biblia",
+    navShort: "Biblia",
+    badge: "Pilar principal",
+    seoTitle: "Santa Biblia en línea: 66 libros, versículos y estudio | Fe y Biblia",
     seoDescription:
-      "Read and search the Protestant Bible (66 books). Verse explanations, chapter guides, and tools to help you know Scripture—from Genesis to Revelation.",
-    h1: "The Holy Bible",
+      "Lee y busca en la Biblia protestante (66 libros) en Reina-Valera 1909. Explicaciones de versículos, guías por capítulo y herramientas para conocer las Escrituras, de Génesis a Apocalipsis.",
+    h1: "La Santa Biblia",
     intro:
-      "Faith&Bible centers on Sola Scriptura: the 66 books of the Protestant canon, organized for reading, search, and daily discovery. Read chapter-by-chapter online, explore study guides, and build habits that keep you in God's Word.",
+      "Fe y Biblia se centra en Sola Scriptura: los 66 libros del canon protestante, organizados para leer, buscar y descubrir cada día. Lee capítulo por capítulo en línea, explora guías de estudio y forma hábitos que te mantengan en la Palabra de Dios.",
     keywords:
-      "Holy Bible online, 66 books of the Bible, Bible verses, Scripture reading, Protestant Bible",
+      "Santa Biblia en línea, 66 libros de la Biblia, versículos bíblicos, lectura de las Escrituras, Biblia Reina-Valera",
   },
   {
-    id: "prayers",
-    path: "/prayers",
-    navLabel: "Christian Prayers",
-    seoTitle: "Christian Prayers for Healing, Peace & Strength | Faith&Bible",
+    id: "oraciones",
+    path: "/oraciones",
+    navLabel: "Oraciones cristianas",
+    navShort: "Oraciones",
+    seoTitle: "Oraciones cristianas para sanidad, paz y fortaleza | Fe y Biblia",
     seoDescription:
-      "Biblical prayers for anxiety, family, healing, gratitude, and spiritual strength. Learn the Lord's Prayer and prayer models rooted in Scripture.",
-    h1: "Christian Prayers",
+      "Oraciones bíblicas para la ansiedad, la familia, la sanidad, la gratitud y la fortaleza espiritual. Aprende el Padre Nuestro y modelos de oración basados en las Escrituras.",
+    h1: "Oraciones cristianas",
     intro:
-      "Prayers grounded in the Bible—for healing, protection, family, anxiety, gratitude, and faith that needs strengthening. Use our Scripture-shaped guides for morning, night, and crisis.",
-    keywords: "Christian prayers, prayer for anxiety, Lord's prayer, morning prayer Bible",
+      "Oraciones basadas en la Biblia: para sanidad, protección, familia, ansiedad, gratitud y una fe que necesita fortalecerse. Usa nuestras guías moldeadas por las Escrituras para la mañana, la noche y los momentos de crisis.",
+    keywords: "oraciones cristianas, oración para la ansiedad, Padre Nuestro, oración de la mañana bíblica",
   },
   {
-    id: "devotionals",
-    path: "/devotionals",
-    navLabel: "Daily Devotionals",
-    seoTitle: "Daily Devotionals & Bible Reading Plans | Faith&Bible",
+    id: "devocionales",
+    path: "/devocionales",
+    navLabel: "Devocionales diarios",
+    navShort: "Devocionales",
+    seoTitle: "Devocionales diarios y planes de lectura bíblica | Fe y Biblia",
     seoDescription:
-      "Daily Bible devotionals, verse-of-the-day reflections, and yearly reading plans to build consistent time in God's Word.",
-    h1: "Daily Devotionals",
+      "Devocionales bíblicos diarios, reflexiones del versículo del día y planes de lectura anuales para pasar tiempo constante en la Palabra de Dios.",
+    h1: "Devocionales diarios",
     intro:
-      "Daily reflections, one-year and 90-day reading plans, and biblical messages for weekdays—short, Scripture-first devotionals for a sustainable rhythm with God.",
-    keywords: "daily devotional, Bible verse of the day, one year Bible reading plan",
+      "Reflexiones diarias, planes de lectura de un año y de 90 días, y mensajes bíblicos para cada día de la semana: devocionales breves, con las Escrituras primero, para un ritmo sostenible con Dios.",
+    keywords: "devocional diario, versículo bíblico del día, plan de lectura de la Biblia en un año",
   },
   {
-    id: "bible-study",
-    path: "/bible-study",
-    navLabel: "Bible Study",
-    seoTitle: "Bible Study Guides by Book, Theme & Character | Faith&Bible",
+    id: "estudio-biblico",
+    path: "/estudio-biblico",
+    navLabel: "Estudio bíblico",
+    navShort: "Estudio bíblico",
+    seoTitle: "Guías de estudio bíblico por libro, tema y personaje | Fe y Biblia",
     seoDescription:
-      "Protestant Bible study resources: book summaries, chapter context, key characters, topical studies, and application questions.",
-    h1: "Bible Study",
+      "Recursos protestantes de estudio bíblico: resúmenes de libros, contexto por capítulo, personajes clave, estudios temáticos y preguntas de aplicación.",
+    h1: "Estudio bíblico",
     intro:
-      "Study the Bible by book, chapter, character, passage, and theme—context, outlines, cross-references, and gospel-centered application for groups and solo readers.",
-    keywords: "Bible study guide, how to study the Bible, book of John study, topical Bible study",
+      "Estudia la Biblia por libro, capítulo, personaje, pasaje y tema: contexto, bosquejos, referencias cruzadas y aplicación centrada en el evangelio para grupos y lectores individuales.",
+    keywords: "guía de estudio bíblico, cómo estudiar la Biblia, estudio del evangelio de Juan, estudio bíblico temático",
   },
   {
-    id: "protestantism",
-    path: "/protestantism",
-    navLabel: "Protestantism",
-    seoTitle: "Protestant Faith, Reformation & Denominations | Faith&Bible",
+    id: "protestantismo",
+    path: "/protestantismo",
+    navLabel: "Protestantismo",
+    navShort: "Protestantismo",
+    seoTitle: "Fe protestante, la Reforma y denominaciones | Fe y Biblia",
     seoDescription:
-      "Protestant Christianity explained: Reformation timeline, Five Solas, gospel clarity, denominations (Baptist, Lutheran, Methodist), and Protestant vs Catholic differences.",
-    h1: "Protestantism",
+      "El cristianismo protestante explicado: cronología de la Reforma, las Cinco Solas, la claridad del evangelio, denominaciones (bautista, luterana, metodista) y diferencias entre protestantes y católicos.",
+    h1: "Protestantismo",
     intro:
-      "Eleven in-depth guides on the Reformation, Counter-Reformation, Luther's timeline, denominations, Five Solas, gospel clarity, and Protestant vs Catholic questions tuned to U.S. search trends.",
+      "Once guías a fondo sobre la Reforma, la Contrarreforma, la cronología de Martín Lutero, las denominaciones, las Cinco Solas, la claridad del evangelio y las preguntas entre protestantes y católicos, pensadas para los hispanohablantes.",
     keywords:
-      "Protestantism hub Reformation guides, Five Solas Martin Luther, evangelical denominations USA",
+      "protestantismo guías de la Reforma, Cinco Solas Martín Lutero, denominaciones evangélicas en Latinoamérica",
   },
   {
-    id: "christian-living",
-    path: "/christian-living",
-    navLabel: "Christian Living",
-    seoTitle: "Christian Living: Faith, Family & Everyday Life | Faith&Bible",
+    id: "vida-cristiana",
+    path: "/vida-cristiana",
+    navLabel: "Vida cristiana",
+    navShort: "Vida cristiana",
+    seoTitle: "Vida cristiana: fe, familia y vida diaria | Fe y Biblia",
     seoDescription:
-      "Practical biblical teaching on marriage, parenting, work, mental health, and discipleship in everyday Protestant Christian life.",
-    h1: "Christian Living",
+      "Enseñanza bíblica práctica sobre el matrimonio, la crianza, el trabajo, la salud mental y el discipulado en la vida cristiana protestante de cada día.",
+    h1: "Vida cristiana",
     intro:
-      "Ten in-depth guides: family worship, marriage covenant, grief and forgiveness Scriptures, mental health, kids' discipleship, and everyday work as worship—for U.S. believers between Sundays.",
-    keywords: "Christian living, biblical marriage, faith and anxiety, Christian parenting",
+      "Diez guías a fondo: el culto familiar, el pacto matrimonial, versículos para el duelo y el perdón, la salud mental, el discipulado de los niños y el trabajo diario como adoración, para creyentes de habla hispana entre domingo y domingo.",
+    keywords: "vida cristiana, matrimonio bíblico, la fe y la ansiedad, crianza cristiana",
   },
 ];
 

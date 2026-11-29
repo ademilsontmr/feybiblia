@@ -26,19 +26,19 @@ export default function BlogPage() {
 
   const seoTitle =
     currentPage > 1
-      ? `Blog — Page ${currentPage} of ${totalPages} | Faith&Bible`
-      : "Blog — Protestant Bible Guides & Articles | Faith&Bible";
+      ? `Blog — Página ${currentPage} de ${totalPages} | Fe y Biblia`
+      : "Blog — Guías bíblicas y artículos cristianos | Fe y Biblia";
 
   const pathForSeo = currentPage > 1 ? `/blog?page=${currentPage}` : "/blog";
 
   const itemListJsonLd = {
     "@context": "https://schema.org",
     "@type": "Blog",
-    name: "Faith&Bible Guides & Articles",
+    name: "Guías y artículos de Fe y Biblia",
     description:
-      "All Protestant Bible guides: prayers, devotionals, Bible study, Reformation teaching, and Christian living.",
+      "Todas las guías bíblicas protestantes: oraciones, devocionales, estudio bíblico, enseñanza de la Reforma y vida cristiana.",
     url: absoluteUrl("/blog"),
-    inLanguage: "en-US",
+    inLanguage: "es",
     blogPost: pageArticles.map((article) => ({
       "@type": "BlogPosting",
       headline: article.title,
@@ -53,7 +53,7 @@ export default function BlogPage() {
     <>
       <PageSEO
         title={seoTitle}
-        description={`Browse ${PROTESTANT_ARTICLES.length} faith guides on Scripture, prayer, devotionals, Bible study, Protestantism, and Christian living.`}
+        description={`Explora ${PROTESTANT_ARTICLES.length} guías de fe sobre las Escrituras, la oración, devocionales, estudio bíblico, protestantismo y vida cristiana.`}
         keywords={BLOG_PAGE_KEYWORDS}
         path={pathForSeo}
         jsonLd={itemListJsonLd}
@@ -73,21 +73,21 @@ export default function BlogPage() {
         <header className="mb-10 max-w-3xl">
           <p className="text-xs font-semibold uppercase tracking-widest text-accent">Blog</p>
           <h1 className="font-display mt-2 text-3xl font-bold text-primary md:text-4xl">
-            Guides &amp; articles
+            Guías y artículos
           </h1>
           <p className="mt-4 text-base leading-relaxed text-text-muted md:text-lg">
-            {PROTESTANT_ARTICLES.length} articles across Holy Bible, Christian Prayers, Daily Devotionals, Bible
-            Study, Protestantism, and Christian Living.
+            {PROTESTANT_ARTICLES.length} artículos sobre la Santa Biblia, oraciones cristianas, devocionales
+            diarios, estudio bíblico, protestantismo y vida cristiana.
           </p>
           <p className="mt-2 text-sm text-text-muted" aria-live="polite">
-            Newest guides first · page {currentPage} of {totalPages} · showing {pageArticles.length} of{" "}
+            Guías más recientes primero · página {currentPage} de {totalPages} · mostrando {pageArticles.length} de{" "}
             {sorted.length}
           </p>
         </header>
 
         <section aria-labelledby="blog-page-heading">
           <h2 id="blog-page-heading" className="sr-only">
-            Articles page {currentPage}
+            Artículos, página {currentPage}
           </h2>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {pageArticles.map((article) => {
@@ -107,7 +107,7 @@ export default function BlogPage() {
         {currentPage === 1 && (
           <section className="mt-14 border-t border-border pt-10" aria-labelledby="browse-pillars">
             <h2 id="browse-pillars" className="font-display mb-6 text-xl font-bold text-primary">
-              Browse by topic
+              Explorar por tema
             </h2>
             <ul className="flex flex-wrap gap-2">
               {PILLARS.map((pillar) => (
@@ -150,21 +150,21 @@ function ArticleCard({
       </h3>
       <p className="mt-2 line-clamp-3 flex-1 text-sm text-text-muted">{article.description}</p>
       <div className="mt-4 flex flex-wrap gap-3 text-xs text-text-muted">
-        <span className="inline-flex items-center gap-1" title={showUpdated ? `Published ${article.published}` : undefined}>
+        <span className="inline-flex items-center gap-1" title={showUpdated ? `Publicado ${article.published}` : undefined}>
           <Calendar className="h-3.5 w-3.5" />
-          {showUpdated ? "Updated " : ""}
+          {showUpdated ? "Actualizado " : ""}
           {formatArticleDate(lastUpdated)}
         </span>
         <span className="inline-flex items-center gap-1">
           <Clock className="h-3.5 w-3.5" />
-          {article.readMinutes} min
+          {article.readMinutes} min de lectura
         </span>
       </div>
       <Link
         to={articlePath(article)}
         className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-accent hover:underline"
       >
-        Read guide
+        Leer la guía
         <ChevronRight className="h-4 w-4" />
       </Link>
     </article>

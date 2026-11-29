@@ -2,314 +2,314 @@ import type { ContentBlock } from "../../articleTypes";
 
 /** Second-pass expansion for articles still under 600 words after primary depth. */
 export const ARTICLE_DEPTH_BOOST: Record<string, ContentBlock[]> = {
-  "how-to-read-the-bible-for-beginners": [
+  "como-leer-la-biblia-para-principiantes": [
     {
       type: "h2",
-      text: "Track your first ninety days",
+      text: "Registra tus primeros noventa días",
     },
     {
       type: "p",
-      text: "Weeks one through four in a Gospel, weeks five through eight rotating Psalms and Proverbs, weeks nine through twelve in a short epistle like 1 John. Log chapter numbers on a wall calendar; visible progress beats hidden guilt. When you miss a day, mark grace and continue—baptism is not a reading streak contract.",
+      text: "Semanas uno a cuatro en un Evangelio; semanas cinco a ocho alternando Salmos y Proverbios; semanas nueve a doce en una epístola corta como 1 Juan. Anota los números de capítulo en un calendario de pared; el progreso visible vence a la culpa escondida. Cuando faltes un día, márcalo como gracia y continúa: el bautismo no es un contrato de racha de lectura.",
     },
   ],
-  "bible-verses-about-strength": [
+  "versiculos-biblicos-sobre-la-fortaleza": [
     {
       type: "h2",
-      text: "Pastoral use in hospital rooms",
+      text: "Uso pastoral en habitaciones de hospital",
     },
     {
       type: "p",
-      text: "Read strength texts aloud slowly, pausing for breath. Ask patients which promise they need repeated tomorrow. Pair Joshua 1 with presence of God, not machismo. Deacons should carry printed chapters when phones die—paper Bible pages comfort when glass screens feel clinical.",
+      text: "Lee los textos sobre la fortaleza en voz alta y despacio, haciendo pausas para respirar. Pregunta a los pacientes qué promesa necesitan que se les repita mañana. Une Josué 1 con la presencia de Dios, no con el machismo. Los diáconos deberían llevar capítulos impresos por si se acaba la batería: las páginas de papel consuelan cuando las pantallas se sienten frías.",
     },
   ],
-  "prayer-for-protection-and-safety": [
+  "oracion-de-proteccion": [
     {
       type: "h2",
-      text: "Night travel and children's fears",
+      text: "Viajes de noche y temores de los niños",
     },
     {
       type: "p",
-      text: "Parents blessing beds with Psalm 121 or 91 shapes young theology. Teen drivers hear Shechem prayers before keys. Mission teams post watch rosters with intercessors—not superstition, but church as body guarding one another.",
+      text: "Los padres que bendicen las camas con el Salmo 121 o el 91 forman la teología de los pequeños. Los adolescentes que empiezan a manejar escuchan una oración de bendición antes de recibir las llaves. Los equipos misioneros publican turnos de vigilancia con intercesores: no es superstición, sino la iglesia como cuerpo que se cuida mutuamente.",
     },
   ],
-  "prayer-for-family-unity": [
+  "oracion-por-la-unidad-familiar": [
     {
       type: "h2",
-      text: "After arguments",
+      text: "Después de una discusión",
     },
     {
       type: "p",
-      text: "Pause before rehashing winners. Pray Matthew 18 sequence: private, witnesses, church. Forgiveness prayers are not denial of abuse—call elders when safety is threatened. Unity without justice is toxin.",
+      text: "Haz una pausa antes de volver a discutir quién ganó. Ora siguiendo la secuencia de Mateo 18: en privado, con testigos, ante la iglesia. Las oraciones de perdón no niegan el abuso: llama a los ancianos cuando la seguridad esté amenazada. La unidad sin justicia es veneno.",
     },
   ],
-  "prayer-of-gratitude-and-thanksgiving": [
+  "oracion-de-gratitud-y-accion-de-gracias": [
     {
       type: "h2",
-      text: "Thanksgiving in grief",
+      text: "Gratitud en medio del duelo",
     },
     {
       type: "p",
-      text: "Job blessed God's name amid ash. Gratitude does not cancel lament—both belong in mature prayer. Thank God for unseen carriers: hospice nurse, funeral friend, psalm on tongue.",
+      text: "Job bendijo el nombre de Dios en medio de la ceniza: «sea el nombre de Jehová bendito». La gratitud no anula el lamento; ambos pertenecen a una oración madura. Da gracias a Dios por quienes te sostienen sin ser vistos: la enfermera de cuidados paliativos, el amigo en el funeral, el salmo en tus labios.",
     },
   ],
-  "prayers-to-strengthen-faith": [
+  "oraciones-para-fortalecer-la-fe": [
     {
       type: "h2",
-      text: "Intellectual doubt pathways",
+      text: "Caminos para la duda intelectual",
     },
     {
       type: "p",
-      text: "Read reasonable defenders and critics with a mentor. Pray Psalm 119:18 before library days. Faith seeking understanding is Augustinian, not anti-intellectual—just keep Christ crucified as scandal and power, not philosophy club trophy.",
+      text: "Lee a defensores razonables y a críticos junto con un mentor. Ora con Salmo 119:18 antes de tus días de biblioteca. La fe que busca entender es agustiniana, no antiintelectual; solo mantén a Cristo crucificado como escándalo y poder, no como trofeo de club de filosofía.",
     },
   ],
-  "lords-prayer-meaning": [
+  "padre-nuestro-significado": [
     {
       type: "h2",
-      text: "Forgiveness clause daily",
+      text: "La petición del perdón cada día",
     },
     {
       type: "p",
-      text: "Unforgiven grudges block prayer integrity. Name one person before God; choose release or restitution path with elder counsel. Forgive trespasses as you want Father to forgive yours—not sentimental, covenantal.",
+      text: "Los rencores no perdonados minan la integridad de la oración. Nombra a una persona delante de Dios; elige el camino de soltar o de restituir con el consejo de un anciano. Perdona las ofensas como quieres que el Padre perdone las tuyas: no es algo sentimental, es algo del pacto.",
     },
   ],
-  "prayer-for-anxiety-and-peace": [
+  "oracion-para-la-ansiedad-y-la-paz": [
     {
       type: "h2",
-      text: "Breath prayer companion",
+      text: "Compañera: la oración de respiración",
     },
     {
       type: "p",
-      text: "Inhale Father; exhale Son; inhale Spirit; exhale shalom. Repeat while walking. Combine with counseling when trauma history exists—prayer and therapy cooperate in Protestant care.",
+      text: "Inhala «Padre»; exhala «Hijo»; inhala «Espíritu»; exhala «paz». Repítelo mientras caminas. Combínalo con consejería cuando haya historia de trauma: la oración y la terapia cooperan en el cuidado protestante.",
     },
   ],
-  "morning-prayer-to-start-the-day": [
+  "oracion-de-la-manana-para-empezar-el-dia": [
     {
       type: "h2",
-      text: "Sabbath morning difference",
+      text: "La diferencia del domingo por la mañana",
     },
     {
       type: "p",
-      text: "Preview sermon text Saturday night. Sunday dawn prayer centers on assembly, not solo spirituality only. Prepare heart to encourage brothers you avoided last month.",
+      text: "Lee de antemano el texto del sermón el sábado por la noche. La oración del amanecer del domingo se centra en la congregación reunida, no solo en la espiritualidad individual. Prepara tu corazón para animar a los hermanos que evitaste el mes pasado.",
     },
   ],
-  "daily-reflection-messages-scripture": [
+  "reflexiones-diarias-de-la-biblia": [
     {
       type: "h2",
-      text: "Quarterly review",
+      text: "Revisión trimestral",
     },
     {
       type: "p",
-      text: "Every three months reread journal entries—spot recurring sins and grace patterns. Bring summary to accountability partner. Growth visible on paper fuels worship better than vague feelings.",
+      text: "Cada tres meses vuelve a leer las entradas de tu diario: identifica pecados recurrentes y patrones de gracia. Lleva un resumen a tu compañero de rendición de cuentas. El crecimiento visible en el papel alimenta la adoración mejor que los sentimientos vagos.",
     },
   ],
-  "weekly-biblical-messages-for-life": [
+  "mensajes-biblicos-semanales-para-la-vida": [
     {
       type: "h2",
-      text: "Holiday overlays",
+      text: "Temas para las fiestas",
     },
     {
       type: "p",
-      text: "Christmas week trace promise-fulfillment themes; Easter week resurrection applications; Thanksgiving week generosity texts. Seasonal rhythm helps families anticipate Christ, not commercial calendars alone.",
+      text: "En la semana de Navidad, sigue los temas de promesa y cumplimiento; en Semana Santa, las aplicaciones de la resurrección; en la semana de Acción de Gracias, textos sobre la generosidad. El ritmo de las estaciones ayuda a las familias a esperar a Cristo, no solo a seguir calendarios comerciales.",
     },
   ],
-  "90-day-new-testament-devotional": [
+  "devocional-nuevo-testamento-90-dias": [
     {
       type: "h2",
-      text: "Memorize one chapter",
+      text: "Memoriza un capítulo",
     },
     {
       type: "p",
-      text: "Pick Philippians or Colossians for memorization while reading whole NT. Memory hides bread in heart for drought months after sprint ends.",
+      text: "Elige Filipenses o Colosenses para memorizar mientras lees todo el Nuevo Testamento. La memoria guarda pan en el corazón para los meses de sequía después de que termine la carrera.",
     },
   ],
-  "daily-bible-verse-habit": [
+  "habito-de-versiculo-diario": [
     {
       type: "h2",
-      text: "Verse cards for kids",
+      text: "Tarjetas de versículos para niños",
     },
     {
       type: "p",
-      text: "Index cards on fridge; reward curiosity with chapter read aloud. Children quote before understanding—catechesis grows into confession later.",
+      text: "Pon fichas en el refrigerador; premia la curiosidad leyendo el capítulo en voz alta. Los niños citan antes de entender: la catequesis crece hasta convertirse después en confesión.",
     },
   ],
-  "one-year-bible-reading-plan": [
+  "plan-de-lectura-biblica-en-un-ano": [
     {
       type: "h2",
-      text: "Bilingual households",
+      text: "Hogares bilingües",
     },
     {
       type: "p",
-      text: "Alternate WEB and mother-tongue translation same chapter—discussion at dinner cements immigrants and second generation. Protestant missions prize vernacular Scripture.",
+      text: "Alterna la Reina-Valera 1909 y una traducción en otro idioma familiar para el mismo capítulo; la conversación en la cena une a los inmigrantes con la segunda generación. Las misiones protestantes valoran la Escritura en la lengua del pueblo.",
     },
   ],
-  "evening-devotional-reflection": [
+  "devocional-de-la-noche": [
     {
       type: "h2",
-      text: "Lights-out psalm rotation",
+      text: "Rotación de salmos antes de dormir",
     },
     {
       type: "p",
-      text: "Cycle Psalms 4, 127, 134 monthly. Sing or whisper. Couples pray facing each other briefly—marriage as small church.",
+      text: "Alterna cada mes los Salmos 4, 127 y 134. Cántalos o susúrralos. Los esposos oran brevemente frente a frente: el matrimonio como una pequeña iglesia.",
     },
   ],
-  "how-to-study-bible-by-book": [
+  "como-estudiar-la-biblia-por-libros": [
     {
       type: "h2",
-      text: "Seminary without seminary",
+      text: "Seminario sin seminario",
     },
     {
       type: "p",
-      text: "Audit free lectures on the book you study; compare notes to your outline. Protestant lay training expects congregants who can detect error in Sunday school handouts.",
+      text: "Escucha conferencias gratuitas sobre el libro que estudias y compara tus notas con tu bosquejo. La formación laica protestante espera miembros capaces de detectar errores en los materiales de la escuela dominical.",
     },
   ],
-  "chapter-by-chapter-bible-study-method": [
+  "metodo-de-estudio-biblico-capitulo-por-capitulo": [
     {
       type: "h2",
-      text: "Map geography",
+      text: "Traza la geografía",
     },
     {
       type: "p",
-      text: "Print maps for journeys in Acts or Joshua. Spatial awareness prevents abstract moralizing. Free Bible atlases online anchor missionary movements historically.",
+      text: "Imprime mapas de los viajes en Hechos o Josué. La conciencia del espacio evita el moralismo abstracto. Los atlas bíblicos gratuitos en línea ubican históricamente los movimientos misioneros.",
     },
   ],
-  "major-bible-characters-study-guide": [
+  "guia-de-personajes-biblicos": [
     {
       type: "h2",
-      text: "Antagonists and outsiders",
+      text: "Antagonistas y forasteros",
     },
     {
       type: "p",
-      text: "Study Pharaoh, Haman, Judas, and Herod—not for entertainment but to spot tyranny patterns. God's people often tempted to mirror villains while denouncing them.",
+      text: "Estudia a Faraón, Amán, Judas y Herodes, no por entretenimiento sino para reconocer los patrones de la tiranía. El pueblo de Dios a menudo es tentado a imitar a los villanos mientras los denuncia.",
     },
   ],
-  "how-to-study-a-bible-passage": [
+  "como-estudiar-un-pasaje-biblico": [
     {
       type: "h2",
-      text: "Teach-back method",
+      text: "El método de enseñar de vuelta",
     },
     {
       type: "p",
-      text: "Explain passage to spouse in five minutes without notes. Gaps reveal lazy reading. Teaching is Protestant priesthood exercised at kitchen tables.",
+      text: "Explica el pasaje a tu cónyuge en cinco minutos sin notas. Los vacíos revelan una lectura perezosa. Enseñar es el sacerdocio protestante ejercido en la mesa de la cocina.",
     },
   ],
-  "topical-bible-study-themes": [
+  "estudio-biblico-por-temas": [
     {
       type: "h2",
-      text: "Justice and mercy week",
+      text: "Semana de justicia y misericordia",
     },
     {
       type: "p",
-      text: "Micah 6:8 anchors one sample week: act justly passages Monday, love mercy Tuesday, walk humbly Wednesday, Christ fulfills Thursday, church practices Friday.",
+      text: "Miqueas 6:8 ancla una semana de ejemplo: el lunes, pasajes sobre «hacer juicio»; el martes, «amar misericordia»; el miércoles, «humillarte para andar con tu Dios»; el jueves, cómo Cristo lo cumple; el viernes, cómo lo practica la iglesia.",
     },
   ],
-  "book-of-john-study-guide": [
+  "estudio-del-evangelio-de-juan": [
     {
       type: "h2",
-      text: "John's feasts",
+      text: "Las fiestas en Juan",
     },
     {
       type: "p",
-      text: "Track Passover, Tabernacles, Dedication in John's timeline—Jesus replaces temple symbols. Preachers avoid anti-Judaism by showing fulfillment, not contempt for Jewish worship.",
+      text: "Sigue la Pascua, los Tabernáculos y la Dedicación en la cronología de Juan: Jesús reemplaza los símbolos del templo. Los predicadores evitan el antijudaísmo mostrando cumplimiento, no desprecio por la adoración judía.",
     },
   ],
-  "what-is-sola-scriptura": [
+  "que-es-sola-scriptura": [
     {
       type: "h2",
-      text: "Private interpretation with counsel",
+      text: "Interpretación personal con consejo",
     },
     {
       type: "p",
-      text: "Bring innovative readings to pastors before blogging hot takes. Blogosphere apostles damaged many sheep; humility restores Protestant order.",
+      text: "Lleva tus lecturas novedosas a los pastores antes de publicar opiniones polémicas en internet. Los apóstoles de blog han dañado a muchas ovejas; la humildad restaura el orden protestante.",
     },
   ],
-  "fruit-of-the-spirit-study": [
+  "estudio-del-fruto-del-espiritu": [
     {
       type: "h2",
-      text: "Conflict lab",
+      text: "Laboratorio de conflictos",
     },
     {
       type: "p",
-      text: "Role-play patience in traffic and gentleness with critics. Spirit fruit verified in traffic jams, not retreat centers only.",
+      text: "Practica con dramatizaciones la paciencia en el tráfico y la mansedumbre con los críticos. El fruto del Espíritu se comprueba en los embotellamientos, no solo en los retiros.",
     },
   ],
-  "core-protestant-doctrines": [
+  "doctrinas-protestantes-fundamentales": [
     {
       type: "h2",
-      text: "Catechism memory in adults",
+      text: "Memorizar el catecismo siendo adultos",
     },
     {
       type: "p",
-      text: "Memorize Heidelberg Q1 or Baptist questions on Scripture. Adults who cannot summarize gospel should join new member class without shame.",
+      text: "Memoriza la pregunta 1 del Catecismo de Heidelberg o las preguntas bautistas sobre la Escritura. Los adultos que no pueden resumir el evangelio deberían unirse sin vergüenza a la clase para nuevos miembros.",
     },
   ],
-  "key-reformation-leaders-beyond-luther": [
+  "lideres-de-la-reforma-ademas-de-lutero": [
     {
       type: "h2",
-      text: "Anabaptist reminder",
+      text: "Un recordatorio anabaptista",
     },
     {
       type: "p",
-      text: "Memorialist descendants emphasize believer's baptism and conscience—majority Protestants disagree on pacifism yet share gospel. History is messy family reunion.",
+      text: "Sus herederos enfatizan el bautismo de creyentes y la libertad de conciencia; la mayoría de los protestantes difiere en cuanto al pacifismo, pero comparte el evangelio. La historia es una reunión familiar desordenada.",
     },
   ],
-  "five-solas-explained": [
+  "las-cinco-solas": [
     {
       type: "h2",
-      text: "Worship lyric audit",
+      text: "Auditoría de las letras de adoración",
     },
     {
       type: "p",
-      text: "Sing hymns this month scanning each sola. Replace vague Jesus-is-my-boyfriend choruses occasionally with confession rooted in cross grammar.",
+      text: "Este mes, canta himnos revisando cada sola. De vez en cuando, reemplaza coros vagos y sentimentales por confesiones arraigadas en la gramática de la cruz.",
     },
   ],
-  "psalm-121-meaning": [
+  "salmo-121-significado": [
     {
       type: "h2",
-      text: "Missionary sending",
+      text: "El envío de misioneros",
     },
     {
       type: "p",
-      text: "Congregations sing 121 over missionaries commissioned—church sends under Keeper God, not adventure tourism.",
+      text: "Las congregaciones cantan el Salmo 121 sobre los misioneros comisionados: la iglesia envía bajo el Dios que guarda, no como turismo de aventura.",
     },
   ],
-  "bible-verses-about-gods-promises": [
+  "versiculos-biblicos-sobre-las-promesas-de-dios": [
     {
       type: "h2",
-      text: "Wedding and funeral folders",
+      text: "Folletos para bodas y funerales",
     },
     {
       type: "p",
-      text: "Pastors curate promise lists for rites—ensure couples hear covenant not consumer vows. Funerals trumpet 1 Corinthians 15, not generic sentiment.",
+      text: "Los pastores seleccionan listas de promesas para estas ceremonias: asegúrate de que los novios escuchen un pacto y no votos de consumidor. Los funerales proclaman 1 Corintios 15, no un sentimentalismo genérico.",
     },
   ],
-  "bible-verses-about-hope": [
+  "versiculos-biblicos-sobre-la-esperanza": [
     {
       type: "h2",
-      text: "Addiction recovery groups",
+      text: "Grupos de recuperación de adicciones",
     },
     {
       type: "p",
-      text: "Hope verses bridge twelve-step and church accountability when addicts return. Celebrate sobriety anniversaries with Romans 5 endurance language.",
+      text: "Los versículos de esperanza tienden un puente entre los doce pasos y la rendición de cuentas en la iglesia cuando los adictos regresan. Celebra los aniversarios de sobriedad con el lenguaje de paciencia de Romanos 5.",
     },
   ],
-  "prayer-for-finances": [
+  "oracion-por-las-finanzas": [
     {
       type: "h2",
-      text: "Classism in church",
+      text: "El clasismo en la iglesia",
     },
     {
       type: "p",
-      text: "Pray against pride when income rises and despair when income falls. Elders budget church meals so poorer members never skip fellowship from cost.",
+      text: "Ora contra el orgullo cuando los ingresos suben y contra la desesperación cuando bajan. Los ancianos presupuestan las comidas de la iglesia para que los miembros más pobres nunca falten a la comunión por el costo.",
     },
   ],
-  "armor-of-god-ephesians-6": [
+  "armadura-de-dios-efesios-6": [
     {
       type: "h2",
-      text: "Stand therefore posture",
+      text: "La postura de «estar firmes»",
     },
     {
       type: "p",
-      text: "Verse 13 ties armor to having done all—to stand. Protestants stand in gospel facts, not mystical formulas. Daily stand in identity before battling habits.",
+      text: "El versículo 13 une la armadura con «estar firmes, habiendo acabado todo». Los protestantes se mantienen firmes en los hechos del evangelio, no en fórmulas místicas. Afírmate cada día en tu identidad antes de batallar contra tus hábitos.",
     },
   ],
 };

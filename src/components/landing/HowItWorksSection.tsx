@@ -5,20 +5,20 @@ const steps = [
   {
     number: "01",
     icon: Compass,
-    title: "Pick a pillar",
-    description: "Start with the Holy Bible, prayer, devotionals, study, Protestantism, or Christian living.",
+    title: "Elige un pilar",
+    description: "Empieza por la Santa Biblia, la oración, los devocionales, el estudio, el protestantismo o la vida cristiana.",
   },
   {
     number: "02",
     icon: BookOpen,
-    title: "Read Scripture-first guides",
-    description: "Every article uses Protestant theology and English keywords people actually search.",
+    title: "Lee guías centradas en la Escritura",
+    description: "Cada artículo se basa en la teología protestante y responde a lo que la gente realmente busca.",
   },
   {
     number: "03",
     icon: Search,
-    title: "Go deeper daily",
-    description: "Follow internal links, reading plans, and optional faith quiz for personal reflection.",
+    title: "Profundiza cada día",
+    description: "Sigue los enlaces internos, los planes de lectura y el test de fe opcional para la reflexión personal.",
   },
 ];
 
@@ -28,13 +28,13 @@ export function HowItWorksSection() {
       <div className="mx-auto max-w-6xl">
         <div className="mx-auto mb-14 max-w-2xl text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">
-            Simple path
+            Un camino sencillo
           </p>
           <h2 className="mt-3 font-display text-3xl font-bold text-primary md:text-4xl">
-            How Faith&amp;Bible works
+            Cómo funciona Fe y Biblia
           </h2>
           <p className="mt-3 text-text-muted">
-            Built for discovery in Google and Bing—and for growing in Christ through the Bible.
+            Pensado para encontrarse en Google y Bing, y para crecer en Cristo por medio de la Biblia.
           </p>
         </div>
 
@@ -61,10 +61,10 @@ export function HowItWorksSection() {
 
         <div className="text-center">
           <Link
-            to="/bible/"
+            to="/biblia/"
             className="inline-flex h-12 items-center gap-2 rounded-full bg-primary px-8 text-base font-semibold text-button-text shadow-soft transition hover:bg-button-hover"
           >
-            Start with Scripture
+            Empieza con la Escritura
             <ChevronRight className="h-5 w-5" />
           </Link>
         </div>

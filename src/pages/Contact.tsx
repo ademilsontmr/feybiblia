@@ -11,10 +11,10 @@ export default function Contact() {
   return (
     <>
       <PageSEO
-        title="Contact | Faith&Bible"
-        description="Contact the Faith&Bible team—questions about Protestant Bible resources, prayers, devotionals, and study guides."
-        keywords={getStaticPageKeywords("/contact")}
-        path="/contact"
+        title="Contacto | Fe y Biblia"
+        description="Contacta al equipo de Fe y Biblia: preguntas sobre recursos bíblicos protestantes, oraciones, devocionales y guías de estudio."
+        keywords={getStaticPageKeywords("/contacto")}
+        path="/contacto"
       />
 
       <div className="min-h-screen bg-background">
@@ -24,10 +24,10 @@ export default function Contact() {
           <div className="container mx-auto px-4">
             <nav className="flex items-center gap-2 text-sm text-text-muted">
               <Link to="/" className="hover:text-accent">
-                Home
+                Inicio
               </Link>
               <span>/</span>
-              <span className="text-text">Contact</span>
+              <span className="text-text">Contacto</span>
             </nav>
           </div>
         </div>
@@ -36,24 +36,24 @@ export default function Contact() {
           <div className="container mx-auto px-4 max-w-4xl">
             <Link to="/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 mb-8">
               <ArrowLeft className="w-4 h-4" />
-              Back to home
+              Volver al inicio
             </Link>
 
             <header className="mb-12">
               <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-6">
-                Contact us
+                Contáctanos
               </h1>
               <p className="text-xl text-text-muted leading-relaxed">
-                Questions, suggestions, or feedback about Faith&amp;Bible? We would love to hear from you.
+                ¿Tienes preguntas, sugerencias o comentarios sobre Fe y Biblia? Nos encantaría saber de ti.
               </p>
             </header>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
               <div className="space-y-6">
                 <div className="p-6 bg-surface rounded-2xl border border-border/50">
-                  <h2 className="font-display text-lg font-bold text-text mb-2">Email</h2>
+                  <h2 className="font-display text-lg font-bold text-text mb-2">Correo electrónico</h2>
                   <p className="text-text-muted text-sm mb-3">
-                    Write to us directly—we read every message.
+                    Escríbenos directamente: leemos cada mensaje.
                   </p>
                   <a
                     href={`mailto:${SITE_EMAIL}`}
@@ -63,9 +63,9 @@ export default function Contact() {
                   </a>
                 </div>
                 <div className="p-6 bg-surface rounded-2xl border border-border/50">
-                  <h3 className="font-display text-lg font-bold text-text mb-2">Response times</h3>
+                  <h3 className="font-display text-lg font-bold text-text mb-2">Tiempos de respuesta</h3>
                   <p className="text-text-muted text-sm">
-                    We reply Monday through Friday. Most messages receive a reply within two business days.
+                    Respondemos de lunes a viernes. La mayoría de los mensajes recibe respuesta en un plazo de dos días hábiles.
                   </p>
                 </div>
               </div>
@@ -79,53 +79,53 @@ export default function Contact() {
                 >
                   <div>
                     <label htmlFor="name" className="block text-sm font-medium text-text mb-1">
-                      Full name
+                      Nombre completo
                     </label>
                     <input
                       type="text"
                       id="name"
                       className="w-full px-4 py-2 rounded-lg border border-border bg-background focus:ring-2 focus:ring-accent focus:border-transparent transition-all outline-none"
-                      placeholder="Your name"
+                      placeholder="Tu nombre"
                     />
                   </div>
                   <div>
                     <label htmlFor="email" className="block text-sm font-medium text-text mb-1">
-                      Email
+                      Correo electrónico
                     </label>
                     <input
                       type="email"
                       id="email"
                       className="w-full px-4 py-2 rounded-lg border border-border bg-background focus:ring-2 focus:ring-accent focus:border-transparent transition-all outline-none"
-                      placeholder="you@email.com"
+                      placeholder="tu@correo.com"
                     />
                   </div>
                   <div>
                     <label htmlFor="subject" className="block text-sm font-medium text-text mb-1">
-                      Subject
+                      Asunto
                     </label>
                     <select
                       id="subject"
                       className="w-full px-4 py-2 rounded-lg border border-border bg-background focus:ring-2 focus:ring-accent focus:border-transparent transition-all outline-none"
                     >
-                      <option value="question">Question</option>
-                      <option value="suggestion">Suggestion</option>
-                      <option value="partnership">Partnership</option>
-                      <option value="other">Other</option>
+                      <option value="question">Pregunta</option>
+                      <option value="suggestion">Sugerencia</option>
+                      <option value="partnership">Alianza</option>
+                      <option value="other">Otro</option>
                     </select>
                   </div>
                   <div>
                     <label htmlFor="message" className="block text-sm font-medium text-text mb-1">
-                      Message
+                      Mensaje
                     </label>
                     <textarea
                       id="message"
                       rows={4}
                       className="w-full px-4 py-2 rounded-lg border border-border bg-background focus:ring-2 focus:ring-accent focus:border-transparent transition-all outline-none resize-none"
-                      placeholder="How can we help?"
+                      placeholder="¿Cómo podemos ayudarte?"
                     />
                   </div>
                   <p className="text-xs text-text-muted">
-                    This form is for your convenience. For a faster reply, email us at{" "}
+                    Este formulario es para tu comodidad. Para una respuesta más rápida, escríbenos a{" "}
                     <a href={`mailto:${SITE_EMAIL}`} className="text-accent hover:underline">
                       {SITE_EMAIL}
                     </a>
@@ -133,7 +133,7 @@ export default function Contact() {
                   </p>
                   <Button className="w-full bg-accent hover:bg-accent/90 text-button-text font-semibold gap-2 py-6">
                     <Send className="w-4 h-4" />
-                    Send message
+                    Enviar mensaje
                   </Button>
                 </form>
               </div>

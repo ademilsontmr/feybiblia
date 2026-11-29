@@ -3,802 +3,802 @@ import type { ProtestantArticle } from "../articleTypes";
 /**
  * Single-verse explainers, third batch
  * (2 Timothy 1:7, Matthew 11:28–30, Hebrews 11:1, Romans 12:2, Philippians 4:19).
- * Scripture quotations: World English Bible (public domain).
+ * Scripture quotations: Reina-Valera 1909 (public domain).
  */
 
 const WEB_SOURCE = {
-  label: "World English Bible (public domain) — eBible.org",
-  url: "https://ebible.org/web/",
+  label: "Reina-Valera 1909 (dominio público) — eBible.org",
+  url: "https://ebible.org/find/details.php?id=spaRV1909",
 };
 
 export const famousVerseArticles3: ProtestantArticle[] = [
   {
-    pillar: "bible",
-    slug: "2-timothy-1-7-meaning",
-    title: "2 Timothy 1:7 Meaning: Not a Spirit of Fear",
+    pillar: "biblia",
+    slug: "2-timoteo-1-7-significado",
+    title: "2 Timoteo 1:7 significado: no nos ha dado Dios espíritu de temor",
     description:
-      "2 Timothy 1:7 explained: Paul's prison letter to a timid Timothy, what power, love, and self-control mean, and why the verse is about courage for the gospel.",
+      "2 Timoteo 1:7 explicado: la carta de Pablo desde la prisión a un Timoteo tímido, qué significan fortaleza, amor y templanza, y por qué el versículo habla de valor para el evangelio.",
     keywords:
-      "2 timothy 1:7 meaning, god did not give us a spirit of fear, spirit of power love and self-control, 2 timothy 1 7 explained",
+      "2 timoteo 1:7 significado, no nos ha dado dios espíritu de temor, espíritu de poder amor y dominio propio, 2 timoteo 1 7 explicación",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New verse guide reading 2 Timothy 1:7 inside Paul's final letter to Timothy.",
+    updateNote: "Nueva guía que lee 2 Timoteo 1:7 dentro de la última carta de Pablo a Timoteo.",
     readMinutes: 9,
     faq: [
       {
-        q: "What does 2 Timothy 1:7 say?",
-        a: "In the World English Bible: \"For God didn’t give us a spirit of fear, but of power, love, and self-control.\" Older translations render the last phrase \"a sound mind.\"",
+        q: "¿Qué dice 2 Timoteo 1:7?",
+        a: "En la Reina-Valera 1909: «Porque no nos ha dado Dios el espíritu de temor, sino el de fortaleza, y de amor, y de templanza». Otras traducciones vierten la última palabra como «dominio propio» o «buen juicio».",
       },
       {
-        q: "Is the \"spirit\" in 2 Timothy 1:7 the Holy Spirit?",
-        a: "Many Protestant commentators think Paul is pointing to the Holy Spirit, since verse 14 speaks of \"the Holy Spirit who dwells in us.\" Others read it as the disposition God gives. Either way, the courage described comes from God, not from personality.",
+        q: "¿El «espíritu» de 2 Timoteo 1:7 es el Espíritu Santo?",
+        a: "Muchos comentaristas protestantes creen que Pablo se refiere al Espíritu Santo, ya que el versículo 14 habla del «Espíritu Santo que habita en nosotros». Otros lo leen como la disposición que Dios da. En cualquier caso, el valor que se describe viene de Dios, no de la personalidad.",
       },
       {
-        q: "Does 2 Timothy 1:7 mean Christians should never feel afraid?",
-        a: "No. Fear as a feeling is part of life in a fallen world, and even Paul admitted to trembling. The verse says timidity is not what God hands us; he supplies power, love, and self-control so fear does not get the final word.",
+        q: "¿Significa 2 Timoteo 1:7 que los cristianos nunca deben sentir miedo?",
+        a: "No. El miedo como sentimiento es parte de la vida en un mundo caído, y aun Pablo reconoció que temblaba. El versículo dice que la timidez no es lo que Dios nos entrega; él provee fortaleza, amor y templanza para que el miedo no tenga la última palabra.",
       },
       {
-        q: "What does \"sound mind\" or \"self-control\" mean here?",
-        a: "The Greek word sōphronismos describes a disciplined, clear-headed, well-ordered mind. It is the ability to think straight and act wisely under pressure rather than panic or freeze.",
+        q: "¿Qué significa aquí «templanza» o «dominio propio»?",
+        a: "La palabra griega sōphronismos describe una mente disciplinada, lúcida y bien ordenada. Es la capacidad de pensar con claridad y actuar con sabiduría bajo presión, en lugar de entrar en pánico o paralizarse.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — 2 Timothy 1 (World English Bible)",
-        url: "https://www.biblegateway.com/passage/?search=2+Timothy+1&version=WEB",
+        label: "Bible Gateway — 2 Timoteo 1 (Reina-Valera Antigua)",
+        url: "https://www.biblegateway.com/passage/?search=2+Timoteo+1&version=RVA",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "2 Timothy 1:7 is the verse people text to a friend before a job interview, tape inside a locker before a big game, or whisper during a panic attack at three in the morning. It deserves that place. But the sentence was not first written to someone nervous about a presentation. It was written by an old apostle in chains to a younger pastor who was tempted to go quiet about Jesus because standing up for him had become dangerous. Seeing that setting does not weaken the verse. It shows how much courage it was designed to carry.",
+        text: "2 Timoteo 1:7 es el versículo que la gente le envía a un amigo antes de una entrevista de trabajo, pega dentro de un casillero antes de un partido importante o susurra durante un ataque de pánico a las tres de la mañana. Merece ese lugar. Pero la frase no se escribió primero para alguien nervioso por una presentación. La escribió un apóstol anciano y encadenado a un pastor más joven que estaba tentado a callar acerca de Jesús porque defenderlo se había vuelto peligroso. Ver ese contexto no debilita el versículo. Muestra cuánto valor fue diseñado para sostener.",
       },
       {
         type: "p",
-        text: "In the World English Bible the verse reads: \"For God didn’t give us a spirit of fear, but of power, love, and self-control.\"",
+        text: "En la Reina-Valera 1909 el versículo dice: «Porque no nos ha dado Dios el espíritu de temor, sino el de fortaleza, y de amor, y de templanza».",
       },
       {
         type: "h2",
-        text: "The setting: a last letter from a Roman prison",
+        text: "El contexto: una última carta desde una prisión romana",
       },
       {
         type: "p",
-        text: "Second Timothy is almost certainly the final letter we have from Paul. He is imprisoned in Rome, and later in the letter he writes that he is \"already being offered\" and that the time of his departure has come. Several co-workers have left him. Onesiphorus is praised precisely because he \"was not ashamed of my chain\" and searched Rome until he found him. Timothy, meanwhile, is leading the church in Ephesus, where false teachers are pressing in and where being associated with a condemned prisoner carried real social cost.",
+        text: "Segunda de Timoteo es casi con certeza la última carta que tenemos de Pablo. Está preso en Roma, y más adelante escribe: «yo ya estoy para ser ofrecido, y el tiempo de mi partida está cercano». Varios colaboradores lo han dejado. Onesíforo recibe elogios precisamente porque «no se avergonzó de mi cadena» y lo buscó por Roma hasta encontrarlo. Mientras tanto, Timoteo dirige la iglesia en Éfeso, donde los falsos maestros presionan y donde estar asociado con un prisionero condenado tenía un costo social real.",
       },
       {
         type: "p",
-        text: "Paul opens warmly. He remembers Timothy's tears and the sincere faith that lived first in his grandmother Lois and his mother Eunice. Then in verse 6 he urges Timothy to \"stir up the gift of God which is in you through the laying on of my hands.\" The picture is of fanning embers back into flame. Verse 7 gives the reason Timothy can do that: God's gift does not come packaged with timidity. Verse 8 then draws the conclusion: \"Therefore don’t be ashamed of the testimony of our Lord, nor of me his prisoner; but endure hardship for the Good News according to the power of God.\"",
+        text: "Pablo comienza con calidez. Recuerda las lágrimas de Timoteo y la fe sincera que habitó primero en su abuela Loida y en su madre Eunice. Luego, en el versículo 6, le aconseja «que despiertes el don de Dios, que está en ti por la imposición de mis manos». La imagen es la de avivar unas brasas hasta que vuelvan a arder. El versículo 7 da la razón por la que Timoteo puede hacerlo: el don de Dios no viene envuelto en timidez. Y el versículo 8 saca la conclusión: «Por tanto no te avergüences del testimonio de nuestro Señor, ni de mí, preso suyo; antes sé participante de los trabajos del evangelio según la virtud de Dios».",
       },
       {
         type: "h2",
-        text: "Phrase by phrase",
+        text: "Frase por frase",
       },
       {
         type: "h3",
-        text: "\"For God didn’t give us\"",
+        text: "«Porque no nos ha dado Dios»",
       },
       {
         type: "p",
-        text: "The verse begins with a gift, not a command. Paul does not tell Timothy to manufacture boldness by willpower. He reminds him what God has already given. Notice the word \"us\" as well. Paul includes himself. The apostle who faced shipwrecks, mobs, and now execution is not speaking from above Timothy's struggle but from beside it.",
+        text: "El versículo comienza con un regalo, no con un mandato. Pablo no le dice a Timoteo que fabrique valentía a fuerza de voluntad. Le recuerda lo que Dios ya le ha dado. Observa también la palabra «nos». Pablo se incluye a sí mismo. El apóstol que enfrentó naufragios, turbas y ahora la ejecución no habla desde arriba de la lucha de Timoteo, sino desde su lado.",
       },
       {
         type: "h3",
-        text: "\"A spirit of fear\"",
+        text: "«El espíritu de temor»",
       },
       {
         type: "p",
-        text: "The word Paul uses, deilia, is not the healthy fear of God that Proverbs calls the beginning of wisdom. It means cowardice or timidity, the shrinking back that makes a person hide what they believe to avoid trouble. Paul is not describing a diagnosis or scolding someone for having feelings. He is naming a pattern of retreat that would silence the gospel if Timothy gave in to it.",
+        text: "La palabra que usa Pablo, deilia, no es el temor sano de Dios que Proverbios llama el principio de la sabiduría. Significa cobardía o timidez, ese retroceso que lleva a una persona a esconder lo que cree para evitar problemas. Pablo no está dando un diagnóstico ni regañando a alguien por tener sentimientos. Está nombrando un patrón de retirada que silenciaría el evangelio si Timoteo cediera a él.",
       },
       {
         type: "h3",
-        text: "\"But of power\"",
+        text: "«Sino el de fortaleza»",
       },
       {
         type: "p",
-        text: "Power here is the strength God supplies to do what he asks. Verse 8 ties it directly to suffering: Timothy is to endure hardship \"according to the power of God.\" This is not power to get your way, impress others, or avoid every hardship. It is power to stay faithful when faithfulness costs something.",
+        text: "La fortaleza, o poder, es aquí la fuerza que Dios provee para hacer lo que él pide. El versículo 8 la une directamente al sufrimiento: Timoteo debe participar de «los trabajos del evangelio según la virtud de Dios». No es poder para salirse con la suya, impresionar a otros o evitar toda dificultad. Es poder para permanecer fiel cuando la fidelidad cuesta algo.",
       },
       {
         type: "h3",
-        text: "\"Love\"",
+        text: "«Y de amor»",
       },
       {
         type: "p",
-        text: "Courage without love turns harsh. Paul places love at the center of the list because the goal is not to win arguments but to serve people. Later in the letter he tells Timothy that the Lord's servant must be gentle toward all and correct opponents with humility. God-given boldness speaks the truth for the good of the hearer.",
+        text: "El valor sin amor se vuelve áspero. Pablo pone el amor en el centro de la lista porque la meta no es ganar discusiones, sino servir a las personas. Más adelante en la carta le dice a Timoteo que el siervo del Señor debe ser manso para con todos y corregir con mansedumbre a los que se oponen. La valentía que Dios da dice la verdad para el bien de quien la escucha.",
       },
       {
         type: "h3",
-        text: "\"And self-control\"",
+        text: "«Y de templanza»",
       },
       {
         type: "p",
-        text: "The King James Version famously says \"a sound mind.\" The Greek word sōphronismos points to a disciplined, sensible, well-governed mind. Fear tends to scatter our thinking: we catastrophize, react, and lose perspective. The Spirit steadies us so we can think clearly and act wisely when pressure rises.",
+        text: "Otras versiones traducen «dominio propio» o «buen juicio». La palabra griega sōphronismos apunta a una mente disciplinada, sensata y bien gobernada. El miedo tiende a dispersar nuestros pensamientos: imaginamos catástrofes, reaccionamos y perdemos la perspectiva. El Espíritu nos estabiliza para que pensemos con claridad y actuemos con sabiduría cuando la presión aumenta.",
       },
       {
         type: "h2",
-        text: "Common misreadings to avoid",
+        text: "Malas interpretaciones comunes que debes evitar",
       },
       {
         type: "ul",
         items: [
-          "Treating any feeling of anxiety as a sign of weak faith; the verse addresses shrinking back from witness, and even faithful believers wrestle with fear.",
-          "Using it as a motivational slogan for personal ambition; the power in view is power to endure hardship for the gospel.",
-          "Reading \"power\" without \"love\"; boldness that is not loving is not the gift Paul describes.",
-          "Assuming courage must come from temperament; Paul grounds it in what God gives, not in Timothy's natural personality.",
+          "Tratar cualquier sentimiento de ansiedad como señal de fe débil; el versículo habla de retroceder en el testimonio, y aun los creyentes fieles luchan con el miedo.",
+          "Usarlo como lema motivacional para la ambición personal; el poder del que habla es poder para soportar dificultades por el evangelio.",
+          "Leer «fortaleza» sin «amor»; la valentía que no ama no es el don que Pablo describe.",
+          "Suponer que el valor debe venir del temperamento; Pablo lo fundamenta en lo que Dios da, no en la personalidad natural de Timoteo.",
         ],
       },
       {
         type: "p",
-        text: "If anxiety has become a constant companion, it is wise to bring it both to God and to trusted people, including a doctor or counselor where appropriate. Our article on [faith and mental health](/christian-living/faith-and-mental-health) explores that balance with care.",
+        text: "Si la ansiedad se ha vuelto una compañera constante, es sabio llevarla tanto a Dios como a personas de confianza, incluido un médico o un consejero cuando sea apropiado. Nuestro artículo sobre [la fe y la salud mental](/vida-cristiana/fe-y-salud-mental) explora ese equilibrio con cuidado.",
       },
       {
         type: "h2",
-        text: "Related verses that echo 2 Timothy 1:7",
+        text: "Versículos relacionados que hacen eco de 2 Timoteo 1:7",
       },
       {
         type: "ul",
         items: [
-          "Romans 8:15 — \"you didn’t receive the spirit of bondage again to fear, but you received the Spirit of adoption.\"",
-          "Joshua 1:9 — Joshua is told to be strong and courageous because Yahweh is with him wherever he goes.",
-          "Galatians 5:22–23 — love and self-control are named as fruit of the Spirit.",
-          "John 14:27 — Jesus gives a peace unlike the world's and tells his disciples not to let their hearts be fearful.",
+          "Romanos 8:15 — «Porque no habéis recibido el espíritu de servidumbre para estar otra vez en temor; mas habéis recibido el espíritu de adopción».",
+          "Josué 1:9 — a Josué se le dice que se esfuerce y sea valiente porque Jehová estará con él dondequiera que vaya.",
+          "Gálatas 5:22–23 — la caridad y la templanza se nombran como fruto del Espíritu.",
+          "Juan 14:27 — Jesús da una paz distinta de la del mundo y les dice a sus discípulos que no se turbe su corazón ni tenga miedo.",
         ],
       },
       {
         type: "p",
-        text: "For another well-loved promise against fear, read our guide to [Isaiah 41:10](/bible/isaiah-41-10-meaning), and for a broader collection see [Bible verses about anxiety and worry](/bible/bible-verses-about-anxiety-and-worry).",
+        text: "Para otra promesa muy querida contra el temor, lee nuestra guía de [Isaías 41:10](/biblia/isaias-41-10-significado), y para una colección más amplia consulta [versículos bíblicos para la ansiedad y la preocupación](/biblia/versiculos-biblicos-para-la-ansiedad).",
       },
       {
         type: "h2",
-        text: "How to live 2 Timothy 1:7 this week",
+        text: "Cómo vivir 2 Timoteo 1:7 esta semana",
       },
       {
         type: "p",
-        text: "Start by naming where fear is making you quiet. Perhaps there is a friend you have never told about your faith, a coworker you avoid because a conversation might get awkward, or a conviction you keep to yourself in your family. Ask God for power to speak, love to speak kindly, and a clear mind to know what to say. Then take one small step. Read all of [2 Timothy 1](/bible/2-timothy/1) slowly, noticing how often Paul mentions shame and how often he mentions grace. He knew that the antidote to timidity was not a stronger self-image but a clearer view of the Savior \"who abolished death, and brought life and immortality to light.\"",
+        text: "Empieza por identificar dónde el miedo te está haciendo callar. Tal vez hay un amigo al que nunca le has hablado de tu fe, un compañero de trabajo al que evitas porque la conversación podría ser incómoda, o una convicción que guardas para ti en tu familia. Pídele a Dios fortaleza para hablar, amor para hablar con bondad y una mente clara para saber qué decir. Luego da un paso pequeño. Lee todo [2 Timoteo 1](/biblia/2-timoteo/1) con calma, fijándote en cuántas veces Pablo menciona la vergüenza y cuántas la gracia. Él sabía que el antídoto contra la timidez no era una mejor imagen de sí mismo, sino una visión más clara del Salvador, «el cual quitó la muerte, y sacó a la luz la vida y la inmortalidad por el evangelio».",
       },
       {
         type: "p",
-        text: "It also helps to remember Timothy's own story. His faith was nurtured by a grandmother and a mother who quietly passed it on. Courage is often handed down in ordinary homes before it shows up in public moments. Whatever your role, you can be part of that chain for someone younger in the faith.",
+        text: "También ayuda recordar la propia historia de Timoteo. Su fe fue alimentada por una abuela y una madre que se la transmitieron en silencio. El valor a menudo se hereda en hogares comunes antes de aparecer en momentos públicos. Sea cual sea tu papel, puedes ser parte de esa cadena para alguien más joven en la fe.",
       },
       {
         type: "h2",
-        text: "A short prayer from 2 Timothy 1:7",
+        text: "Una oración breve basada en 2 Timoteo 1:7",
       },
       {
         type: "p",
-        text: "Lord God, you know the places where I shrink back. Thank you that timidity is not your gift to me. Fill me with your power to stay faithful, your love to care for the people in front of me, and a clear and disciplined mind when pressure comes. Stir up the gift you have placed in me, and keep me from being ashamed of Jesus. In his name, amen.",
+        text: "Señor Dios, tú conoces los lugares donde retrocedo. Gracias porque la timidez no es tu regalo para mí. Lléname de tu fortaleza para permanecer fiel, de tu amor para cuidar a las personas que tengo delante y de una mente clara y disciplinada cuando llegue la presión. Aviva el don que has puesto en mí y guárdame de avergonzarme de Jesús. En su nombre, amén.",
       },
     ],
   },
   {
-    pillar: "bible",
-    slug: "matthew-11-28-30-meaning",
-    title: "Matthew 11:28–30 Meaning: Come to Me and Rest",
+    pillar: "biblia",
+    slug: "mateo-11-28-30-significado",
+    title: "Mateo 11:28–30 significado: venid a mí y yo os haré descansar",
     description:
-      "Matthew 11:28–30 explained: who the weary are, what Jesus's yoke means, why his burden is light, and how his invitation to rest differs from mere relaxation.",
+      "Mateo 11:28–30 explicado: quiénes son los trabajados y cargados, qué significa el yugo de Jesús, por qué su carga es ligera y en qué se diferencia su descanso de un simple relajo.",
     keywords:
-      "matthew 11:28-30 meaning, come to me all who are weary, my yoke is easy and my burden is light, matthew 11 28 explained",
+      "mateo 11:28-30 significado, venid a mí todos los que estáis trabajados y cargados, mi yugo es fácil y ligera mi carga, mateo 11 28 explicación",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New verse guide on Jesus's invitation to the weary in Matthew 11:28–30.",
+    updateNote: "Nueva guía sobre la invitación de Jesús a los cansados en Mateo 11:28–30.",
     readMinutes: 9,
     faq: [
       {
-        q: "What does Matthew 11:28 say?",
-        a: "In the World English Bible: \"Come to me, all you who labor and are heavily burdened, and I will give you rest.\" Verses 29–30 continue with the invitation to take his yoke and learn from him.",
+        q: "¿Qué dice Mateo 11:28?",
+        a: "En la Reina-Valera 1909: «Venid a mí todos los que estáis trabajados y cargados, que yo os haré descansar». Los versículos 29–30 continúan con la invitación a llevar su yugo y aprender de él.",
       },
       {
-        q: "What is a yoke in the Bible?",
-        a: "A yoke was a wooden frame that joined working animals so they could pull together. Jewish teachers also used it as a picture for submitting to God's law or a rabbi's teaching. Jesus invites people to take his teaching and his lordship upon themselves.",
+        q: "¿Qué es un yugo en la Biblia?",
+        a: "Un yugo era un armazón de madera que unía a los animales de trabajo para que tiraran juntos. Los maestros judíos también lo usaban como imagen de la sujeción a la ley de Dios o a la enseñanza de un rabino. Jesús invita a las personas a tomar sobre sí su enseñanza y su señorío.",
       },
       {
-        q: "If Jesus's yoke is easy, why is the Christian life still hard?",
-        a: "The yoke is easy because Jesus carries it with us and because it is not a ladder of works to earn God's favor. Hardship, temptation, and suffering still come, but the crushing weight of trying to justify ourselves is lifted.",
+        q: "Si el yugo de Jesús es fácil, ¿por qué la vida cristiana sigue siendo difícil?",
+        a: "El yugo es fácil porque Jesús lo lleva con nosotros y porque no es una escalera de obras para ganar el favor de Dios. Las dificultades, la tentación y el sufrimiento siguen llegando, pero se quita el peso aplastante de intentar justificarnos a nosotros mismos.",
       },
       {
-        q: "Is the rest in Matthew 11 the same as a day off?",
-        a: "Physical rest matters and God gave the Sabbath, but Jesus promises \"rest for your souls,\" a deeper peace with God that comes from knowing him. It can be present even in a busy season.",
+        q: "¿El descanso de Mateo 11 es lo mismo que un día libre?",
+        a: "El descanso físico importa y Dios dio el día de reposo, pero Jesús promete «descanso para vuestras almas», una paz más profunda con Dios que viene de conocerle. Puede estar presente incluso en una temporada muy ocupada.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — Matthew 11 (World English Bible)",
-        url: "https://www.biblegateway.com/passage/?search=Matthew+11&version=WEB",
+        label: "Bible Gateway — Mateo 11 (Reina-Valera Antigua)",
+        url: "https://www.biblegateway.com/passage/?search=Mateo+11&version=RVA",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Few sentences in the Gospels sound as tender as Matthew 11:28. Tired parents, overworked nurses, grieving widows, and burned-out pastors have all found themselves in its first line. Yet the invitation is more surprising than it looks. It comes right after Jesus makes one of the boldest claims in the New Testament, and it offers rest not through a technique or a vacation but through a person. To read it well, we need the verses around it and a feel for what a yoke meant to a first-century listener.",
+        text: "Pocas frases de los Evangelios suenan tan tiernas como Mateo 11:28. Padres cansados, enfermeras con exceso de trabajo, viudas en duelo y pastores agotados se han visto reflejados en su primera línea. Sin embargo, la invitación es más sorprendente de lo que parece. Llega justo después de que Jesús hace una de las afirmaciones más audaces del Nuevo Testamento, y ofrece descanso no mediante una técnica o unas vacaciones, sino mediante una persona. Para leerla bien necesitamos los versículos que la rodean y entender lo que significaba un yugo para un oyente del primer siglo.",
       },
       {
         type: "p",
-        text: "In the World English Bible, Jesus says: \"Come to me, all you who labor and are heavily burdened, and I will give you rest. Take my yoke upon you, and learn from me, for I am gentle and humble in heart; and you will find rest for your souls. For my yoke is easy, and my burden is light.\"",
+        text: "En la Reina-Valera 1909, Jesús dice: «Venid a mí todos los que estáis trabajados y cargados, que yo os haré descansar. Llevad mi yugo sobre vosotros, y aprended de mí, que soy manso y humilde de corazón; y hallaréis descanso para vuestras almas. Porque mi yugo es fácil, y ligera mi carga».",
       },
       {
         type: "h2",
-        text: "The context: hidden from the wise, revealed to infants",
+        text: "El contexto: escondido de los sabios, revelado a los niños",
       },
       {
         type: "p",
-        text: "Matthew 11 is a chapter of mixed responses. John the Baptist, in prison, sends messengers to ask whether Jesus really is the one who was to come. Jesus then rebukes towns like Chorazin and Capernaum, which saw his miracles and did not repent. Then, in verse 25, he turns to prayer: \"I thank you, Father, Lord of heaven and earth, that you hid these things from the wise and understanding, and revealed them to infants.\"",
+        text: "Mateo 11 es un capítulo de respuestas mixtas. Juan el Bautista, desde la cárcel, envía mensajeros a preguntar si Jesús es de verdad el que había de venir. Luego Jesús reprende a ciudades como Corazín y Capernaúm, que vieron sus milagros y no se arrepintieron. Después, en el versículo 25, se vuelve a la oración: «Te alabo, Padre, Señor del cielo y de la tierra, que hayas escondido estas cosas de los sabios y de los entendidos, y las hayas revelado a los niños».",
       },
       {
         type: "p",
-        text: "Verse 27 follows with an extraordinary claim: \"All things have been delivered to me by my Father. No one knows the Son, except the Father; neither does anyone know the Father, except the Son, and he to whom the Son desires to reveal him.\" Only after saying this does Jesus issue the invitation. The order matters. The one who calls the weary is the one who alone can make the Father known. His offer of rest is backed by his unique relationship with God.",
+        text: "El versículo 27 sigue con una afirmación extraordinaria: «Todas las cosas me son entregadas de mi Padre: y nadie conoció al Hijo, sino el Padre; ni al Padre conoció alguno, sino el Hijo, y aquel a quien el Hijo lo quisiere revelar». Solo después de decir esto Jesús hace la invitación. El orden importa. El que llama a los cansados es el único que puede dar a conocer al Padre. Su oferta de descanso está respaldada por su relación única con Dios.",
       },
       {
         type: "h2",
-        text: "Phrase by phrase",
+        text: "Frase por frase",
       },
       {
         type: "h3",
-        text: "\"Come to me\"",
+        text: "«Venid a mí»",
       },
       {
         type: "p",
-        text: "Jesus does not say \"come to the temple,\" \"come to a new program,\" or even \"come to the law.\" He says \"come to me.\" Rest is relational. Christianity at its center is not a set of tips for stress management but an invitation to trust a living Savior.",
+        text: "Jesús no dice «venid al templo», «venid a un nuevo programa» ni siquiera «venid a la ley». Dice «venid a mí». El descanso es relacional. En su centro, el cristianismo no es un conjunto de consejos para manejar el estrés, sino una invitación a confiar en un Salvador vivo.",
       },
       {
         type: "h3",
-        text: "\"All you who labor and are heavily burdened\"",
+        text: "«Todos los que estáis trabajados y cargados»",
       },
       {
         type: "p",
-        text: "The invitation is open to everyone who is worn out, but Matthew gives a clue about one kind of burden in particular. In chapter 23 Jesus says the religious leaders \"bind heavy burdens that are grievous to be borne, and lay them on men’s shoulders.\" Many in his audience were exhausted not only by farm work and poverty but by a religion of endless rules that never told them they were accepted. Jesus speaks to every weight, including the weight of trying to earn God's approval.",
+        text: "La invitación está abierta a todos los que están agotados, pero Mateo da una pista sobre un tipo de carga en particular. En el capítulo 23 Jesús dice que los líderes religiosos «atan cargas pesadas y difíciles de llevar, y las ponen sobre los hombros de los hombres». Muchos de sus oyentes estaban exhaustos no solo por el trabajo del campo y la pobreza, sino por una religión de reglas interminables que nunca les decía que eran aceptados. Jesús habla a todo peso, incluido el peso de intentar ganarse la aprobación de Dios.",
       },
       {
         type: "h3",
-        text: "\"Take my yoke upon you, and learn from me\"",
+        text: "«Llevad mi yugo sobre vosotros, y aprended de mí»",
       },
       {
         type: "p",
-        text: "Here is the paradox. Jesus offers rest and, in the same breath, a yoke. A yoke is for work. Jewish writers spoke of taking on the yoke of the law; to become a rabbi's disciple was to take his yoke. Jesus is not inviting people to idleness but to discipleship. Rest comes not from having no master but from having the right one. \"Learn from me\" turns the whole Christian life into an apprenticeship with Jesus as teacher.",
+        text: "Aquí está la paradoja. Jesús ofrece descanso y, en el mismo aliento, un yugo. Un yugo es para trabajar. Los escritores judíos hablaban de tomar el yugo de la ley; hacerse discípulo de un rabino era tomar su yugo. Jesús no invita a la ociosidad, sino al discipulado. El descanso no viene de no tener amo, sino de tener el correcto. «Aprended de mí» convierte toda la vida cristiana en un aprendizaje con Jesús como maestro.",
       },
       {
         type: "h3",
-        text: "\"For I am gentle and humble in heart\"",
+        text: "«Que soy manso y humilde de corazón»",
       },
       {
         type: "p",
-        text: "This is the only place in the Gospels where Jesus describes his own heart, and the words he chooses are gentle and humble. The one to whom \"all things have been delivered\" is not harsh with the weak. He does not crush bruised reeds. Whatever image of Jesus you carry, this is the one he gives of himself.",
+        text: "Este es el único lugar de los Evangelios donde Jesús describe su propio corazón, y las palabras que elige son manso y humilde. Aquel a quien «todas las cosas» le han sido entregadas no es duro con los débiles. No quiebra la caña cascada. Sea cual sea la imagen de Jesús que lleves contigo, esta es la que él da de sí mismo.",
       },
       {
         type: "h3",
-        text: "\"You will find rest for your souls\"",
+        text: "«Y hallaréis descanso para vuestras almas»",
       },
       {
         type: "p",
-        text: "The phrase echoes Jeremiah 6:16, where God tells Israel to ask for the old paths and the good way, \"and you will find rest for your souls.\" Tragically, Israel answered, \"We will not walk in it.\" Jesus now presents himself as that good way. The rest he gives is soul-deep: peace with God, freedom from condemnation, and a settled trust that does not depend on circumstances.",
+        text: "La frase hace eco de Jeremías 6:16, donde Dios le dice a Israel que pregunte «por las sendas antiguas, cuál sea el buen camino, y andad por él, y hallaréis descanso para vuestra alma». Trágicamente, Israel respondió: «No andaremos». Ahora Jesús se presenta a sí mismo como ese buen camino. El descanso que da llega hasta el alma: paz con Dios, libertad de la condenación y una confianza firme que no depende de las circunstancias.",
       },
       {
         type: "h3",
-        text: "\"My yoke is easy, and my burden is light\"",
+        text: "«Porque mi yugo es fácil, y ligera mi carga»",
       },
       {
         type: "p",
-        text: "The word translated \"easy\" can also mean well-fitting or kind. A good yoke was carved to suit the animal so it did not chafe. Jesus is not saying obedience costs nothing; elsewhere he calls people to take up their cross. He is saying that his commands fit the people God made us to be, and that he pulls alongside us. John later writes the same thing in his first letter: God's \"commandments are not grievous.\"",
+        text: "La palabra traducida como «fácil» también puede significar bien ajustado o amable. Un buen yugo se tallaba a la medida del animal para que no le lastimara. Jesús no dice que la obediencia no cueste nada; en otros pasajes llama a las personas a tomar su cruz. Dice que sus mandamientos se ajustan a las personas que Dios nos hizo para ser, y que él tira a nuestro lado. Juan escribe lo mismo más tarde en su primera carta: «sus mandamientos no son penosos».",
       },
       {
         type: "h2",
-        text: "Common misreadings to avoid",
+        text: "Malas interpretaciones comunes que debes evitar",
       },
       {
         type: "ul",
         items: [
-          "Hearing \"rest\" as a promise that life will become easy; Jesus offers rest for the soul, not an exemption from hardship.",
-          "Ignoring the yoke; the invitation is to come and to follow, not to receive comfort while refusing his lordship.",
-          "Swapping one heavy religion for another; turning faith into a performance checklist puts back the burden Jesus came to lift.",
-          "Treating the verse as only about busyness; the deeper weight it addresses is sin, guilt, and self-justification.",
+          "Entender «descanso» como una promesa de que la vida se volverá fácil; Jesús ofrece descanso para el alma, no una exención de las dificultades.",
+          "Ignorar el yugo; la invitación es a venir y seguirle, no a recibir consuelo mientras se rechaza su señorío.",
+          "Cambiar una religión pesada por otra; convertir la fe en una lista de rendimiento vuelve a poner la carga que Jesús vino a quitar.",
+          "Tratar el versículo como si solo hablara del exceso de actividades; el peso más profundo al que se dirige es el pecado, la culpa y la justificación propia.",
         ],
       },
       {
         type: "h2",
-        text: "Related verses on rest and burdens",
+        text: "Versículos relacionados sobre el descanso y las cargas",
       },
       {
         type: "ul",
         items: [
-          "Psalm 55:22 — \"Cast your burden on Yahweh and he will sustain you.\"",
-          "1 Peter 5:7 — \"casting all your worries on him, because he cares for you.\"",
-          "Jeremiah 6:16 — the good way where weary people find rest for their souls.",
-          "Isaiah 26:3 — God keeps the steadfast mind in perfect peace because it trusts in him.",
+          "Salmo 55:22 — «Echa sobre Jehová tu carga, y él te sustentará».",
+          "1 Pedro 5:7 — «Echando toda vuestra solicitud en él, porque él tiene cuidado de vosotros».",
+          "Jeremías 6:16 — el buen camino donde los cansados hallan descanso para su alma.",
+          "Isaías 26:3 — Dios guarda en completa paz a aquel cuyo pensamiento en él persevera, porque en él ha confiado.",
         ],
       },
       {
         type: "p",
-        text: "If worry is the burden you carry most, our guides to [Philippians 4:6–7](/bible/philippians-4-6-7-meaning) and [Bible verses about peace](/bible/bible-verses-about-peace) pair naturally with this passage. For the weekly rhythm God built into creation, see our overview of the [Sabbath in Protestant traditions](/protestantism/sabbath-importance-protestant-traditions-guide).",
+        text: "Si la preocupación es la carga que más llevas, nuestras guías de [Filipenses 4:6–7](/biblia/filipenses-4-6-7-significado) y de [versículos bíblicos sobre la paz](/biblia/versiculos-biblicos-sobre-la-paz) complementan muy bien este pasaje. Para el ritmo semanal que Dios estableció en la creación, consulta nuestro panorama sobre [el día de reposo en las tradiciones protestantes](/protestantismo/el-dia-de-reposo-en-las-tradiciones-protestantes).",
       },
       {
         type: "h2",
-        text: "Responding to Jesus's invitation",
+        text: "Cómo responder a la invitación de Jesús",
       },
       {
         type: "p",
-        text: "The first step is simply to come. Tell Jesus what you are carrying: the guilt you have not confessed, the expectations you cannot meet, the grief that wakes you at night. You do not need to tidy it up first. The invitation is for the burdened, not for people who have already sorted themselves out. Then take his yoke. That means opening the Gospels to learn how he thinks, obeying the next thing he makes clear, and walking with other believers who are learning from him too.",
+        text: "El primer paso es simplemente venir. Dile a Jesús lo que estás cargando: la culpa que no has confesado, las expectativas que no puedes cumplir, el dolor que te despierta en la noche. No necesitas ordenarlo primero. La invitación es para los cargados, no para quienes ya se han arreglado a sí mismos. Luego toma su yugo. Eso significa abrir los Evangelios para aprender cómo piensa, obedecer lo siguiente que él te muestre con claridad y caminar con otros creyentes que también están aprendiendo de él.",
       },
       {
         type: "p",
-        text: "Practically, many Christians find it helps to read [Matthew 11](/bible/matthew/11) slowly at the end of a hard day, pausing after each line of verses 28–30 to pray it back. Others build small habits of rest into their week, such as a screen-free evening or an unhurried walk used for prayer. These are not ways to earn rest. They are ways to receive what Jesus already offers.",
+        text: "En la práctica, a muchos cristianos les ayuda leer [Mateo 11](/biblia/mateo/11) con calma al final de un día difícil, haciendo una pausa después de cada línea de los versículos 28–30 para convertirla en oración. Otros incorporan pequeños hábitos de descanso en su semana, como una noche sin pantallas o una caminata sin prisa dedicada a la oración. No son maneras de ganarse el descanso. Son maneras de recibir lo que Jesús ya ofrece.",
       },
       {
         type: "h2",
-        text: "A short prayer from Matthew 11:28–30",
+        text: "Una oración breve basada en Mateo 11:28–30",
       },
       {
         type: "p",
-        text: "Lord Jesus, I come to you tired and carrying more than I can manage. Thank you that you are gentle and humble in heart. I lay down the weight of trying to prove myself, and I take your yoke instead. Teach me your ways, walk beside me in my work, and give my soul the rest only you can give. Amen.",
+        text: "Señor Jesús, vengo a ti cansado y cargando más de lo que puedo manejar. Gracias porque eres manso y humilde de corazón. Dejo el peso de intentar demostrar lo que valgo y tomo tu yugo en su lugar. Enséñame tus caminos, camina a mi lado en mi trabajo y da a mi alma el descanso que solo tú puedes dar. Amén.",
       },
     ],
   },
   {
-    pillar: "bible",
-    slug: "hebrews-11-1-meaning",
-    title: "Hebrews 11:1 Meaning: Assurance of Things Hoped For",
+    pillar: "biblia",
+    slug: "hebreos-11-1-significado",
+    title: "Hebreos 11:1 significado: la fe es la sustancia de lo que se espera",
     description:
-      "Hebrews 11:1 explained: why faith is assurance and proof, how the verse introduces the hall of faith, and why biblical faith is trust in God rather than wishing.",
+      "Hebreos 11:1 explicado: por qué la fe es sustancia y demostración, cómo el versículo abre la galería de la fe y por qué la fe bíblica es confianza en Dios y no un simple deseo.",
     keywords:
-      "hebrews 11:1 meaning, faith is the assurance of things hoped for, now faith is, hebrews 11 1 explained, definition of faith bible",
+      "hebreos 11:1 significado, es pues la fe la sustancia de las cosas que se esperan, la fe es la certeza de lo que se espera, hebreos 11 1 explicación, definición bíblica de la fe",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New verse guide on Hebrews 11:1 and the opening of the hall of faith.",
+    updateNote: "Nueva guía sobre Hebreos 11:1 y el comienzo de la galería de la fe.",
     readMinutes: 9,
     faq: [
       {
-        q: "What does Hebrews 11:1 say?",
-        a: "In the World English Bible: \"Now faith is assurance of things hoped for, proof of things not seen.\" The King James Version renders it \"the substance of things hoped for, the evidence of things not seen.\"",
+        q: "¿Qué dice Hebreos 11:1?",
+        a: "En la Reina-Valera 1909: «Es pues la fe la sustancia de las cosas que se esperan, la demostración de las cosas que no se ven». Otras versiones lo traducen como «la certeza de lo que se espera, la convicción de lo que no se ve».",
       },
       {
-        q: "Is Hebrews 11:1 a full definition of faith?",
-        a: "It is more a description of what faith does than a dictionary definition. It shows faith treating God's promises as solid and the unseen as real. The rest of the chapter fills in the picture with examples of people who trusted and obeyed.",
+        q: "¿Es Hebreos 11:1 una definición completa de la fe?",
+        a: "Es más una descripción de lo que la fe hace que una definición de diccionario. Muestra a la fe tratando las promesas de Dios como algo sólido y lo invisible como real. El resto del capítulo completa el cuadro con ejemplos de personas que confiaron y obedecieron.",
       },
       {
-        q: "Is biblical faith the same as believing without evidence?",
-        a: "No. Biblical faith is trust in a God who has spoken and acted in history. Romans 10:17 says faith comes by hearing the word of God. It goes beyond what we can see, but it rests on God's character and promises, not on wishful thinking.",
+        q: "¿La fe bíblica es lo mismo que creer sin evidencia?",
+        a: "No. La fe bíblica es confianza en un Dios que ha hablado y actuado en la historia. Romanos 10:17 dice: «la fe es por el oir; y el oir por la palabra de Dios». Va más allá de lo que podemos ver, pero descansa en el carácter y las promesas de Dios, no en ilusiones.",
       },
       {
-        q: "Why was Hebrews 11 written?",
-        a: "Hebrews was written to Christians under pressure who were tempted to drift back from Christ. Chapter 11 reminds them that God's people have always lived by trusting promises not yet fulfilled, and chapter 12 points them to Jesus as the perfecter of faith.",
+        q: "¿Por qué se escribió Hebreos 11?",
+        a: "Hebreos se escribió a cristianos bajo presión que estaban tentados a alejarse de Cristo. El capítulo 11 les recuerda que el pueblo de Dios siempre ha vivido confiando en promesas aún no cumplidas, y el capítulo 12 les señala a Jesús como el consumador de la fe.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — Hebrews 11 (World English Bible)",
-        url: "https://www.biblegateway.com/passage/?search=Hebrews+11&version=WEB",
+        label: "Bible Gateway — Hebreos 11 (Reina-Valera Antigua)",
+        url: "https://www.biblegateway.com/passage/?search=Hebreos+11&version=RVA",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Ask a room of people what faith is and you will get a dozen answers: a feeling, a leap in the dark, a religion, positive thinking. Hebrews 11:1 cuts through that fog with one compact sentence. It is the doorway into what many Christians call the hall of faith, the long roll call of Abel, Noah, Abraham, Moses, Rahab, and many others. Before the author tells their stories, he tells us what kind of faith they had.",
+        text: "Pregúntale a un grupo de personas qué es la fe y obtendrás una docena de respuestas: un sentimiento, un salto en la oscuridad, una religión, pensamiento positivo. Hebreos 11:1 atraviesa esa niebla con una sola frase compacta. Es la puerta de entrada a lo que muchos cristianos llaman la galería de la fe, la larga lista de Abel, Noé, Abraham, Moisés, Rahab y muchos otros. Antes de contar sus historias, el autor nos dice qué clase de fe tenían.",
       },
       {
         type: "p",
-        text: "In the World English Bible the verse reads: \"Now faith is assurance of things hoped for, proof of things not seen.\"",
+        text: "En la Reina-Valera 1909 el versículo dice: «Es pues la fe la sustancia de las cosas que se esperan, la demostración de las cosas que no se ven».",
       },
       {
         type: "h2",
-        text: "Why Hebrews 11 was written",
+        text: "Por qué se escribió Hebreos 11",
       },
       {
         type: "p",
-        text: "The letter to the Hebrews was sent to believers, likely Jewish Christians, who had already suffered for following Jesus. Chapter 10 reminds them that they once endured public insults and the confiscation of their property with joy. Now, though, they were growing tired. Some were neglecting to meet together, and the author worried they might shrink back from Christ altogether. Chapter 10 closes with the words \"we are not of those who shrink back to destruction, but of those who have faith to the saving of the soul.\"",
+        text: "La carta a los Hebreos fue enviada a creyentes, probablemente cristianos judíos, que ya habían sufrido por seguir a Jesús. El capítulo 10 les recuerda que una vez soportaron insultos públicos y el despojo de sus bienes con gozo. Ahora, sin embargo, se estaban cansando. Algunos dejaban de congregarse, y al autor le preocupaba que se apartaran de Cristo por completo. El capítulo 10 cierra con estas palabras: «nosotros no somos tales que nos retiremos para perdición, sino fieles para ganancia del alma».",
       },
       {
         type: "p",
-        text: "Chapter 11 then explains what that faith looks like. The point is pastoral, not abstract. The author wants weary believers to see that trusting God for what they cannot yet see is not strange. It is how God's people have always lived, and it is the faith God commends. As verse 2 says, \"by this, the elders obtained testimony.\"",
+        text: "El capítulo 11 explica entonces cómo es esa fe. El propósito es pastoral, no abstracto. El autor quiere que los creyentes cansados vean que confiar en Dios por lo que todavía no pueden ver no es algo extraño. Así ha vivido siempre el pueblo de Dios, y esa es la fe que Dios aprueba. Como dice el versículo 2: «por ella alcanzaron testimonio los antiguos».",
       },
       {
         type: "h2",
-        text: "Phrase by phrase",
+        text: "Frase por frase",
       },
       {
         type: "h3",
-        text: "\"Now faith is\"",
+        text: "«Es pues la fe»",
       },
       {
         type: "p",
-        text: "The word \"now\" links this verse to the end of chapter 10. Having said that we are people of faith, the author pauses to describe what he means. He is not offering a full systematic definition, but a working portrait of faith in action.",
+        text: "La palabra «pues» une este versículo con el final del capítulo 10. Después de decir que somos personas de fe, el autor se detiene a describir lo que quiere decir. No ofrece una definición sistemática completa, sino un retrato práctico de la fe en acción.",
       },
       {
         type: "h3",
-        text: "\"Assurance of things hoped for\"",
+        text: "«La sustancia de las cosas que se esperan»",
       },
       {
         type: "p",
-        text: "The Greek word hypostasis has been rendered \"substance,\" \"assurance,\" and \"confidence.\" Elsewhere in Hebrews it describes Christ as the exact representation of God's being, and in 3:14 it refers to the confidence believers must hold firmly to the end. The idea is something solid that stands underneath. Faith gives present reality to future promises. The resurrection, the new creation, and seeing Christ face to face have not happened yet, but faith treats them as certain because God has promised them.",
+        text: "La palabra griega hypostasis se ha traducido como «sustancia», «certeza» y «confianza». En otro lugar de Hebreos describe a Cristo como la imagen misma de la sustancia de Dios, y en 3:14 se refiere a la confianza que los creyentes deben retener firme hasta el fin. La idea es algo sólido que sostiene desde abajo. La fe da realidad presente a promesas futuras. La resurrección, la nueva creación y ver a Cristo cara a cara aún no han sucedido, pero la fe los trata como seguros porque Dios los ha prometido.",
       },
       {
         type: "p",
-        text: "Notice too what kind of hope is in view. Christian hope is not \"I hope it doesn't rain.\" It is confident expectation grounded in God's word. Faith and hope work together: hope looks forward to what God has promised, and faith stands on it now.",
+        text: "Observa también de qué clase de esperanza se trata. La esperanza cristiana no es «ojalá no llueva». Es una expectativa confiada, basada en la palabra de Dios. La fe y la esperanza trabajan juntas: la esperanza mira hacia lo que Dios ha prometido, y la fe se apoya en ello desde ahora.",
       },
       {
         type: "h3",
-        text: "\"Proof of things not seen\"",
+        text: "«La demostración de las cosas que no se ven»",
       },
       {
         type: "p",
-        text: "The second line uses a word, elenchos, that could describe evidence that convinces or a conviction that results. Faith is how believers are persuaded of realities they cannot see with their eyes: God himself, his rule over history, and the heavenly country promised to his people. Verse 3 gives the first example: \"By faith, we understand that the universe has been framed by the word of God.\" No one watched creation happen, yet faith grasps that the world is not self-made.",
+        text: "La segunda línea usa una palabra, elenchos, que puede describir una evidencia que convence o la convicción que resulta de ella. La fe es la manera en que los creyentes son persuadidos de realidades que no pueden ver con los ojos: Dios mismo, su gobierno sobre la historia y la patria celestial prometida a su pueblo. El versículo 3 da el primer ejemplo: «Por la fe entendemos haber sido compuestos los siglos por la palabra de Dios». Nadie vio suceder la creación, y aun así la fe comprende que el mundo no se hizo a sí mismo.",
       },
       {
         type: "h2",
-        text: "How the rest of the chapter explains verse 1",
+        text: "Cómo el resto del capítulo explica el versículo 1",
       },
       {
         type: "p",
-        text: "The best commentary on Hebrews 11:1 is Hebrews 11 itself. Abraham \"went out, not knowing where he went.\" Noah built an ark for a flood no one had seen. Moses chose mistreatment with God's people over the treasures of Egypt. In each case faith is not passive. It obeys, builds, leaves, and endures, all because God has spoken.",
+        text: "El mejor comentario de Hebreos 11:1 es el propio Hebreos 11. Abraham «salió sin saber dónde iba». Noé construyó un arca para un diluvio que nadie había visto. Moisés escogió ser maltratado con el pueblo de Dios antes que los tesoros de Egipto. En cada caso la fe no es pasiva. Obedece, construye, sale y persevera, todo porque Dios ha hablado.",
       },
       {
         type: "p",
-        text: "Verse 13 adds a striking detail: \"These all died in faith, not having received the promises, but having seen them and embraced them from afar.\" Many of these heroes did not see the fulfillment in their lifetimes. Their faith was real precisely because it held on when the promise was still distant. Verse 6 gives the necessary core: \"he who comes to God must believe that he exists, and that he is a rewarder of those who seek him.\"",
+        text: "El versículo 13 añade un detalle impactante: «Conforme a la fe murieron todos éstos sin haber recibido las promesas, sino mirándolas de lejos, y creyéndolas, y saludándolas». Muchos de estos héroes no vieron el cumplimiento en vida. Su fe era real precisamente porque se mantuvo firme cuando la promesa todavía estaba lejos. El versículo 6 da el núcleo necesario: «es menester que el que a Dios se allega, crea que le hay, y que es galardonador de los que le buscan».",
       },
       {
         type: "p",
-        text: "The chapter then flows into Hebrews 12:1–2, where the \"cloud of witnesses\" spurs us on and we are told to run \"looking to Jesus, the author and perfecter of faith.\" Christ is not merely another example on the list. He is the one in whom every promise finds its yes, and the one who sustains our faith to the end.",
+        text: "Luego el capítulo desemboca en Hebreos 12:1–2, donde la «nube de testigos» nos anima y se nos dice que corramos «puestos los ojos en el autor y consumador de la fe, en Jesús». Cristo no es simplemente un ejemplo más de la lista. Es aquel en quien cada promesa encuentra su sí, y quien sostiene nuestra fe hasta el final.",
       },
       {
         type: "h2",
-        text: "Common misreadings to avoid",
+        text: "Malas interpretaciones comunes que debes evitar",
       },
       {
         type: "ul",
         items: [
-          "Treating faith as a force that creates outcomes; the verse is about trusting what God has promised, not willing our own wishes into existence.",
-          "Calling faith blind; biblical faith rests on God's revealed word and his works in history.",
-          "Making faith a private feeling only; every example in the chapter shows faith acting in obedience.",
-          "Expecting faith to remove all waiting; many in Hebrews 11 died before seeing the promise fulfilled.",
+          "Tratar la fe como una fuerza que crea resultados; el versículo habla de confiar en lo que Dios ha prometido, no de hacer realidad nuestros propios deseos a fuerza de voluntad.",
+          "Llamar ciega a la fe; la fe bíblica descansa en la palabra revelada de Dios y en sus obras en la historia.",
+          "Reducir la fe a un sentimiento privado; cada ejemplo del capítulo muestra la fe actuando en obediencia.",
+          "Esperar que la fe elimine toda espera; muchos en Hebreos 11 murieron antes de ver cumplida la promesa.",
         ],
       },
       {
         type: "h2",
-        text: "Related verses on faith",
+        text: "Versículos relacionados sobre la fe",
       },
       {
         type: "ul",
         items: [
-          "Romans 10:17 — \"faith comes by hearing, and hearing by the word of God.\"",
-          "Hebrews 11:6 — without faith it is impossible to please God.",
-          "Hebrews 12:1–2 — run with perseverance, looking to Jesus, the author and perfecter of faith.",
-          "2 Corinthians 5:7 — believers walk by faith, not by sight.",
+          "Romanos 10:17 — «Luego la fe es por el oir; y el oir por la palabra de Dios».",
+          "Hebreos 11:6 — sin fe es imposible agradar a Dios.",
+          "Hebreos 12:1–2 — corramos con paciencia, puestos los ojos en Jesús, el autor y consumador de la fe.",
+          "2 Corintios 5:7 — los creyentes andan por fe, no por vista.",
         ],
       },
       {
         type: "p",
-        text: "For a wider set of passages, read our guide to [Bible verses about faith](/bible/bible-verses-about-faith), and if your faith feels thin right now, [growing faith in hard seasons](/christian-living/growing-faith-in-hard-seasons) offers practical encouragement.",
+        text: "Para un conjunto más amplio de pasajes, lee nuestra guía de [versículos bíblicos sobre la fe](/biblia/versiculos-biblicos-sobre-la-fe), y si en este momento tu fe se siente débil, [crecer en la fe en tiempos difíciles](/vida-cristiana/crecer-en-la-fe-en-tiempos-dificiles) ofrece ánimo práctico.",
       },
       {
         type: "h2",
-        text: "Living by Hebrews 11:1 today",
+        text: "Vivir Hebreos 11:1 hoy",
       },
       {
         type: "p",
-        text: "Faith grows by feeding on God's promises. Take time this week to read all of [Hebrews 11](/bible/hebrews/11), and for each person named, write down what God promised and what that person did because they believed it. You will notice that faith often looks ordinary from the outside: packing up a household, raising children in the fear of God, refusing a shortcut. Then ask where God is calling you to act on something you cannot yet see, whether that is generosity, forgiveness, or patient waiting.",
+        text: "La fe crece alimentándose de las promesas de Dios. Esta semana, toma tiempo para leer todo [Hebreos 11](/biblia/hebreos/11) y, por cada persona mencionada, anota qué le prometió Dios y qué hizo esa persona porque lo creyó. Notarás que la fe a menudo se ve común desde afuera: empacar una casa, criar hijos en el temor de Dios, rechazar un atajo. Luego pregúntate dónde te está llamando Dios a actuar sobre algo que todavía no puedes ver, ya sea generosidad, perdón o una espera paciente.",
       },
       {
         type: "p",
-        text: "It is also worth remembering that the strength of faith is not measured by its intensity but by its object. Weak faith in a faithful God saves; strong confidence in something unreliable does not. When doubts come, do not stare at your faith. Look to the God who promised and to Jesus who perfects it.",
+        text: "También vale la pena recordar que la fuerza de la fe no se mide por su intensidad, sino por su objeto. Una fe débil en un Dios fiel salva; una gran confianza en algo poco confiable no. Cuando lleguen las dudas, no te quedes mirando tu fe. Mira al Dios que prometió y a Jesús, que la perfecciona.",
       },
       {
         type: "h2",
-        text: "A short prayer from Hebrews 11:1",
+        text: "Una oración breve basada en Hebreos 11:1",
       },
       {
         type: "p",
-        text: "Faithful God, I cannot see everything you have promised, but I believe that you exist and that you reward those who seek you. Make your promises solid ground under my feet. Help me to obey when the way is unclear, to wait when the answer is slow, and to keep my eyes on Jesus, the author and perfecter of faith. Amen.",
+        text: "Dios fiel, no puedo ver todo lo que has prometido, pero creo que existes y que eres galardonador de los que te buscan. Haz de tus promesas un suelo firme bajo mis pies. Ayúdame a obedecer cuando el camino no esté claro, a esperar cuando la respuesta tarde y a mantener los ojos puestos en Jesús, el autor y consumador de la fe. Amén.",
       },
     ],
   },
   {
-    pillar: "bible",
-    slug: "romans-12-2-meaning",
-    title: "Romans 12:2 Meaning: Renewing of Your Mind",
+    pillar: "biblia",
+    slug: "romanos-12-2-significado",
+    title: "Romanos 12:2 significado: la renovación de vuestro entendimiento",
     description:
-      "Romans 12:2 explained: what it means not to be conformed to this world, how God transforms us by renewing our minds, and how to discern his good and perfect will.",
+      "Romanos 12:2 explicado: qué significa no conformarse a este siglo, cómo Dios nos transforma renovando nuestro entendimiento y cómo experimentar su voluntad buena, agradable y perfecta.",
     keywords:
-      "romans 12:2 meaning, do not be conformed to this world, be transformed by the renewing of your mind, romans 12 2 explained",
+      "romanos 12:2 significado, no os conforméis a este siglo, transformaos por medio de la renovación de vuestro entendimiento, romanos 12 2 explicación",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New verse guide on Romans 12:2 read alongside Romans 12:1.",
+    updateNote: "Nueva guía sobre Romanos 12:2 leído junto con Romanos 12:1.",
     readMinutes: 9,
     faq: [
       {
-        q: "What does Romans 12:2 say?",
-        a: "In the World English Bible: \"Don’t be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God.\"",
+        q: "¿Qué dice Romanos 12:2?",
+        a: "En la Reina-Valera 1909: «Y no os conforméis a este siglo; mas reformaos por la renovación de vuestro entendimiento, para que experimentéis cuál sea la buena voluntad de Dios, agradable y perfecta».",
       },
       {
-        q: "What does \"conformed to this world\" mean?",
-        a: "\"This world\" translates a word meaning \"this age,\" the present order shaped by sin and rebellion against God. To be conformed is to let its values, priorities, and patterns press us into their mold.",
+        q: "¿Qué significa «conformarse a este siglo»?",
+        a: "«Este siglo» traduce una palabra que significa «esta era»: el orden presente moldeado por el pecado y la rebelión contra Dios. Conformarse es dejar que sus valores, prioridades y patrones nos aprieten hasta tomar su forma.",
       },
       {
-        q: "How is the mind renewed?",
-        a: "Scripture presents renewal as God's work by his Spirit, ordinarily through his word, prayer, worship, and life in the church. Believers cooperate by setting their minds on what God says rather than passively absorbing the culture around them.",
+        q: "¿Cómo se renueva el entendimiento?",
+        a: "La Escritura presenta la renovación como obra de Dios por su Espíritu, normalmente a través de su palabra, la oración, la adoración y la vida en la iglesia. Los creyentes cooperan poniendo la mente en lo que Dios dice en lugar de absorber pasivamente la cultura que los rodea.",
       },
       {
-        q: "Does Romans 12:2 help me find God's will for decisions?",
-        a: "Yes, though not as a formula. A renewed mind learns to recognize what pleases God. Most of God's will is already revealed in Scripture; renewal shapes us to apply it wisely in particular choices.",
+        q: "¿Me ayuda Romanos 12:2 a encontrar la voluntad de Dios para mis decisiones?",
+        a: "Sí, aunque no como una fórmula. Una mente renovada aprende a reconocer lo que agrada a Dios. La mayor parte de la voluntad de Dios ya está revelada en la Escritura; la renovación nos forma para aplicarla con sabiduría en decisiones concretas.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — Romans 12 (World English Bible)",
-        url: "https://www.biblegateway.com/passage/?search=Romans+12&version=WEB",
+        label: "Bible Gateway — Romanos 12 (Reina-Valera Antigua)",
+        url: "https://www.biblegateway.com/passage/?search=Romanos+12&version=RVA",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Romans 12:2 is a favorite verse for graduation cards and youth retreats, and it is easy to see why. It calls Christians to stand out instead of fitting in. But this verse is not a call to be different for the sake of being different. It is the hinge of Paul's most carefully argued letter, the point where eleven chapters about God's mercy turn into a description of what a life shaped by that mercy looks like.",
+        text: "Romanos 12:2 es un versículo favorito para tarjetas de graduación y retiros juveniles, y es fácil ver por qué. Llama a los cristianos a destacar en lugar de encajar. Pero este versículo no es un llamado a ser diferentes por el simple hecho de serlo. Es la bisagra de la carta más cuidadosamente argumentada de Pablo, el punto donde once capítulos sobre la misericordia de Dios se convierten en una descripción de cómo luce una vida moldeada por esa misericordia.",
       },
       {
         type: "p",
-        text: "In the World English Bible the verse reads: \"Don’t be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God.\"",
+        text: "En la Reina-Valera 1909 el versículo dice: «Y no os conforméis a este siglo; mas reformaos por la renovación de vuestro entendimiento, para que experimentéis cuál sea la buena voluntad de Dios, agradable y perfecta».",
       },
       {
         type: "h2",
-        text: "The context: the mercies of God",
+        text: "El contexto: las misericordias de Dios",
       },
       {
         type: "p",
-        text: "Romans 1–11 unfolds the gospel in depth. All people, Jew and Gentile, stand guilty before God. Righteousness comes as a gift through faith in Jesus Christ. Believers are united to Christ, freed from condemnation, indwelt by the Spirit, and secure in God's love. Chapters 9–11 trace God's faithful purposes for Israel and the nations, and the section ends in a burst of praise: \"To him be the glory for ever.\"",
+        text: "Romanos 1–11 desarrolla el evangelio en profundidad. Todas las personas, judíos y gentiles, son culpables delante de Dios. La justicia llega como un regalo por medio de la fe en Jesucristo. Los creyentes están unidos a Cristo, libres de condenación, habitados por el Espíritu y seguros en el amor de Dios. Los capítulos 9–11 trazan los propósitos fieles de Dios para Israel y las naciones, y la sección termina en una explosión de alabanza: «A él sea gloria por siglos. Amén».",
       },
       {
         type: "p",
-        text: "Romans 12:1 then begins with \"therefore\": \"I urge you, brothers, by the mercies of God, to present your bodies a living sacrifice, holy, acceptable to God, which is your spiritual service.\" Verse 2 continues the same appeal. This order is vital for Protestant theology. Transformation is a response to grace, not a way of earning it. We do not change in order to be accepted. We are accepted in Christ, and now we are being changed.",
+        text: "Romanos 12:1 comienza entonces con «así que»: «Así que, hermanos, os ruego por las misericordias de Dios, que presentéis vuestros cuerpos en sacrificio vivo, santo, agradable a Dios, que es vuestro racional culto». El versículo 2 continúa el mismo ruego. Este orden es vital para la teología protestante. La transformación es una respuesta a la gracia, no una manera de ganarla. No cambiamos para ser aceptados. Somos aceptados en Cristo, y ahora estamos siendo transformados.",
       },
       {
         type: "h2",
-        text: "Phrase by phrase",
+        text: "Frase por frase",
       },
       {
         type: "h3",
-        text: "\"Don’t be conformed to this world\"",
+        text: "«Y no os conforméis a este siglo»",
       },
       {
         type: "p",
-        text: "Paul's word for \"world\" here is aiōn, meaning \"age.\" He is thinking of the present age, the era of sin and death that still runs alongside the new creation begun in Christ's resurrection. To be conformed is to be shaped by outside pressure, like dough pressed into a mold. The verb is in the present tense and passive in form, suggesting an ongoing process that happens to us if we are not careful. The values of an age seep in quietly: what counts as success, what deserves our attention, what makes a person valuable.",
+        text: "La palabra de Pablo para «siglo» aquí es aiōn, que significa «era». Piensa en la era presente, la época del pecado y la muerte que todavía corre en paralelo con la nueva creación iniciada en la resurrección de Cristo. Conformarse es ser moldeado por una presión externa, como masa apretada dentro de un molde. El verbo está en tiempo presente y tiene forma pasiva, lo que sugiere un proceso continuo que nos sucede si no tenemos cuidado. Los valores de una época se filtran en silencio: qué cuenta como éxito, qué merece nuestra atención, qué hace valiosa a una persona.",
       },
       {
         type: "p",
-        text: "Non-conformity in this sense is not mainly about clothing, music, or avoiding culture altogether. It is about refusing to let the assumptions of a rebellious age define how we think and live. A Christian can work in business, art, or politics and still resist being mastered by its idols.",
+        text: "No conformarse, en este sentido, no tiene que ver principalmente con la ropa, la música o evitar por completo la cultura. Tiene que ver con negarse a dejar que los supuestos de una era rebelde definan cómo pensamos y vivimos. Un cristiano puede trabajar en los negocios, el arte o la política y aun así resistirse a ser dominado por sus ídolos.",
       },
       {
         type: "h3",
-        text: "\"But be transformed\"",
+        text: "«Mas reformaos»",
       },
       {
         type: "p",
-        text: "The Greek verb is metamorphoō, the same word used for Jesus's transfiguration and for believers in 2 Corinthians 3:18, who \"are transformed into the same image from glory to glory.\" It describes change from the inside out. Conformity presses from outside; transformation grows from within. And like conformity, it is passive in form: God is the one who transforms, even as we are commanded to yield to his work.",
+        text: "El verbo griego es metamorphoō, la misma palabra que se usa para la transfiguración de Jesús y para los creyentes en 2 Corintios 3:18, que «somos transformados de gloria en gloria en la misma semejanza». Describe un cambio de adentro hacia afuera. La conformidad presiona desde afuera; la transformación crece desde adentro. Y, como la conformidad, tiene forma pasiva: Dios es quien transforma, aunque se nos manda rendirnos a su obra.",
       },
       {
         type: "h3",
-        text: "\"By the renewing of your mind\"",
+        text: "«Por la renovación de vuestro entendimiento»",
       },
       {
         type: "p",
-        text: "In Romans 1 Paul described humanity's rebellion as leading to a \"reprobate mind,\" a mind darkened and disordered. The gospel reverses that. God renews how we think, so that our desires, judgments, and choices are gradually reshaped. Ephesians 4:23 uses similar language: \"be renewed in the spirit of your mind.\" This renewal is lifelong. It happens as the Spirit applies Scripture to our hearts, as we pray and worship, and as we live in a community of believers who speak truth to one another.",
+        text: "En Romanos 1 Pablo describió la rebelión de la humanidad como algo que conduce a una «mente depravada», una mente oscurecida y desordenada. El evangelio revierte eso. Dios renueva nuestra manera de pensar, de modo que nuestros deseos, juicios y decisiones son transformados poco a poco. Efesios 4:23 usa un lenguaje similar: «a renovaros en el espíritu de vuestra mente». Esta renovación dura toda la vida. Sucede cuando el Espíritu aplica la Escritura a nuestro corazón, cuando oramos y adoramos, y cuando vivimos en una comunidad de creyentes que se dicen la verdad unos a otros.",
       },
       {
         type: "h3",
-        text: "\"So that you may prove what is the good, well-pleasing, and perfect will of God\"",
+        text: "«Para que experimentéis cuál sea la buena voluntad de Dios, agradable y perfecta»",
       },
       {
         type: "p",
-        text: "\"Prove\" means to test and approve, the way metal is tested to show it is genuine. A renewed mind becomes able to recognize God's will and to see that it really is good. This is not mainly about secret guidance for every decision. The rest of Romans 12 shows what God's will looks like: humble service with our gifts, sincere love, hospitality, blessing persecutors, and overcoming evil with good.",
+        text: "«Experimentar» traduce un verbo que significa probar y aprobar, como se prueba un metal para mostrar que es genuino. Una mente renovada se vuelve capaz de reconocer la voluntad de Dios y de ver que realmente es buena. No se trata principalmente de una guía secreta para cada decisión. El resto de Romanos 12 muestra cómo luce la voluntad de Dios: servicio humilde con nuestros dones, amor sincero, hospitalidad, bendecir a los que persiguen y vencer el mal con el bien.",
       },
       {
         type: "h2",
-        text: "Common misreadings to avoid",
+        text: "Malas interpretaciones comunes que debes evitar",
       },
       {
         type: "ul",
         items: [
-          "Reading verse 2 without verse 1; the call to transformation rests on God's mercies, not on self-improvement.",
-          "Treating renewal as positive thinking; Paul means minds reshaped by God's truth, not simply more optimistic thoughts.",
-          "Equating non-conformity with withdrawal from society; the chapter goes on to describe active love toward neighbors and even enemies.",
-          "Expecting instant change; the present tense describes an ongoing process across the whole Christian life.",
+          "Leer el versículo 2 sin el versículo 1; el llamado a la transformación descansa en las misericordias de Dios, no en la superación personal.",
+          "Tratar la renovación como pensamiento positivo; Pablo habla de mentes reformadas por la verdad de Dios, no simplemente de pensamientos más optimistas.",
+          "Equiparar el no conformarse con apartarse de la sociedad; el capítulo continúa describiendo un amor activo hacia el prójimo e incluso hacia los enemigos.",
+          "Esperar un cambio instantáneo; el tiempo presente describe un proceso continuo a lo largo de toda la vida cristiana.",
         ],
       },
       {
         type: "h2",
-        text: "Related verses on transformation",
+        text: "Versículos relacionados sobre la transformación",
       },
       {
         type: "ul",
         items: [
-          "2 Corinthians 3:18 — believers are transformed into Christ's image from glory to glory by the Spirit.",
-          "Ephesians 4:22–24 — put off the old self, be renewed in the spirit of your mind, and put on the new self.",
-          "Romans 8:29 — God's purpose is that his people be conformed to the image of his Son.",
-          "Isaiah 26:3 — the steadfast mind that trusts in God is kept in perfect peace.",
+          "2 Corintios 3:18 — los creyentes son transformados por el Espíritu a la imagen de Cristo, de gloria en gloria.",
+          "Efesios 4:22–24 — despojaos del viejo hombre, renovaos en el espíritu de vuestra mente y vestíos del nuevo hombre.",
+          "Romanos 8:29 — el propósito de Dios es que su pueblo sea hecho conforme a la imagen de su Hijo.",
+          "Isaías 26:3 — Dios guarda en completa paz a aquel cuyo pensamiento en él persevera, porque en él ha confiado.",
         ],
       },
       {
         type: "p",
-        text: "Romans 8:29 is especially striking beside 12:2. Christians are not meant to be shapeless. The question is which image will shape us: the pattern of this age or the likeness of Christ.",
+        text: "Romanos 8:29 es especialmente llamativo junto a 12:2. Los cristianos no están llamados a no tener forma. La pregunta es qué imagen nos dará forma: el molde de esta era o la semejanza de Cristo.",
       },
       {
         type: "h2",
-        text: "Putting Romans 12:2 into practice",
+        text: "Cómo poner en práctica Romanos 12:2",
       },
       {
         type: "p",
-        text: "Start by noticing what is shaping your mind. What you scroll through, watch, and listen to most often is training your instincts, whether you intend it or not. You do not have to fear culture, but you do need to examine it. Then make room for God's word to do its renewing work. Read all of [Romans 12](/bible/romans/12) aloud and ask which line most challenges how you currently think. Meet regularly with other believers, because renewal is not a solo project; much of the chapter is about life together in one body.",
+        text: "Empieza por notar qué está moldeando tu mente. Lo que más ves, escuchas y recorres en tu pantalla está entrenando tus instintos, lo quieras o no. No tienes que temerle a la cultura, pero sí necesitas examinarla. Luego haz espacio para que la palabra de Dios haga su obra renovadora. Lee en voz alta todo [Romanos 12](/biblia/romanos/12) y pregúntate qué línea desafía más tu manera actual de pensar. Reúnete con regularidad con otros creyentes, porque la renovación no es un proyecto individual; gran parte del capítulo trata de la vida juntos en un solo cuerpo.",
       },
       {
         type: "p",
-        text: "When you face a decision, bring it to God in prayer with Scripture open. Ask not only what you want, but what would display love, humility, and faithfulness. Over time you will find that you are better able to tell what pleases God, not because you have mastered a technique, but because he has been quietly reshaping the way you see.",
+        text: "Cuando enfrentes una decisión, llévala a Dios en oración con la Escritura abierta. Pregúntate no solo qué quieres, sino qué mostraría amor, humildad y fidelidad. Con el tiempo descubrirás que puedes discernir mejor lo que agrada a Dios, no porque domines una técnica, sino porque él ha estado transformando en silencio tu manera de ver.",
       },
       {
         type: "h2",
-        text: "A short prayer from Romans 12:2",
+        text: "Una oración breve basada en Romanos 12:2",
       },
       {
         type: "p",
-        text: "Merciful Father, thank you for every mercy you have shown me in Christ. I offer myself to you again. Keep me from being pressed into the mold of this age. Renew my mind by your Spirit and your word, so that I may recognize your will and find it good, pleasing, and perfect. Shape me into the likeness of your Son. Amen.",
+        text: "Padre misericordioso, gracias por cada misericordia que me has mostrado en Cristo. Me ofrezco a ti de nuevo. Guárdame de ser apretado en el molde de este siglo. Renueva mi entendimiento por tu Espíritu y tu palabra, para que reconozca tu voluntad y la encuentre buena, agradable y perfecta. Dame la forma de la semejanza de tu Hijo. Amén.",
       },
     ],
   },
   {
-    pillar: "bible",
-    slug: "philippians-4-19-meaning",
-    title: "Philippians 4:19 Meaning: God Supplies Every Need",
+    pillar: "biblia",
+    slug: "filipenses-4-19-significado",
+    title: "Filipenses 4:19 significado: mi Dios suplirá todo lo que os falta",
     description:
-      "Philippians 4:19 in context: a thank-you for the Philippians' gift, what \"every need\" means, and why the promise is about God's care, not prosperity teaching.",
+      "Filipenses 4:19 en su contexto: un agradecimiento por la ofrenda de los filipenses, qué significa «todo lo que os falta» y por qué la promesa habla del cuidado de Dios, no de la teología de la prosperidad.",
     keywords:
-      "philippians 4:19 meaning, my god will supply all your needs, philippians 4 19 context, god will supply every need according to his riches",
+      "filipenses 4:19 significado, mi dios pues suplirá todo lo que os falta, filipenses 4 19 contexto, dios suplirá conforme a sus riquezas en gloria",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New verse guide reading Philippians 4:19 in light of the Philippians' generosity.",
+    updateNote: "Nueva guía que lee Filipenses 4:19 a la luz de la generosidad de los filipenses.",
     readMinutes: 9,
     faq: [
       {
-        q: "What does Philippians 4:19 say?",
-        a: "In the World English Bible: \"My God will supply every need of yours according to his riches in glory in Christ Jesus.\"",
+        q: "¿Qué dice Filipenses 4:19?",
+        a: "En la Reina-Valera 1909: «Mi Dios, pues, suplirá todo lo que os falta conforme a sus riquezas en gloria en Cristo Jesús».",
       },
       {
-        q: "Who was Philippians 4:19 written to?",
-        a: "It was written to the church in Philippi, which had generously sent Paul a gift through Epaphroditus while he was imprisoned. Paul assures these givers that God will care for them in turn.",
+        q: "¿A quién se escribió Filipenses 4:19?",
+        a: "Se escribió a la iglesia de Filipos, que generosamente le había enviado a Pablo una ofrenda por medio de Epafrodito mientras estaba preso. Pablo les asegura a estos dadores que Dios, a su vez, cuidará de ellos.",
       },
       {
-        q: "Does Philippians 4:19 promise wealth?",
-        a: "No. It promises that God will meet his people's needs, not every want. In the same chapter Paul says he has learned to be content both in plenty and in hunger, so the verse cannot mean believers will never lack anything material.",
+        q: "¿Promete Filipenses 4:19 riquezas?",
+        a: "No. Promete que Dios suplirá las necesidades de su pueblo, no todos sus deseos. En el mismo capítulo Pablo dice que ha aprendido a contentarse tanto en la abundancia como en el hambre, así que el versículo no puede significar que a los creyentes nunca les faltará nada material.",
       },
       {
-        q: "What does \"according to his riches in glory\" mean?",
-        a: "It means God gives in proportion to his own limitless resources, not merely out of them. Those riches are found \"in Christ Jesus,\" so the greatest supply is Christ himself and every spiritual blessing in him.",
+        q: "¿Qué significa «conforme a sus riquezas en gloria»?",
+        a: "Significa que Dios da en proporción a sus propios recursos ilimitados, no solo de ellos. Esas riquezas están «en Cristo Jesús», así que la mayor provisión es Cristo mismo y toda bendición espiritual en él.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — Philippians 4 (World English Bible)",
-        url: "https://www.biblegateway.com/passage/?search=Philippians+4&version=WEB",
+        label: "Bible Gateway — Filipenses 4 (Reina-Valera Antigua)",
+        url: "https://www.biblegateway.com/passage/?search=Filipenses+4&version=RVA",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Philippians 4:19 is printed on fridge magnets and quoted at church budget meetings, often by people who are anxious about money. It is a real promise from a faithful God, and it is meant to comfort. But pulled out of its paragraph, it can be bent into something Paul never meant: a guarantee of financial success for anyone with enough faith. Read in context, the verse is far richer. It is Paul's thank-you note to a generous church, ending with the assurance that the God they served by giving would never fail them.",
+        text: "Filipenses 4:19 aparece impreso en imanes de refrigerador y se cita en las reuniones de presupuesto de la iglesia, a menudo por personas preocupadas por el dinero. Es una promesa real de un Dios fiel, y su propósito es consolar. Pero sacado de su párrafo, se puede torcer hasta convertirlo en algo que Pablo nunca quiso decir: una garantía de éxito financiero para cualquiera que tenga suficiente fe. Leído en contexto, el versículo es mucho más rico. Es la nota de agradecimiento de Pablo a una iglesia generosa, que termina asegurándoles que el Dios al que sirvieron dando nunca les fallaría.",
       },
       {
         type: "p",
-        text: "In the World English Bible the verse reads: \"My God will supply every need of yours according to his riches in glory in Christ Jesus.\"",
+        text: "En la Reina-Valera 1909 el versículo dice: «Mi Dios, pues, suplirá todo lo que os falta conforme a sus riquezas en gloria en Cristo Jesús».",
       },
       {
         type: "h2",
-        text: "The context: a gift carried by Epaphroditus",
+        text: "El contexto: una ofrenda llevada por Epafrodito",
       },
       {
         type: "p",
-        text: "Paul wrote Philippians while imprisoned, and the church at Philippi had sent Epaphroditus to bring him a gift and help care for him. This was not the first time. In verses 15–16 Paul recalls that when he left Macedonia, \"no assembly shared with me in the matter of giving and receiving but you only,\" and that even in Thessalonica they sent help \"once and again.\" Elsewhere Paul notes that the Macedonian churches gave out of deep poverty. The Philippians were not wealthy people giving from surplus.",
+        text: "Pablo escribió Filipenses mientras estaba preso, y la iglesia de Filipos había enviado a Epafrodito para llevarle una ofrenda y ayudar a cuidarlo. No era la primera vez. En los versículos 15–16 Pablo recuerda que cuando partió de Macedonia, «ninguna iglesia me comunicó en razón de dar y recibir, sino vosotros solos», y que aun a Tesalónica le enviaron lo necesario «una y dos veces». En otro lugar Pablo señala que las iglesias de Macedonia dieron en medio de una profunda pobreza. Los filipenses no eran personas ricas que daban de lo que les sobraba.",
       },
       {
         type: "p",
-        text: "Paul is careful in how he says thank you. In verse 11 he insists he is not speaking from lack, \"for I have learned in whatever state I am, to be content in it.\" In verse 17 he says he is not after the gift itself but \"the fruit that increases to your account.\" In verse 18 he describes their giving in the language of temple worship: \"a sweet-smelling fragrance, an acceptable and well-pleasing sacrifice to God.\" Only then does he turn to verse 19. The Philippians had met Paul's need; now Paul assures them that his God will meet theirs.",
+        text: "Pablo es cuidadoso en su manera de agradecer. En el versículo 11 insiste en que no habla por necesidad, «pues he aprendido a contentarme con lo que tengo». En el versículo 17 dice que no busca la dádiva en sí, sino «fruto que abunde en vuestra cuenta». En el versículo 18 describe su ofrenda con el lenguaje de la adoración en el templo: «olor de suavidad, sacrificio acepto, agradable a Dios». Solo entonces pasa al versículo 19. Los filipenses habían suplido la necesidad de Pablo; ahora Pablo les asegura que su Dios suplirá la de ellos.",
       },
       {
         type: "h2",
-        text: "Phrase by phrase",
+        text: "Frase por frase",
       },
       {
         type: "h3",
-        text: "\"My God\"",
+        text: "«Mi Dios»",
       },
       {
         type: "p",
-        text: "Paul speaks personally. This is the God he has known in prison and in freedom, in hunger and in plenty. He is not recommending a distant deity he has read about but the God who has carried him through everything described in this letter.",
+        text: "Pablo habla de manera personal. Este es el Dios que ha conocido en la prisión y en la libertad, en el hambre y en la abundancia. No recomienda a una deidad distante de la que ha leído, sino al Dios que lo ha sostenido en todo lo que describe esta carta.",
       },
       {
         type: "h3",
-        text: "\"Will supply every need of yours\"",
+        text: "«Suplirá todo lo que os falta»",
       },
       {
         type: "p",
-        text: "The word translated \"supply\" is the same word Paul used in verse 18 when he said, \"I am filled.\" There is a deliberate echo. The Philippians filled Paul's need; God will fill theirs. The promise covers every genuine need, material and spiritual. But Paul has just told us that he has known hunger and need himself, so \"need\" must be defined by God's wisdom rather than our wish list. Sometimes what we most need is not more money but contentment, endurance, or the fellowship of other believers.",
+        text: "La palabra traducida como «suplirá» es la misma que Pablo usó en el versículo 18 cuando dijo: «estoy lleno». Hay un eco deliberado. Los filipenses llenaron la necesidad de Pablo; Dios llenará la de ellos. La promesa abarca toda necesidad genuina, material y espiritual. Pero Pablo acaba de decirnos que él mismo ha conocido el hambre y la necesidad, así que «lo que os falta» debe definirse por la sabiduría de Dios y no por nuestra lista de deseos. A veces lo que más necesitamos no es más dinero, sino contentamiento, perseverancia o la comunión de otros creyentes.",
       },
       {
         type: "h3",
-        text: "\"According to his riches in glory\"",
+        text: "«Conforme a sus riquezas en gloria»",
       },
       {
         type: "p",
-        text: "A wealthy person can give a small amount out of great riches. Paul says God gives according to his riches, in a way that matches the scale of his own resources. Those riches are \"in glory,\" which points to God's own splendor and to the inheritance awaiting believers. No circumstance can exhaust them.",
+        text: "Una persona rica puede dar una cantidad pequeña de sus grandes riquezas. Pablo dice que Dios da conforme a sus riquezas, de una manera que corresponde a la escala de sus propios recursos. Esas riquezas están «en gloria», lo cual apunta al esplendor de Dios mismo y a la herencia que espera a los creyentes. Ninguna circunstancia puede agotarlas.",
       },
       {
         type: "h3",
-        text: "\"In Christ Jesus\"",
+        text: "«En Cristo Jesús»",
       },
       {
         type: "p",
-        text: "Everything God gives his people flows through union with Christ. 2 Corinthians 8:9 describes the heart of it: \"though he was rich, yet for your sakes he became poor, that you through his poverty might become rich.\" The deepest supply is forgiveness, adoption, the Spirit, and eternal life. Provision of daily bread is real, but it comes as part of this larger gift. Verse 20 rightly ends the thought in praise: \"Now to our God and Father be the glory forever and ever! Amen.\"",
+        text: "Todo lo que Dios da a su pueblo fluye por medio de la unión con Cristo. 2 Corintios 8:9 describe el corazón de esto: «que por amor de vosotros se hizo pobre, siendo rico; para que vosotros con su pobreza fueseis enriquecidos». La provisión más profunda es el perdón, la adopción, el Espíritu y la vida eterna. La provisión del pan de cada día es real, pero llega como parte de ese regalo mayor. El versículo 20 cierra con razón el pensamiento en alabanza: «Al Dios pues y Padre nuestro sea gloria por los siglos de los siglos. Amén».",
       },
       {
         type: "h2",
-        text: "Why this is not a prosperity-gospel verse",
+        text: "Por qué no es un versículo del evangelio de la prosperidad",
       },
       {
         type: "p",
-        text: "Prosperity teaching claims that God wants every believer to be financially rich and that faith or giving functions as a lever to secure wealth. Philippians 4 does not support that. Paul writes from prison, has known hunger, and has learned the secret of contentment. The promise is given to people who gave sacrificially, but it is not framed as a return on investment. Paul's language is worship, not transaction: their gift was a sacrifice pleasing to God, and God, as their Father, cares for his children.",
+        text: "La teología de la prosperidad afirma que Dios quiere que todo creyente sea rico y que la fe o las ofrendas funcionan como una palanca para asegurar la riqueza. Filipenses 4 no respalda eso. Pablo escribe desde la prisión, ha conocido el hambre y ha aprendido el secreto del contentamiento. La promesa se da a personas que ofrendaron con sacrificio, pero no se presenta como un rendimiento sobre una inversión. El lenguaje de Pablo es de adoración, no de transacción: su ofrenda fue un sacrificio agradable a Dios, y Dios, como su Padre, cuida de sus hijos.",
       },
       {
         type: "p",
-        text: "Jesus says something similar in Matthew 6:33: seek first God's Kingdom and his righteousness, \"and all these things will be given to you as well.\" The things in view there are food and clothing, the basics his Father knows we need. 1 Timothy 6 adds that \"godliness with contentment is great gain\" and that with food and clothing \"we will be content with that.\" The Bible's vision is trust and enough, not luxury on demand.",
+        text: "Jesús dice algo parecido en Mateo 6:33: «Mas buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas». Las cosas de las que habla allí son la comida y el vestido, lo básico que su Padre sabe que necesitamos. 1 Timoteo 6 añade que «grande granjería es la piedad con contentamiento» y que «teniendo sustento y con qué cubrirnos, seamos contentos con esto». La visión de la Biblia es confianza y suficiencia, no lujo a la carta.",
       },
       {
         type: "h2",
-        text: "Common misreadings to avoid",
+        text: "Malas interpretaciones comunes que debes evitar",
       },
       {
         type: "ul",
         items: [
-          "Treating \"every need\" as every desire; God defines our needs with wisdom and love.",
-          "Using the verse to promise wealth in exchange for giving; Paul describes a gift of worship, not a financial transaction.",
-          "Ignoring verses 11–13; contentment in lack and in plenty is the backdrop of the promise.",
-          "Reading it as an excuse for passivity; the Philippians' own generosity was one of the ways God met Paul's needs.",
+          "Tratar «todo lo que os falta» como todo lo que deseamos; Dios define nuestras necesidades con sabiduría y amor.",
+          "Usar el versículo para prometer riquezas a cambio de ofrendar; Pablo describe una ofrenda de adoración, no una transacción financiera.",
+          "Ignorar los versículos 11–13; el contentamiento en la escasez y en la abundancia es el telón de fondo de la promesa.",
+          "Leerlo como excusa para la pasividad; la propia generosidad de los filipenses fue una de las maneras en que Dios suplió las necesidades de Pablo.",
         ],
       },
       {
         type: "p",
-        text: "That last point deserves emphasis. God often supplies needs through his people. The church in Philippi was the answer to Paul's prayers before verse 19 was ever written. If you have more than you need, you may be part of God's provision for someone else.",
+        text: "Este último punto merece énfasis. Dios a menudo suple las necesidades por medio de su pueblo. La iglesia de Filipos fue la respuesta a las oraciones de Pablo antes de que se escribiera el versículo 19. Si tienes más de lo que necesitas, quizá seas parte de la provisión de Dios para otra persona.",
       },
       {
         type: "h2",
-        text: "Related verses on God's provision",
+        text: "Versículos relacionados sobre la provisión de Dios",
       },
       {
         type: "ul",
         items: [
-          "Psalm 23:1 — \"Yahweh is my shepherd: I shall lack nothing.\"",
-          "Matthew 6:33 — seek first the Kingdom, and daily needs will be given as well.",
-          "2 Corinthians 9:8 — God is able to make all grace abound so that you may abound to every good work.",
-          "1 Timothy 6:6–8 — godliness with contentment is great gain.",
+          "Salmo 23:1 — «Jehová es mi pastor; nada me faltará».",
+          "Mateo 6:33 — busca primeramente el reino, y las necesidades diarias te serán añadidas.",
+          "2 Corintios 9:8 — Dios es poderoso para hacer que abunde en vosotros toda gracia, a fin de que abundéis para toda buena obra.",
+          "1 Timoteo 6:6–8 — grande granjería es la piedad con contentamiento.",
         ],
       },
       {
         type: "p",
-        text: "The verses just before this one are among the most quoted in the Bible; see our guides to [Philippians 4:6–7](/bible/philippians-4-6-7-meaning) and [Philippians 4:13](/bible-study/philippians-4-13-meaning). For biblical teaching on giving, read [what the Bible says about tithing](/christian-living/what-does-the-bible-say-about-tithing).",
+        text: "Los versículos inmediatamente anteriores a este están entre los más citados de la Biblia; consulta nuestras guías de [Filipenses 4:6–7](/biblia/filipenses-4-6-7-significado) y [Filipenses 4:13](/estudio-biblico/filipenses-4-13-significado). Para la enseñanza bíblica sobre las ofrendas, lee [qué dice la Biblia sobre el diezmo](/vida-cristiana/que-dice-la-biblia-sobre-el-diezmo).",
       },
       {
         type: "h2",
-        text: "Trusting God with your needs today",
+        text: "Confiar hoy a Dios tus necesidades",
       },
       {
         type: "p",
-        text: "If you are facing real financial pressure, Philippians 4:19 invites you to bring that need to your Father with confidence. Tell him specifically what you lack. Ask also for the contentment Paul learned, so that your peace does not rise and fall with your bank balance. Take wise practical steps, and do not be ashamed to let your church family know when you are struggling; God frequently answers through his people. Our [prayer for finances](/prayers/prayer-for-finances) can help you put this into words.",
+        text: "Si enfrentas una presión económica real, Filipenses 4:19 te invita a llevar esa necesidad a tu Padre con confianza. Dile específicamente lo que te falta. Pide también el contentamiento que Pablo aprendió, para que tu paz no suba y baje con el saldo de tu cuenta. Da pasos prácticos y sabios, y no te avergüences de hacerle saber a tu familia de la iglesia cuando estés pasando dificultades; Dios con frecuencia responde por medio de su pueblo. Nuestra [oración por las finanzas](/oraciones/oracion-por-las-finanzas) puede ayudarte a ponerlo en palabras.",
       },
       {
         type: "p",
-        text: "If you are in a season of plenty, read [Philippians 4](/bible/philippians/4) as a call to the kind of generosity the Philippians showed. Their gift became a fragrant offering to God and a means of his care for a prisoner in chains. That is a far greater return than any prosperity formula can promise.",
+        text: "Si estás en una temporada de abundancia, lee [Filipenses 4](/biblia/filipenses/4) como un llamado a la clase de generosidad que mostraron los filipenses. Su ofrenda se convirtió en olor de suavidad para Dios y en un medio de su cuidado para un prisionero encadenado. Ese es un rendimiento mucho mayor que el que cualquier fórmula de prosperidad puede prometer.",
       },
       {
         type: "h2",
-        text: "A short prayer from Philippians 4:19",
+        text: "Una oración breve basada en Filipenses 4:19",
       },
       {
         type: "p",
-        text: "Father, you know what I need better than I do. Thank you that your riches in Christ are greater than any lack I face. Supply what is truly needed in my life, teach me contentment in plenty and in want, and make me generous so that I can be part of your care for others. To you be the glory forever and ever. Amen.",
+        text: "Padre, tú sabes lo que necesito mejor que yo. Gracias porque tus riquezas en Cristo son mayores que cualquier carencia que enfrente. Suple lo que de verdad hace falta en mi vida, enséñame a contentarme en la abundancia y en la necesidad, y hazme generoso para que pueda ser parte de tu cuidado por otros. A ti sea la gloria por los siglos de los siglos. Amén.",
       },
     ],
   },

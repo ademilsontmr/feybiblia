@@ -1,179 +1,179 @@
 import type { ContentBlock } from "../../articleTypes";
 
 export const ARTICLE_DEPTH_MICRO2: Record<string, ContentBlock[]> = {
-  "prayer-for-family-unity": [
-    { type: "h2", text: "Blended family liturgy" },
+  "oracion-por-la-unidad-familiar": [
+    { type: "h2", text: "Liturgia para familias ensambladas" },
     {
       type: "p",
-      text: "Stepparents lead prayer without demanding instant titles; biological parents affirm loyalty to Christ over turf wars. Protestant families rebuild slowly with repeated meals and predictable Scripture at table.",
+      text: "Los padrastros y madrastras guían la oración sin exigir títulos inmediatos; los padres biológicos afirman la lealtad a Cristo por encima de las disputas de territorio. Las familias protestantes se reconstruyen poco a poco con comidas repetidas y Escritura predecible en la mesa.",
     },
   ],
-  "prayer-of-gratitude-and-thanksgiving": [
-    { type: "h2", text: "Post-crisis thanks" },
+  "oracion-de-gratitud-y-accion-de-gracias": [
+    { type: "h2", text: "Gratitud después de la crisis" },
     {
       type: "p",
-      text: "After ER visits, families often forget thanks; schedule deliberate thanks week once vitals stabilize. Nurses become answered prayers worth naming aloud Sunday.",
+      text: "Después de una visita a urgencias, las familias suelen olvidar dar gracias; programa una semana deliberada de gratitud cuando los signos vitales se estabilicen. Las enfermeras se convierten en oraciones contestadas que vale la pena nombrar en voz alta el domingo.",
     },
   ],
-  "prayers-to-strengthen-faith": [
-    { type: "h2", text: "Retirement transition" },
+  "oraciones-para-fortalecer-la-fe": [
+    { type: "h2", text: "La transición a la jubilación" },
     {
       type: "p",
-      text: "Identity loss when career ends shakes faith; retirees join mentoring roles to receive purpose from King, not paycheck.",
+      text: "La pérdida de identidad cuando termina una carrera sacude la fe; los jubilados que asumen roles de mentoría reciben su propósito del Rey, no de un sueldo.",
     },
   ],
-  "prayer-for-anxiety-and-peace": [
-    { type: "h2", text: "News fast with elders" },
+  "oracion-para-la-ansiedad-y-la-paz": [
+    { type: "h2", text: "Ayuno de noticias con los ancianos" },
     {
       type: "p",
-      text: "Covenant group skips headlines one week, replaces with Psalms and intercession for persecuted churches; anxiety metrics often drop when outrage diet stops.",
+      text: "Un grupo de pacto deja los titulares por una semana y los reemplaza con Salmos e intercesión por las iglesias perseguidas; la ansiedad suele bajar cuando se detiene la dieta de indignación.",
     },
   ],
-  "morning-prayer-to-start-the-day": [
-    { type: "h2", text: "Homeschool opening" },
+  "oracion-de-la-manana-para-empezar-el-dia": [
+    { type: "h2", text: "Apertura en la escuela en casa" },
     {
       type: "p",
-      text: "Bell rings at eight; Creed then lesson. Children learn Protestant day belongs to God before math worksheets consume attention.",
+      text: "La campana suena a las ocho; primero el Credo y luego la lección. Los niños aprenden que el día pertenece a Dios antes de que las hojas de matemáticas consuman su atención.",
     },
   ],
-  "daily-reflection-messages-scripture": [
-    { type: "h2", text: "Lenten journal fast" },
+  "reflexiones-diarias-de-la-biblia": [
+    { type: "h2", text: "Diario de Cuaresma" },
     {
       type: "p",
-      text: "Some Protestants adopt forty-day reflection discipline without Roman sacramental obligations—writing suffices when ashes do not fit tradition.",
+      text: "Algunos protestantes adoptan una disciplina de reflexión de cuarenta días sin obligaciones sacramentales romanas: escribir basta cuando la ceniza no encaja con su tradición.",
     },
   ],
-  "weekly-biblical-messages-for-life": [
-    { type: "h2", text: "Summer outdoor weeks" },
+  "mensajes-biblicos-semanales-para-la-vida": [
+    { type: "h2", text: "Semanas al aire libre en verano" },
     {
       type: "p",
-      text: "Meet in park with portable Bibles; creation backdrop awakens praise weekly themes on stewardship or rest.",
+      text: "Reúnanse en un parque con Biblias portátiles; el paisaje de la creación despierta la alabanza en los temas semanales sobre mayordomía o descanso.",
     },
   ],
-  "90-day-new-testament-devotional": [
-    { type: "h2", text: "Partner accountability" },
+  "devocional-nuevo-testamento-90-dias": [
+    { type: "h2", text: "Compañero de rendición de cuentas" },
     {
       type: "p",
-      text: "Text partner nightly checkmark; silence three days triggers pastoral call, not shame storm.",
+      text: "Envía cada noche un visto a tu compañero; tres días de silencio activan una llamada pastoral, no una tormenta de vergüenza.",
     },
   ],
-  "daily-bible-verse-habit": [
-    { type: "h2", text: "Church foyer screens" },
+  "habito-de-versiculo-diario": [
+    { type: "h2", text: "Pantallas en el vestíbulo de la iglesia" },
     {
       type: "p",
-      text: "Rotate verse on monitor edited weekly by intern; visitors see living Word culture entering building.",
+      text: "Rota un versículo en el monitor, actualizado cada semana por un voluntario; los visitantes perciben una cultura viva de la Palabra al entrar al templo.",
     },
   ],
-  "one-year-bible-reading-plan": [
-    { type: "h2", text: "Men's breakfast cohort" },
+  "plan-de-lectura-biblica-en-un-ano": [
+    { type: "h2", text: "Desayuno de hombres" },
     {
       type: "p",
-      text: "Saturday bacon, chapter discussion, no sports-only talk; masculine discipleship returns when bacon shares space with Romans.",
+      text: "Sábado, desayuno, conversación sobre el capítulo y no solo de deportes; el discipulado de hombres revive cuando el café comparte la mesa con Romanos.",
     },
   ],
-  "evening-devotional-reflection": [
-    { type: "h2", text: "Compline playlist" },
+  "devocional-de-la-noche": [
+    { type: "h2", text: "Lista de himnos para la noche" },
     {
       type: "p",
-      text: "Quiet hymn recordings cue reflection for widows living alone; Protestant piety can borrow beauty without importing Mariology.",
+      text: "Grabaciones de himnos tranquilos invitan a la reflexión a las viudas que viven solas; la piedad protestante puede tomar prestada la belleza sin importar la mariología.",
     },
   ],
-  "how-to-study-bible-by-book": [
-    { type: "h2", text: "Preach what you studied" },
+  "como-estudiar-la-biblia-por-libros": [
+    { type: "h2", text: "Enseña lo que estudiaste" },
     {
       type: "p",
-      text: "Lay teachers present twenty-minute book overview in evening service; congregation appetite for depth grows when members teach.",
+      text: "Maestros laicos presentan un panorama de veinte minutos de un libro en el culto vespertino; el apetito de la congregación por la profundidad crece cuando los miembros enseñan.",
     },
   ],
-  "chapter-by-chapter-bible-study-method": [
-    { type: "h2", text: "Audio rewind discipline" },
+  "metodo-de-estudio-biblico-capitulo-por-capitulo": [
+    { type: "h2", text: "La disciplina de volver a escuchar" },
     {
       type: "p",
-      text: "Replay confusing chapter audio twice before consulting commentary; ears learn patience eyes forget.",
+      text: "Escucha dos veces el audio de un capítulo confuso antes de consultar un comentario; los oídos aprenden la paciencia que los ojos olvidan.",
     },
   ],
-  "major-bible-characters-study-guide": [
-    { type: "h2", text: "Drama readings" },
+  "guia-de-personajes-biblicos": [
+    { type: "h2", text: "Lecturas dramatizadas" },
     {
       type: "p",
-      text: "Youth assign parts in Ruth or Job scenes; embodied Scripture cements dialogue better than silent reading alone.",
+      text: "Los jóvenes reparten papeles en escenas de Rut o de Job; la Escritura representada fija el diálogo mejor que la lectura silenciosa por sí sola.",
     },
   ],
-  "how-to-study-a-bible-passage": [
-    { type: "h2", text: "Hebrew Greek teaser" },
+  "como-estudiar-un-pasaje-biblico": [
+    { type: "h2", text: "Una probadita de hebreo y griego" },
     {
       type: "p",
-      text: "Learn one original language word per passage study; even strongs number literacy reduces fear of biblical languages over time.",
+      text: "Aprende una palabra del idioma original en cada estudio de pasaje; incluso saber usar los números de Strong reduce con el tiempo el temor a los idiomas bíblicos.",
     },
   ],
-  "topical-bible-study-themes": [
-    { type: "h2", text: "Neighborhood outreach link" },
+  "estudio-biblico-por-temas": [
+    { type: "h2", text: "Conexión con el alcance en el barrio" },
     {
       type: "p",
-      text: "Mercy theme week ends serving soup kitchen; topical study without deeds is dead, James warned plainly.",
+      text: "La semana del tema de la misericordia termina sirviendo en un comedor comunitario; el estudio temático sin obras está muerto, como advirtió Santiago con claridad.",
     },
   ],
-  "book-of-john-study-guide": [
-    { type: "h2", text: "Light and darkness motif" },
+  "estudio-del-evangelio-de-juan": [
+    { type: "h2", text: "El motivo de la luz y las tinieblas" },
     {
       type: "p",
-      text: "Chart every light reference through gospel; motif preaching trains eyes to catch Johannine patterns elsewhere.",
+      text: "Haz una tabla con cada referencia a la luz en todo el evangelio; predicar los motivos entrena los ojos para reconocer los patrones de Juan en otros pasajes.",
     },
   ],
-  "what-is-sola-scriptura": [
-    { type: "h2", text: "Confession paragraph recitation" },
+  "que-es-sola-scriptura": [
+    { type: "h2", text: "Recitar un párrafo de la confesión" },
     {
       type: "p",
-      text: "Monthly recite Belgic or Baptist article one on Scripture in service; memorized confession teaches faster than annual lecture.",
+      text: "Cada mes, reciten en el culto el artículo primero sobre la Escritura de la Confesión Belga o de una confesión bautista; una confesión memorizada enseña más rápido que una conferencia anual.",
     },
   ],
-  "fruit-of-the-spirit-study": [
-    { type: "h2", text: "Workplace fruit audit" },
+  "estudio-del-fruto-del-espiritu": [
+    { type: "h2", text: "Auditoría del fruto en el trabajo" },
     {
       type: "p",
-      text: "Managers ask whether meetings exhibit kindness or sarcasm; sanctification has KPIs in tone, not only private charity.",
+      text: "Los gerentes se preguntan si sus reuniones muestran bondad o sarcasmo; la santificación tiene indicadores en el tono, no solo en la caridad privada.",
     },
   ],
-  "core-protestant-doctrines": [
-    { type: "h2", text: "Comparative chart night" },
+  "doctrinas-protestantes-fundamentales": [
+    { type: "h2", text: "Noche de cuadros comparativos" },
     {
       type: "p",
-      text: "Side-by-side justification wording from Lutheran, Reformed, Baptist confessions shows unity with nuance, not myth of one-size language.",
+      text: "Comparar lado a lado la redacción sobre la justificación en las confesiones luterana, reformada y bautista muestra unidad con matices, no el mito de un lenguaje único para todos.",
     },
   ],
-  "key-reformation-leaders-beyond-luther": [
-    { type: "h2", text: "Martyrology remembrance" },
+  "lideres-de-la-reforma-ademas-de-lutero": [
+    { type: "h2", text: "Memoria de los mártires" },
     {
       type: "p",
-      text: "Read one martyr letter annually on Reformation Sunday; blood-stained faith contrasts influencer Christianity sharply.",
+      text: "Lee una carta de un mártir cada año en el Domingo de la Reforma; una fe marcada por la sangre contrasta fuertemente con el cristianismo de influencers.",
     },
   ],
-  "psalm-121-meaning": [
-    { type: "h2", text: "Refugee pilgrimage parallels" },
+  "salmo-121-significado": [
+    { type: "h2", text: "Paralelos con el peregrinaje de los refugiados" },
     {
       type: "p",
-      text: "Modern asylum seekers resonate with ascent psalms; churches sponsor families while preaching keeper theology materially.",
+      text: "Los solicitantes de asilo de hoy se identifican con los salmos graduales; las iglesias patrocinan familias mientras predican la teología del Dios que guarda, de manera concreta.",
     },
   ],
-  "bible-verses-about-gods-promises": [
-    { type: "h2", text: "Adoption promise night" },
+  "versiculos-biblicos-sobre-las-promesas-de-dios": [
+    { type: "h2", text: "Noche de las promesas de adopción" },
     {
       type: "p",
-      text: "Families formed by adoption read Romans 8 adoption promises yearly on gotcha day; theology dignifies narratives beyond civil paperwork.",
+      text: "Las familias formadas por adopción leen cada año, en el aniversario de la adopción, las promesas de Romanos 8; la teología dignifica su historia más allá de los trámites civiles.",
     },
   ],
-  "bible-verses-about-hope": [
-    { type: "h2", text: "Lay counseling caution" },
+  "versiculos-biblicos-sobre-la-esperanza": [
+    { type: "h2", text: "Precaución en la consejería laica" },
     {
       type: "p",
-      text: "Hope verses in counseling require training; volunteers refer clinical cases while still praying eschatological hope without minimizing disorder.",
+      text: "Usar versículos de esperanza en la consejería requiere capacitación; los voluntarios derivan los casos clínicos mientras siguen orando con esperanza escatológica, sin minimizar el trastorno.",
     },
   ],
-  "prayer-for-finances": [
-    { type: "h2", text: "Microbusiness missionaries" },
+  "oracion-por-las-finanzas": [
+    { type: "h2", text: "Misioneros con microempresas" },
     {
       type: "p",
-      text: "Pray entrepreneurs in unreached places; economic stability fuels long-term gospel presence better than flash crusades alone.",
+      text: "Ora por los emprendedores en lugares no alcanzados; la estabilidad económica sostiene una presencia del evangelio a largo plazo mejor que las campañas relámpago por sí solas.",
     },
   ],
 };

@@ -15,44 +15,44 @@ export default function BibleIndexPage() {
   const books = listBibleBooks();
   const oldTestament = books.filter((b) => b.testament === "old");
   const newTestament = books.filter((b) => b.testament === "new");
-  const guides = getArticlesByPillar("bible");
+  const guides = getArticlesByPillar("biblia");
 
   return (
     <>
       <PageSEO
-        title="Holy Bible Online — 66 Books (WEB) | Faith&Bible"
-        description={`Read the complete Protestant Bible online: ${books.length} books, chapter-by-chapter navigation, and ${BIBLE_TRANSLATION_LABEL} text for daily Scripture reading.`}
+        title="Santa Biblia en línea — 66 libros (RV1909) | Fe y Biblia"
+        description={`Lee la Biblia protestante completa en línea: ${books.length} libros, navegación capítulo por capítulo y el texto de la Reina-Valera 1909 (${BIBLE_TRANSLATION_LABEL}) para tu lectura bíblica diaria.`}
         path={SITE_ROUTES.bible}
         keywords={bibleIndexPageKeywords()}
       />
       <SiteShell mainClassName="mx-auto w-full max-w-6xl px-4 py-10 md:py-14">
         <div className="mb-12 rounded-2xl border border-border bg-gradient-to-br from-primary/5 via-accent/5 to-background p-8 text-center shadow-soft">
           <ScriptureEyebrow />
-          <h1 className="font-display text-3xl font-bold text-primary md:text-4xl">Holy Bible Collection</h1>
+          <h1 className="font-display text-3xl font-bold text-primary md:text-4xl">Santa Biblia completa</h1>
           <p className="mx-auto mt-4 max-w-3xl text-base leading-relaxed text-text-muted md:text-lg">
-            All {books.length} books of the Protestant canon with {totalBibleChapters()}+ chapters in the{" "}
-            <strong className="font-medium text-text">World English Bible ({BIBLE_TRANSLATION_LABEL})</strong>
-            —organized by testament for reading, lookup, and daily devotion.
+            Los {books.length} libros del canon protestante, con más de {totalBibleChapters()} capítulos en la{" "}
+            <strong className="font-medium text-text">Reina-Valera 1909 ({BIBLE_TRANSLATION_LABEL})</strong>
+            , organizados por testamento para la lectura, la consulta y el devocional diario.
           </p>
           <div className="mx-auto mt-8 grid max-w-md grid-cols-2 gap-4">
             <div className="rounded-xl border border-border bg-surface p-4">
               <p className="text-3xl font-bold text-primary">{books.length}</p>
-              <p className="text-sm text-text-muted">Books</p>
+              <p className="text-sm text-text-muted">Libros</p>
             </div>
             <div className="rounded-xl border border-border bg-surface p-4">
               <p className="text-3xl font-bold text-accent">{totalBibleChapters()}+</p>
-              <p className="text-sm text-text-muted">Chapters</p>
+              <p className="text-sm text-text-muted">Capítulos</p>
             </div>
           </div>
         </div>
 
-        <BookGrid title={`Old Testament (${oldTestament.length} books)`} books={oldTestament} />
-        <BookGrid title={`New Testament (${newTestament.length} books)`} books={newTestament} className="mt-12" />
+        <BookGrid title={`Antiguo Testamento (${oldTestament.length} libros)`} books={oldTestament} />
+        <BookGrid title={`Nuevo Testamento (${newTestament.length} libros)`} books={newTestament} className="mt-12" />
 
         {guides.length > 0 && (
           <section className="mt-14 rounded-2xl border border-border bg-surface p-8">
-            <h2 className="font-display text-2xl font-bold text-primary">Bible guides</h2>
-            <p className="mt-2 text-sm text-text-muted">Articles to help you read and apply Scripture.</p>
+            <h2 className="font-display text-2xl font-bold text-primary">Guías bíblicas</h2>
+            <p className="mt-2 text-sm text-text-muted">Artículos para ayudarte a leer y aplicar las Escrituras.</p>
             <ul className="mt-6 space-y-3">
               {guides.map((article) => (
                 <li key={article.slug}>
@@ -66,10 +66,10 @@ export default function BibleIndexPage() {
         )}
 
         <div className="mt-12 text-center">
-          <h2 className="font-display text-2xl font-bold text-primary">Start reading today</h2>
-          <p className="mt-2 text-text-muted">Choose a book or begin at the beginning of Scripture.</p>
+          <h2 className="font-display text-2xl font-bold text-primary">Comienza a leer hoy</h2>
+          <p className="mt-2 text-text-muted">Elige un libro o empieza por el principio de las Escrituras.</p>
           <Button asChild className="mt-6 rounded-full">
-            <Link to="/bible/genesis">Start with Genesis</Link>
+            <Link to="/biblia/genesis">Comienza con Génesis</Link>
           </Button>
         </div>
       </SiteShell>
@@ -81,7 +81,7 @@ function ScriptureEyebrow() {
   return (
     <p className="mb-3 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-accent">
       <BookOpen className="h-4 w-4" aria-hidden />
-      Scripture
+      Escrituras
     </p>
   );
 }
@@ -107,7 +107,7 @@ function BookGrid({
           >
             <h3 className="font-semibold text-text">{book.name}</h3>
             <p className="mt-1 text-sm text-text-muted">
-              {book.chapters} chapter{book.chapters === 1 ? "" : "s"}
+              {book.chapters} {book.chapters === 1 ? "capítulo" : "capítulos"}
             </p>
           </Link>
         ))}

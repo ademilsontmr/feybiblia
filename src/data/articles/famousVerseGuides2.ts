@@ -2,645 +2,645 @@ import type { ProtestantArticle } from "../articleTypes";
 
 /**
  * Single-verse explainers, second batch
- * (Proverbs 3:5–6, Joshua 1:9, Romans 8:28, Isaiah 40:31).
- * Scripture quotations: World English Bible (public domain).
+ * (Proverbios 3:5–6, Josué 1:9, Romanos 8:28, Isaías 40:31).
+ * Scripture quotations: Reina-Valera 1909 (public domain).
  */
 
 const WEB_SOURCE = {
-  label: "World English Bible (public domain) — eBible.org",
-  url: "https://ebible.org/web/",
+  label: "Reina-Valera 1909 (dominio público) — Bible Gateway",
+  url: "https://www.biblegateway.com/versions/Reina-Valera-1909-RVR1909-Biblia/",
 };
 
 export const famousVerseArticles2: ProtestantArticle[] = [
   {
-    pillar: "bible",
-    slug: "proverbs-3-5-6-meaning",
-    title: "Proverbs 3:5–6 Meaning: Trust With All Your Heart",
+    pillar: "biblia",
+    slug: "proverbios-3-5-6-significado",
+    title: "Proverbios 3:5–6 significado: fíate de Jehová de todo corazón",
     description:
-      "Proverbs 3:5–6 explained: a father's counsel, what wholehearted trust is, why leaning on your own understanding fails, and how God makes paths straight.",
+      "Proverbios 3:5–6 explicado: el consejo de un padre, qué es confiar de todo corazón, por qué apoyarte en tu propia prudencia falla y cómo Dios endereza tus veredas.",
     keywords:
-      "proverbs 3:5-6 meaning, trust in the lord with all your heart, lean not on your own understanding, he will make your paths straight, proverbs 3 5 6 explained",
+      "proverbios 3:5-6 significado, fíate de jehová de todo tu corazón, no estribes en tu prudencia, él enderezará tus veredas, proverbios 3 5 6 explicación",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New verse guide on wholehearted trust and God's guidance in Proverbs 3.",
+    updateNote: "Nueva guía del versículo sobre la confianza de todo corazón y la dirección de Dios en Proverbios 3.",
     readMinutes: 8,
     faq: [
       {
-        q: "What does Proverbs 3:5–6 say?",
-        a: "In the World English Bible: \"Trust in Yahweh with all your heart, and don't lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.\"",
+        q: "¿Qué dice Proverbios 3:5–6?",
+        a: "En la Reina-Valera 1909: «Fíate de Jehová de todo tu corazón, y no estribes en tu prudencia. Reconócelo en todos tus caminos, y él enderezará tus veredas».",
       },
       {
-        q: "Does \"don't lean on your own understanding\" mean I should stop thinking?",
-        a: "No. Proverbs praises careful thought, planning, and learning. The warning is against resting your full weight on your own judgment as if it were the final authority instead of God.",
+        q: "¿«No estribes en tu prudencia» significa que debo dejar de pensar?",
+        a: "No. Proverbios alaba el pensamiento cuidadoso, la planificación y el aprendizaje. La advertencia es contra apoyar todo tu peso en tu propio juicio como si fuera la autoridad final en lugar de Dios.",
       },
       {
-        q: "What does it mean to acknowledge God in all your ways?",
-        a: "The Hebrew verb is the ordinary word for knowing. It means keeping God in view and relating to him personally in every part of life, not only at church or in a crisis.",
+        q: "¿Qué significa reconocer a Dios en todos tus caminos?",
+        a: "El verbo hebreo es la palabra común para «conocer». Significa mantener a Dios a la vista y relacionarte con él personalmente en cada área de la vida, no solo en la iglesia o en una crisis.",
       },
       {
-        q: "Does \"he will make your paths straight\" promise an easy life?",
-        a: "It promises direction, not the absence of difficulty. A straight path is a road that leads where it should and is cleared of what would make you stumble, even if it climbs.",
+        q: "¿«Él enderezará tus veredas» promete una vida fácil?",
+        a: "Promete dirección, no ausencia de dificultades. Una vereda derecha es un camino que lleva a donde debe y está libre de lo que te haría tropezar, aunque sea cuesta arriba.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — Proverbs 3 (World English Bible)",
-        url: "https://www.biblegateway.com/passage/?search=Proverbs+3&version=WEB",
+        label: "Bible Gateway — Proverbios 3 (Reina-Valera 1909)",
+        url: "https://www.biblegateway.com/passage/?search=Proverbios+3&version=RVA",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Proverbs 3:5–6 is one of the most quoted passages in the Old Testament. It is printed on graduation cards, stitched into wall hangings, and recited before job interviews and surgeries. People reach for it when a decision feels too large for them, and that instinct is right. But these two lines are more than a comforting motto for big moments. They describe a whole way of living in which God, rather than our own cleverness, carries the weight of our lives.",
+        text: "Proverbios 3:5–6 es uno de los pasajes más citados del Antiguo Testamento. Aparece en tarjetas de graduación, en cuadros bordados y se recita antes de entrevistas de trabajo y cirugías. La gente acude a él cuando una decisión le queda demasiado grande, y ese instinto es correcto. Pero estas dos líneas son más que un lema reconfortante para los grandes momentos. Describen toda una manera de vivir en la que Dios, y no nuestra propia astucia, carga con el peso de nuestra vida.",
       },
       {
         type: "p",
-        text: "In the World English Bible the passage reads: \"Trust in Yahweh with all your heart, and don't lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.\"",
+        text: "En la Reina-Valera 1909 el pasaje dice: «Fíate de Jehová de todo tu corazón, y no estribes en tu prudencia. Reconócelo en todos tus caminos, y él enderezará tus veredas».",
       },
       {
         type: "h2",
-        text: "The setting: a father teaching his son",
+        text: "El contexto: un padre que instruye a su hijo",
       },
       {
         type: "p",
-        text: "The book of Proverbs is linked to Solomon (Proverbs 1:1), and its first nine chapters are framed as a parent's instruction to a young man about to step into adult life. Chapter 3 opens with the words \"My son, don't forget my teaching.\" The tone is warm and urgent at the same time. The father knows his son will soon face choices about money, friendships, work, and desire, and he wants him to have a foundation that will hold when advice from the street sounds more attractive than advice from home.",
+        text: "El libro de Proverbios está vinculado con Salomón (Proverbios 1:1), y sus primeros nueve capítulos se presentan como la instrucción de un padre a un joven a punto de entrar en la vida adulta. El capítulo 3 comienza con las palabras «Hijo mío, no te olvides de mi ley». El tono es cálido y urgente a la vez. El padre sabe que su hijo pronto enfrentará decisiones sobre dinero, amistades, trabajo y deseos, y quiere que tenga un fundamento que resista cuando los consejos de la calle suenen más atractivos que los de casa.",
       },
       {
         type: "p",
-        text: "Verses 5–6 sit inside a short series of commands, each followed by a result. Keep kindness and truth close (3:3–4). Trust Yahweh and acknowledge him (3:5–6). Do not be wise in your own eyes, but fear Yahweh (3:7–8). Honor him with your wealth (3:9–10). Do not despise his discipline (3:11–12). Read together, they show that trust is not a private feeling detached from behavior. It shapes humility, generosity, and how we respond when God corrects us.",
+        text: "Los versículos 5–6 forman parte de una breve serie de mandatos, cada uno seguido de un resultado. Guarda la misericordia y la verdad (3:3–4). Fíate de Jehová y reconócelo (3:5–6). No seas sabio en tu opinión, sino teme a Jehová (3:7–8). Hónralo con tus bienes (3:9–10). No deseches su corrección (3:11–12). Leídos juntos, muestran que la confianza no es un sentimiento privado desconectado de la conducta. Moldea la humildad, la generosidad y la manera en que respondemos cuando Dios nos corrige.",
       },
       {
         type: "p",
-        text: "Notice too the divine name. Where many English Bibles print \"the LORD\" in small capitals, the World English Bible keeps \"Yahweh,\" the covenant name God revealed to Moses. The son is not being told to trust a vague higher power. He is called to rely on the specific God who rescued Israel and bound himself to his people by promise.",
+        text: "Observa también el nombre divino. Donde muchas Biblias imprimen «el SEÑOR» en versalitas, la Reina-Valera 1909 conserva «Jehová», una forma del nombre del pacto que Dios reveló a Moisés. Al hijo no se le pide confiar en un vago poder superior. Se le llama a apoyarse en el Dios concreto que rescató a Israel y se comprometió con su pueblo mediante una promesa.",
       },
       {
         type: "h2",
-        text: "Phrase by phrase",
+        text: "Frase por frase",
       },
       {
         type: "h3",
-        text: "\"Trust in Yahweh with all your heart\"",
+        text: "«Fíate de Jehová de todo tu corazón»",
       },
       {
         type: "p",
-        text: "The Hebrew verb for trust carries the idea of feeling secure because you are relying on something solid. In the Bible the heart is not only the seat of emotion. It is the control center of a person: thoughts, choices, loyalties, and desires. Trusting with \"all\" your heart rules out a divided arrangement where God gets the religious parts of life while we quietly keep the final say over career, romance, and money. Jeremiah 17:7 puts the same idea as a blessing: \"Blessed is the man who trusts in Yahweh, and whose confidence is in Yahweh.\"",
+        text: "El verbo hebreo para confiar transmite la idea de sentirse seguro porque uno se apoya en algo sólido. En la Biblia el corazón no es solo la sede de las emociones. Es el centro de control de la persona: pensamientos, decisiones, lealtades y deseos. Confiar de «todo» corazón descarta un arreglo dividido en el que Dios recibe las partes religiosas de la vida mientras nosotros, en silencio, nos quedamos con la última palabra sobre la carrera, el noviazgo y el dinero. Jeremías 17:7 expresa la misma idea como bendición: «Bendito el varón que se fía en Jehová, y cuya confianza es Jehová».",
       },
       {
         type: "h3",
-        text: "\"Don't lean on your own understanding\"",
+        text: "«No estribes en tu prudencia»",
       },
       {
         type: "p",
-        text: "To lean is to put your weight on something, like resting on a staff or a wall. The proverb does not say \"don't use your understanding.\" The rest of the book is full of calls to get wisdom, think ahead, and listen to counsel. The issue is what you rest on when the stakes are highest. Human insight is a good tool and a poor foundation. It is limited by what we can see, bent by what we want, and easily fooled by our own fears. Verse 7 sharpens the point: \"Don't be wise in your own eyes.\"",
+        text: "Estribar es apoyar tu peso en algo, como quien descansa sobre un bastón o una pared. El proverbio no dice «no uses tu entendimiento». El resto del libro está lleno de llamados a adquirir sabiduría, a prever y a escuchar consejo. El problema es en qué descansas cuando más está en juego. La perspicacia humana es una buena herramienta y un mal fundamento. Está limitada por lo que podemos ver, torcida por lo que deseamos y fácilmente engañada por nuestros propios miedos. El versículo 7 afila el punto: «No seas sabio en tu opinión».",
       },
       {
         type: "h3",
-        text: "\"In all your ways acknowledge him\"",
+        text: "«Reconócelo en todos tus caminos»",
       },
       {
         type: "p",
-        text: "\"Acknowledge\" translates the common Hebrew word for knowing. It is relational, not merely polite. Acknowledging God in all our ways means bringing him into the ordinary roads of life: the commute, the budget meeting, the conversation with a difficult relative. It includes prayer before decisions, but it is wider than that. It means living as someone who is always in God's presence and wants his will more than our own convenience.",
+        text: "«Reconocer» traduce la palabra hebrea común para «conocer». Es relacional, no una mera cortesía. Reconocer a Dios en todos nuestros caminos significa incluirlo en las rutas ordinarias de la vida: el trayecto al trabajo, la reunión de presupuesto, la conversación con un pariente difícil. Incluye orar antes de decidir, pero es más amplio que eso. Significa vivir como alguien que está siempre en la presencia de Dios y desea su voluntad más que su propia comodidad.",
       },
       {
         type: "h3",
-        text: "\"He will make your paths straight\"",
+        text: "«Él enderezará tus veredas»",
       },
       {
         type: "p",
-        text: "A straight path in Hebrew thought is level, clear, and headed in the right direction. The promise is that God himself will guide the life of the one who trusts him, removing obstacles and keeping that person on the road of righteousness. Proverbs 16:9 offers a companion line: \"A man's heart plans his course, but Yahweh directs his steps.\" We still plan and walk. God governs where the walking leads.",
+        text: "En el pensamiento hebreo, una vereda derecha es llana, despejada y va en la dirección correcta. La promesa es que Dios mismo guiará la vida de quien confía en él, quitando obstáculos y manteniéndolo en el camino de la justicia. Proverbios 16:9 ofrece una línea complementaria: «El corazón del hombre piensa su camino: mas Jehová endereza sus pasos». Nosotros seguimos planeando y caminando. Dios gobierna hacia dónde nos lleva el camino.",
       },
       {
         type: "h2",
-        text: "Common misreadings to avoid",
+        text: "Malas interpretaciones comunes que debes evitar",
       },
       {
         type: "ul",
         items: [
-          "Treating the verse as permission to skip research, counsel, or careful planning; Proverbs elsewhere commends all three.",
-          "Assuming a \"straight path\" means a quick or painless one; Joseph, David, and Paul all walked guided paths that included years of hardship.",
-          "Using it as a formula for getting a specific outcome, such as a certain job or spouse, instead of a call to surrender the outcome to God.",
-          "Reading \"your own understanding\" as an attack on education; the target is pride and self-reliance, not learning.",
+          "Tomar el versículo como permiso para saltarte la investigación, el consejo o la planificación cuidadosa; en otras partes Proverbios recomienda las tres cosas.",
+          "Suponer que una «vereda derecha» es rápida o sin dolor; José, David y Pablo anduvieron caminos guiados por Dios que incluyeron años de dificultades.",
+          "Usarlo como fórmula para obtener un resultado concreto, como cierto trabajo o cierto cónyuge, en vez de un llamado a rendir el resultado a Dios.",
+          "Leer «tu prudencia» como un ataque a la educación; el blanco es el orgullo y la autosuficiencia, no el aprendizaje.",
         ],
       },
       {
         type: "h2",
-        text: "How Christians read Proverbs 3:5–6",
+        text: "Cómo leen los cristianos Proverbios 3:5–6",
       },
       {
         type: "p",
-        text: "The New Testament presents Jesus as the one in whom \"all the treasures of wisdom and knowledge are hidden\" (Colossians 2:3). Trusting Yahweh with all our heart now takes the shape of trusting Christ, who perfectly lived this proverb as he entrusted himself to the Father even on the way to the cross. James 1:5 adds a practical promise for anyone facing a confusing choice: \"But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him.\" God does not mock our uncertainty. He invites us to ask.",
+        text: "El Nuevo Testamento presenta a Jesús como aquel «en el cual están escondidos todos los tesoros de sabiduría y conocimiento» (Colosenses 2:3). Fiarnos de Jehová de todo corazón toma ahora la forma de confiar en Cristo, quien vivió perfectamente este proverbio al encomendarse al Padre incluso camino a la cruz. Santiago 1:5 añade una promesa práctica para quien enfrenta una decisión confusa: «Y si alguno de vosotros tiene falta de sabiduría, demándela a Dios, el cual da a todos abundantemente, y no zahiere; y le será dada». Dios no se burla de nuestra incertidumbre. Nos invita a pedir.",
       },
       {
         type: "h2",
-        text: "Related verses",
+        text: "Versículos relacionados",
       },
       {
         type: "ul",
         items: [
-          "Psalm 37:5 — commit your way to Yahweh, trust in him, and he will act.",
-          "Isaiah 26:3 — God keeps in perfect peace the mind that is steadfast because it trusts him.",
-          "Proverbs 16:3 — commit your works to Yahweh and your plans will be established.",
-          "Philippians 4:6–7 — prayer with thanksgiving guards the heart and mind in Christ Jesus.",
+          "Salmo 37:5 — encomienda a Jehová tu camino, espera en él, y él hará.",
+          "Isaías 26:3 — Dios guarda en completa paz al pensamiento que persevera, porque en él ha confiado.",
+          "Proverbios 16:3 — encomienda a Jehová tus obras y tus pensamientos serán afirmados.",
+          "Filipenses 4:6–7 — la oración con acción de gracias guarda el corazón y el entendimiento en Cristo Jesús.",
         ],
       },
       {
         type: "h2",
-        text: "Putting the verse into practice",
+        text: "Pon el versículo en práctica",
       },
       {
         type: "p",
-        text: "Wholehearted trust grows through small, repeated acts of dependence. Before a decision, name in prayer what you are tempted to rely on instead of God, whether it is your own track record, other people's approval, or a spreadsheet. Then gather information and counsel, choose as wisely as you can, and hold the result with open hands. Over time you will notice that the habit of acknowledging God in small things makes it far easier to trust him in large ones.",
+        text: "La confianza de todo corazón crece mediante pequeños actos repetidos de dependencia. Antes de una decisión, nombra en oración aquello en lo que te sientes tentado a apoyarte en lugar de Dios, ya sea tu historial, la aprobación de otros o una hoja de cálculo. Luego reúne información y consejo, elige con la mayor sabiduría posible y sostén el resultado con las manos abiertas. Con el tiempo notarás que el hábito de reconocer a Dios en las cosas pequeñas hace mucho más fácil confiar en él en las grandes.",
       },
       {
         type: "ul",
         items: [
-          "Read all of [Proverbs 3](/bible/proverbs/3) in one sitting to see how trust connects to humility, generosity, and discipline.",
-          "Write the two verses on a card and pray one phrase each morning for a week.",
-          "When anxious about the future, pair this passage with our [Bible verses about anxiety and worry](/bible/bible-verses-about-anxiety-and-worry).",
-          "For God's plans in a season of waiting, see the guide to [Jeremiah 29:11](/bible/jeremiah-29-11-meaning).",
+          "Lee todo [Proverbios 3](/biblia/proverbios/3) de una sola vez para ver cómo la confianza se conecta con la humildad, la generosidad y la disciplina.",
+          "Escribe los dos versículos en una tarjeta y ora una frase cada mañana durante una semana.",
+          "Cuando te angustie el futuro, acompaña este pasaje con nuestros [versículos de la Biblia para la ansiedad y la preocupación](/biblia/versiculos-biblicos-para-la-ansiedad).",
+          "Para los planes de Dios en una etapa de espera, consulta la guía de [Jeremías 29:11](/biblia/jeremias-29-11-significado).",
         ],
       },
       {
         type: "h2",
-        text: "A prayer from Proverbs 3:5–6",
+        text: "Una oración basada en Proverbios 3:5–6",
       },
       {
         type: "p",
-        text: "Father, I confess how often I put my full weight on my own thinking. Teach me to trust you with my whole heart, not just the parts I find easy to hand over. Help me to know you and honor you on every road I walk today. Where I cannot see the way, make my path straight, and give me the humility to follow where you lead. In the name of Jesus, amen.",
+        text: "Padre, confieso cuántas veces apoyo todo mi peso en mi propio razonamiento. Enséñame a confiar en ti con todo mi corazón, no solo con las partes que me resulta fácil entregarte. Ayúdame a conocerte y honrarte en cada camino que recorra hoy. Donde no puedo ver el rumbo, endereza mi vereda y dame la humildad de seguirte a donde me guíes. En el nombre de Jesús, amén.",
       },
     ],
   },
   {
-    pillar: "bible",
-    slug: "joshua-1-9-meaning",
-    title: "Joshua 1:9 Meaning: Be Strong and Courageous",
+    pillar: "biblia",
+    slug: "josue-1-9-significado",
+    title: "Josué 1:9 significado: esfuérzate y sé valiente",
     description:
-      "Joshua 1:9 explained: God's charge to Joshua at the Jordan, why the command repeats, how courage rests on God's presence, and what the verse means for Christians.",
+      "Josué 1:9 explicado: el encargo de Dios a Josué junto al Jordán, por qué se repite el mandato, cómo la valentía descansa en la presencia de Dios y qué significa para los cristianos.",
     keywords:
-      "joshua 1:9 meaning, be strong and courageous, joshua 1 9 explained, do not be afraid for the lord your god is with you, joshua 1:9 context",
+      "josué 1:9 significado, esfuérzate y sé valiente, josué 1 9 explicación, no temas ni desmayes porque jehová tu dios será contigo, josué 1:9 contexto",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New verse guide placing Joshua 1:9 in the story of Israel crossing the Jordan.",
+    updateNote: "Nueva guía del versículo que sitúa Josué 1:9 en la historia del cruce del Jordán por Israel.",
     readMinutes: 8,
     faq: [
       {
-        q: "What does Joshua 1:9 say?",
-        a: "In the World English Bible: \"Haven't I commanded you? Be strong and courageous. Don't be afraid. Don't be dismayed, for Yahweh your God is with you wherever you go.\"",
+        q: "¿Qué dice Josué 1:9?",
+        a: "En la Reina-Valera 1909: «Mira que te mando que te esfuerces y seas valiente: no temas ni desmayes, porque Jehová tu Dios será contigo en donde quiera que fueres».",
       },
       {
-        q: "Who was Joshua 1:9 spoken to?",
-        a: "God spoke it to Joshua, Moses' assistant and successor, right after Moses died and just before Israel crossed the Jordan River into Canaan.",
+        q: "¿A quién se le dijo Josué 1:9?",
+        a: "Dios se lo dijo a Josué, ayudante y sucesor de Moisés, justo después de la muerte de Moisés y poco antes de que Israel cruzara el río Jordán para entrar en Canaán.",
       },
       {
-        q: "Can Christians claim Joshua 1:9 for themselves?",
-        a: "The specific task of conquering Canaan belonged to Joshua, but the promise of God's presence is repeated to all believers. Hebrews 13:5 and Matthew 28:20 apply it to the church in Christ.",
+        q: "¿Pueden los cristianos aplicarse Josué 1:9?",
+        a: "La tarea concreta de conquistar Canaán le correspondía a Josué, pero la promesa de la presencia de Dios se repite a todos los creyentes. Hebreos 13:5 y Mateo 28:20 la aplican a la iglesia en Cristo.",
       },
       {
-        q: "Why does God repeat \"be strong and courageous\" so many times?",
-        a: "The phrase appears in Joshua 1:6, 7, and 9 and again from the people in 1:18. The repetition shows how heavy Joshua's task was and how firmly God intended to back it with his own presence.",
+        q: "¿Por qué Dios repite tantas veces «esfuérzate y sé valiente»?",
+        a: "La frase aparece en Josué 1:6, 7 y 9, y de nuevo en boca del pueblo en 1:18. La repetición muestra lo pesada que era la tarea de Josué y con cuánta firmeza Dios se proponía respaldarla con su propia presencia.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — Joshua 1 (World English Bible)",
-        url: "https://www.biblegateway.com/passage/?search=Joshua+1&version=WEB",
+        label: "Bible Gateway — Josué 1 (Reina-Valera 1909)",
+        url: "https://www.biblegateway.com/passage/?search=Josu%C3%A9+1&version=RVA",
       },
       {
-        label: "Bible Gateway — Deuteronomy 31 (World English Bible)",
-        url: "https://www.biblegateway.com/passage/?search=Deuteronomy+31&version=WEB",
+        label: "Bible Gateway — Deuteronomio 31 (Reina-Valera 1909)",
+        url: "https://www.biblegateway.com/passage/?search=Deuteronomio+31&version=RVA",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Joshua 1:9 is among the most popular Bible verses for anyone facing something new and frightening: a first deployment, a move across the country, a hospital stay, a new leadership role. Its words are short enough to memorize in a minute, and they land like a hand on the shoulder. Yet the verse is richer than a pep talk. It was spoken at a precise turning point in Israel's history, and its courage rests entirely on who God is rather than on how confident Joshua felt.",
+        text: "Josué 1:9 es uno de los versículos bíblicos más populares para quien enfrenta algo nuevo y aterrador: un primer despliegue militar, una mudanza a otro país, una hospitalización, un nuevo cargo de liderazgo. Sus palabras son lo bastante breves para memorizarlas en un minuto y llegan como una mano sobre el hombro. Sin embargo, el versículo es más rico que una arenga motivacional. Se pronunció en un momento decisivo de la historia de Israel, y su valentía descansa por completo en quién es Dios y no en cuán seguro se sentía Josué.",
       },
       {
         type: "p",
-        text: "In the World English Bible it reads: \"Haven't I commanded you? Be strong and courageous. Don't be afraid. Don't be dismayed, for Yahweh your God is with you wherever you go.\"",
+        text: "En la Reina-Valera 1909 dice: «Mira que te mando que te esfuerces y seas valiente: no temas ni desmayes, porque Jehová tu Dios será contigo en donde quiera que fueres».",
       },
       {
         type: "h2",
-        text: "The setting: Moses is dead, and the Jordan is ahead",
+        text: "El contexto: Moisés ha muerto y el Jordán está delante",
       },
       {
         type: "p",
-        text: "The book of Joshua opens with a blunt sentence from God: \"Moses my servant is dead.\" For forty years Moses had been the voice of God to Israel. He had confronted Pharaoh, received the law at Sinai, and interceded for the people when they rebelled. Now he was gone, and the nation stood on the east bank of the Jordan, looking toward a land full of fortified cities. Joshua had served as Moses' assistant and had been one of only two spies who urged Israel to trust God decades earlier (Numbers 14:6–9). Even so, stepping into Moses' place must have felt impossible.",
+        text: "El libro de Josué comienza con una frase contundente de Dios: «Mi siervo Moisés es muerto». Durante cuarenta años Moisés había sido la voz de Dios para Israel. Había confrontado a Faraón, recibido la ley en el Sinaí e intercedido por el pueblo cuando se rebelaba. Ahora ya no estaba, y la nación se encontraba en la orilla oriental del Jordán, mirando hacia una tierra llena de ciudades fortificadas. Josué había servido como ayudante de Moisés y había sido uno de los dos únicos espías que, décadas antes, animaron a Israel a confiar en Dios (Números 14:6–9). Aun así, ocupar el lugar de Moisés debió de parecerle imposible.",
       },
       {
         type: "p",
-        text: "God's speech in verses 2–9 gives Joshua three things: a task (cross the Jordan and lead the people into the land), a promise (\"As I was with Moses, so I will be with you. I will not fail you nor forsake you\"), and a charge to be strong and courageous. Verse 9 closes the speech and gathers everything into one final command.",
+        text: "El discurso de Dios en los versículos 2–9 le da a Josué tres cosas: una tarea (cruzar el Jordán y guiar al pueblo a la tierra), una promesa («como yo fui con Moisés, seré contigo; no te dejaré, ni te desampararé») y el encargo de esforzarse y ser valiente. El versículo 9 cierra el discurso y reúne todo en un mandato final.",
       },
       {
         type: "h2",
-        text: "Why the command is repeated",
+        text: "Por qué se repite el mandato",
       },
       {
         type: "p",
-        text: "\"Be strong and courageous\" appears three times in God's short address (1:6, 7, 9), and the people echo it back to Joshua in verse 18. It also links back to Deuteronomy 31, where Moses publicly charged Joshua with almost identical words: \"Be strong and courageous. Don't be afraid or scared of them; for Yahweh your God himself is who goes with you. He will not fail you nor forsake you\" (Deuteronomy 31:6). The repetition is not filler. It tells us Joshua needed to hear it again and again, which is a comfort to anyone who finds courage leaking out between Sunday and Monday.",
+        text: "«Esfuérzate y sé valiente» aparece tres veces en el breve discurso de Dios (1:6, 7, 9), y el pueblo se lo repite a Josué en el versículo 18. También remite a Deuteronomio 31, donde Moisés encargó públicamente a Josué con palabras casi idénticas: «Esforzaos y cobrad ánimo; no temáis, ni tengáis miedo de ellos: que Jehová tu Dios es el que va contigo: no te dejará ni te desamparará» (Deuteronomio 31:6). La repetición no es relleno. Nos dice que Josué necesitaba oírlo una y otra vez, lo cual consuela a cualquiera que siente que su valor se escapa entre el domingo y el lunes.",
       },
       {
         type: "p",
-        text: "Each repetition also adds something. In verse 6 courage is tied to God's promise of the land. In verses 7–8 it is tied to obeying and meditating on the book of the law. In verse 9 it is tied to God's presence. Courage in Joshua 1 is not raw bravery. It grows from promise, Scripture, and presence.",
+        text: "Cada repetición también añade algo. En el versículo 6 la valentía se vincula con la promesa de la tierra. En los versículos 7–8 se vincula con obedecer y meditar en el libro de la ley. En el versículo 9 se vincula con la presencia de Dios. La valentía en Josué 1 no es arrojo en bruto. Nace de la promesa, de la Escritura y de la presencia.",
       },
       {
         type: "h2",
-        text: "Phrase by phrase",
+        text: "Frase por frase",
       },
       {
         type: "h3",
-        text: "\"Haven't I commanded you?\"",
+        text: "«Mira que te mando»",
       },
       {
         type: "p",
-        text: "God begins with a question that reminds Joshua whose mission this is. Joshua did not volunteer to replace Moses. He was appointed. When we face an assignment we did not choose, it matters a great deal that the one who sent us is also the one who goes with us. Courage starts with remembering the voice behind the calling.",
+        text: "Dios comienza recordándole a Josué de quién es esta misión. Josué no se ofreció como voluntario para reemplazar a Moisés. Fue designado. Cuando enfrentamos una tarea que no elegimos, importa muchísimo que quien nos envía sea también quien va con nosotros. La valentía comienza al recordar la voz que está detrás del llamado.",
       },
       {
         type: "h3",
-        text: "\"Be strong and courageous\"",
+        text: "«Que te esfuerces y seas valiente»",
       },
       {
         type: "p",
-        text: "The two Hebrew verbs overlap: be firm, be resolute, stand your ground. Strikingly, this is a command, not just a wish. God does not wait for Joshua to feel brave before telling him to act bravely. Biblical courage is a choice to obey while fear is still present, made possible because the outcome rests on God.",
+        text: "Los dos verbos hebreos se superponen: sé firme, sé resuelto, mantente en pie. Lo llamativo es que se trata de un mandato, no solo de un deseo. Dios no espera a que Josué se sienta valiente para decirle que actúe con valentía. La valentía bíblica es la decisión de obedecer mientras el miedo sigue presente, posible porque el resultado descansa en Dios.",
       },
       {
         type: "h3",
-        text: "\"Don't be afraid. Don't be dismayed\"",
+        text: "«No temas ni desmayes»",
       },
       {
         type: "p",
-        text: "These two prohibitions name the inner enemies Joshua will face. Fear looks at the size of the obstacle; dismay is the shattered, discouraged feeling that follows when the obstacle seems unbeatable. God names both honestly. He does not pretend the Canaanite cities are small.",
+        text: "Estas dos prohibiciones nombran a los enemigos interiores que Josué enfrentará. El temor mira el tamaño del obstáculo; el desmayo es esa sensación de quebranto y desánimo que llega cuando el obstáculo parece invencible. Dios nombra ambos con honestidad. No finge que las ciudades cananeas sean pequeñas.",
       },
       {
         type: "h3",
-        text: "\"For Yahweh your God is with you wherever you go\"",
+        text: "«Porque Jehová tu Dios será contigo en donde quiera que fueres»",
       },
       {
         type: "p",
-        text: "This is the reason for everything that comes before. The word \"for\" turns the commands into a response to a promise. God's presence is not limited to the tabernacle or to Moses' generation. It goes \"wherever\" Joshua goes: into the riverbed of the Jordan, around Jericho, and into battles and failures alike, such as the defeat at Ai in chapter 7.",
+        text: "Esta es la razón de todo lo anterior. La palabra «porque» convierte los mandatos en una respuesta a una promesa. La presencia de Dios no se limita al tabernáculo ni a la generación de Moisés. Va «en donde quiera» que vaya Josué: al lecho del Jordán, alrededor de Jericó, y tanto a las batallas como a los fracasos, como la derrota en Hai en el capítulo 7.",
       },
       {
         type: "h2",
-        text: "Common misreadings to avoid",
+        text: "Malas interpretaciones comunes que debes evitar",
       },
       {
         type: "ul",
         items: [
-          "Turning the verse into a guarantee that any goal we set, from a sports title to a business deal, will succeed because we prayed about it.",
-          "Ignoring verses 7–8, which tie Joshua's success to careful obedience to God's word.",
-          "Hearing \"don't be afraid\" as a rebuke for having feelings; God speaks it precisely because Joshua's fear was real.",
-          "Treating courage as self-confidence; the verse grounds it in God's presence, not in personal strength.",
+          "Convertir el versículo en una garantía de que cualquier meta que nos propongamos, desde un campeonato deportivo hasta un negocio, tendrá éxito porque oramos por ella.",
+          "Ignorar los versículos 7–8, que vinculan el éxito de Josué con una obediencia cuidadosa a la palabra de Dios.",
+          "Oír «no temas» como un reproche por tener sentimientos; Dios lo dice precisamente porque el miedo de Josué era real.",
+          "Tratar la valentía como autoconfianza; el versículo la fundamenta en la presencia de Dios, no en la fuerza personal.",
         ],
       },
       {
         type: "h2",
-        text: "Joshua 1:9 in the light of Christ",
+        text: "Josué 1:9 a la luz de Cristo",
       },
       {
         type: "p",
-        text: "Joshua's name is the Hebrew form of the name Jesus, and Christians have long seen Joshua as a forerunner of a greater leader who brings God's people into their true rest (Hebrews 4:8–10). The promise \"I will not fail you nor forsake you\" is quoted directly to believers in Hebrews 13:5: \"I will in no way leave you, neither will I in any way forsake you.\" Jesus closes Matthew's Gospel with the same assurance as he sends his followers into the world: \"Behold, I am with you always, even to the end of the age\" (Matthew 28:20). Our mission differs from Joshua's, since the church advances by the gospel rather than by the sword, but the presence that steadied him is the same presence that goes with every believer.",
+        text: "El nombre de Josué es la forma hebrea del nombre Jesús, y los cristianos han visto desde hace mucho a Josué como precursor de un líder mayor que lleva al pueblo de Dios a su verdadero reposo (Hebreos 4:8–10). La promesa «no te dejaré, ni te desampararé» se cita directamente a los creyentes en Hebreos 13:5: «No te desampararé, ni te dejaré». Jesús cierra el Evangelio de Mateo con la misma seguridad al enviar a sus seguidores al mundo: «y he aquí, yo estoy con vosotros todos los días, hasta el fin del mundo» (Mateo 28:20). Nuestra misión es distinta de la de Josué, pues la iglesia avanza por el evangelio y no por la espada, pero la presencia que lo sostuvo a él es la misma que acompaña a cada creyente.",
       },
       {
         type: "h2",
-        text: "Practical ways to live Joshua 1:9",
+        text: "Maneras prácticas de vivir Josué 1:9",
       },
       {
         type: "ul",
         items: [
-          "Read the whole of [Joshua 1](/bible/joshua/1) aloud and underline every promise God makes before he gives a command.",
-          "Name the specific situation that makes you afraid, then pray verse 9 over it phrase by phrase.",
-          "Follow the pattern of verse 8 by spending time in Scripture daily, since courage is fed by God's word.",
-          "Collect other promises for hard moments in our list of [Bible verses about strength](/bible/bible-verses-about-strength).",
-          "Compare God's word to Joshua with his word to exiled Israel in [Isaiah 41:10](/bible/isaiah-41-10-meaning).",
+          "Lee en voz alta todo [Josué 1](/biblia/josue/1) y subraya cada promesa que Dios hace antes de dar un mandato.",
+          "Nombra la situación concreta que te da miedo y luego ora el versículo 9 sobre ella, frase por frase.",
+          "Sigue el patrón del versículo 8 dedicando tiempo diario a la Escritura, porque la valentía se alimenta de la palabra de Dios.",
+          "Reúne otras promesas para los momentos difíciles en nuestra lista de [versículos bíblicos sobre la fortaleza](/biblia/versiculos-biblicos-sobre-la-fortaleza).",
+          "Compara la palabra de Dios a Josué con su palabra al Israel exiliado en [Isaías 41:10](/biblia/isaias-41-10-significado).",
         ],
       },
       {
         type: "p",
-        text: "Courage rarely arrives all at once. For most believers it comes one obedient step at a time, the way Israel's priests had to step into the edge of the Jordan before the waters stopped (Joshua 3:13–16). God often reveals his presence most clearly after we move.",
+        text: "La valentía rara vez llega de una sola vez. Para la mayoría de los creyentes viene un paso obediente a la vez, como cuando los sacerdotes de Israel tuvieron que meter los pies en la orilla del Jordán antes de que las aguas se detuvieran (Josué 3:13–16). Muchas veces Dios revela su presencia con más claridad después de que nos movemos.",
       },
       {
         type: "h2",
-        text: "A prayer from Joshua 1:9",
+        text: "Una oración basada en Josué 1:9",
       },
       {
         type: "p",
-        text: "Lord God, you know the river in front of me and the fear inside me. Thank you that you have not sent me alone. Make me strong and courageous, not by trusting myself but by trusting your promise to be with me wherever I go. Keep your word in my mouth and in my heart, and help me take the next step you have set before me. Through Jesus, who never leaves me, amen.",
+        text: "Señor Dios, tú conoces el río que tengo delante y el miedo que llevo dentro. Gracias porque no me has enviado solo. Hazme fuerte y valiente, no confiando en mí mismo, sino en tu promesa de estar conmigo dondequiera que vaya. Guarda tu palabra en mi boca y en mi corazón, y ayúdame a dar el siguiente paso que has puesto delante de mí. Por Jesús, que nunca me deja, amén.",
       },
     ],
   },
   {
-    pillar: "bible",
-    slug: "romans-8-28-meaning",
-    title: "Romans 8:28 Meaning: All Things Work for Good",
+    pillar: "biblia",
+    slug: "romanos-8-28-significado",
+    title: "Romanos 8:28 significado: todas las cosas les ayudan a bien",
     description:
-      "Romans 8:28 explained: what \"all things\" and \"good\" mean, who the promise is for, how verses 29–39 define it, and how to hold it in real suffering.",
+      "Romanos 8:28 explicado: qué significan «todas las cosas» y «a bien», para quién es la promesa, cómo la definen los versículos 29–39 y cómo sostenerla en el sufrimiento real.",
     keywords:
-      "romans 8:28 meaning, all things work together for good, romans 8 28 explained, for those who love god called according to his purpose, romans 8:28 context",
+      "romanos 8:28 significado, todas las cosas les ayudan a bien, romanos 8 28 explicación, a los que a dios aman conforme al propósito son llamados, romanos 8:28 contexto",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New verse guide reading Romans 8:28 within Paul's argument about suffering and glory.",
+    updateNote: "Nueva guía del versículo que lee Romanos 8:28 dentro del argumento de Pablo sobre el sufrimiento y la gloria.",
     readMinutes: 9,
     faq: [
       {
-        q: "What does Romans 8:28 say?",
-        a: "In the World English Bible: \"We know that all things work together for good for those who love God, for those who are called according to his purpose.\"",
+        q: "¿Qué dice Romanos 8:28?",
+        a: "En la Reina-Valera 1909: «Y sabemos que a los que a Dios aman, todas las cosas les ayudan a bien, es a saber, a los que conforme al propósito son llamados».",
       },
       {
-        q: "Does Romans 8:28 mean everything that happens is good?",
-        a: "No. Paul does not call suffering, sin, or loss good. He says God works all things, including painful ones, together toward a good purpose for his people.",
+        q: "¿Romanos 8:28 significa que todo lo que sucede es bueno?",
+        a: "No. Pablo no llama bueno al sufrimiento, al pecado ni a la pérdida. Dice que Dios hace que todas las cosas, incluidas las dolorosas, obren juntas hacia un buen propósito para su pueblo.",
       },
       {
-        q: "What is the \"good\" in Romans 8:28?",
-        a: "Verse 29 defines it: being conformed to the image of God's Son. The good is ultimately Christlikeness and final glory, not necessarily comfort or success in this life.",
+        q: "¿Cuál es el «bien» de Romanos 8:28?",
+        a: "El versículo 29 lo define: ser hechos conformes a la imagen del Hijo de Dios. El bien es, en última instancia, la semejanza a Cristo y la gloria final, no necesariamente la comodidad o el éxito en esta vida.",
       },
       {
-        q: "Is Romans 8:28 a promise for everyone?",
-        a: "The verse names its recipients: those who love God and are called according to his purpose. In context these are believers in Christ, whom Paul describes throughout Romans 8 as led by the Spirit.",
+        q: "¿Romanos 8:28 es una promesa para todos?",
+        a: "El versículo nombra a sus destinatarios: los que aman a Dios y son llamados conforme a su propósito. En el contexto, son los creyentes en Cristo, a quienes Pablo describe a lo largo de Romanos 8 como guiados por el Espíritu.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — Romans 8 (World English Bible)",
-        url: "https://www.biblegateway.com/passage/?search=Romans+8&version=WEB",
+        label: "Bible Gateway — Romanos 8 (Reina-Valera 1909)",
+        url: "https://www.biblegateway.com/passage/?search=Romanos+8&version=RVA",
       },
       {
-        label: "Bible Gateway — Genesis 50 (World English Bible)",
-        url: "https://www.biblegateway.com/passage/?search=Genesis+50&version=WEB",
+        label: "Bible Gateway — Génesis 50 (Reina-Valera 1909)",
+        url: "https://www.biblegateway.com/passage/?search=G%C3%A9nesis+50&version=RVA",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Romans 8:28 may be the verse most often offered to people in pain, and also the verse most often offered badly. Spoken too quickly at a funeral or a hospital bed, it can sound like a claim that the tragedy itself is good. Read slowly, inside Paul's argument, it says something deeper and far more durable: God is at work in everything that touches his people, and nothing in their story is outside his purpose to make them like Christ.",
+        text: "Romanos 8:28 quizá sea el versículo que más se ofrece a las personas que sufren, y también el que más a menudo se ofrece mal. Dicho con prisa en un funeral o junto a una cama de hospital, puede sonar como si la tragedia misma fuera buena. Leído despacio, dentro del argumento de Pablo, dice algo más profundo y mucho más duradero: Dios está obrando en todo lo que toca a su pueblo, y nada en su historia queda fuera de su propósito de hacerlos semejantes a Cristo.",
       },
       {
         type: "p",
-        text: "In the World English Bible it reads: \"We know that all things work together for good for those who love God, for those who are called according to his purpose.\"",
+        text: "En la Reina-Valera 1909 dice: «Y sabemos que a los que a Dios aman, todas las cosas les ayudan a bien, es a saber, a los que conforme al propósito son llamados».",
       },
       {
         type: "h2",
-        text: "The setting: groaning, waiting, and the help of the Spirit",
+        text: "El contexto: gemidos, espera y la ayuda del Espíritu",
       },
       {
         type: "p",
-        text: "Romans 8 begins with \"no condemnation to those who are in Christ Jesus\" and ends with nothing being able to separate believers from God's love. Between those peaks, Paul does not avoid hardship. In verse 18 he speaks of \"the sufferings of this present time.\" In verses 19–23 the whole creation groans like a woman in labor, and believers groan too as they wait for the redemption of their bodies. In verses 26–27 even our prayers falter, and the Spirit intercedes for us \"with groanings which can't be uttered.\"",
+        text: "Romanos 8 comienza con «ninguna condenación hay para los que están en Cristo Jesús» y termina afirmando que nada puede separar a los creyentes del amor de Dios. Entre esas dos cumbres, Pablo no esquiva las dificultades. En el versículo 18 habla de «lo que en este tiempo se padece». En los versículos 19–23 toda la creación gime como una mujer con dolores de parto, y los creyentes también gimen mientras esperan la redención de su cuerpo. En los versículos 26–27 hasta nuestras oraciones flaquean, y el Espíritu intercede por nosotros «con gemidos indecibles».",
       },
       {
         type: "p",
-        text: "Romans 8:28 arrives right after that admission of weakness. It is not written from a place of ease. Paul, who had been beaten, shipwrecked, and imprisoned, writes it to Christians who would soon face persecution in Rome. The verse is a conclusion drawn in the dark, not a slogan painted in daylight.",
+        text: "Romanos 8:28 llega justo después de esa confesión de debilidad. No está escrito desde la comodidad. Pablo, que había sido azotado, había naufragado y había estado preso, lo escribe a cristianos que pronto enfrentarían persecución en Roma. El versículo es una conclusión sacada en la oscuridad, no un eslogan pintado a plena luz.",
       },
       {
         type: "h2",
-        text: "Phrase by phrase",
+        text: "Frase por frase",
       },
       {
         type: "h3",
-        text: "\"We know\"",
+        text: "«Y sabemos»",
       },
       {
         type: "p",
-        text: "Paul does not say \"we feel\" or \"we hope.\" He appeals to settled Christian conviction grounded in who God is and what he has done in Christ. There will be days when believers cannot see any good at all. On those days, Romans 8:28 is something we know even when we cannot trace it.",
+        text: "Pablo no dice «sentimos» ni «esperamos». Apela a una convicción cristiana firme, fundada en quién es Dios y en lo que ha hecho en Cristo. Habrá días en que los creyentes no puedan ver ningún bien. En esos días, Romanos 8:28 es algo que sabemos aunque no podamos rastrearlo.",
       },
       {
         type: "h3",
-        text: "\"All things work together\"",
+        text: "«Todas las cosas les ayudan»",
       },
       {
         type: "p",
-        text: "\"All things\" in context includes the suffering, groaning, and weakness Paul has just described, and the list of hardships he will name in verse 35: oppression, anguish, persecution, famine, nakedness, peril, and sword. The verb gives the picture of many strands being worked into one result. A few early manuscripts make God the explicit subject (\"God works all things together\"), and either way the meaning is the same. Things do not arrange themselves by luck. The God who searches hearts in verse 27 is the one weaving them.",
+        text: "En el contexto, «todas las cosas» incluye el sufrimiento, los gemidos y la debilidad que Pablo acaba de describir, y la lista de dificultades que nombrará en el versículo 35: tribulación, angustia, persecución, hambre, desnudez, peligro y cuchillo. El verbo griego da la imagen de muchos hilos que se entretejen en un solo resultado. Algunos manuscritos antiguos hacen de Dios el sujeto explícito («Dios hace que todas las cosas obren juntas»), y en ambos casos el sentido es el mismo. Las cosas no se acomodan por suerte. El Dios que escudriña los corazones en el versículo 27 es quien las teje.",
       },
       {
         type: "h3",
-        text: "\"For good\"",
+        text: "«A bien»",
       },
       {
         type: "p",
-        text: "Paul defines the good in the very next verse: those God foreknew he \"also predestined to be conformed to the image of his Son.\" The good is not that every circumstance turns out pleasantly. It is that God uses every circumstance to shape his children into the likeness of Jesus and to bring them to glory (8:30). That is a larger good than comfort, and it is one no loss can cancel.",
+        text: "Pablo define el bien en el versículo siguiente: a los que Dios antes conoció, «también predestinó para que fuesen hechos conformes a la imagen de su Hijo». El bien no es que toda circunstancia termine de manera agradable. Es que Dios usa cada circunstancia para formar a sus hijos a semejanza de Jesús y llevarlos a la gloria (8:30). Ese es un bien mayor que la comodidad, y ninguna pérdida puede anularlo.",
       },
       {
         type: "h3",
-        text: "\"For those who love God, for those who are called according to his purpose\"",
+        text: "«A los que a Dios aman… a los que conforme al propósito son llamados»",
       },
       {
         type: "p",
-        text: "The promise has an address. It belongs to those who love God, and Paul immediately describes the same people from God's side: they are called according to his purpose. Our love for God is a response to his prior call. Verses 29–30, sometimes called the golden chain, trace that purpose from foreknowledge to glory without a single broken link. Protestants have debated how to understand foreknowledge and predestination (see [Calvinism vs. Arminianism](/protestantism/calvinism-vs-arminianism)), but both sides agree that Paul's aim here is to assure believers that their salvation rests secure in God's hands.",
+        text: "La promesa tiene destinatario. Pertenece a quienes aman a Dios, y Pablo describe de inmediato a esas mismas personas desde el lado de Dios: son llamados conforme a su propósito. Nuestro amor por Dios es respuesta a su llamado previo. Los versículos 29–30, a veces llamados la «cadena de oro», trazan ese propósito desde el conocimiento anticipado hasta la gloria sin un solo eslabón roto. Los protestantes han debatido cómo entender la presciencia y la predestinación (ver [Calvinismo vs. arminianismo](/protestantismo/calvinismo-vs-arminianismo)), pero ambos lados coinciden en que el objetivo de Pablo aquí es asegurar a los creyentes que su salvación descansa segura en las manos de Dios.",
       },
       {
         type: "h2",
-        text: "Common misreadings to avoid",
+        text: "Malas interpretaciones comunes que debes evitar",
       },
       {
         type: "ul",
         items: [
-          "Saying that a tragedy is itself good; Scripture calls death an enemy and sin evil, even while God overrules them.",
-          "Using the verse to rush grieving people past lament; Paul himself groans in this chapter.",
-          "Assuming we will always understand how a hardship served good in this life; some purposes are revealed only in glory.",
-          "Detaching the verse from the cross; verse 32 grounds our confidence in the Father who did not spare his own Son.",
+          "Decir que una tragedia es buena en sí misma; la Escritura llama a la muerte enemiga y al pecado maldad, aun cuando Dios los domina para sus fines.",
+          "Usar el versículo para apurar a quienes están de luto y saltarse el lamento; el propio Pablo gime en este capítulo.",
+          "Suponer que siempre entenderemos en esta vida cómo una dificultad sirvió para bien; algunos propósitos solo se revelan en la gloria.",
+          "Separar el versículo de la cruz; el versículo 32 fundamenta nuestra confianza en el Padre que no escatimó ni a su propio Hijo.",
         ],
       },
       {
         type: "h2",
-        text: "A picture from Genesis: Joseph's story",
+        text: "Una imagen de Génesis: la historia de José",
       },
       {
         type: "p",
-        text: "The clearest Old Testament illustration of Romans 8:28 is Joseph. Sold by his brothers, falsely accused, and forgotten in prison, he later rose to save many lives during famine. When his brothers feared revenge, Joseph said: \"As for you, you meant evil against me, but God meant it for good, to save many people alive, as is happening today\" (Genesis 50:20). Joseph did not pretend the betrayal was harmless. He named it evil. Yet he saw God's purpose running beneath it. The same God who worked through Joseph's suffering worked supremely through the cross, the worst injustice in history, to accomplish redemption.",
+        text: "La ilustración más clara de Romanos 8:28 en el Antiguo Testamento es José. Vendido por sus hermanos, acusado falsamente y olvidado en la cárcel, más tarde llegó al poder y salvó muchas vidas durante la hambruna. Cuando sus hermanos temieron su venganza, José dijo: «Vosotros pensasteis mal sobre mí, mas Dios lo encaminó a bien, para hacer lo que vemos hoy, para mantener en vida a mucho pueblo» (Génesis 50:20). José no fingió que la traición fuera inofensiva. La llamó mal. Pero vio el propósito de Dios corriendo por debajo. El mismo Dios que obró a través del sufrimiento de José obró de manera suprema a través de la cruz, la mayor injusticia de la historia, para lograr la redención.",
       },
       {
         type: "h2",
-        text: "Related verses",
+        text: "Versículos relacionados",
       },
       {
         type: "ul",
         items: [
-          "Romans 8:31–32 — if God is for us, who can be against us, since he gave his own Son.",
-          "Romans 8:38–39 — nothing in all creation can separate believers from God's love in Christ.",
-          "2 Corinthians 4:17 — light, momentary affliction is producing an eternal weight of glory.",
-          "James 1:2–4 — trials test faith and produce endurance that leads to maturity.",
+          "Romanos 8:31–32 — si Dios es por nosotros, ¿quién contra nosotros?, pues no escatimó a su propio Hijo.",
+          "Romanos 8:38–39 — nada en toda la creación puede separar a los creyentes del amor de Dios en Cristo.",
+          "2 Corintios 4:17 — lo momentáneo y leve de nuestra tribulación nos obra un sobremanera alto y eterno peso de gloria.",
+          "Santiago 1:2–4 — las pruebas ponen a prueba la fe y producen paciencia que conduce a la madurez.",
         ],
       },
       {
         type: "h2",
-        text: "Holding Romans 8:28 in real suffering",
+        text: "Cómo sostener Romanos 8:28 en el sufrimiento real",
       },
       {
         type: "p",
-        text: "This verse is best received rather than handed out. When you are the one hurting, it can be an anchor: you may not see the good, but you can trust the God who promised it. When someone else is hurting, it is usually wiser to sit with them, pray, and help in practical ways before quoting anything. Many believers find that Romans 8:28 means most when read together with verses 35–39, because the promise of good is held inside the promise of unbreakable love.",
+        text: "Este versículo se recibe mejor de lo que se reparte. Cuando eres tú quien sufre, puede ser un ancla: quizá no veas el bien, pero puedes confiar en el Dios que lo prometió. Cuando otra persona sufre, suele ser más sabio acompañarla, orar y ayudar de maneras prácticas antes de citar nada. Muchos creyentes descubren que Romanos 8:28 cobra más sentido cuando se lee junto con los versículos 35–39, porque la promesa del bien está contenida dentro de la promesa de un amor que nada puede romper.",
       },
       {
         type: "ul",
         items: [
-          "Read all of [Romans 8](/bible/romans/8) aloud, from \"no condemnation\" to \"no separation.\"",
-          "Write down a past hardship in which you can now see God's shaping hand, and thank him for it.",
-          "Bring honest questions to our article [Why does God allow suffering?](/christian-living/why-does-god-allow-suffering).",
-          "Keep a list of promises nearby from our [Bible verses about hope](/bible/bible-verses-about-hope).",
+          "Lee en voz alta todo [Romanos 8](/biblia/romanos/8), desde «ninguna condenación» hasta «ninguna criatura nos podrá apartar del amor de Dios».",
+          "Escribe una dificultad del pasado en la que ahora puedas ver la mano formadora de Dios, y dale gracias por ella.",
+          "Lleva tus preguntas sinceras a nuestro artículo [¿Por qué Dios permite el sufrimiento?](/vida-cristiana/por-que-dios-permite-el-sufrimiento).",
+          "Ten a mano una lista de promesas de nuestros [versículos bíblicos sobre la esperanza](/biblia/versiculos-biblicos-sobre-la-esperanza).",
         ],
       },
       {
         type: "h2",
-        text: "A prayer from Romans 8:28",
+        text: "Una oración basada en Romanos 8:28",
       },
       {
         type: "p",
-        text: "Father, I cannot see how this fits together, but I believe you are working in it. Thank you that nothing in my life is wasted in your hands and that your purpose is to make me like your Son. When I am too weak to pray, let your Spirit pray for me. Hold me in the love of Christ that nothing can break, and give me patience to wait for the good you have promised. In Jesus' name, amen.",
+        text: "Padre, no puedo ver cómo encaja todo esto, pero creo que estás obrando en ello. Gracias porque nada en mi vida se desperdicia en tus manos y porque tu propósito es hacerme semejante a tu Hijo. Cuando esté demasiado débil para orar, que tu Espíritu ore por mí. Sostenme en el amor de Cristo que nada puede romper, y dame paciencia para esperar el bien que has prometido. En el nombre de Jesús, amén.",
       },
     ],
   },
   {
-    pillar: "bible",
-    slug: "isaiah-40-31-meaning",
-    title: "Isaiah 40:31 Meaning: Strength to Soar Like Eagles",
+    pillar: "biblia",
+    slug: "isaias-40-31-significado",
+    title: "Isaías 40:31 significado: levantarán las alas como águilas",
     description:
-      "Isaiah 40:31 explained: weary exiles, what it means to wait for the Lord, renewed strength, eagles' wings, and why walking without fainting comes last.",
+      "Isaías 40:31 explicado: exiliados cansados, qué significa esperar a Jehová, las nuevas fuerzas, las alas de águila y por qué caminar sin fatigarse viene al final.",
     keywords:
-      "isaiah 40:31 meaning, those who wait for the lord shall renew their strength, mount up with wings like eagles, isaiah 40 31 explained, run and not be weary",
+      "isaías 40:31 significado, los que esperan a jehová tendrán nuevas fuerzas, levantarán las alas como águilas, isaías 40 31 explicación, correrán y no se cansarán",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New verse guide placing Isaiah 40:31 in God's comfort to weary exiles.",
+    updateNote: "Nueva guía del versículo que sitúa Isaías 40:31 en el consuelo de Dios a los exiliados cansados.",
     readMinutes: 8,
     faq: [
       {
-        q: "What does Isaiah 40:31 say?",
-        a: "In the World English Bible: \"but those who wait for Yahweh will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.\"",
+        q: "¿Qué dice Isaías 40:31?",
+        a: "En la Reina-Valera 1909: «Mas los que esperan a Jehová tendrán nuevas fuerzas; levantarán las alas como águilas; correrán, y no se cansarán; caminarán, y no se fatigarán».",
       },
       {
-        q: "What does it mean to wait for the Lord?",
-        a: "Biblical waiting is active, expectant trust. It means looking to God for help, holding on to his promises, and refusing to replace him with other sources of hope while you wait.",
+        q: "¿Qué significa esperar a Jehová?",
+        a: "La espera bíblica es una confianza activa y expectante. Significa mirar a Dios en busca de ayuda, aferrarse a sus promesas y negarse a reemplazarlo con otras fuentes de esperanza mientras esperas.",
       },
       {
-        q: "Why does Isaiah mention eagles?",
-        a: "Eagles were a familiar picture of strength and effortless flight. Scripture also uses the image for God carrying his people, as when he says he bore Israel on eagles' wings (Exodus 19:4).",
+        q: "¿Por qué Isaías menciona a las águilas?",
+        a: "Las águilas eran una imagen conocida de fuerza y de vuelo sin esfuerzo. La Escritura también usa esa imagen para Dios cargando a su pueblo, como cuando dice que tomó a Israel «sobre alas de águilas» (Éxodo 19:4).",
       },
       {
-        q: "Why does the verse end with walking instead of flying?",
-        a: "Many readers see a deliberate movement toward ordinary life. Soaring moments are rare; most of faith is steady walking. God promises strength for the long, plain stretches as well as the high ones.",
+        q: "¿Por qué el versículo termina con caminar en lugar de volar?",
+        a: "Muchos lectores ven un movimiento deliberado hacia la vida ordinaria. Los momentos de vuelo son raros; la mayor parte de la fe es caminar con constancia. Dios promete fuerzas tanto para los tramos largos y sencillos como para los momentos cumbre.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Bible Gateway — Isaiah 40 (World English Bible)",
-        url: "https://www.biblegateway.com/passage/?search=Isaiah+40&version=WEB",
+        label: "Bible Gateway — Isaías 40 (Reina-Valera 1909)",
+        url: "https://www.biblegateway.com/passage/?search=Isa%C3%ADas+40&version=RVA",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "Isaiah 40:31 is one of the best-loved verses in the Bible for people who are simply worn out. It appears on marathon shirts, hospital walls, and caregivers' refrigerators, and its image of rising on eagles' wings has lifted countless tired hearts. But the verse was first spoken to people whose exhaustion went deeper than a hard week. To understand its promise, it helps to hear the complaint it answers and the God it describes.",
+        text: "Isaías 40:31 es uno de los versículos más queridos de la Biblia para quienes simplemente están agotados. Aparece en camisetas de maratón, en paredes de hospitales y en los refrigeradores de los cuidadores, y su imagen de levantar las alas como águilas ha alentado a incontables corazones cansados. Pero el versículo se dirigió primero a personas cuyo agotamiento era más profundo que una semana difícil. Para entender su promesa, ayuda escuchar la queja a la que responde y al Dios que describe.",
       },
       {
         type: "p",
-        text: "In the World English Bible it reads: \"but those who wait for Yahweh will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.\"",
+        text: "En la Reina-Valera 1909 dice: «Mas los que esperan a Jehová tendrán nuevas fuerzas; levantarán las alas como águilas; correrán, y no se cansarán; caminarán, y no se fatigarán».",
       },
       {
         type: "h2",
-        text: "The setting: comfort for a people who felt forgotten",
+        text: "El contexto: consuelo para un pueblo que se sentía olvidado",
       },
       {
         type: "p",
-        text: "Isaiah 40 marks a major turn in the book. After many chapters warning of judgment, the chapter opens with tenderness: \"Comfort, comfort my people,\" says your God (40:1). The message looks ahead to God's people in exile in Babylon, far from Jerusalem and its ruined temple, wondering whether their God had lost interest in them or lost power over the nations.",
+        text: "Isaías 40 marca un giro importante en el libro. Después de muchos capítulos que advierten del juicio, el capítulo se abre con ternura: «Consolaos, consolaos, pueblo mío, dice vuestro Dios» (40:1). El mensaje mira hacia el pueblo de Dios en el exilio en Babilonia, lejos de Jerusalén y de su templo en ruinas, preguntándose si su Dios había perdido interés en ellos o había perdido poder sobre las naciones.",
       },
       {
         type: "p",
-        text: "Verse 27 voices their complaint directly: \"Why do you say, Jacob, and speak, Israel, 'My way is hidden from Yahweh, and the justice due me is disregarded by my God?'\" That is the cry of someone who feels unseen. Before offering any promise, God answers with a reminder of who he is: \"The everlasting God, Yahweh, the Creator of the ends of the earth, doesn't faint. He isn't weary. His understanding is unsearchable\" (40:28). The God who never runs out of strength \"gives power to the weak\" (40:29).",
+        text: "El versículo 27 expresa su queja directamente: «¿Por qué dices, oh Jacob, y hablas tú, Israel: Mi camino es escondido de Jehová, y de mi Dios pasó mi juicio?». Es el clamor de alguien que se siente invisible. Antes de ofrecer cualquier promesa, Dios responde recordando quién es: «¿No has sabido, no has oído que el Dios del siglo es Jehová, el cual crió los términos de la tierra? No se trabaja, ni se fatiga con cansancio, y su entendimiento no hay quien lo alcance» (40:28). El Dios que nunca se queda sin fuerzas «da esfuerzo al cansado» (40:29).",
       },
       {
         type: "h2",
-        text: "Even the young grow tired",
+        text: "Hasta los jóvenes se cansan",
       },
       {
         type: "p",
-        text: "Verse 30 sets up a contrast: \"Even the youths faint and get weary, and the young men utterly fall.\" Young men in their prime were the ancient picture of human energy. Isaiah's point is that even the best natural strength has limits. If the strongest people eventually collapse, then the answer to weariness cannot be finding more of our own reserves. It must come from outside us, from the God who never tires.",
+        text: "El versículo 30 plantea un contraste: «Los mancebos se fatigan y se cansan, los mozos flaquean y caen». Los jóvenes en la plenitud de su vigor eran la imagen antigua de la energía humana. El punto de Isaías es que incluso la mejor fuerza natural tiene límites. Si los más fuertes terminan por desplomarse, la respuesta al cansancio no puede ser encontrar más de nuestras propias reservas. Tiene que venir de fuera de nosotros, del Dios que nunca se cansa.",
       },
       {
         type: "h2",
-        text: "Phrase by phrase",
+        text: "Frase por frase",
       },
       {
         type: "h3",
-        text: "\"Those who wait for Yahweh\"",
+        text: "«Los que esperan a Jehová»",
       },
       {
         type: "p",
-        text: "Some translations say \"hope in\" rather than \"wait for,\" and both capture part of the Hebrew. Waiting in Scripture is not passive boredom in a waiting room. It is leaning forward in expectation, looking to God alone for help. Psalm 27:14 shows the same posture: \"Wait for Yahweh. Be strong, and let your heart take courage. Yes, wait for Yahweh.\" Waiting includes prayer, patience, and refusing to trade God for quicker substitutes.",
+        text: "Algunas traducciones dicen «los que confían en» en lugar de «los que esperan a», y ambas captan parte del hebreo. En la Escritura, esperar no es un aburrimiento pasivo en una sala de espera. Es inclinarse hacia adelante con expectativa, mirando solo a Dios en busca de ayuda. El Salmo 27:14 muestra la misma postura: «Aguarda a Jehová; esfuérzate, y aliéntese tu corazón: sí, espera a Jehová». Esperar incluye la oración, la paciencia y la negativa a cambiar a Dios por sustitutos más rápidos.",
       },
       {
         type: "h3",
-        text: "\"Will renew their strength\"",
+        text: "«Tendrán nuevas fuerzas»",
       },
       {
         type: "p",
-        text: "The verb for renew can carry the sense of changing or exchanging, like putting on fresh clothing. Those who wait do not simply grit their teeth harder. They receive a new supply that God provides. Paul describes the same reality in 2 Corinthians 4:16: \"though our outward man is decaying, yet our inward man is renewed day by day.\"",
+        text: "El verbo hebreo traducido aquí puede tener el sentido de cambiar o intercambiar, como ponerse ropa nueva. Los que esperan no simplemente aprietan más los dientes. Reciben una nueva provisión que Dios les da. Pablo describe la misma realidad en 2 Corintios 4:16: «aunque este nuestro hombre exterior se va desgastando, el interior empero se renueva de día en día».",
       },
       {
         type: "h3",
-        text: "\"They will mount up with wings like eagles\"",
+        text: "«Levantarán las alas como águilas»",
       },
       {
         type: "p",
-        text: "Large birds of prey rise on warm currents of air with very little flapping, so the picture is of being carried upward by a power not your own. The image also recalls God's words at Sinai: \"I bore you on eagles' wings, and brought you to myself\" (Exodus 19:4). Psalm 103:5 speaks of youth being \"renewed like the eagle's.\" The verse promises seasons when God lifts his people above what crushed them.",
+        text: "Las grandes aves rapaces se elevan sobre corrientes de aire cálido casi sin aletear, así que la imagen es la de ser llevado hacia arriba por un poder que no es el tuyo. La imagen también recuerda las palabras de Dios en el Sinaí: «cómo os tomé sobre alas de águilas, y os he traído a mí» (Éxodo 19:4). El Salmo 103:5 habla de rejuvenecer «como el águila». El versículo promete temporadas en las que Dios levanta a su pueblo por encima de lo que lo aplastaba.",
       },
       {
         type: "h3",
-        text: "\"They will run, and not be weary. They will walk, and not faint\"",
+        text: "«Correrán, y no se cansarán; caminarán, y no se fatigarán»",
       },
       {
         type: "p",
-        text: "The order surprises many readers: soaring, then running, then walking. It can look like a decline, but it reflects real life. Soaring moments are memorable but rare. Running seasons come when life demands extra effort. Walking is what most days require: steady, unglamorous faithfulness at work, at home, and in caregiving. God promises strength not only for the mountaintop but for the long road in between.",
+        text: "El orden sorprende a muchos lectores: volar, luego correr, luego caminar. Puede parecer un descenso, pero refleja la vida real. Los momentos de vuelo son memorables pero escasos. Las temporadas de correr llegan cuando la vida exige un esfuerzo extra. Caminar es lo que piden la mayoría de los días: una fidelidad constante y sin brillo en el trabajo, en el hogar y en el cuidado de otros. Dios promete fuerzas no solo para la cumbre de la montaña, sino para el largo camino intermedio.",
       },
       {
         type: "h2",
-        text: "Common misreadings to avoid",
+        text: "Malas interpretaciones comunes que debes evitar",
       },
       {
         type: "ul",
         items: [
-          "Treating the verse as a promise of physical stamina for athletic goals rather than spiritual strength for faithful living.",
-          "Assuming that waiting on God means doing nothing; biblical waiting is full of prayer, obedience, and trust.",
-          "Building devotional points on popular eagle legends that are not supported by the text or by careful observation of the birds.",
-          "Reading the promise as instant relief; renewed strength often comes gradually as God sustains his people over time.",
+          "Tomar el versículo como promesa de resistencia física para metas deportivas en lugar de fuerza espiritual para una vida fiel.",
+          "Suponer que esperar en Dios significa no hacer nada; la espera bíblica está llena de oración, obediencia y confianza.",
+          "Construir enseñanzas devocionales sobre leyendas populares de las águilas que no tienen respaldo en el texto ni en la observación cuidadosa de esas aves.",
+          "Leer la promesa como un alivio instantáneo; las nuevas fuerzas a menudo llegan poco a poco, a medida que Dios sostiene a su pueblo con el tiempo.",
         ],
       },
       {
         type: "h2",
-        text: "Related verses",
+        text: "Versículos relacionados",
       },
       {
         type: "ul",
         items: [
-          "Isaiah 40:8 — grass withers and flowers fade, but the word of our God stands forever.",
-          "Matthew 11:28–30 — Jesus invites the weary and burdened to come to him for rest.",
-          "Psalm 27:14 — wait for Yahweh, be strong, and let your heart take courage.",
-          "Hebrews 12:1–3 — run with endurance, looking to Jesus, so that you do not grow weary.",
+          "Isaías 40:8 — sécase la hierba, cáese la flor, mas la palabra del Dios nuestro permanece para siempre.",
+          "Mateo 11:28–30 — Jesús invita a los trabajados y cargados a venir a él para hallar descanso.",
+          "Salmo 27:14 — aguarda a Jehová, esfuérzate, y aliéntese tu corazón.",
+          "Hebreos 12:1–3 — corre con paciencia, puestos los ojos en Jesús, para no cansarte.",
         ],
       },
       {
         type: "h2",
-        text: "Living Isaiah 40:31 when you are worn out",
+        text: "Vivir Isaías 40:31 cuando estás agotado",
       },
       {
         type: "p",
-        text: "Weariness is not a sign of weak faith. Isaiah addresses tired people with compassion, not criticism. If you are exhausted, start by telling God honestly how depleted you are, just as Israel did in verse 27, and then let the description of God in verse 28 reshape how you see your situation. Rest, sleep, and help from others are also gifts God uses to renew his people.",
+        text: "El cansancio no es señal de una fe débil. Isaías se dirige a personas cansadas con compasión, no con crítica. Si estás exhausto, empieza por decirle a Dios con honestidad cuán agotado te sientes, tal como hizo Israel en el versículo 27, y luego deja que la descripción de Dios en el versículo 28 transforme la manera en que ves tu situación. El descanso, el sueño y la ayuda de otros también son regalos que Dios usa para renovar a su pueblo.",
       },
       {
         type: "ul",
         items: [
-          "Read all of [Isaiah 40](/bible/isaiah/40) in one sitting and notice how much of the chapter describes God before any promise is made.",
-          "Choose a daily time to wait on God in silence and prayer, even for five minutes.",
-          "Find more passages for hard seasons in our [Bible verses about strength](/bible/bible-verses-about-strength).",
-          "Continue to the next chapter's promise with our guide to [Isaiah 41:10](/bible/isaiah-41-10-meaning).",
+          "Lee todo [Isaías 40](/biblia/isaias/40) de una sola vez y observa cuánto del capítulo describe a Dios antes de hacer cualquier promesa.",
+          "Elige un momento diario para esperar en Dios en silencio y oración, aunque sean cinco minutos.",
+          "Encuentra más pasajes para las temporadas difíciles en nuestros [versículos bíblicos sobre la fortaleza](/biblia/versiculos-biblicos-sobre-la-fortaleza).",
+          "Continúa con la promesa del capítulo siguiente en nuestra guía de [Isaías 41:10](/biblia/isaias-41-10-significado).",
         ],
       },
       {
         type: "h2",
-        text: "A prayer from Isaiah 40:31",
+        text: "Una oración basada en Isaías 40:31",
       },
       {
         type: "p",
-        text: "Everlasting God, you never faint or grow weary, and I am tired in body and soul. Teach me to wait for you with hope instead of running on empty. Exchange my weakness for your strength. Lift me when I need to soar, keep me going when I must run, and hold me steady on the ordinary walk of today. Through Jesus, who gives rest to the weary, amen.",
+        text: "Dios eterno, tú nunca desfalleces ni te cansas, y yo estoy agotado en cuerpo y alma. Enséñame a esperarte con esperanza en lugar de seguir funcionando con el tanque vacío. Cambia mi debilidad por tu fuerza. Levántame cuando necesite volar, sostenme cuando deba correr y mantenme firme en el camino ordinario de hoy. Por Jesús, que da descanso a los cansados, amén.",
       },
     ],
   },

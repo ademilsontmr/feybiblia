@@ -8,7 +8,6 @@ import path from "path";
 import zlib from "zlib";
 import { PROTESTANT_ARTICLES } from "../src/data/protestantArticles.ts";
 import { listBibleBooks } from "../src/lib/bibleBooks.ts";
-import { BIBLE_TRANSLATION_LABEL } from "../src/data/bibleIndex.ts";
 import { PILLARS } from "../src/lib/pillars.ts";
 import { applyHeadToTemplate, applyHelmetHeadToTemplate } from "../src/prerender/head.ts";
 import { siteFooterHtml, siteHeaderHtml } from "../src/prerender/siteChrome.ts";
@@ -28,39 +27,16 @@ const indexPath = path.join(distDir, "index.html");
  */
 const shellPath = path.join(distDir, "404.html");
 /** Client-only routes that must return 200 (Stripe return/cancel URLs land here directly). */
-const CLIENT_ONLY_ROUTES = ["/checkout/", "/payment-success/", "/quiz-results/"];
+const CLIENT_ONLY_ROUTES = ["/pago/", "/pago-exitoso/", "/resultados-del-test/"];
 const templatePath = fs.existsSync(shellPath) ? shellPath : indexPath;
 const ssrEntryPath = path.join(root, "dist-ssr", "entry-server.mjs");
 const cacheDir = path.join(root, "scripts/.cache/bible-chapters");
-const localBiblePath = path.join(root, "data/web-bible-chapters.json.gz");
-const localBiblePlainPath = path.join(root, "data/web-bible-chapters.json");
+const localBiblePath = path.join(root, "data/rv1909-bible-chapters.json.gz");
+const localBiblePlainPath = path.join(root, "data/rv1909-bible-chapters.json");
 
 const CONCURRENCY = 8;
-const FETCH_RETRIES = 5;
-const RETRY_BASE_MS = 600;
 
-function cdnBookId(slug) {
-  return slug.replace(/-/g, "");
-}
-
-function sleep(ms) {
-  return new Promise((r) => setTimeout(r, ms));
-}
-
-function parseChapterPayload(json, book, chapter) {
-  const verses = (json.data ?? json.verses ?? []).map((v) => ({
-    verse: Number(v.verse),
-    text: String(v.text).trim(),
-  }));
-  if (!verses.length) throw new Error(`Empty chapter ${book.name} ${chapter}`);
-  return {
-    reference: json.reference || `${book.name} ${chapter}`,
-    verses,
-    translation: BIBLE_TRANSLATION_LABEL,
-  };
-}
-
-function loadLocalWebBible() {
+function loadLocalBible() {
   try {
     if (fs.existsSync(localBiblePath)) {
       return JSON.parse(zlib.gunzipSync(fs.readFileSync(localBiblePath)).toString("utf8"));
@@ -69,44 +45,23 @@ function loadLocalWebBible() {
       return JSON.parse(fs.readFileSync(localBiblePlainPath, "utf8"));
     }
   } catch (e) {
-    console.error(`Could not read local WEB Bible:`, e.message);
+    console.error(`Could not read local RV1909 Bible:`, e.message);
   }
   return {};
 }
 
-const localWebBible = loadLocalWebBible();
-const localChapterCount = Object.keys(localWebBible).length;
+const localBible = loadLocalBible();
+const localChapterCount = Object.keys(localBible).length;
 if (localChapterCount) {
-  console.log(`Loaded ${localChapterCount} WEB chapters from ${path.relative(root, localBiblePath)}`);
+  console.log(`Loaded ${localChapterCount} RV1909 chapters from ${path.relative(root, localBiblePath)}`);
 }
 
+/**
+ * The Reina-Valera 1909 text ships in data/rv1909-bible-chapters.json.gz. There is no network fallback:
+ * the old English (WEB) CDNs would mix another language into the Spanish site.
+ */
 async function fetchChapterFromNetwork(book, chapter) {
-  const id = cdnBookId(book.slug);
-  const urls = [
-    `https://raw.githubusercontent.com/wldeh/bible-api/main/bibles/en-web/books/${id}/chapters/${chapter}.json`,
-    `https://bible-api.com/${encodeURIComponent(`${book.name} ${chapter}`)}?translation=web`,
-  ];
-  let lastErr;
-  for (const url of urls) {
-    for (let attempt = 0; attempt < FETCH_RETRIES; attempt++) {
-      try {
-        if (attempt > 0) await sleep(RETRY_BASE_MS * 2 ** (attempt - 1));
-        const res = await fetch(url, {
-          headers: { "User-Agent": "FaithAndBiblePrerender/1.0 (WEB public domain)" },
-        });
-        if (res.status === 403 || res.status === 429) {
-          lastErr = new Error(`HTTP ${res.status} ${book.name} ${chapter}`);
-          await sleep(1500 * (attempt + 1));
-          continue;
-        }
-        if (!res.ok) throw new Error(`HTTP ${res.status} ${book.name} ${chapter}`);
-        return parseChapterPayload(await res.json(), book, chapter);
-      } catch (e) {
-        lastErr = e;
-      }
-    }
-  }
-  throw lastErr;
+  throw new Error(`RV1909 chapter missing from local data: ${book.slug}/${chapter}`);
 }
 
 if (!fs.existsSync(templatePath)) {
@@ -154,8 +109,8 @@ function articleDataScript(article) {
 
 async function loadChapterCached(book, chapter) {
   const key = `${book.slug}/${chapter}`;
-  if (localWebBible[key]?.verses?.length) {
-    return localWebBible[key];
+  if (localBible[key]?.verses?.length) {
+    return localBible[key];
   }
   const cacheFile = path.join(cacheDir, `${book.slug}-${chapter}.json`);
   if (fs.existsSync(cacheFile)) {

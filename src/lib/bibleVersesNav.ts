@@ -20,71 +20,72 @@ export type BibleVersesNavGroup = {
 /** Top highlight row in mega-menu. */
 export const BIBLE_VERSES_FEATURED: BibleVersesNavLink[] = [
   {
-    label: "Verse of the Day",
+    label: "Versículo del día",
     to: SITE_ROUTES.dailyVerse,
-    description: "Today's Scripture for prayer and meditation",
+    description: "La Escritura de hoy para orar y meditar",
   },
   {
-    label: "Random Bible Verse",
+    label: "Versículo bíblico aleatorio",
     to: SITE_ROUTES.randomVerse,
-    description: "Discover a surprise passage from the Protestant canon",
+    description: "Descubre un pasaje sorpresa del canon protestante",
   },
   {
-    label: "All Bible Verse Guides",
+    label: "Todas las guías de versículos",
     to: BIBLE_VERSES_HUB_PATH,
-    description: "Browse topics, Psalms, and curated verse articles",
+    description: "Explora temas, Salmos y artículos de versículos seleccionados",
   },
 ];
 
 export const BIBLE_VERSES_TOPIC_LINKS: BibleVersesNavLink[] = [
-  { label: "Love", to: linkTo("/bible/bible-verses-about-love") },
-  { label: "Christmas", to: linkTo("/bible/christmas-bible-verses") },
-  { label: "Encouragement", to: linkTo("/bible/bible-verses-for-encouragement") },
-  { label: "Peace", to: linkTo("/bible/bible-verses-about-peace") },
-  { label: "Faith", to: linkTo("/bible/bible-verses-about-faith") },
-  { label: "Friendship", to: linkTo("/bible/bible-verses-about-friendship") },
-  { label: "Death & heaven", to: linkTo("/bible/bible-verses-about-death-and-heaven") },
-  { label: "For kids", to: linkTo("/bible/bible-verses-for-kids") },
-  { label: "Fear", to: linkTo("/bible/bible-verses-about-fear") },
-  { label: "Thankfulness", to: linkTo("/bible/bible-verses-about-thankfulness") },
-  { label: "For women", to: linkTo("/bible/bible-verses-for-women") },
-  { label: "Short verses", to: linkTo("/bible/short-bible-verses") },
-  { label: "Birthday", to: linkTo("/bible/birthday-bible-verses") },
-  { label: "Wedding", to: linkTo("/bible/wedding-bible-verses") },
-  { label: "Hope", to: linkTo("/bible/bible-verses-about-hope") },
-  { label: "Strength", to: linkTo("/bible/bible-verses-about-strength") },
-  { label: "Anxiety & worry", to: linkTo("/bible/bible-verses-about-anxiety-and-worry") },
-  { label: "Healing", to: linkTo("/bible/bible-verses-for-healing") },
-  { label: "God's promises", to: linkTo("/bible/bible-verses-about-gods-promises") },
-  { label: "Forgiveness", to: linkTo("/christian-living/bible-verses-about-forgiveness") },
-  { label: "Grief & loss", to: linkTo("/christian-living/bible-verses-for-grief") },
-  { label: "Love & marriage", to: linkTo("/christian-living/bible-verses-about-marriage-and-love") },
+  { label: "Amor", to: linkTo("/biblia/versiculos-biblicos-sobre-el-amor") },
+  { label: "Navidad", to: linkTo("/biblia/versiculos-biblicos-de-navidad") },
+  { label: "Ánimo", to: linkTo("/biblia/versiculos-biblicos-de-animo") },
+  { label: "Paz", to: linkTo("/biblia/versiculos-biblicos-sobre-la-paz") },
+  { label: "Fe", to: linkTo("/biblia/versiculos-biblicos-sobre-la-fe") },
+  { label: "Amistad", to: linkTo("/biblia/versiculos-biblicos-sobre-la-amistad") },
+  { label: "La muerte y el cielo", to: linkTo("/biblia/versiculos-biblicos-sobre-la-muerte-y-el-cielo") },
+  { label: "Para niños", to: linkTo("/biblia/versiculos-biblicos-para-ninos") },
+  { label: "Miedo", to: linkTo("/biblia/versiculos-biblicos-sobre-el-miedo") },
+  { label: "Gratitud", to: linkTo("/biblia/versiculos-biblicos-de-gratitud") },
+  { label: "Para mujeres", to: linkTo("/biblia/versiculos-biblicos-para-mujeres") },
+  { label: "Versículos cortos", to: linkTo("/biblia/versiculos-biblicos-cortos") },
+  { label: "Cumpleaños", to: linkTo("/biblia/versiculos-biblicos-de-cumpleanos") },
+  { label: "Bodas", to: linkTo("/biblia/versiculos-biblicos-para-bodas") },
+  { label: "Esperanza", to: linkTo("/biblia/versiculos-biblicos-sobre-la-esperanza") },
+  { label: "Fortaleza", to: linkTo("/biblia/versiculos-biblicos-sobre-la-fortaleza") },
+  { label: "Ansiedad y preocupación", to: linkTo("/biblia/versiculos-biblicos-para-la-ansiedad") },
+  { label: "Sanidad", to: linkTo("/biblia/versiculos-biblicos-de-sanidad") },
+  { label: "Promesas de Dios", to: linkTo("/biblia/versiculos-biblicos-sobre-las-promesas-de-dios") },
+  { label: "Perdón", to: linkTo("/vida-cristiana/versiculos-biblicos-sobre-el-perdon") },
+  { label: "Duelo y pérdida", to: linkTo("/vida-cristiana/versiculos-biblicos-para-el-duelo") },
+  { label: "Amor y matrimonio", to: linkTo("/vida-cristiana/versiculos-biblicos-sobre-el-matrimonio") },
 ];
 
 export const BIBLE_VERSES_PSALM_LINKS: BibleVersesNavLink[] = [
-  { label: "Psalm 91 — protection", to: linkTo("/bible/psalm-91-meaning") },
-  { label: "Psalm 121 — travel & help", to: linkTo("/bible/psalm-121-meaning") },
-  { label: "Psalm 23 — study guide", to: linkTo("/bible-study/psalm-23-meaning") },
-  { label: "John 3:16 — God so loved", to: linkTo("/bible/john-3-16-meaning") },
-  { label: "Jeremiah 29:11 — hope & a future", to: linkTo("/bible/jeremiah-29-11-meaning") },
-  { label: "Isaiah 41:10 — fear not", to: linkTo("/bible/isaiah-41-10-meaning") },
-  { label: "Philippians 4:6–7 — peace", to: linkTo("/bible/philippians-4-6-7-meaning") },
-  { label: "John 10:10 — abundant life", to: linkTo("/bible/john-10-10-meaning") },
+  { label: "Salmo 91 — protección", to: linkTo("/biblia/salmo-91-significado") },
+  { label: "Salmo 121 — viaje y socorro", to: linkTo("/biblia/salmo-121-significado") },
+  { label: "Salmo 23 — guía de estudio", to: linkTo("/estudio-biblico/salmo-23-significado") },
+  { label: "Juan 3:16 — de tal manera amó Dios", to: linkTo("/biblia/juan-3-16-significado") },
+  { label: "Jeremías 29:11 — esperanza y futuro", to: linkTo("/biblia/jeremias-29-11-significado") },
+  { label: "Isaías 41:10 — no temas", to: linkTo("/biblia/isaias-41-10-significado") },
+  { label: "Filipenses 4:6–7 — paz", to: linkTo("/biblia/filipenses-4-6-7-significado") },
+  { label: "Juan 10:10 — vida abundante", to: linkTo("/biblia/juan-10-10-significado") },
 ];
 
 export const BIBLE_VERSES_NAV_GROUPS: BibleVersesNavGroup[] = [
-  { title: "Discover", links: BIBLE_VERSES_FEATURED },
-  { title: "Topics", links: BIBLE_VERSES_TOPIC_LINKS },
-  { title: "Psalms & guides", links: BIBLE_VERSES_PSALM_LINKS },
+  { title: "Descubre", links: BIBLE_VERSES_FEATURED },
+  { title: "Temas", links: BIBLE_VERSES_TOPIC_LINKS },
+  { title: "Salmos y guías", links: BIBLE_VERSES_PSALM_LINKS },
 ];
 
 export const BIBLE_VERSES_FOOTER_LINKS: BibleVersesNavLink[] = [
-  { label: "Bible Verses home", to: BIBLE_VERSES_HUB_PATH },
-  { label: "Verse of the Day", to: SITE_ROUTES.dailyVerse },
-  { label: "Random Verse", to: SITE_ROUTES.randomVerse },
+  { label: "Inicio de Versículos bíblicos", to: BIBLE_VERSES_HUB_PATH },
+  { label: "Versículo del día", to: SITE_ROUTES.dailyVerse },
+  { label: "Versículo aleatorio", to: SITE_ROUTES.randomVerse },
   ...BIBLE_VERSES_TOPIC_LINKS.slice(0, 6),
-  { label: "Psalm 91", to: linkTo("/bible/psalm-91-meaning") },
-  { label: "Read Holy Bible", to: SITE_ROUTES.bible },
+  { label: "Salmo 91", to: linkTo("/biblia/salmo-91-significado") },
+  { label: "Leer la Santa Biblia", to: SITE_ROUTES.bible },
 ];
 
-export const BIBLE_VERSES_NAV_LABEL = "Bible Verses";
+export const BIBLE_VERSES_NAV_LABEL = "Versículos bíblicos";
+export const BIBLE_VERSES_NAV_SHORT_LABEL = "Versículos";

@@ -38,7 +38,7 @@ const byText = new Map();
 for (const file of files) {
   const content = fs.readFileSync(path.join(articlesDir, file), "utf8");
   for (const text of extractTexts(content)) {
-  const key = text.toLowerCase();
+  const key = text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
     if (!byText.has(key)) byText.set(key, []);
     byText.get(key).push(file);
   }

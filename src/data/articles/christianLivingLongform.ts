@@ -11,424 +11,424 @@ function sections(pairs: Section[]): ContentBlock[] {
 
 /** Slug-specific longform only — every heading and paragraph is unique to this URL. */
 export const CHRISTIAN_LIVING_LONGFORM: Record<string, ContentBlock[]> = {
-  "christian-family-life-biblical-guide": sections([
+  "vida-familiar-cristiana": sections([
     {
-      h2: "Suburban hurry versus Deuteronomy 6",
-      p: "American Christians inherit individualism. Family worship counters Hollywood autonomy with covenant belonging. Start where you are, not where Instagram moms pretend to be.",
+      h2: "La prisa de la ciudad frente a Deuteronomio 6",
+      p: "Los cristianos de hoy heredan el individualismo. El culto familiar contrarresta la autonomía que vende Hollywood con la pertenencia al pacto. Empieza donde estás, no donde las mamás de Instagram fingen estar.",
     },
     {
-      h2: "Friday night worship when juice spills",
-      p: "Picture Friday at 7 p.m.: phones in basket, lights dim, teenager sighs, toddler spills juice. You read eight verses from Luke anyway. That counts. Reformers never promised cultured quiet—only faithful repetition.",
+      h2: "Culto el viernes por la noche aunque se derrame el jugo",
+      p: "Imagina el viernes a las 7 p. m.: celulares en una canasta, luces bajas, el adolescente suspira, el pequeño derrama el jugo. Aun así lees ocho versículos de Lucas. Eso cuenta. Los reformadores nunca prometieron un silencio refinado, solo una repetición fiel.",
     },
     {
-      h2: "Foreclosure letters and honest prayer",
-      p: "Financial stress divides couples; family worship must not become performance denying foreclosure letters. Pray honestly about bills. Deacons exist. Children learn faith when parents cry without cursing God.",
+      h2: "Cartas de embargo y oración honesta",
+      p: "El estrés financiero divide a las parejas; el culto familiar no debe convertirse en una actuación que niega las cartas de embargo. Ora con honestidad por las cuentas. Los diáconos existen para eso. Los hijos aprenden la fe cuando los padres lloran sin maldecir a Dios.",
     },
     {
-      h2: "Bilingual liturgy in Korean and Spanish homes",
-      p: "Immigrant families weave Spanish and English liturgy; Korean households memorize Westminster in two languages. English-only bias wounds saints. Hospitality includes language patience.",
+      h2: "Liturgia bilingüe en hogares coreanos e hispanos",
+      p: "Las familias inmigrantes entretejen liturgia en español e inglés; los hogares coreanos memorizan Westminster en dos idiomas. Imponer un solo idioma hiere a los santos. La hospitalidad incluye paciencia con el idioma.",
     },
     {
-      h2: "When elders must enter the home",
-      p: "Church discipline extends to homes when pornography or hitting hides behind doors. Elders visit. Children learn safety matters. Gospel protects bodies.",
+      h2: "Cuando los ancianos deben entrar al hogar",
+      p: "La disciplina de la iglesia llega a los hogares cuando la pornografía o los golpes se esconden tras las puertas. Los ancianos visitan. Los hijos aprenden que su seguridad importa. El evangelio protege los cuerpos.",
     },
     {
-      h2: "Empty nest kitchens still host gospel",
-      p: "Empty nest transitions hollow kitchens; schedule monthly adult children dinners. Grandparent faith outlives career. Tell stories of God's past provision before dementia steals details.",
+      h2: "Las cocinas del nido vacío siguen recibiendo el evangelio",
+      p: "La etapa del nido vacío deja cocinas silenciosas; programa una cena mensual con los hijos adultos. La fe de los abuelos sobrevive a la carrera profesional. Cuenta las historias de la provisión pasada de Dios antes de que la demencia robe los detalles.",
     },
     {
-      h2: "Refrigerator prayer charts",
-      p: "Write prayer requests on refrigerator. Cross off answers with colored markers. Kids see God listens.",
+      h2: "Listas de oración en el refrigerador",
+      p: "Escribe los motivos de oración en el refrigerador. Tacha las respuestas con marcadores de colores. Los niños ven que Dios escucha.",
     },
     {
-      h2: "Single-parent ten-second blessings",
-      p: "Single-parent exhaustion is not failure. Ten-second blessing at door beats guilt over skipping hymn.",
+      h2: "Bendiciones de diez segundos para padres solos",
+      p: "El agotamiento de una madre o un padre solo no es fracaso. Una bendición de diez segundos en la puerta vale más que la culpa por saltarse el himno.",
     },
     {
-      h2: "Christmas mediation between siblings",
-      p: "Adult siblings weaponize Christmas—mediation before December. Rotate hosting fairly.",
+      h2: "Mediación navideña entre hermanos",
+      p: "Los hermanos adultos convierten la Navidad en un arma: busquen mediación antes de diciembre. Turnen con justicia quién recibe a la familia.",
     },
     {
-      h2: "Marathon faith in ordinary homes",
-      p: "Family life is marathon obedience, not Pinterest perfection.",
-    },
-  ]),
-  "growing-faith-in-hard-seasons": sections([
-    {
-      h2: "Edwards and Lewis knew dry wells",
-      p: "Dry wells define eras in Christian biography. Edwards felt cold; Lewis nursed dying wife. You are not defective—you are human.",
-    },
-    {
-      h2: "Catalog grace without denying pain",
-      p: "Catalog blessings without denying pain: list ten evidences of grace even if feelings roll eyes.",
-    },
-    {
-      h2: "Sing when affections freeze",
-      p: "Music bypasses frozen affections. Sing badly if needed.",
-    },
-    {
-      h2: "Same park, seasonal hope",
-      p: "Nature preaches—walk same park weekly; notice seasonal change mirrors resurrection.",
-    },
-    {
-      h2: "Fasting as dependence",
-      p: "Fasting declares dependence when pantry taunts.",
-    },
-    {
-      h2: "Borrow psalm complaints",
-      p: "Memorize lament psalms until complaints become prayer.",
-    },
-    {
-      h2: "Small groups that permit \"I hate this\"",
-      p: "Toxic positivity in small groups silences sufferers; find one friend who permits \"I hate this\" followed by silence.",
-    },
-    {
-      h2: "Insulin is not unbelief",
-      p: "Medication is not atheism; insulin is not unbelief.",
-    },
-    {
-      h2: "Lord's Supper when tasteless",
-      p: "Return to Lord's Supper weekly even when tasteless—Christ meets there objectively.",
-    },
-    {
-      h2: "Thorns that remain",
-      p: "Hard seasons end sometimes; thorns remain sometimes. Both teach Christ suffices.",
+      h2: "Fe de maratón en hogares comunes",
+      p: "La vida familiar es una obediencia de maratón, no una perfección de Pinterest.",
     },
   ]),
-  "biblical-wisdom-for-relationships": sections([
+  "crecer-en-la-fe-en-tiempos-dificiles": sections([
     {
-      h2: "Lonely in a thousand Facebook friends",
-      p: "American loneliness epidemic hits church members with thousand Facebook friends. Commit to two face-to-face friendships yearly.",
+      h2: "Edwards y Lewis conocieron pozos secos",
+      p: "Los pozos secos marcan épocas enteras en las biografías cristianas. Edwards sintió frialdad; Lewis cuidó a su esposa moribunda. No estás defectuoso: eres humano.",
     },
     {
-      h2: "Roommate covenants on paper",
-      p: "Roommates need covenant contracts on bills, guests, and quiet hours signed before move-in.",
+      h2: "Registra la gracia sin negar el dolor",
+      p: "Haz un inventario de bendiciones sin negar el dolor: anota diez evidencias de gracia aunque tus sentimientos pongan los ojos en blanco.",
     },
     {
-      h2: "Quarterly listening at work",
-      p: "Workplace evangelism listens quarterly before proclaiming.",
+      h2: "Canta cuando los afectos se congelan",
+      p: "La música pasa por encima de los afectos congelados. Canta mal si hace falta.",
     },
     {
-      h2: "Dating app accountability",
-      p: "Dating apps require accountability partners screenshotting profiles.",
+      h2: "El mismo parque, esperanza de temporada",
+      p: "La naturaleza predica: camina por el mismo parque cada semana; nota cómo el cambio de las estaciones refleja la resurrección.",
     },
     {
-      h2: "Confidentiality for engaged friends",
-      p: "Wedding attendants sign confidentiality when counseling engaged friends.",
+      h2: "El ayuno como dependencia",
+      p: "El ayuno declara tu dependencia cuando la despensa se burla de ti.",
     },
     {
-      h2: "Fence feuds and mediators",
-      p: "Neighbor feuds over fences ruin witness; mediators cheap compared to lawsuits.",
+      h2: "Toma prestadas las quejas de los salmos",
+      p: "Memoriza salmos de lamento hasta que tus quejas se conviertan en oración.",
     },
     {
-      h2: "DMV rides for new immigrants",
-      p: "Immigrant neighbors need rides to DMV; relationships precede tracts.",
+      h2: "Grupos pequeños que permiten decir «odio esto»",
+      p: "La positividad tóxica en los grupos pequeños silencia a quienes sufren; busca un amigo que te permita decir «odio esto» y luego guarde silencio contigo.",
     },
     {
-      h2: "Forgive coworkers without promotions",
-      p: "Forgive coworkers without expecting promotion friendship.",
+      h2: "La insulina no es incredulidad",
+      p: "La medicación no es ateísmo; la insulina no es incredulidad.",
     },
     {
-      h2: "Block trolls without cowardice",
-      p: "Block trolls; silence is not cowardice.",
+      h2: "La Santa Cena cuando no sabe a nada",
+      p: "Vuelve cada semana a la Santa Cena aunque no sientas nada: Cristo te encuentra allí de manera objetiva.",
     },
     {
-      h2: "Budget relationship hours",
-      p: "Relationships cost time—budget hours like money.",
-    },
-  ]),
-  "everyday-discipleship-christian-life": sections([
-    {
-      h2: "Alarm prayer on Monday",
-      p: "Monday worship begins with alarm prayer.",
-    },
-    {
-      h2: "Lunch walk without podcasts",
-      p: "Lunch breaks walk without podcasts occasionally—notice world God loves.",
-    },
-    {
-      h2: "Honest expense reports",
-      p: "Expense reports honesty pleases Lord more than impressive tithe from stolen pens.",
-    },
-    {
-      h2: "Union ethics without automatic sides",
-      p: "Union strikes raise ethics questions; pray for wisdom, not automatic sides.",
-    },
-    {
-      h2: "Quarterly charity depth",
-      p: "Volunteer quarterly at same charity to build depth.",
-    },
-    {
-      h2: "Garage sale missions",
-      p: "Sell possessions yearly audit; garage sales fund missions.",
-    },
-    {
-      h2: "One news pass daily",
-      p: "Read news once daily; outrage is not fruit of Spirit.",
-    },
-    {
-      h2: "Sabbath naps as gift",
-      p: "Sabbath afternoon naps are gifts, not laziness.",
-    },
-    {
-      h2: "Evening examen",
-      p: "Evening examen: where did I see Christ?",
-    },
-    {
-      h2: "Sleep as discipleship",
-      p: "Sleep eight hours—burnout preaches no gospel.",
+      h2: "Espinas que permanecen",
+      p: "A veces las temporadas difíciles terminan; a veces las espinas permanecen. Ambas cosas enseñan que Cristo basta.",
     },
   ]),
-  "christian-marriage-biblical-principles": sections([
+  "sabiduria-biblica-para-las-relaciones": sections([
     {
-      h2: "Delay wedding when red flags wave",
-      p: "Engagement lengthens when red flags appear; courage delays weddings.",
+      h2: "Solo entre mil amigos de Facebook",
+      p: "La epidemia de soledad alcanza a miembros de iglesia con mil amigos en Facebook. Comprométete a cultivar cada año dos amistades cara a cara.",
     },
     {
-      h2: "Rehearsal is pastoral",
-      p: "Ceremony rehearsal is pastoral, not production show.",
+      h2: "Acuerdos por escrito entre compañeros de cuarto",
+      p: "Los compañeros de cuarto necesitan un acuerdo de convivencia sobre cuentas, visitas y horas de silencio, firmado antes de mudarse.",
     },
     {
-      h2: "Coffee budget meetings",
-      p: "Budget meetings monthly with coffee, not midnight accusations.",
+      h2: "Escuchar cada trimestre en el trabajo",
+      p: "La evangelización en el trabajo escucha durante meses antes de proclamar.",
     },
     {
-      h2: "In-law boundaries signed",
-      p: "In-laws boundaries written and signed if needed.",
+      h2: "Rendición de cuentas en las apps de citas",
+      p: "Las aplicaciones de citas requieren compañeros de rendición de cuentas que revisen capturas de los perfiles.",
     },
     {
-      h2: "Fertility without miracle clichés",
-      p: "Fertility struggles need church prayer without miracle promises every Sunday.",
+      h2: "Confidencialidad con amigos comprometidos",
+      p: "Los padrinos de boda se comprometen a la confidencialidad cuando aconsejan a amigos comprometidos.",
     },
     {
-      h2: "Naming miscarried children",
-      p: "Miscarriage grief requires naming children lost.",
+      h2: "Pleitos por cercas y mediadores",
+      p: "Los pleitos entre vecinos por las cercas arruinan el testimonio; un mediador sale barato comparado con una demanda.",
     },
     {
-      h2: "Accountability software",
-      p: "Pornography accountability software non-negotiable for many recoveries.",
+      h2: "Llevar a inmigrantes a sus trámites",
+      p: "Los vecinos inmigrantes necesitan que alguien los lleve a hacer trámites; las relaciones van antes que los folletos.",
     },
     {
-      h2: "Hospital handholding",
-      p: "Aging couples hold hands in hospital; covenant visible.",
+      h2: "Perdona a compañeros de trabajo sin esperar ascensos",
+      p: "Perdona a tus compañeros de trabajo sin esperar que la amistad te traiga un ascenso.",
     },
     {
-      h2: "Elder panels on divorce grounds",
-      p: "Divorce grounds require elder panels, not internet opinions.",
+      h2: "Bloquea a los troles sin cobardía",
+      p: "Bloquea a los troles; el silencio no es cobardía.",
     },
     {
-      h2: "Remarriage and children's memories",
-      p: "Remarriage honors past without erasing children.",
-    },
-  ]),
-  "faith-and-mental-health": sections([
-    {
-      h2: "988 stickers in church restrooms",
-      p: "988 hotline saves lives—paste in church bathroom stalls.",
-    },
-    {
-      h2: "Therapist list in the lobby",
-      p: "Therapist directories in church lobby reduce stigma.",
-    },
-    {
-      h2: "Prozac and prayer together",
-      p: "Prayer and Prozac cooperate.",
-    },
-    {
-      h2: "Pastor sabbaticals against burnout",
-      p: "Burnout pastors need sabbaticals, not applause.",
-    },
-    {
-      h2: "Parent nights on teen anxiety",
-      p: "Teen anxiety epidemic needs parent training nights.",
-    },
-    {
-      h2: "GAD versus Holy Spirit conviction",
-      p: "GAD versus conviction requires skilled discernment.",
-    },
-    {
-      h2: "Psychiatry for hallucinations",
-      p: "Hallucinations need psychiatry urgently.",
-    },
-    {
-      h2: "Suicide loss groups monthly",
-      p: "Support groups for suicide loss survivors meet monthly.",
-    },
-    {
-      h2: "Therapy homework plus verses",
-      p: "Scripture memory alongside therapy homework.",
-    },
-    {
-      h2: "Christ knows brain and soul",
-      p: "Hope: Christ understands brain and soul.",
+      h2: "Presupuesta horas para las relaciones",
+      p: "Las relaciones cuestan tiempo: presupuesta horas como presupuestas dinero.",
     },
   ]),
-  "teaching-kids-the-bible-at-home": sections([
+  "discipulado-en-la-vida-diaria": sections([
     {
-      h2: "Let toddlers wiggle",
-      p: "Toddlers wiggle—let them.",
+      h2: "Oración con la alarma del lunes",
+      p: "La adoración del lunes empieza con una oración al sonar la alarma.",
     },
     {
-      h2: "Dramatize parables with towels",
-      p: "Elementary kids dramatize parables with towels and flashlights.",
+      h2: "Caminata de almuerzo sin pódcasts",
+      p: "De vez en cuando, camina en tu hora de almuerzo sin pódcasts: observa el mundo que Dios ama.",
     },
     {
-      h2: "Celebrate teen questions",
-      p: "Teens question everything—celebrate questions.",
+      h2: "Reportes de gastos honestos",
+      p: "La honestidad en los reportes de gastos agrada más al Señor que un diezmo impresionante financiado con bolígrafos robados.",
     },
     {
-      h2: "Ice cream for memory effort",
-      p: "Charts reward Scripture memory with ice cream, not cash only.",
+      h2: "Ética sindical sin bandos automáticos",
+      p: "Las huelgas sindicales plantean preguntas éticas; ora por sabiduría en lugar de tomar partido automáticamente.",
     },
     {
-      h2: "Grandparents on video call catechism",
-      p: "Grandparents video-call catechism.",
+      h2: "Profundidad trimestral en una obra de caridad",
+      p: "Sirve como voluntario cada trimestre en la misma obra de caridad para ganar profundidad.",
     },
     {
-      h2: "VBS reinforces parents",
-      p: "Church VBS reinforces summer, not replaces parents.",
+      h2: "Ventas de garaje para las misiones",
+      p: "Haz cada año una revisión de tus pertenencias; las ventas de garaje pueden financiar misiones.",
     },
     {
-      h2: "Classical music during homework",
-      p: "Classical music during homework cultivates attention.",
+      h2: "Una sola pasada de noticias al día",
+      p: "Lee las noticias una vez al día; la indignación no es fruto del Espíritu.",
     },
     {
-      h2: "Shooter games and evil talks",
-      p: "Limit shooter games; discuss evil biblically when news breaks.",
+      h2: "La siesta del día de reposo como regalo",
+      p: "Las siestas de la tarde del día de reposo son un regalo, no pereza.",
     },
     {
-      h2: "College care packages with Psalms",
-      p: "College care packages include Psalms.",
+      h2: "Examen de la noche",
+      p: "Examen de la noche: ¿dónde vi a Cristo hoy?",
     },
     {
-      h2: "Apologize for harsh religion",
-      p: "Adult children appreciate apology for harsh religion.",
-    },
-  ]),
-  "bible-verses-about-forgiveness": sections([
-    {
-      h2: "Psalm 51 before confrontation",
-      p: "Pray Psalm 51 before confronting others.",
-    },
-    {
-      h2: "Unsent letters to abusers",
-      p: "Write letter unsent to abuser releasing bitterness to God.",
-    },
-    {
-      h2: "Communion after feud ends",
-      p: "Celebrate communion after family feud ends.",
-    },
-    {
-      h2: "Joseph's years until reunion",
-      p: "Joseph reunion took years—not calendar quick fix.",
-    },
-    {
-      h2: "Seventy times seven hyperbole",
-      p: "Jesus seventy times seven is hyperbole against calculators.",
-    },
-    {
-      h2: "Elders mediate church splits",
-      p: "Elder mediation for church splits.",
-    },
-    {
-      h2: "Politicians without naive trust",
-      p: "Forgive national politicians without naive trust.",
-    },
-    {
-      h2: "Cosign loan conversations",
-      p: "Student loan cosign forgiveness conversations.",
-    },
-    {
-      h2: "Adoptee reunions carefully",
-      p: "Adult adoptees reunite carefully.",
-    },
-    {
-      h2: "Scale of divine forgiveness",
-      p: "God forgave you at infinite cost—remember scale.",
+      h2: "Dormir como discipulado",
+      p: "Duerme ocho horas: el agotamiento no predica ningún evangelio.",
     },
   ]),
-  "bible-verses-for-grief": sections([
+  "matrimonio-cristiano-principios-biblicos": sections([
     {
-      h2: "Funerals point to Jesus",
-      p: "Funeral homilies point to Jesus, not glorify deceased as savior.",
+      h2: "Pospón la boda cuando ondean banderas rojas",
+      p: "El compromiso se alarga cuando aparecen señales de alerta; la valentía pospone bodas.",
     },
     {
-      h2: "Wind at the graveside",
-      p: "Graveside wind reminds breath is gift.",
+      h2: "El ensayo es pastoral",
+      p: "El ensayo de la ceremonia es un momento pastoral, no una producción de espectáculo.",
     },
     {
-      h2: "Anniversary dinners for widows",
-      p: "Anniversary dinners for widows.",
+      h2: "Reuniones de presupuesto con café",
+      p: "Reuniones mensuales de presupuesto con café, no acusaciones a medianoche.",
     },
     {
-      h2: "Children's memorial drawings",
-      p: "Children draw pictures of deceased for memorial wall.",
+      h2: "Límites con los suegros por escrito",
+      p: "Pongan por escrito, y firmen si hace falta, los límites con los suegros.",
     },
     {
-      h2: "Never compare grief volumes",
-      p: "Avoid comparing losses.",
+      h2: "Fertilidad sin clichés de milagros",
+      p: "Las luchas de fertilidad necesitan la oración de la iglesia sin promesas de milagro cada domingo.",
     },
     {
-      h2: "Hospice and pastor partnership",
-      p: "Hospice chaplains partner with pastors.",
+      h2: "Ponerles nombre a los hijos perdidos",
+      p: "El duelo por un aborto espontáneo requiere ponerles nombre a los hijos perdidos.",
     },
     {
-      h2: "Eight-week sudden loss groups",
-      p: "Sudden loss support groups eight weeks.",
+      h2: "Software de rendición de cuentas",
+      p: "El software de rendición de cuentas contra la pornografía es innegociable en muchos procesos de recuperación.",
     },
     {
-      h2: "Pocket Scripture cards",
-      p: "Scripture texts on cards mourners pocket.",
+      h2: "Tomados de la mano en el hospital",
+      p: "Las parejas mayores se toman de la mano en el hospital; el pacto se hace visible.",
     },
     {
-      h2: "Holy Week lament services",
-      p: "Lament services in Holy Week model Good Friday.",
+      h2: "Consejos de ancianos sobre causas de divorcio",
+      p: "Las causas de divorcio requieren un consejo de ancianos, no opiniones de internet.",
     },
     {
-      h2: "Tears before Easter hurry",
-      p: "Resurrection hope without erasing tears.",
+      h2: "Segundas nupcias y la memoria de los hijos",
+      p: "Un nuevo matrimonio honra el pasado sin borrar a los hijos.",
     },
   ]),
-  "bible-verses-about-marriage-and-love": sections([
+  "fe-y-salud-mental": sections([
     {
-      h2: "Covenant sermon before the kiss",
-      p: "Wedding sermons explain covenant before kiss.",
+      h2: "Líneas de crisis pegadas en los baños de la iglesia",
+      p: "Las líneas de prevención del suicidio salvan vidas (988 en EE. UU., o la línea de tu país): pega el número en los baños de la iglesia.",
     },
     {
-      h2: "Vows after Scripture study",
-      p: "Vows written personally after Scripture study.",
+      h2: "Lista de terapeutas en el vestíbulo",
+      p: "Un directorio de terapeutas en el vestíbulo de la iglesia reduce el estigma.",
     },
     {
-      h2: "Monthly engagement mentors",
-      p: "Engagement mentors meet monthly.",
+      h2: "Antidepresivos y oración juntos",
+      p: "La oración y los antidepresivos cooperan.",
     },
     {
-      h2: "Song of Solomon in premarital class",
-      p: "Song of Solomon read maturely in premarital class.",
+      h2: "Años sabáticos pastorales contra el agotamiento",
+      p: "Los pastores agotados necesitan descansos sabáticos, no aplausos.",
     },
     {
-      h2: "Finances before rings",
-      p: "Financial transparency before rings.",
+      h2: "Noches para padres sobre la ansiedad adolescente",
+      p: "La epidemia de ansiedad adolescente requiere noches de capacitación para padres.",
     },
     {
-      h2: "Purity with accountability",
-      p: "Purity commitments with accountability.",
+      h2: "Ansiedad generalizada frente a la convicción del Espíritu Santo",
+      p: "Distinguir el trastorno de ansiedad generalizada de la convicción de pecado requiere un discernimiento capacitado.",
     },
     {
-      h2: "Interfaith child conversations early",
-      p: "Interfaith couples discuss children before venue deposit.",
+      h2: "Psiquiatría ante las alucinaciones",
+      p: "Las alucinaciones necesitan atención psiquiátrica urgente.",
     },
     {
-      h2: "Annual Ephesians 5 reread",
-      p: "Anniversary Ephesians 5 re-read.",
+      h2: "Grupos mensuales para sobrevivientes del suicidio",
+      p: "Los grupos de apoyo para quienes perdieron a alguien por suicidio se reúnen cada mes.",
     },
     {
-      h2: "Colossians 3 before sleep",
-      p: "Conflict verses Colossians 3 before bed.",
+      h2: "Tareas de terapia más versículos",
+      p: "Memoriza la Escritura junto con las tareas de la terapia.",
     },
     {
-      h2: "Neighbors watch your marriage",
-      p: "Love displays Christ to neighbors watching marriage.",
+      h2: "Cristo conoce el cerebro y el alma",
+      p: "Esperanza: Cristo entiende el cerebro y el alma.",
+    },
+  ]),
+  "ensenar-la-biblia-a-los-ninos-en-casa": sections([
+    {
+      h2: "Deja que los pequeños se muevan",
+      p: "Los pequeños se mueven: déjalos.",
+    },
+    {
+      h2: "Dramatiza parábolas con toallas",
+      p: "Los niños de primaria dramatizan parábolas con toallas y linternas.",
+    },
+    {
+      h2: "Celebra las preguntas de los adolescentes",
+      p: "Los adolescentes lo cuestionan todo: celebra sus preguntas.",
+    },
+    {
+      h2: "Helado por el esfuerzo de memorizar",
+      p: "Las tablas premian la memorización de la Escritura con helado, no solo con dinero.",
+    },
+    {
+      h2: "Catecismo con los abuelos por videollamada",
+      p: "Los abuelos enseñan el catecismo por videollamada.",
+    },
+    {
+      h2: "La escuela bíblica de vacaciones refuerza a los padres",
+      p: "La escuela bíblica de vacaciones de la iglesia refuerza el verano; no reemplaza a los padres.",
+    },
+    {
+      h2: "Música clásica durante las tareas",
+      p: "La música clásica durante las tareas cultiva la atención.",
+    },
+    {
+      h2: "Videojuegos de disparos y conversaciones sobre el mal",
+      p: "Limita los videojuegos de disparos; habla del mal desde la Biblia cuando llegan las noticias.",
+    },
+    {
+      h2: "Paquetes universitarios con Salmos",
+      p: "Los paquetes para los hijos en la universidad incluyen Salmos.",
+    },
+    {
+      h2: "Pide perdón por una religión dura",
+      p: "Los hijos adultos agradecen que les pidas perdón por una religión dura.",
+    },
+  ]),
+  "versiculos-biblicos-sobre-el-perdon": sections([
+    {
+      h2: "Salmo 51 antes de confrontar",
+      p: "Ora el Salmo 51 antes de confrontar a otros.",
+    },
+    {
+      h2: "Cartas sin enviar a quien te hizo daño",
+      p: "Escribe una carta que no enviarás a tu agresor y entrega la amargura a Dios.",
+    },
+    {
+      h2: "Santa Cena cuando termina el pleito",
+      p: "Celebren la Santa Cena cuando termine un pleito familiar.",
+    },
+    {
+      h2: "Los años de José hasta el reencuentro",
+      p: "El reencuentro de José tomó años: no hay arreglo rápido de calendario.",
+    },
+    {
+      h2: "La hipérbole de setenta veces siete",
+      p: "El «setenta veces siete» de Jesús es una hipérbole contra las calculadoras.",
+    },
+    {
+      h2: "Los ancianos median en las divisiones",
+      p: "Mediación de los ancianos ante divisiones en la iglesia.",
+    },
+    {
+      h2: "Políticos sin confianza ingenua",
+      p: "Perdona a los políticos de tu país sin confiar ingenuamente.",
+    },
+    {
+      h2: "Conversaciones sobre préstamos con aval",
+      p: "Conversaciones de perdón cuando avalaste un préstamo estudiantil que no se pagó.",
+    },
+    {
+      h2: "Reencuentros de adoptados con cuidado",
+      p: "Los adoptados adultos se reencuentran con su familia biológica con cuidado.",
+    },
+    {
+      h2: "La escala del perdón divino",
+      p: "Dios te perdonó a un costo infinito: recuerda la escala.",
+    },
+  ]),
+  "versiculos-biblicos-para-el-duelo": sections([
+    {
+      h2: "Los funerales señalan a Jesús",
+      p: "Los sermones fúnebres señalan a Jesús; no glorifican al difunto como salvador.",
+    },
+    {
+      h2: "Viento junto a la tumba",
+      p: "El viento junto a la tumba recuerda que el aliento es un regalo.",
+    },
+    {
+      h2: "Cenas de aniversario para viudas",
+      p: "Cenas en las fechas de aniversario para las viudas.",
+    },
+    {
+      h2: "Dibujos de los niños para el memorial",
+      p: "Los niños dibujan al ser querido fallecido para un muro conmemorativo.",
+    },
+    {
+      h2: "Nunca compares el tamaño del duelo",
+      p: "Evita comparar pérdidas.",
+    },
+    {
+      h2: "Alianza entre cuidados paliativos y pastores",
+      p: "Los capellanes de cuidados paliativos trabajan junto a los pastores.",
+    },
+    {
+      h2: "Grupos de ocho semanas por pérdidas repentinas",
+      p: "Grupos de apoyo de ocho semanas para pérdidas repentinas.",
+    },
+    {
+      h2: "Tarjetas de bolsillo con la Escritura",
+      p: "Textos de la Escritura en tarjetas que los dolientes llevan en el bolsillo.",
+    },
+    {
+      h2: "Cultos de lamento en Semana Santa",
+      p: "Los cultos de lamento en Semana Santa siguen el modelo del Viernes Santo.",
+    },
+    {
+      h2: "Lágrimas antes de apresurar la Pascua",
+      p: "Esperanza de la resurrección sin borrar las lágrimas.",
+    },
+  ]),
+  "versiculos-biblicos-sobre-el-matrimonio": sections([
+    {
+      h2: "Sermón sobre el pacto antes del beso",
+      p: "Los sermones de boda explican el pacto antes del beso.",
+    },
+    {
+      h2: "Votos después de estudiar la Escritura",
+      p: "Votos escritos personalmente después de estudiar la Escritura.",
+    },
+    {
+      h2: "Mentores mensuales durante el compromiso",
+      p: "Los mentores de compromiso se reúnen con la pareja cada mes.",
+    },
+    {
+      h2: "Cantares en la clase prematrimonial",
+      p: "Cantares leído con madurez en la clase prematrimonial.",
+    },
+    {
+      h2: "Finanzas antes de los anillos",
+      p: "Transparencia financiera antes de los anillos.",
+    },
+    {
+      h2: "Pureza con rendición de cuentas",
+      p: "Compromisos de pureza con rendición de cuentas.",
+    },
+    {
+      h2: "Hablar pronto de los hijos en parejas de distinta fe",
+      p: "Las parejas de distinta fe hablan de los hijos antes de pagar el salón.",
+    },
+    {
+      h2: "Releer Efesios 5 cada año",
+      p: "Relean Efesios 5 en cada aniversario.",
+    },
+    {
+      h2: "Colosenses 3 antes de dormir",
+      p: "Lean los versículos sobre conflictos de Colosenses 3 antes de acostarse.",
+    },
+    {
+      h2: "Los vecinos observan tu matrimonio",
+      p: "El amor muestra a Cristo a los vecinos que observan tu matrimonio.",
     },
   ]),
 };

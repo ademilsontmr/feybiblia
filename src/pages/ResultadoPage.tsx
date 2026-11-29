@@ -20,19 +20,19 @@ const ResultadoPage = () => {
   const resultadoMeta = (
     <>
       <PageSEO
-        title="Quiz Results | Faith&Bible"
-        description="View your full Protestant faith quiz results on Faith&Bible."
-        path="/quiz-results"
+        title="Resultados del test | Fe y Biblia"
+        description="Consulta los resultados completos de tu test de fe protestante en Fe y Biblia."
+        path="/resultados-del-test"
         noindex
-        keywords={getStaticPageKeywords("/quiz-results")}
+        keywords={getStaticPageKeywords("/resultados-del-test")}
       />
-      <h1 className="sr-only">Protestant faith quiz results | Faith&Bible</h1>
+      <h1 className="sr-only">Resultados del test de fe protestante | Fe y Biblia</h1>
     </>
   );
 
   const handleRestart = () => {
     clearSession();
-    navigate("/quiz");
+    navigate("/test");
   };
 
   if (loading) {
@@ -42,7 +42,7 @@ const ResultadoPage = () => {
         <div className="min-h-screen bg-background flex items-center justify-center">
           <div className="text-center">
             <Loader2 className="w-8 h-8 animate-spin text-primary mx-auto mb-4" />
-            <p className="text-text-muted">Loading your results…</p>
+            <p className="text-text-muted">Cargando tus resultados…</p>
           </div>
         </div>
       </>
@@ -58,10 +58,10 @@ const ResultadoPage = () => {
             <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-background-muted mb-6">
               <Lock className="w-10 h-10 text-text-muted" />
             </div>
-            <h2 className="font-display text-2xl md:text-3xl text-primary mb-4">No quiz in progress</h2>
-            <p className="text-text-muted mb-6">Take the faith quiz on this device to see your results here.</p>
-            <Button onClick={() => navigate("/quiz")} className="w-full">
-              Take the quiz
+            <h2 className="font-display text-2xl md:text-3xl text-primary mb-4">No hay ningún test en curso</h2>
+            <p className="text-text-muted mb-6">Haz el test de fe en este dispositivo para ver tus resultados aquí.</p>
+            <Button onClick={() => navigate("/test")} className="w-full">
+              Hacer el test
             </Button>
           </div>
         </div>
@@ -78,16 +78,16 @@ const ResultadoPage = () => {
             <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-background-muted mb-6">
               <Lock className="w-10 h-10 text-text-muted" />
             </div>
-            <h2 className="font-display text-2xl md:text-3xl text-primary mb-4">Results locked</h2>
-            <p className="text-text-muted mb-6">Complete checkout to unlock your full results on this device.</p>
+            <h2 className="font-display text-2xl md:text-3xl text-primary mb-4">Resultados bloqueados</h2>
+            <p className="text-text-muted mb-6">Completa el pago para desbloquear tus resultados completos en este dispositivo.</p>
             <Button
-              onClick={() => navigate("/checkout")}
+              onClick={() => navigate("/pago")}
               className="w-full h-12 bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold mb-4"
             >
-              Go to checkout
+              Ir al pago
             </Button>
             <Button onClick={handleRestart} variant="ghost" className="text-text-muted">
-              Retake quiz
+              Repetir el test
             </Button>
           </div>
         </div>
@@ -96,7 +96,7 @@ const ResultadoPage = () => {
   }
 
   const answers = session.answers;
-  const userName = session.user_name || "Friend";
+  const userName = session.user_name || "Amigo";
   const totalPoints = answers.reduce((sum, points) => sum + (points || 0), 0);
   const normalizedScore = calculateNormalizedScore(totalPoints);
   const resultLevel = getResultLevel(normalizedScore);

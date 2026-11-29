@@ -10,7 +10,7 @@ export function ProgressBar({ current, total }: ProgressBarProps) {
     <div className="w-full max-w-md mx-auto px-4 mb-6">
       <div className="flex justify-between text-sm text-text-muted mb-2">
         <span>
-          Question {current} of {total}
+          Pregunta {current} de {total}
         </span>
         <span>{Math.round(percentage)}%</span>
       </div>

@@ -15,8 +15,8 @@ const Index = () => {
   return (
     <>
       <PageSEO
-        title="Faith&Bible | Protestant Bible, Prayers, Devotionals & Study Guides"
-        description="English Protestant resources: the Holy Bible (66 books), Christian prayers, daily devotionals, Bible study, Reformation teaching, and Christian living."
+        title="Fe y Biblia | Biblia, oraciones, devocionales y estudio bíblico"
+        description="Recursos protestantes en español: la Santa Biblia (66 libros), oraciones cristianas, devocionales diarios, estudio bíblico, enseñanza de la Reforma y vida cristiana."
         keywords={HOME_PAGE_KEYWORDS}
         path="/"
         jsonLd={organizationJsonLd()}

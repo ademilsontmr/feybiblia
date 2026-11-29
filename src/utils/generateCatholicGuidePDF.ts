@@ -34,19 +34,19 @@ interface GuideData {
 }
 
 const AREA_LABEL: Record<AreaKey, string> = {
-  worship: "Worship and Church",
-  prayer: "Prayer Life",
-  doctrine: "Doctrine and Bible",
-  habits: "Christian Habits",
-  witness: "Witness",
+  worship: "Adoración e iglesia",
+  prayer: "Vida de oración",
+  doctrine: "Doctrina y Biblia",
+  habits: "Hábitos cristianos",
+  witness: "Testimonio",
 };
 
 const AREA_PHRASE: Record<AreaKey, string> = {
-  worship: "worship and the church",
-  prayer: "prayer",
-  doctrine: "doctrine and the Bible",
-  habits: "Christian habits",
-  witness: "witness",
+  worship: "la adoración y la iglesia",
+  prayer: "la oración",
+  doctrine: "la doctrina y la Biblia",
+  habits: "los hábitos cristianos",
+  witness: "el testimonio",
 };
 
 const NAVY: [number, number, number] = [12, 75, 148];
@@ -68,17 +68,17 @@ export function buildProtestantGuideDoc(data: GuideData) {
   const weakest = ranked[ranked.length - 1];
   const nextStep: Record<AreaKey, string> = {
     worship:
-      "This month, treat the Lord's Day as the anchor of the week. Arrive in time to be quiet before the first song, and before you leave ask one person how you can pray for them.",
+      "Este mes, haz del día del Señor el ancla de tu semana. Llega a tiempo para estar en silencio antes del primer canto y, antes de irte, pregúntale a una persona cómo puedes orar por ella.",
     prayer:
-      "This month, protect a small daily meeting with God. Ten faithful minutes will do more than an hour you only intend. Keep five names on a card where you pray, and pray them before you pray for yourself.",
+      "Este mes, protege un pequeño encuentro diario con Dios. Diez minutos fieles harán más que una hora que solo tienes en mente. Ten cinco nombres en una tarjeta donde oras, y ora por ellos antes de orar por ti.",
     doctrine:
-      "This month, read with a pen. For each chapter write three lines: what the text says, what it says about Christ, and one step you will take. Questions are welcome. A stack of opinions is not a substitute for the passage.",
+      "Este mes, lee con un lápiz en la mano. Por cada capítulo escribe tres líneas: qué dice el texto, qué dice acerca de Cristo y un paso que darás. Las preguntas son bienvenidas. Un montón de opiniones no sustituye al pasaje.",
     habits:
-      "This month, choose one secret obedience: truthful speech, a quiet gift, or a set hour when the screen goes off. Review it at night in a single sentence of prayer. Do not keep score against other Christians.",
+      "Este mes, elige una obediencia secreta: hablar con verdad, una ofrenda discreta o una hora fija en la que se apaga la pantalla. Revísala por la noche con una sola frase de oración. No lleves la cuenta comparándote con otros cristianos.",
     witness:
-      "This month, pray for three people by name and tell one of them, in plain words, what Jesus has done for you. An invitation to church can come second. The gospel comes first.",
+      "Este mes, ora por tres personas por su nombre y cuéntale a una de ellas, con palabras sencillas, lo que Jesús ha hecho por ti. La invitación a la iglesia puede venir después. El evangelio va primero.",
   };
-  const prepared = new Date().toLocaleDateString("en-US", {
+  const prepared = new Date().toLocaleDateString("es", {
     month: "long",
     day: "numeric",
     year: "numeric",
@@ -183,9 +183,9 @@ export function buildProtestantGuideDoc(data: GuideData) {
     setInk([255, 255, 255]);
     doc.setFont("helvetica", "bold");
     doc.setFontSize(11);
-    doc.text("FAITH&BIBLE", margin + 6, 28);
+    doc.text("FE Y BIBLIA", margin + 6, 28);
     doc.setFontSize(13);
-    doc.text("PERSONAL PROTESTANT GROWTH GUIDE", margin + 6, 42);
+    doc.text("GUÍA PERSONAL DE CRECIMIENTO PROTESTANTE", margin + 6, 42);
 
     doc.setFontSize(28);
     const nameLines: string[] = doc.splitTextToSize(data.userName, contentWidth - 6);
@@ -201,7 +201,7 @@ export function buildProtestantGuideDoc(data: GuideData) {
     setInk(NAVY);
     doc.setFont("helvetica", "bold");
     doc.setFontSize(12);
-    doc.text("Your result", margin + 12, 120);
+    doc.text("Tu resultado", margin + 12, 120);
     doc.setFontSize(22);
     doc.text(`${data.score}%`, margin + 12, 134);
     doc.setFont("helvetica", "normal");
@@ -215,7 +215,7 @@ export function buildProtestantGuideDoc(data: GuideData) {
     setInk([255, 255, 255]);
     doc.setFont("helvetica", "bold");
     doc.setFontSize(11);
-    doc.text("Written from your five faith pillars", margin + 6, 178);
+    doc.text("Escrita a partir de tus cinco pilares de fe", margin + 6, 178);
     doc.setFont("helvetica", "normal");
     doc.setFontSize(11);
     let row = 188;
@@ -226,13 +226,13 @@ export function buildProtestantGuideDoc(data: GuideData) {
     }
 
     doc.setFontSize(10);
-    const focus = `This month, give special attention to ${AREA_PHRASE[weakest.key]} (${weakest.score}%). Your strongest gift right now is ${AREA_PHRASE[strongest.key]} (${strongest.score}%).`;
+    const focus = `Este mes, presta especial atención a ${AREA_PHRASE[weakest.key]} (${weakest.score}%). Tu mayor fortaleza en este momento es ${AREA_PHRASE[strongest.key]} (${strongest.score}%).`;
     const focusLines: string[] = doc.splitTextToSize(focus, contentWidth - 6);
     doc.text(focusLines, margin + 6, row + 6);
 
     doc.setFont("helvetica", "italic");
     doc.setFontSize(10);
-    doc.text("Scripture alone. Grace alone. Faith alone. Christ alone. To the glory of God alone.", margin + 6, pageHeight - 22);
+    doc.text("Solo la Escritura. Solo la gracia. Solo la fe. Solo Cristo. Solo a Dios la gloria.", margin + 6, pageHeight - 22);
 
     doc.setFont("helvetica", "bold");
     doc.setFontSize(12);
@@ -241,40 +241,40 @@ export function buildProtestantGuideDoc(data: GuideData) {
   };
 
   const paintLetter = () => {
-    chapter("A letter for you", `${firstName}, this guide was written from your answers`);
+    chapter("Una carta para ti", `${firstName}, esta guía fue escrita a partir de tus respuestas`);
     const tone =
       data.score >= 75
-        ? `You scored ${data.score}% and landed at ${data.levelTitle}. That is a gift, not a finish line. Mature faith still needs the ordinary means of grace: the Word preached, prayer, the Lord's Table, and brothers and sisters who tell you the truth.`
+        ? `Obtuviste ${data.score}% y llegaste al nivel ${data.levelTitle}. Eso es un regalo, no una meta final. La fe madura sigue necesitando los medios ordinarios de gracia: la Palabra predicada, la oración, la Mesa del Señor y hermanos y hermanas que te digan la verdad.`
         : data.score >= 40
-          ? `You scored ${data.score}% and landed at ${data.levelTitle}. You are already on the road. This guide will not shame you for what is unfinished. It will hand you a rule of life you can actually keep, rooted in the gospel rather than in religious pressure.`
-          : `You scored ${data.score}% and landed at ${data.levelTitle}. Please hear this first: this number is not your standing before God. Christ receives people who come empty-handed. This guide is a door back into Scripture, prayer, and the church, taken one small step at a time.`;
+          ? `Obtuviste ${data.score}% y llegaste al nivel ${data.levelTitle}. Ya estás en el camino. Esta guía no te avergonzará por lo que falta. Te dará una regla de vida que de verdad puedas cumplir, arraigada en el evangelio y no en la presión religiosa.`
+          : `Obtuviste ${data.score}% y llegaste al nivel ${data.levelTitle}. Escucha esto primero: este número no es tu posición delante de Dios. Cristo recibe a los que llegan con las manos vacías. Esta guía es una puerta de regreso a la Escritura, a la oración y a la iglesia, un pequeño paso a la vez.`;
 
-    paragraph(`Dear ${firstName},`);
+    paragraph(`Hola, ${firstName}:`);
     paragraph(tone);
     paragraph(
-      `${data.levelDescription} Your strongest area in this quiz is ${AREA_PHRASE[strongest.key]} at ${strongest.score}%. Thank God for that and put it to work for someone else. Your lowest area is ${AREA_PHRASE[weakest.key]} at ${weakest.score}%. That is the chapter to reread, and the place where the seven-day plan at the end of this guide begins.`
+      `${data.levelDescription} Tu área más fuerte en este test es ${AREA_PHRASE[strongest.key]}, con ${strongest.score}%. Da gracias a Dios por ello y ponlo al servicio de otros. Tu área más baja es ${AREA_PHRASE[weakest.key]}, con ${weakest.score}%. Ese es el capítulo que conviene releer, y el punto donde comienza el plan de siete días al final de esta guía.`
     );
     paragraph(
-      "Protestant faith is not a mood and not a family tradition. It is trust in the God who speaks in Scripture, saves sinners by grace through faith in Jesus Christ, and gathers a people to worship him. The Reformers did not invent a new religion. They called the church back to the gospel that had been buried under human merit, fear, and extra rules."
+      "La fe protestante no es un estado de ánimo ni una tradición familiar. Es confiar en el Dios que habla en la Escritura, que salva a los pecadores por gracia mediante la fe en Jesucristo y que reúne a un pueblo para adorarle. Los reformadores no inventaron una religión nueva. Llamaron a la iglesia a volver al evangelio que había quedado sepultado bajo el mérito humano, el miedo y las reglas añadidas."
     );
     quoteBox(`"${data.quote.citacao}"`, `${data.quote.santo} - ${data.quote.reflexao}`);
-    subhead("How to use these pages");
+    subhead("Cómo usar estas páginas");
     bullets([
-      "Read one chapter a day, slowly, with a Bible open beside you.",
-      "Mark one sentence you will obey before the day ends.",
-      "Pray the written prayers out loud. Do not only agree with them.",
-      "Tell one Christian what you are practicing this week.",
-      "Return to the page about your weakest pillar when you feel stuck.",
+      "Lee un capítulo al día, despacio, con la Biblia abierta a tu lado.",
+      "Marca una frase que obedecerás antes de que termine el día.",
+      "Ora en voz alta las oraciones escritas. No te limites a estar de acuerdo con ellas.",
+      "Cuéntale a un cristiano lo que estás practicando esta semana.",
+      "Vuelve a la página de tu pilar más débil cuando te sientas estancado.",
     ]);
     paragraph(
-      "Nothing in this guide adds to the finished work of Christ. It is a map for people who already belong to him, or who are ready to come to him. If you have never trusted Christ, start with the gospel chapter and speak to him honestly before you try to improve your habits."
+      "Nada en esta guía añade algo a la obra consumada de Cristo. Es un mapa para quienes ya le pertenecen o están listos para venir a Él. Si nunca has confiado en Cristo, empieza por el capítulo del evangelio y háblale con sinceridad antes de intentar mejorar tus hábitos."
     );
   };
 
   const paintProfile = () => {
-    chapter("Your faith profile", "Five pillars, read with the gospel in view");
+    chapter("Tu perfil de fe", "Cinco pilares, leídos a la luz del evangelio");
     paragraph(
-      `${firstName}, a score can help you see a pattern. It cannot measure God's love, and it cannot prove that you are justified. Justification is God's verdict, received by faith in Christ, not a grade you earn by attendance, feelings, or discipline. Use these numbers as a diagnosis of habits and hungers, then run to Christ rather than to self-improvement.`
+      `${firstName}, un puntaje puede ayudarte a ver un patrón. No puede medir el amor de Dios ni demostrar que estás justificado. La justificación es el veredicto de Dios, recibido por la fe en Cristo, no una calificación que se gana con asistencia, sentimientos o disciplina. Usa estos números como un diagnóstico de hábitos y anhelos, y luego corre a Cristo en lugar de refugiarte en la superación personal.`
     );
 
     for (const area of ranked) {
@@ -295,368 +295,368 @@ export function buildProtestantGuideDoc(data: GuideData) {
     }
 
     paragraph(
-      `If you remember only one line from this profile, remember this: strengthen ${AREA_PHRASE[weakest.key]} without neglecting ${AREA_PHRASE[strongest.key]}. Grace does not flatten your gifts. It aims them at love of God and neighbor.`
+      `Si recuerdas solo una línea de este perfil, que sea esta: fortalece ${AREA_PHRASE[weakest.key]} sin descuidar ${AREA_PHRASE[strongest.key]}. La gracia no aplana tus dones. Los dirige hacia el amor a Dios y al prójimo.`
     );
   };
 
   const paintGospel = () => {
-    chapter("The gospel", "What Protestant faith refuses to forget");
+    chapter("El evangelio", "Lo que la fe protestante se niega a olvidar");
     paragraph(
-      "Before habits, there is news. God made the world good and made men and women in his image, to know him, to rule his world with wisdom, and to walk with him without shame. We turned from that calling. We preferred our own wisdom, our own glory, and our own way. Scripture calls this sin. It is not only a list of mistakes. It is a broken relationship with the holy God, and it leaves us guilty, restless, and unable to repair ourselves."
+      "Antes de los hábitos, hay una noticia. Dios hizo el mundo bueno y creó al hombre y a la mujer a su imagen, para conocerle, gobernar su mundo con sabiduría y caminar con Él sin vergüenza. Nos apartamos de ese llamado. Preferimos nuestra propia sabiduría, nuestra propia gloria y nuestro propio camino. La Escritura llama a esto pecado. No es solo una lista de errores. Es una relación rota con el Dios santo, y nos deja culpables, inquietos e incapaces de repararnos a nosotros mismos."
     );
     paragraph(
-      "God did not abandon his world. He promised a Redeemer, and in the fullness of time the eternal Son took on our flesh. Jesus of Nazareth lived the faithful human life we have not lived. He taught the kingdom, welcomed sinners, obeyed the Father, and went to the cross. There he bore the penalty our sins deserved. He died, was buried, and on the third day rose bodily from the dead. He ascended and now intercedes for his people. He will come again to judge the living and the dead and to make all things new."
+      "Dios no abandonó su mundo. Prometió un Redentor y, en el cumplimiento del tiempo, el Hijo eterno tomó nuestra carne. Jesús de Nazaret vivió la vida humana fiel que nosotros no hemos vivido. Enseñó el reino, recibió a los pecadores, obedeció al Padre y fue a la cruz. Allí cargó con el castigo que merecían nuestros pecados. Murió, fue sepultado y al tercer día resucitó corporalmente de entre los muertos. Ascendió y ahora intercede por su pueblo. Vendrá otra vez para juzgar a los vivos y a los muertos y para hacer nuevas todas las cosas."
     );
     paragraph(
-      "The gospel call is not \"try harder and hope the scales tip.\" It is \"repent and believe.\" To repent is to turn from self-rule and from trust in our own goodness. To believe is to rest the whole weight of our acceptance with God on Jesus Christ: his life, his death, his resurrection. Whoever comes to him, he will never cast out."
+      "El llamado del evangelio no es \"esfuérzate más y espera que la balanza se incline\". Es \"arrepiéntete y cree\". Arrepentirse es apartarse del gobierno propio y de la confianza en nuestra propia bondad. Creer es descansar todo el peso de nuestra aceptación ante Dios en Jesucristo: su vida, su muerte, su resurrección. Al que viene a Él, jamás lo echará fuera."
     );
     quoteBox(
-      "\"For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast.\"",
-      "Ephesians 2:8-9 (ESV)"
+      "\"Porque por gracia sois salvos por la fe; y esto no de vosotros, pues es don de Dios: No por obras, para que nadie se gloríe.\"",
+      "Efesios 2:8-9 (RV1909)"
     );
     paragraph(
-      `${firstName}, if your quiz score is high, do not boast. If it is low, do not despair. Both responses forget that salvation is a gift. The Christian life that follows is grateful obedience, not a second way of earning what Christ already finished.`
+      `${firstName}, si tu puntaje en el test es alto, no te jactes. Si es bajo, no te desesperes. Ambas reacciones olvidan que la salvación es un regalo. La vida cristiana que sigue es obediencia agradecida, no una segunda forma de ganar lo que Cristo ya terminó.`
     );
   };
 
   const paintJustification = () => {
-    chapter("Grace and faith", "Justified by Christ, not by the score");
+    chapter("Gracia y fe", "Justificado por Cristo, no por el puntaje");
     paragraph(
-      "Justification is God's once-for-all declaration that a sinner is righteous in his sight. The righteousness counted to us is not a summary of our best weeks. It is the righteousness of Christ, imputed, credited, to everyone who trusts him. Rome taught, and still teaches, that justification is a process in which grace is infused and the believer must cooperate so that final acceptance depends on an inherent righteousness. The Reformers answered from Paul: we are justified by faith apart from works of the law (Romans 3:28)."
+      "La justificación es la declaración de Dios, de una vez para siempre, de que un pecador es justo ante sus ojos. La justicia que se nos cuenta no es un resumen de nuestras mejores semanas. Es la justicia de Cristo, imputada, acreditada, a todo el que confía en Él. Roma enseñó, y todavía enseña, que la justificación es un proceso en el que la gracia es infundida y el creyente debe cooperar, de modo que la aceptación final depende de una justicia inherente. Los reformadores respondieron con Pablo: el hombre es justificado por la fe sin las obras de la ley (Romanos 3:28)."
     );
     paragraph(
-      "Faith is not a work we offer to God. Faith is the empty hand that receives Christ. It is personal trust, not a vague optimism and not mere agreement with a creed. \"We are saved by faith alone, but the faith that saves is never alone.\" True faith unites us to Christ, and the person united to Christ begins to love, repent, and obey. Good works are the fruit of justification, never the root."
+      "La fe no es una obra que le ofrecemos a Dios. La fe es la mano vacía que recibe a Cristo. Es confianza personal, no un optimismo vago ni un simple acuerdo con un credo. \"Somos salvos solo por la fe, pero la fe que salva nunca está sola.\" La fe verdadera nos une a Cristo, y la persona unida a Cristo comienza a amar, a arrepentirse y a obedecer. Las buenas obras son el fruto de la justificación, nunca la raíz."
     );
-    subhead("Union with Christ");
+    subhead("Unión con Cristo");
     paragraph(
-      "Paul's favorite way of describing the Christian is \"in Christ.\" We died with him and were raised with him (Romans 6). His record stands for us. His Spirit dwells in us. This is why Protestant piety is not a ladder of merit. It is a life lived inside a finished gift. When you fail, you do not climb back into God's favor by penance points. You confess, you remember the cross, and you walk forward as someone already adopted."
+      "La manera favorita de Pablo para describir al cristiano es \"en Cristo\". Morimos con Él y resucitamos con Él (Romanos 6). Su historial cuenta a nuestro favor. Su Espíritu habita en nosotros. Por eso la piedad protestante no es una escalera de méritos. Es una vida vivida dentro de un regalo consumado. Cuando fallas, no vuelves a subir al favor de Dios acumulando penitencias. Confiesas, recuerdas la cruz y sigues adelante como alguien que ya ha sido adoptado."
     );
     paragraph(
-      `Your level, ${data.levelTitle}, describes the shape of your present habits. It does not rename you. If you trust Christ, your name before the Father is \"son\" or \"daughter,\" not \"${data.score} percent.\" Let that verdict free you to work on ${AREA_PHRASE[weakest.key]} without fear that God's love is waiting on the next quiz.`
+      `Tu nivel, ${data.levelTitle}, describe la forma de tus hábitos actuales. No te da un nombre nuevo. Si confías en Cristo, tu nombre delante del Padre es \"hijo\" o \"hija\", no \"${data.score} por ciento\". Deja que ese veredicto te libere para trabajar en ${AREA_PHRASE[weakest.key]} sin temor a que el amor de Dios dependa del próximo test.`
     );
   };
 
   const paintScripture = () => {
-    chapter("Sola Scriptura", "The Bible is enough to rule the church");
+    chapter("Sola Scriptura", "La Biblia basta para gobernar la iglesia");
     paragraph(
-      "Sola Scriptura means Scripture alone is the final authority for faith and life. It does not mean Christians read the Bible alone, without a church, without teachers, or without the creeds. It means no pope, council, vision, or tradition may bind the conscience where Scripture does not. The church is a servant of the Word. She recognizes the Scriptures; she does not create their authority. \"All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness\" (2 Timothy 3:16)."
+      "Sola Scriptura significa que solo la Escritura es la autoridad final para la fe y la vida. No significa que los cristianos lean la Biblia solos, sin iglesia, sin maestros o sin los credos. Significa que ningún papa, concilio, visión o tradición puede atar la conciencia donde la Escritura no lo hace. La iglesia es sierva de la Palabra. Ella reconoce las Escrituras; no crea su autoridad. \"Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia\" (2 Timoteo 3:16)."
     );
     paragraph(
-      "Protestants receive the sixty-six books of the Old and New Testaments as the canon: the Law, the Prophets, and the Writings, then the Gospels, Acts, the Epistles, and Revelation. We read them as one story centered on Christ. The Old Testament promises him. The Gospels present him. Acts shows him building his church. The letters unfold his gospel. Revelation shows him reigning and returning."
+      "Los protestantes reciben como canon los sesenta y seis libros del Antiguo y del Nuevo Testamento: la Ley, los Profetas y los Escritos, y luego los Evangelios, Hechos, las Epístolas y Apocalipsis. Los leemos como una sola historia centrada en Cristo. El Antiguo Testamento lo promete. Los Evangelios lo presentan. Hechos lo muestra edificando su iglesia. Las cartas despliegan su evangelio. Apocalipsis lo muestra reinando y volviendo."
     );
-    subhead("How to read a passage");
+    subhead("Cómo leer un pasaje");
     bullets([
-      "Pray. Ask the Spirit who inspired the text to give you a humble mind.",
-      "Observe. What does the passage actually say? Note repeated words and the flow of the argument.",
-      "Context. Who wrote it, to whom, and what came just before and after?",
-      "Christ. How does this text reveal God, and how does it lead you to the gospel?",
-      "Obey. Name one concrete response before you close the Bible.",
+      "Ora. Pide al Espíritu que inspiró el texto que te dé una mente humilde.",
+      "Observa. ¿Qué dice realmente el pasaje? Fíjate en las palabras repetidas y en el hilo del argumento.",
+      "Contexto. ¿Quién lo escribió, a quién, y qué viene justo antes y después?",
+      "Cristo. ¿Cómo revela este texto a Dios y cómo te lleva al evangelio?",
+      "Obedece. Nombra una respuesta concreta antes de cerrar la Biblia.",
     ]);
     const reading =
       data.areaScores.doctrine >= 70
-        ? `${firstName}, your doctrine score is ${data.areaScores.doctrine}%. You already know the outline. Go deeper: read one New Testament letter in full this month, then a prophet. Keep a notebook with three columns: what the text says, what it says about Christ, and what you will do.`
+        ? `${firstName}, tu puntaje en doctrina es ${data.areaScores.doctrine}%. Ya conoces el panorama general. Profundiza: lee completa una carta del Nuevo Testamento este mes y luego un profeta. Lleva un cuaderno con tres columnas: qué dice el texto, qué dice acerca de Cristo y qué harás tú.`
         : data.areaScores.doctrine >= 40
-          ? `${firstName}, your doctrine score is ${data.areaScores.doctrine}%. Build a foundation before you collect opinions. Read the Gospel of John this month, one chapter a day, then Romans 1-8. Write the gospel in five sentences of your own and test them against Scripture.`
-          : `${firstName}, your doctrine score is ${data.areaScores.doctrine}%. Start smaller than you think. Read one Psalm in the morning and John 1 this week. Ask a mature believer which church Bible study you can join. Faith comes by hearing the Word (Romans 10:17), not by worrying that you do not know enough yet.`;
+          ? `${firstName}, tu puntaje en doctrina es ${data.areaScores.doctrine}%. Construye un fundamento antes de coleccionar opiniones. Lee el Evangelio de Juan este mes, un capítulo al día, y después Romanos 1-8. Escribe el evangelio en cinco oraciones propias y ponlas a prueba con la Escritura.`
+          : `${firstName}, tu puntaje en doctrina es ${data.areaScores.doctrine}%. Empieza más pequeño de lo que crees. Lee un salmo por la mañana y Juan 1 esta semana. Pregunta a un creyente maduro a qué estudio bíblico de la iglesia puedes unirte. La fe es por el oír la Palabra (Romanos 10:17), no por angustiarte pensando que aún no sabes lo suficiente.`;
     paragraph(reading);
     paragraph(
-      "A simple test when voices conflict: what does the passage say in its context? What have faithful churches across the centuries heard in it? And does the conclusion exalt Christ and agree with the rest of Scripture? Private impressions never outrank the written Word."
+      "Una prueba sencilla cuando las voces se contradicen: ¿qué dice el pasaje en su contexto? ¿Qué han escuchado en él las iglesias fieles a lo largo de los siglos? ¿Y la conclusión exalta a Cristo y concuerda con el resto de la Escritura? Las impresiones privadas nunca están por encima de la Palabra escrita."
     );
   };
 
   const paintSolas = () => {
-    chapter("The Five Solas", "A short creed you can carry in your pocket");
+    chapter("Las Cinco Solas", "Un credo breve que puedes llevar en el bolsillo");
     paragraph(
-      "The Reformation can be summarized in five phrases. They are not five extra rules. They are five ways of saying that God saves, speaks, and must be glorified, and that we do not share his glory."
+      "La Reforma puede resumirse en cinco frases. No son cinco reglas adicionales. Son cinco maneras de decir que Dios salva, habla y debe ser glorificado, y que nosotros no compartimos su gloria."
     );
-    subhead("Scripture alone");
+    subhead("Solo la Escritura");
     paragraph(
-      "The Bible, not human tradition, is the supreme rule. Tradition can be a gift when it hands on the gospel. It becomes a rival when it adds requirements for salvation or rewrites what God has said."
+      "La Biblia, no la tradición humana, es la regla suprema. La tradición puede ser un regalo cuando transmite el evangelio. Se convierte en rival cuando añade requisitos para la salvación o reescribe lo que Dios ha dicho."
     );
-    subhead("Grace alone");
+    subhead("Solo la gracia");
     paragraph(
-      "Grace is God's undeserved favor. We do not awaken it by sincerity. \"God shows his love for us in that while we were still sinners, Christ died for us\" (Romans 5:8). Grace is also power: the Spirit gives a new heart. But the grace that justifies is pure gift, received, not achieved."
+      "La gracia es el favor inmerecido de Dios. No la despertamos con nuestra sinceridad. \"Mas Dios encarece su caridad para con nosotros, porque siendo aún pecadores, Cristo murió por nosotros\" (Romanos 5:8). La gracia también es poder: el Espíritu da un corazón nuevo. Pero la gracia que justifica es puro regalo, recibido, no logrado."
     );
-    subhead("Faith alone");
+    subhead("Solo la fe");
     paragraph(
-      "We are counted righteous through faith in Christ, not through faith plus ceremonies, payments, or a store of personal merit. Faith looks away from itself to its object. A weak faith laying hold of a strong Christ saves. A strong confidence in our own devotion does not."
+      "Somos contados como justos por la fe en Cristo, no por la fe más ceremonias, pagos o una reserva de méritos personales. La fe aparta la mirada de sí misma y la pone en su objeto. Una fe débil que se aferra a un Cristo fuerte salva. Una confianza fuerte en nuestra propia devoción no salva."
     );
-    subhead("Christ alone");
+    subhead("Solo Cristo");
     paragraph(
-      "There is one mediator between God and men, the man Christ Jesus (1 Timothy 2:5). Saints in glory are examples, not ladders. Mary is a blessed servant of the Lord, not a co-redeemer. Pastors preach Christ; they do not replace him. Every prayer in this guide is offered in his name."
+      "Hay un solo mediador entre Dios y los hombres, Jesucristo hombre (1 Timoteo 2:5). Los santos en la gloria son ejemplos, no escaleras. María es una sierva bienaventurada del Señor, no una corredentora. Los pastores predican a Cristo; no lo reemplazan. Cada oración de esta guía se ofrece en su nombre."
     );
-    subhead("To the glory of God alone");
+    subhead("Solo a Dios la gloria");
     paragraph(
-      `The aim of salvation is not our self-esteem. It is the praise of God's grace (Ephesians 1:6). When worship, study, habits, or witness become a way to be noticed, soli Deo gloria calls us back. Your strongest pillar, ${AREA_PHRASE[strongest.key]}, is for his fame, not yours.`
+      `El propósito de la salvación no es nuestra autoestima. Es la alabanza de la gloria de su gracia (Efesios 1:6). Cuando la adoración, el estudio, los hábitos o el testimonio se vuelven una forma de llamar la atención, soli Deo gloria nos hace volver. Tu pilar más fuerte, ${AREA_PHRASE[strongest.key]}, es para la fama de Él, no para la tuya.`
     );
   };
 
   const paintCreed = () => {
-    chapter("The Apostles' Creed", "The faith the church has confessed together");
+    chapter("El Credo de los Apóstoles", "La fe que la iglesia ha confesado unida");
     paragraph(
-      `${firstName}, the Five Solas tell us how a sinner is saved. The Apostles' Creed tells us who the saving God is. Protestants did not discard this creed. Luther and Calvin both taught it to households. It is not Scripture, so it does not rule Scripture. It is a faithful summary that keeps us from inventing a private Christ.`
+      `${firstName}, las Cinco Solas nos dicen cómo se salva un pecador. El Credo de los Apóstoles nos dice quién es el Dios que salva. Los protestantes no desecharon este credo. Tanto Lutero como Calvino lo enseñaron en los hogares. No es Escritura, así que no gobierna la Escritura. Es un resumen fiel que nos impide inventarnos un Cristo a nuestra medida.`
     );
-    subhead("I believe in God the Father Almighty");
+    subhead("Creo en Dios Padre Todopoderoso");
     paragraph(
-      `The Christian life begins with a Father, not with a distant force. He is maker of heaven and earth. Your week, your work, your body, and your church are inside his care. Almighty does not mean he is the author of evil. It means nothing in your lowest pillar sits outside his rule. You may ask him for help with ${AREA_PHRASE[weakest.key]} because the world you are trying to obey him in is his.`
+      `La vida cristiana comienza con un Padre, no con una fuerza lejana. Él es el creador del cielo y de la tierra. Tu semana, tu trabajo, tu cuerpo y tu iglesia están dentro de su cuidado. Todopoderoso no significa que Él sea el autor del mal. Significa que nada en tu pilar más bajo queda fuera de su gobierno. Puedes pedirle ayuda con ${AREA_PHRASE[weakest.key]} porque el mundo en el que intentas obedecerle es suyo.`
     );
-    subhead("And in Jesus Christ, his only Son, our Lord");
+    subhead("Y en Jesucristo, su único Hijo, nuestro Señor");
     paragraph(
-      "The creed spends most of its words on Jesus, and so should we. Conceived by the Holy Spirit, born of the virgin Mary: he is truly man, and the Son is truly God. He suffered under Pontius Pilate, was crucified, died, and was buried. The cross is not a symbol of vague love. It is a death in history for sinners. He descended to the dead, rose on the third day, ascended, and sits at the right hand of the Father. He will come to judge the living and the dead. Comfort and warning live in the same sentence. The Judge is the one who was judged in our place."
+      "El credo dedica la mayoría de sus palabras a Jesús, y nosotros deberíamos hacer lo mismo. Concebido por obra del Espíritu Santo, nacido de la virgen María: es verdaderamente hombre, y el Hijo es verdaderamente Dios. Padeció bajo Poncio Pilato, fue crucificado, muerto y sepultado. La cruz no es un símbolo de un amor vago. Es una muerte en la historia por los pecadores. Descendió a los muertos, resucitó al tercer día, subió al cielo y está sentado a la diestra del Padre. Vendrá a juzgar a los vivos y a los muertos. El consuelo y la advertencia viven en la misma frase. El Juez es el que fue juzgado en nuestro lugar."
     );
-    subhead("I believe in the Holy Spirit");
+    subhead("Creo en el Espíritu Santo");
     paragraph(
-      "The Spirit is Lord and giver of life, not a mood we manufacture. The creed then says the holy catholic church and the communion of saints. Catholic here means universal: every believer, in every land, who belongs to Christ. The communion of saints means you are not a spiritual orphan. The forgiveness of sins is confessed next to the church because the church is the community that keeps announcing that forgiveness. The resurrection of the body and the life everlasting refuse every hope that is only an improvement of your habits. God will raise you."
+      "El Espíritu es Señor y dador de vida, no un estado de ánimo que fabricamos. Luego el credo habla de la santa iglesia católica y de la comunión de los santos. Católica aquí significa universal: todo creyente, en toda tierra, que pertenece a Cristo. La comunión de los santos significa que no eres un huérfano espiritual. El perdón de los pecados se confiesa junto a la iglesia porque la iglesia es la comunidad que sigue anunciando ese perdón. La resurrección del cuerpo y la vida eterna rechazan toda esperanza que sea solo una mejora de tus hábitos. Dios te resucitará."
     );
     paragraph(
-      "Read the creed aloud once this week. Stop at the line you rush past. If you cannot yet say \"I believe,\" do not pretend. Ask God to make the gospel clear, and keep reading the chapter of this guide that tells the news itself."
+      "Lee el credo en voz alta una vez esta semana. Detente en la línea que sueles pasar de prisa. Si todavía no puedes decir \"creo\", no finjas. Pídele a Dios que te haga claro el evangelio y sigue leyendo el capítulo de esta guía que cuenta la noticia misma."
     );
   };
 
   const paintAssurance = () => {
-    chapter("Assurance", "How a Protestant knows, and does not pretend");
+    chapter("Seguridad de la salvación", "Cómo sabe un protestante, sin fingir");
     paragraph(
-      `${firstName}, a score of ${data.score}% cannot give you assurance, and a low score cannot take away the assurance Christ gives. Rome told anxious consciences to look at their cooperation with grace and never to be sure. The Reformers opened 1 John and Romans and said God wants his children to know they have eternal life (1 John 5:13). Assurance is not arrogance. It is taking God at his promise.`
+      `${firstName}, un puntaje de ${data.score}% no puede darte seguridad, y un puntaje bajo no puede quitarte la seguridad que Cristo da. Roma les decía a las conciencias angustiadas que miraran su cooperación con la gracia y que nunca estuvieran seguras. Los reformadores abrieron 1 Juan y Romanos y dijeron que Dios quiere que sus hijos sepan que tienen vida eterna (1 Juan 5:13). La seguridad no es arrogancia. Es tomarle la palabra a Dios en su promesa.`
     );
-    subhead("Look in this order");
+    subhead("Mira en este orden");
     bullets([
-      "Look to Christ first. The cross is finished. Your acceptance rests on him, not on the warmth of yesterday's prayer.",
-      "Look to the promises. \"Whoever comes to me I will never cast out\" (John 6:37). Faith answers that sentence.",
-      "Look to the Spirit's fruit second, never first. Love, repentance, and a growing hunger for the Word are evidences, not the foundation.",
-      `Look honestly at ${AREA_PHRASE[weakest.key]}. A blind spot is a place for repentance. It is not proof that you were never his.`,
+      "Mira primero a Cristo. La cruz está consumada. Tu aceptación descansa en Él, no en el fervor de la oración de ayer.",
+      "Mira las promesas. \"Al que a mí viene, no le hecho fuera\" (Juan 6:37). La fe responde a esa frase.",
+      "Mira el fruto del Espíritu en segundo lugar, nunca en primero. El amor, el arrepentimiento y un hambre creciente por la Palabra son evidencias, no el fundamento.",
+      `Mira con sinceridad ${AREA_PHRASE[weakest.key]}. Un punto ciego es un lugar para el arrepentimiento. No es prueba de que nunca fuiste suyo.`,
     ]);
     paragraph(
-      "If you have no love for Christ at all, do not comfort yourself with a childhood memory or a quiz. Come to him now. If you do trust him and still feel unsteady, you are in good company. Luther called assurance a battle. Preach the gospel to yourself when your heart argues: Christ died for sinners, I am a sinner, therefore this death was for me."
+      "Si no tienes ningún amor por Cristo, no te consueles con un recuerdo de la infancia ni con un test. Ven a Él ahora. Si confías en Él y aun así te sientes inseguro, estás en buena compañía. Lutero llamaba a la seguridad una batalla. Predícate el evangelio a ti mismo cuando tu corazón discuta: Cristo murió por los pecadores, yo soy pecador, por lo tanto esa muerte fue por mí."
     );
     paragraph(
-      `The ordinary means of grace are how God steadies that confidence: the Word read and preached, prayer, the Lord's Supper, and the church telling you the truth. ${data.levelTitle} is a description of today's habits. It is a poor place to rest your soul. Rest it on the Son, and then let these pages help you walk.`
+      `Los medios ordinarios de gracia son la manera en que Dios afirma esa confianza: la Palabra leída y predicada, la oración, la Cena del Señor y la iglesia que te dice la verdad. ${data.levelTitle} es una descripción de los hábitos de hoy. Es un mal lugar para que descanse tu alma. Descánsala en el Hijo, y luego deja que estas páginas te ayuden a caminar.`
     );
     quoteBox(
-      "\"I have been crucified with Christ. It is no longer I who live, but Christ who lives in me. And the life I now live in the flesh I live by faith in the Son of God, who loved me and gave himself for me.\"",
-      "Galatians 2:20 (ESV)"
+      "\"Con Cristo estoy juntamente crucificado, y vivo, no ya yo, mas vive Cristo en mí: y lo que ahora vivo en la carne, lo vivo en la fe del Hijo de Dios, el cual me amó, y se entregó a sí mismo por mí.\"",
+      "Gálatas 2:20 (RV1909)"
     );
   };
 
   const paintChurch = () => {
-    chapter("The church", "Christ saves a people, not a crowd of individuals");
+    chapter("La iglesia", "Cristo salva a un pueblo, no a una multitud de individuos");
     paragraph(
-      `${data.diagnoses.worship} The church is not a club for the already strong. She is the household of God, built on the apostles and prophets, with Christ himself as the cornerstone (Ephesians 2:19-20). Protestants confess one holy catholic church: catholic meaning universal, not Roman. Wherever the gospel is truly preached and the ordinances are administered in Christ's way, there is the church.`
+      `${data.diagnoses.worship} La iglesia no es un club para los que ya son fuertes. Es la familia de Dios, edificada sobre el fundamento de los apóstoles y profetas, siendo Jesucristo mismo la principal piedra del ángulo (Efesios 2:19-20). Los protestantes confiesan una santa iglesia católica: católica en el sentido de universal, no romana. Dondequiera que el evangelio se predica fielmente y las ordenanzas se administran como Cristo mandó, allí está la iglesia.`
     );
-    subhead("What to look for on Sunday");
+    subhead("Qué buscar el domingo");
     bullets([
-      "The Bible is read in public and preached as God's Word, with Christ at the center.",
-      "Prayer is offered in the name of Jesus, not as a performance.",
-      "Baptism and the Lord's Supper are practiced as Christ commanded.",
-      "Leaders can be tested by Scripture and are accountable, not untouchable.",
-      "The congregation sings, gives, confesses sin, and cares for one another.",
+      "La Biblia se lee en público y se predica como Palabra de Dios, con Cristo en el centro.",
+      "La oración se ofrece en el nombre de Jesús, no como una actuación.",
+      "El bautismo y la Cena del Señor se practican como Cristo mandó.",
+      "Los líderes pueden ser examinados por la Escritura y rinden cuentas; no son intocables.",
+      "La congregación canta, ofrenda, confiesa el pecado y se cuida mutuamente.",
     ]);
     paragraph(
       data.areaScores.worship < 60
-        ? `${firstName}, a worship score of ${data.areaScores.worship}% usually means the gathered church has slipped to the edges of the week. Choose one congregation and be there for the next four Lord's Days. Arrive before the first song. Stay long enough to speak to someone. Church is not extra credit on a private faith.`
-        : `${firstName}, a worship score of ${data.areaScores.worship}% is a strength. Do not coast on attendance. Ask your pastor where the body needs a servant, and bring someone who does not yet have a church home.`
+        ? `${firstName}, un puntaje de adoración de ${data.areaScores.worship}% suele significar que la iglesia reunida se ha ido a los márgenes de tu semana. Elige una congregación y asiste los próximos cuatro días del Señor. Llega antes del primer canto. Quédate el tiempo suficiente para hablar con alguien. La iglesia no es un crédito extra sobre una fe privada.`
+        : `${firstName}, un puntaje de adoración de ${data.areaScores.worship}% es una fortaleza. No te conformes con asistir. Pregúntale a tu pastor dónde necesita el cuerpo un siervo, y lleva a alguien que todavía no tenga una iglesia.`
     );
-    subhead("Baptism");
+    subhead("El bautismo");
     paragraph(
-      "Christ commanded baptism. It is a sign and seal of union with him in death and resurrection (Romans 6; Matthew 28:19). It does not earn justification. Protestant churches disagree on who should be baptized. Lutheran, Anglican, and many Reformed churches baptize the children of believers and call them to personal faith as they grow. Baptist and many free churches baptize those who profess faith. Learn what your church teaches from Scripture, and do not treat the other family of churches as enemies. If you trust Christ and have never been baptized, speak with your pastor this month."
+      "Cristo mandó el bautismo. Es señal y sello de la unión con Él en su muerte y resurrección (Romanos 6; Mateo 28:19). No gana la justificación. Las iglesias protestantes difieren sobre quién debe ser bautizado. Las iglesias luteranas, anglicanas y muchas reformadas bautizan a los hijos de los creyentes y los llaman a la fe personal a medida que crecen. Las iglesias bautistas y muchas iglesias libres bautizan a quienes profesan la fe. Aprende lo que tu iglesia enseña a partir de la Escritura, y no trates a la otra familia de iglesias como enemiga. Si confías en Cristo y nunca has sido bautizado, habla con tu pastor este mes."
     );
-    subhead("The Lord's Supper");
+    subhead("La Cena del Señor");
     paragraph(
-      "At the Table we remember that Christ's body was given and his blood shed for us (1 Corinthians 11). We proclaim his death until he comes. Protestants agree this meal is not a new sacrifice for sin. Hebrews 10 says Christ offered himself once for all. They differ on the manner of his presence: some confess a real spiritual presence received by faith, some confess that he is present in the action of the meal, some stress the memorial. Come examined, come hungry, and come to receive grace, not to offer God your worthiness."
+      "En la Mesa recordamos que el cuerpo de Cristo fue dado y su sangre derramada por nosotros (1 Corintios 11). Anunciamos su muerte hasta que Él venga. Los protestantes coinciden en que esta comida no es un nuevo sacrificio por el pecado. Hebreos 10 dice que Cristo se ofreció a sí mismo una vez para siempre. Difieren en cuanto a la manera de su presencia: unos confiesan una presencia espiritual real recibida por la fe, otros confiesan que Él está presente en la acción de la comida, otros destacan el memorial. Ven examinado, ven con hambre y ven a recibir gracia, no a ofrecerle a Dios tu dignidad."
     );
   };
 
   const paintPrayer = () => {
-    chapter("Prayer", "Sons and daughters speaking to their Father");
+    chapter("La oración", "Hijos e hijas que hablan con su Padre");
     paragraph(
-      `${data.diagnoses.prayer} Prayer is not a technique for moving a reluctant God. It is the speech of children who already have a Father, through the Son, in the Spirit (Romans 8:15; Hebrews 4:16). Because Christ is the one mediator, you do not need a special mood, a sacred place, or a human priest before you can ask for help.`
+      `${data.diagnoses.prayer} La oración no es una técnica para mover a un Dios reacio. Es el lenguaje de hijos que ya tienen un Padre, por medio del Hijo, en el Espíritu (Romanos 8:15; Hebreos 4:16). Como Cristo es el único mediador, no necesitas un estado de ánimo especial, un lugar sagrado ni un sacerdote humano para poder pedir ayuda.`
     );
-    subhead("The Lord's Prayer, slowly");
+    subhead("El Padre Nuestro, despacio");
     paragraph(
-      "Our Father in heaven. You pray as someone adopted, not as a stranger bargaining. Hallowed be your name. The first request is that God be honored. Your kingdom come, your will be done. You surrender the agenda before you list your needs. Give us this day our daily bread. You admit dependence, including for money, work, and food. Forgive us our debts, as we forgive our debtors. You cannot clutch the gospel and clutch a grudge. Lead us not into temptation, but deliver us from evil. You confess that you are weak and that evil is real. For yours is the kingdom, the power, and the glory. You end where you began: God, not you."
+      "Padre nuestro que estás en los cielos. Oras como alguien adoptado, no como un extraño que negocia. Santificado sea tu nombre. La primera petición es que Dios sea honrado. Venga tu reino, hágase tu voluntad. Entregas tu agenda antes de enumerar tus necesidades. El pan nuestro de cada día dánoslo hoy. Reconoces tu dependencia, también en el dinero, el trabajo y la comida. Perdónanos nuestras deudas, como también nosotros perdonamos a nuestros deudores. No puedes aferrarte al evangelio y a un rencor a la vez. No nos metas en tentación, mas líbranos del mal. Confiesas que eres débil y que el mal es real. Porque tuyo es el reino, y el poder, y la gloria. Terminas donde empezaste: con Dios, no contigo."
     );
-    subhead("A pattern you can keep");
+    subhead("Un patrón que puedes mantener");
     bullets([
-      "Adoration: name who God is, using a verse from today's reading.",
-      "Confession: agree with him about one specific sin, then receive 1 John 1:9.",
-      "Thanksgiving: list three gifts you did not earn.",
-      "Supplication: pray for your household, your church, and one person who does not know Christ.",
+      "Adoración: nombra quién es Dios, usando un versículo de tu lectura de hoy.",
+      "Confesión: reconoce delante de Él un pecado específico y luego recibe 1 Juan 1:9.",
+      "Acción de gracias: enumera tres regalos que no ganaste.",
+      "Súplica: ora por tu hogar, tu iglesia y una persona que no conoce a Cristo.",
     ]);
     const prayerPlan =
       data.areaScores.prayer < 50
-        ? `${firstName}, do not begin with an hour. Begin with ten minutes tomorrow morning: one Psalm, the Lord's Prayer said slowly, and the name of one person. Put the phone in another room. Missing a day is not a fall from grace. Return the next morning.`
-        : `${firstName}, protect the quiet time you already have. Add intercession. Write five names on a card and carry it for thirty days. Teach one younger believer the same pattern.`;
+        ? `${firstName}, no empieces con una hora. Empieza mañana por la mañana con diez minutos: un salmo, el Padre Nuestro dicho despacio y el nombre de una persona. Deja el teléfono en otra habitación. Saltarte un día no es caer de la gracia. Vuelve a la mañana siguiente.`
+        : `${firstName}, protege el tiempo devocional que ya tienes. Añade la intercesión. Escribe cinco nombres en una tarjeta y llévala contigo durante treinta días. Enseña el mismo patrón a un creyente más joven.`;
     paragraph(prayerPlan);
     quoteBox(
-      "Lord, I do not come because I am worthy. I come because Jesus is worthy, and you have invited me in his name. Teach me to want what you want, and keep me near your Word. Amen.",
-      `A prayer for ${firstName}`
+      "Señor, no vengo porque sea digno. Vengo porque Jesús es digno, y tú me has invitado en su nombre. Enséñame a querer lo que tú quieres, y mantenme cerca de tu Palabra. Amén.",
+      `Una oración para ${firstName}`
     );
   };
 
   const paintHoliness = () => {
-    chapter("Holiness", "Law and gospel in ordinary days");
+    chapter("La santidad", "Ley y evangelio en los días comunes");
     paragraph(
-      `${data.diagnoses.habits} Holiness is not a costume. It is a life being conformed to Christ. The law of God is holy and good. It shows us his character and, because we are sinners, it shows us our need. The gospel does not cancel the law as a guide for the redeemed. It cancels the law as a ladder into God's favor. We obey because we are sons, not in order to become sons.`
+      `${data.diagnoses.habits} La santidad no es un disfraz. Es una vida que va siendo conformada a Cristo. La ley de Dios es santa y buena. Nos muestra su carácter y, como somos pecadores, nos muestra nuestra necesidad. El evangelio no anula la ley como guía para los redimidos. La anula como escalera para alcanzar el favor de Dios. Obedecemos porque somos hijos, no para llegar a serlo.`
     );
-    subhead("The Ten Commandments as a map of love");
+    subhead("Los Diez Mandamientos como mapa del amor");
     bullets([
-      "Have no other god. What do you trust when Christ feels slow?",
-      "Make no idol. What created thing are you willing to sin to keep?",
-      "Honor his name. Does your speech make God look true?",
-      "Keep the Lord's Day. Rest is an act of faith, not laziness.",
-      "Honor father and mother. Authority begins at home.",
-      "Do not murder. Anger and contempt are already the seed (Matthew 5).",
-      "Do not commit adultery. Faithfulness includes the eyes and the imagination.",
-      "Do not steal. This includes wages, time, and the truth in business.",
-      "Do not bear false witness. Gossip is a way of using people.",
-      "Do not covet. Gratitude is the opposite of a hungry comparison.",
+      "No tengas otros dioses. ¿En qué confías cuando Cristo parece tardar?",
+      "No te hagas ídolos. ¿Qué cosa creada estás dispuesto a pecar por conservar?",
+      "Honra su nombre. ¿Tu manera de hablar muestra que Dios es veraz?",
+      "Guarda el día del Señor. El descanso es un acto de fe, no pereza.",
+      "Honra a tu padre y a tu madre. La autoridad comienza en casa.",
+      "No mates. La ira y el desprecio ya son la semilla (Mateo 5).",
+      "No cometas adulterio. La fidelidad incluye los ojos y la imaginación.",
+      "No robes. Esto incluye el salario, el tiempo y la verdad en los negocios.",
+      "No des falso testimonio. El chisme es una forma de usar a las personas.",
+      "No codicies. La gratitud es lo opuesto a la comparación hambrienta.",
     ]);
     paragraph(
-      "Repentance has a shape. Name the sin without the excuses. Turn from it, which may include deleting, returning, apologizing, or leaving a situation. Receive forgiveness as a promise, not as a feeling. Then put on a new practice in the same place the old one lived. \"Put on the new self, created after the likeness of God in true righteousness and holiness\" (Ephesians 4:24)."
+      "El arrepentimiento tiene una forma. Nombra el pecado sin excusas. Apártate de él, lo que puede incluir borrar, devolver, pedir perdón o salir de una situación. Recibe el perdón como una promesa, no como un sentimiento. Luego adopta una práctica nueva en el mismo lugar donde vivía la antigua. \"Y vestir el nuevo hombre que es criado conforme a Dios en justicia y en santidad de verdad\" (Efesios 4:24)."
     );
     paragraph(
       data.areaScores.habits < 60
-        ? `${firstName}, choose one commandment, not ten. For the next thirty days let ${AREA_PHRASE.habits} mean a single repeated obedience: truthful speech, a gift given before you feel generous, or a screen turned off at a set hour. Tell a friend which one you chose.`
-        : `${firstName}, your habits are already bearing fruit. Guard them. Edwards kept short resolutions and reviewed them. Pick one hidden practice no one applauds, and offer it to God for a month.`
+        ? `${firstName}, elige un mandamiento, no diez. Durante los próximos treinta días, que ${AREA_PHRASE.habits} signifiquen una sola obediencia repetida: hablar con verdad, ofrendar antes de sentirte generoso o apagar la pantalla a una hora fija. Cuéntale a un amigo cuál elegiste.`
+        : `${firstName}, tus hábitos ya están dando fruto. Cuídalos. Edwards escribía resoluciones breves y las revisaba. Elige una práctica oculta que nadie aplauda y ofrécesela a Dios durante un mes.`
     );
   };
 
   const paintSpirit = () => {
-    chapter("The Holy Spirit", "Power for a life you cannot produce");
+    chapter("El Espíritu Santo", "Poder para una vida que no puedes producir");
     paragraph(
-      "Every person who belongs to Christ has the Spirit (Romans 8:9). The Spirit is not a reward for the advanced. He convicts of sin, opens the Bible, assures us that we are children, and slowly grows fruit we could not fake for long: love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control (Galatians 5:22-23)."
+      "Toda persona que pertenece a Cristo tiene el Espíritu (Romanos 8:9). El Espíritu no es un premio para los avanzados. Convence de pecado, abre la Biblia, nos asegura que somos hijos y hace crecer poco a poco un fruto que no podríamos fingir por mucho tiempo: caridad, gozo, paz, tolerancia, benignidad, bondad, fe, mansedumbre, templanza (Gálatas 5:22-23)."
     );
     paragraph(
-      "Protestants have sometimes split into camps here. Some fear any talk of the Spirit and live as if doctrine alone could change a heart. Others chase experiences and neglect the Word the Spirit inspired. The safer road is the biblical one. Desire to be filled with the Spirit (Ephesians 5:18), which Paul immediately connects with the Word, singing, thanksgiving, and submission. Test every impression by Scripture. The Spirit does not contradict what he has written."
+      "Los protestantes a veces se han dividido en bandos en este punto. Algunos temen hablar del Espíritu y viven como si la doctrina por sí sola pudiera cambiar un corazón. Otros persiguen experiencias y descuidan la Palabra que el Espíritu inspiró. El camino más seguro es el bíblico. Desea ser lleno del Espíritu (Efesios 5:18), algo que Pablo conecta de inmediato con la Palabra, el canto, la acción de gracias y la sumisión. Examina toda impresión a la luz de la Escritura. El Espíritu no contradice lo que Él mismo escribió."
     );
-    subhead("Fruit to ask for, matched to your pillars");
+    subhead("Fruto que pedir, según tus pilares");
     bullets([
-      `Worship (${data.areaScores.worship}%): joy that sings even when the week was heavy.`,
-      `Prayer (${data.areaScores.prayer}%): faithfulness that returns tomorrow without drama.`,
-      `Doctrine (${data.areaScores.doctrine}%): a mind that loves truth more than winning.`,
-      `Habits (${data.areaScores.habits}%): self-control in the hour you usually give away.`,
-      `Witness (${data.areaScores.witness}%): gentleness and courage in the same conversation.`,
+      `Adoración (${data.areaScores.worship}%): gozo que canta aun cuando la semana fue pesada.`,
+      `Oración (${data.areaScores.prayer}%): fidelidad que vuelve mañana sin dramatismo.`,
+      `Doctrina (${data.areaScores.doctrine}%): una mente que ama la verdad más que ganar discusiones.`,
+      `Hábitos (${data.areaScores.habits}%): dominio propio en la hora que sueles desperdiciar.`,
+      `Testimonio (${data.areaScores.witness}%): mansedumbre y valor en la misma conversación.`,
     ]);
     paragraph(
-      "The Spirit also gives gifts to build the church, not to decorate the ego (1 Corinthians 12). A gift you will not use for other people is being wasted. Ask your church where you are needed before you ask for a more impressive assignment."
+      "El Espíritu también da dones para edificar la iglesia, no para adornar el ego (1 Corintios 12). Un don que no usarás para servir a otros se está desperdiciando. Pregúntale a tu iglesia dónde te necesitan antes de pedir una tarea más vistosa."
     );
   };
 
   const paintWitness = () => {
-    chapter("Witness", "The priesthood of all believers");
+    chapter("El testimonio", "El sacerdocio de todos los creyentes");
     paragraph(
-      `${data.diagnoses.witness} The priesthood of all believers means every Christian has access to God through Christ and a share in the church's mission. It does not mean we need no pastors. It means your neighbor does not have to wait for a professional before someone tells them the gospel. Peter says you are a royal priesthood so that you may proclaim the excellencies of the One who called you out of darkness (1 Peter 2:9).`
+      `${data.diagnoses.witness} El sacerdocio de todos los creyentes significa que todo cristiano tiene acceso a Dios por medio de Cristo y participa en la misión de la iglesia. No significa que no necesitemos pastores. Significa que tu vecino no tiene que esperar a un profesional para que alguien le cuente el evangelio. Pedro dice que somos real sacerdocio para que anunciemos las virtudes de aquel que nos llamó de las tinieblas a su luz admirable (1 Pedro 2:9).`
     );
-    subhead("The gospel in a few honest sentences");
+    subhead("El evangelio en unas pocas frases sinceras");
     bullets([
-      "God is holy and made us to know him.",
-      "We have all sinned and cannot repair the relationship.",
-      "Jesus Christ, fully God and fully man, died for sinners and rose again.",
-      "God offers forgiveness and new life to everyone who turns and trusts him.",
-      "You can speak to him today. I would be glad to open the Bible with you.",
+      "Dios es santo y nos creó para conocerle.",
+      "Todos hemos pecado y no podemos reparar la relación.",
+      "Jesucristo, plenamente Dios y plenamente hombre, murió por los pecadores y resucitó.",
+      "Dios ofrece perdón y vida nueva a todo el que se vuelve a Él y confía en Él.",
+      "Puedes hablar con Él hoy. Con gusto abriría la Biblia contigo.",
     ]);
     paragraph(
       data.areaScores.witness < 60
-        ? `${firstName}, a witness score of ${data.areaScores.witness}% often means fear or fog, not hatred of the lost. Write your story in four lines: life before Christ, how you heard the gospel, what you believed, and what is different now. Practice it once aloud. Pray for three people by name. Invite one of them to a meal or to church before this month ends.`
-        : `${firstName}, you already speak of Christ. Make sure the message stays the message. Stories about church life are not yet the gospel. Ask more questions than you answer, and point people to a passage, not only to your experience.`
+        ? `${firstName}, un puntaje de testimonio de ${data.areaScores.witness}% suele indicar miedo o confusión, no desprecio por los perdidos. Escribe tu historia en cuatro líneas: tu vida antes de Cristo, cómo escuchaste el evangelio, qué creíste y qué es diferente ahora. Practícala una vez en voz alta. Ora por tres personas por su nombre. Invita a una de ellas a comer o a la iglesia antes de que termine este mes.`
+        : `${firstName}, ya hablas de Cristo. Asegúrate de que el mensaje siga siendo el mensaje. Las historias sobre la vida de iglesia todavía no son el evangelio. Haz más preguntas de las que respondes, y lleva a las personas a un pasaje, no solo a tu experiencia.`
     );
     paragraph(
-      "Mercy belongs with the message. Protestant faith that can explain justification and will not cross the street has not understood the Savior. Visit the sick, give quietly, forgive in public, and refuse to treat people as projects. Good works adorn the gospel. They do not replace it."
+      "La misericordia va de la mano con el mensaje. Una fe protestante que sabe explicar la justificación pero no cruza la calle no ha entendido al Salvador. Visita a los enfermos, da en secreto, perdona en público y niégate a tratar a las personas como proyectos. Las buenas obras adornan el evangelio. No lo reemplazan."
     );
   };
 
   const paintMentor = () => {
     const essays: Record<string, string[]> = {
       "Charles Spurgeon": [
-        "Charles Haddon Spurgeon (1834-1892) preached to thousands at the Metropolitan Tabernacle in London and still called himself a student of the Bible. He was converted as a teenager in a primitive Methodist chapel when a stand-in preacher told him to look to Christ and live. That sentence never left his ministry. He wanted ordinary people to hear a clear Christ from an open Bible.",
-        "Spurgeon prepared. He read, he prayed, and he suffered, including long seasons of depression. He started orphanages and a college for pastors because he believed the Word should produce works of mercy. He also fought the drift of his century, when some pastors began to treat Scripture as a human book. His warning still holds: a church that loses confidence in the Bible will soon have nothing worth gathering for.",
-        `${firstName}, he is your mentor because worship and the gathered church are the pillar to watch. Learn his hunger for the preached Word, not the size of his crowd. Arrive on Sunday expecting God to speak. Encourage your pastor. If you preach, teach, or lead music, hide behind the text.`,
+        "Charles Haddon Spurgeon (1834-1892) predicaba a miles en el Tabernáculo Metropolitano de Londres y aun así se consideraba un estudiante de la Biblia. Se convirtió siendo adolescente en una capilla metodista primitiva, cuando un predicador suplente le dijo que mirara a Cristo y viviera. Esa frase nunca abandonó su ministerio. Quería que la gente común escuchara a un Cristo claro desde una Biblia abierta.",
+        "Spurgeon se preparaba. Leía, oraba y sufría, incluso largas temporadas de depresión. Fundó orfanatos y un colegio para pastores porque creía que la Palabra debía producir obras de misericordia. También combatió la deriva de su siglo, cuando algunos pastores empezaron a tratar la Escritura como un libro meramente humano. Su advertencia sigue vigente: una iglesia que pierde la confianza en la Biblia pronto no tendrá nada por lo cual valga la pena reunirse.",
+        `${firstName}, él es tu mentor porque la adoración y la iglesia reunida son el pilar que debes cuidar. Aprende de su hambre por la Palabra predicada, no del tamaño de su congregación. Llega el domingo esperando que Dios hable. Anima a tu pastor. Si predicas, enseñas o diriges la música, escóndete detrás del texto.`,
       ],
-      "Martin Luther": [
-        "Martin Luther (1483-1546) was an Augustinian monk and professor in Wittenberg who could not quiet his conscience by confession, fasting, or pilgrimage. Reading Romans, he came to see that the righteousness of God is a gift given to faith, not a standard we must meet before God will love us. In 1517 he posted ninety-five theses against the sale of indulgences. He wanted a debate. God used it to reopen the gospel in public.",
-        "Luther translated the Bible into the language of his people, wrote catechisms for fathers to teach at the table, married, sang, and kept pointing terrified consciences to Christ. In 1535 he wrote A Simple Way to Pray, urging believers to use the Lord's Prayer, the Creed, and the Ten Commandments as a school of prayer. He was also a sinner with sharp words and serious blind spots. Imitate his cling to Scripture, not every heat of his temper.",
-        `${firstName}, he is your mentor because prayer is the pillar to rebuild. Do not wait to feel holy. Pray as a beggar who has been invited. Open the catechism of the Lord's Prayer and linger on one petition a day.`,
+      "Martín Lutero": [
+        "Martín Lutero (1483-1546) fue un monje agustino y profesor en Wittenberg que no lograba calmar su conciencia con la confesión, el ayuno ni las peregrinaciones. Al leer Romanos llegó a ver que la justicia de Dios es un regalo dado a la fe, no una norma que debemos alcanzar antes de que Dios nos ame. En 1517 publicó noventa y cinco tesis contra la venta de indulgencias. Quería un debate. Dios lo usó para volver a abrir el evangelio en público.",
+        "Lutero tradujo la Biblia a la lengua de su pueblo, escribió catecismos para que los padres enseñaran en la mesa, se casó, cantó y no dejó de señalar a Cristo a las conciencias aterradas. En 1535 escribió Una manera sencilla de orar, donde animaba a los creyentes a usar el Padre Nuestro, el Credo y los Diez Mandamientos como escuela de oración. También fue un pecador de palabras duras y serios puntos ciegos. Imita su apego a la Escritura, no cada arrebato de su carácter.",
+        `${firstName}, él es tu mentor porque la oración es el pilar que debes reconstruir. No esperes a sentirte santo. Ora como un mendigo que ha sido invitado. Abre la explicación del Padre Nuestro en el catecismo y detente en una petición cada día.`,
       ],
-      "John Calvin": [
-        "John Calvin (1509-1564) was a French scholar who wanted a quiet life of study and was pulled into the reformation of Geneva. His Institutes of the Christian Religion, begun when he was young and revised until his death, walk through the Apostles' Creed with a pastor's eye. He taught the majesty of God, the depth of sin, the sufficiency of Scripture, and the comfort of election: the Father's choice is a reason for humility, not for pride.",
-        "Calvin preached steadily through books of the Bible. He wanted the church ordered by the Word: pastors, elders, deacons, discipline that restores, and worship in the language of the people. He was not a cold system. His emblem was a heart offered to God, promptly and sincerely. He also lived in a hard century of conflict. Receive his love of Scripture; test every application, including his, by that same Scripture.",
-        `${firstName}, he is your mentor because doctrine is your growing edge. Read shorter than the Institutes at first. Read a Gospel with a notebook. Ask of every paragraph: what does this say about God, and what must I stop believing that contradicts it?`,
+      "Juan Calvino": [
+        "Juan Calvino (1509-1564) fue un erudito francés que deseaba una vida tranquila de estudio y terminó involucrado en la reforma de Ginebra. Su Institución de la religión cristiana, comenzada cuando era joven y revisada hasta su muerte, recorre el Credo de los Apóstoles con mirada de pastor. Enseñó la majestad de Dios, la profundidad del pecado, la suficiencia de la Escritura y el consuelo de la elección: la elección del Padre es motivo de humildad, no de orgullo.",
+        "Calvino predicaba con constancia libro por libro de la Biblia. Quería una iglesia ordenada por la Palabra: pastores, ancianos, diáconos, una disciplina que restaura y una adoración en la lengua del pueblo. No era un sistema frío. Su emblema era un corazón ofrecido a Dios, con prontitud y sinceridad. También vivió en un siglo duro de conflictos. Recibe su amor por la Escritura; examina cada aplicación, incluidas las suyas, con esa misma Escritura.",
+        `${firstName}, él es tu mentor porque la doctrina es tu área de crecimiento. Al principio, lee algo más breve que la Institución. Lee un Evangelio con un cuaderno. Pregúntale a cada párrafo: ¿qué dice esto acerca de Dios, y qué debo dejar de creer que lo contradice?`,
       ],
       "Jonathan Edwards": [
-        "Jonathan Edwards (1703-1758) pastored in Northampton, Massachusetts, preached \"Sinners in the Hands of an Angry God,\" and spent his life asking what real Christianity looks like when emotion runs high. In Religious Affections he argued that true grace reaches the heart, but not every tear or thrill is grace. The test is a long fruit: humility, love of God for his own beauty, and obedience when no one is watching.",
-        "As a young man Edwards wrote seventy resolutions. They were not a way to earn heaven. They were a way to keep watch over a heart he did not trust. He later served as a missionary to the Housatonic and died after an inoculation against smallpox. His mind was vast. His question was simple: is this affection from the Spirit, or from myself?",
-        `${firstName}, he is your mentor because habits and holiness need attention. Make few resolutions, review them, and refuse to confuse a busy religious schedule with a converted heart. Ask what you do with hidden time.`,
+        "Jonathan Edwards (1703-1758) fue pastor en Northampton, Massachusetts, predicó \"Pecadores en las manos de un Dios airado\" y pasó su vida preguntándose cómo es el cristianismo verdadero cuando las emociones se desbordan. En Los afectos religiosos sostuvo que la gracia verdadera alcanza el corazón, pero que no toda lágrima o emoción es gracia. La prueba es un fruto duradero: humildad, amor a Dios por su propia belleza y obediencia cuando nadie está mirando.",
+        "Siendo joven, Edwards escribió setenta resoluciones. No eran una manera de ganarse el cielo. Eran una forma de vigilar un corazón en el que no confiaba. Más tarde sirvió como misionero entre los housatonic y murió tras vacunarse contra la viruela. Su mente era inmensa. Su pregunta era sencilla: ¿este afecto viene del Espíritu o de mí mismo?",
+        `${firstName}, él es tu mentor porque los hábitos y la santidad necesitan atención. Haz pocas resoluciones, revísalas y no confundas una agenda religiosa llena con un corazón convertido. Pregúntate qué haces con el tiempo que nadie ve.`,
       ],
       "Billy Graham": [
-        "Billy Graham (1918-2018) preached to more people than any evangelist of his century and kept returning to a simple line: the Bible says. In the 1940s he settled a private crisis by choosing to trust Scripture as God's Word even where he still had questions. The crusades that followed always tried to hand new believers to a local church, not to a personality.",
-        "Graham's team wrote a public standard for money, honesty, and sexual faithfulness because they had watched evangelists fall. He was not sinless, and mass events are not the only way the gospel spreads. But he showed a generation that the message can be spoken plainly: sin, the cross, the resurrection, and the invitation to come.",
-        `${firstName}, he is your mentor because witness is the pillar to practice. You do not need a stadium. You need a clear gospel, a clean life, and enough love to ask one person if you may tell them what Christ has done.`,
+        "Billy Graham (1918-2018) predicó a más personas que cualquier otro evangelista de su siglo y volvía una y otra vez a una frase sencilla: la Biblia dice. En la década de 1940 resolvió una crisis personal al decidir confiar en la Escritura como Palabra de Dios aun donde todavía tenía preguntas. Las campañas que siguieron siempre procuraron entregar a los nuevos creyentes a una iglesia local, no a una personalidad.",
+        "El equipo de Graham redactó una norma pública sobre el dinero, la honestidad y la fidelidad sexual porque había visto caer a otros evangelistas. No fue un hombre sin pecado, y los grandes eventos no son la única manera en que se extiende el evangelio. Pero mostró a una generación que el mensaje puede decirse con claridad: el pecado, la cruz, la resurrección y la invitación a venir.",
+        `${firstName}, él es tu mentor porque el testimonio es el pilar que debes practicar. No necesitas un estadio. Necesitas un evangelio claro, una vida limpia y el amor suficiente para preguntarle a una persona si puedes contarle lo que Cristo ha hecho.`,
       ],
     };
 
-    const body = essays[data.mentor.nome] ?? essays["Martin Luther"];
-    chapter("A reformer for you", `${data.mentor.nome}, ${data.mentor.titulo}`);
+    const body = essays[data.mentor.nome] ?? essays["Martín Lutero"];
+    chapter("Un reformador para ti", `${data.mentor.nome}, ${data.mentor.titulo}`);
     for (const block of body) paragraph(block);
-    subhead("A prayer in this direction");
-    quoteBox(data.mentor.oracao, `Pray this week, ${firstName}`);
+    subhead("Una oración en esta dirección");
+    quoteBox(data.mentor.oracao, `Ora esto esta semana, ${firstName}`);
     paragraph(
-      "Do not build a small shrine to a dead teacher. Thank God for him, steal his best love of Christ, and leave his errors in the grave. The goal of every Christian biography is to make the Savior more trusted, not the hero more impressive."
+      "No le construyas un pequeño santuario a un maestro que ya murió. Da gracias a Dios por él, toma prestado su mejor amor por Cristo y deja sus errores en la tumba. El propósito de toda biografía cristiana es que el Salvador sea más digno de confianza a tus ojos, no que el héroe sea más impresionante."
     );
   };
 
   const paintScriptureWeek = () => {
     const meditations: Record<AreaKey, string[]> = {
       worship: [
-        "Hebrews 10:19-25 was written to believers tempted to drift from the assembly. The writer does not begin with guilt. He begins with access: we have confidence to enter the holy places by the blood of Jesus. Gathering is what people do when the veil has been torn.",
-        "Day 1, read Hebrews 10:19-22 and thank Christ for access. Day 2, read verse 23 and name one promise you doubt. Day 3, read verses 24-25 and send one encouraging sentence to a believer. Day 4, arrive early at church and pray for the person beside you. Day 5, reread the passage and write what you will change about Sunday.",
+        "Hebreos 10:19-25 fue escrito a creyentes tentados a alejarse de la congregación. El autor no comienza con culpa. Comienza con acceso: tenemos libertad para entrar en el santuario por la sangre de Jesucristo. Congregarse es lo que hacen quienes saben que el velo ha sido rasgado.",
+        "Día 1, lee Hebreos 10:19-22 y da gracias a Cristo por el acceso. Día 2, lee el versículo 23 y nombra una promesa de la que dudas. Día 3, lee los versículos 24-25 y envía una frase de ánimo a un creyente. Día 4, llega temprano a la iglesia y ora por la persona que está a tu lado. Día 5, relee el pasaje y escribe qué cambiarás de tu domingo.",
       ],
       prayer: [
-        "Matthew 7:7-11 sits inside the Sermon on the Mount. Ask, seek, and knock are not magic words. They describe a persistent child with a Father who gives good things, not a machine that pays out if you perform. The comparison is with parents who know how to give bread rather than a stone.",
-        "Day 1, pray Matthew 7:7 in your own words. Day 2, list what you are afraid to ask. Day 3, pray for someone else's need before your own. Day 4, read verses 9-11 and confess where you have suspected God of being cruel. Day 5, keep a ten-minute appointment you put on the calendar tonight.",
+        "Mateo 7:7-11 está dentro del Sermón del Monte. Pedir, buscar y llamar no son palabras mágicas. Describen a un hijo persistente con un Padre que da buenas cosas, no una máquina que paga si haces tu parte. La comparación es con padres que saben dar pan y no una piedra.",
+        "Día 1, ora Mateo 7:7 con tus propias palabras. Día 2, haz una lista de lo que te da miedo pedir. Día 3, ora por la necesidad de otra persona antes que por la tuya. Día 4, lee los versículos 9-11 y confiesa en qué has sospechado que Dios es cruel. Día 5, cumple una cita de diez minutos que anotes hoy en tu calendario.",
       ],
       doctrine: [
-        "Second Timothy 3:14-17 was Paul's charge to a young pastor in a confusing age. Continue in what you have learned. Scripture is God-breathed, not merely inspiring. It is useful for teaching, rebuke, correction, and training. The aim is a person equipped for every good work, not a person who only collects opinions.",
-        "Day 1, read 2 Timothy 3:14-17 aloud. Day 2, copy verse 16 by hand. Day 3, read the paragraph before it and notice the contrast with false teachers. Day 4, pick one verse you will obey. Day 5, explain this passage to another Christian in three sentences.",
+        "2 Timoteo 3:14-17 fue el encargo de Pablo a un pastor joven en una época confusa. Persiste en lo que has aprendido. La Escritura es inspirada por Dios, no simplemente inspiradora. Es útil para enseñar, redargüir, corregir e instruir en justicia. El propósito es una persona preparada para toda buena obra, no alguien que solo colecciona opiniones.",
+        "Día 1, lee 2 Timoteo 3:14-17 en voz alta. Día 2, copia el versículo 16 a mano. Día 3, lee el párrafo anterior y observa el contraste con los falsos maestros. Día 4, elige un versículo que vas a obedecer. Día 5, explica este pasaje a otro cristiano en tres oraciones.",
       ],
       habits: [
-        "Ephesians 4:20-24 tells Christians they did not learn Christ in order to stay dressed in the old life. Put off the old self. Be renewed in the spirit of your mind. Put on the new self, created after God's likeness. Paul then gets specific: speech, anger, work, and kindness. Holiness is concrete.",
-        "Day 1, read Ephesians 4:20-24. Day 2, name one practice of the old self. Day 3, choose the opposite practice and do it once. Day 4, read verses 25-32 and circle the command that stings. Day 5, tell a friend the practice and ask them to ask you about it next week.",
+        "Efesios 4:20-24 les dice a los cristianos que no aprendieron a Cristo para seguir vestidos con la vida antigua. Deja el viejo hombre. Renuévate en el espíritu de tu mente. Vístete del nuevo hombre, creado conforme a Dios. Luego Pablo se vuelve concreto: las palabras, el enojo, el trabajo y la bondad. La santidad es concreta.",
+        "Día 1, lee Efesios 4:20-24. Día 2, nombra una práctica del viejo hombre. Día 3, elige la práctica opuesta y ponla en práctica una vez. Día 4, lee los versículos 25-32 y encierra en un círculo el mandato que más te duele. Día 5, cuéntale la práctica a un amigo y pídele que te pregunte por ella la próxima semana.",
       ],
       witness: [
-        "Matthew 5:14-16 comes after the Beatitudes. The people who are poor in spirit, merciful, and persecuted are told they are already the light of the world. A lamp is not lit to be hidden under a basket. Good works are meant to be seen for a particular reason: that others would glorify the Father, not the lamp.",
-        "Day 1, read Matthew 5:14-16. Day 2, ask where your light is currently under a basket. Day 3, do one visible kindness without announcing it online. Day 4, pray for one person by name and look for a conversation. Day 5, share one sentence of what Christ has done for you.",
+        "Mateo 5:14-16 viene después de las Bienaventuranzas. A los pobres en espíritu, a los misericordiosos y a los perseguidos se les dice que ya son la luz del mundo. Una lámpara no se enciende para esconderla debajo de un almud. Las buenas obras están hechas para ser vistas con un propósito concreto: que otros glorifiquen al Padre, no a la lámpara.",
+        "Día 1, lee Mateo 5:14-16. Día 2, pregúntate dónde está tu luz escondida debajo del almud. Día 3, haz un acto de bondad visible sin anunciarlo en redes. Día 4, ora por una persona por su nombre y busca una conversación. Día 5, comparte una frase sobre lo que Cristo ha hecho por ti.",
       ],
     };
 
-    chapter("Scripture for your weakest pillar", AREA_LABEL[weakest.key]);
+    chapter("Escritura para tu pilar más débil", AREA_LABEL[weakest.key]);
     quoteBox(`"${data.verse.texto}"`, data.verse.referencia);
     for (const block of meditations[weakest.key]) paragraph(block);
     paragraph(
-      "Stay with this one passage until it starts to argue with your week. A stack of unread plans will not change you. One obeyed text will."
+      "Quédate en este único pasaje hasta que empiece a confrontar tu semana. Un montón de planes sin leer no te cambiará. Un texto obedecido, sí."
     );
-    subhead("Questions to ask before you close the Bible");
+    subhead("Preguntas para hacerte antes de cerrar la Biblia");
     bullets([
-      "What does this passage say about God the Father, the Son, or the Spirit?",
-      "Where does it expose a belief or habit I have been protecting?",
-      "What would change tomorrow if I believed this verse in the room I actually live in?",
-      `Who could I tell, so that ${AREA_PHRASE[weakest.key]} does not stay a private intention?`,
+      "¿Qué dice este pasaje acerca de Dios Padre, del Hijo o del Espíritu?",
+      "¿Dónde deja al descubierto una creencia o un hábito que he estado protegiendo?",
+      "¿Qué cambiaría mañana si creyera este versículo en el lugar donde realmente vivo?",
+      `¿A quién podría contárselo, para que ${AREA_PHRASE[weakest.key]} no se quede en una intención privada?`,
     ]);
     quoteBox(
-      `Father, open this Scripture to ${firstName}. Do not let me admire it and walk away. Give me repentance where I resist you, and courage to obey the one step that is already clear. Through Jesus Christ. Amen.`,
-      "A prayer before you study"
+      `Padre, abre esta Escritura a ${firstName}. No permitas que la admire y me aleje. Dame arrepentimiento donde me resisto a ti, y valor para obedecer el paso que ya está claro. Por Jesucristo. Amén.`,
+      "Una oración antes de estudiar"
     );
   };
 
   const paintPlan = () => {
-    chapter("Your plan", `Seven days for ${firstName}, then thirty`);
+    chapter("Tu plan", `Siete días para ${firstName}, y luego treinta`);
     paragraph(
-      `This week is aimed at ${AREA_PHRASE[weakest.key]}, your lowest pillar at ${weakest.score}%. The actions are small on purpose. A plan you finish teaches hope. A heroic plan you abandon teaches shame, and shame is a poor teacher.`
+      `Esta semana apunta a ${AREA_PHRASE[weakest.key]}, tu pilar más bajo con ${weakest.score}%. Las acciones son pequeñas a propósito. Un plan que terminas enseña esperanza. Un plan heroico que abandonas enseña vergüenza, y la vergüenza es una mala maestra.`
     );
     data.sevenDayPlan.forEach((day, index) => {
       ensure(16);
       doc.setFont("helvetica", "bold");
       doc.setFontSize(12);
       setInk(NAVY);
-      doc.text(`Day ${index + 1}  -  ${day.dia}`, margin, y);
+      doc.text(`Día ${index + 1}  -  ${day.dia}`, margin, y);
       doc.setFont("helvetica", "normal");
       doc.setFontSize(10);
       setInk(GOLD);
@@ -665,56 +665,56 @@ export function buildProtestantGuideDoc(data: GuideData) {
       paragraph(day.acao);
     });
 
-    subhead("The thirty days after");
+    subhead("Los treinta días siguientes");
     const month: Record<AreaKey, string[]> = {
       worship: [
-        "Week 1: Be present for the whole service. Week 2: Join or visit one small group. Week 3: Serve once in a job the church actually needs. Week 4: Invite one person to sit with you.",
+        "Semana 1: Está presente durante todo el culto. Semana 2: Únete a un grupo pequeño o visita uno. Semana 3: Sirve una vez en una tarea que la iglesia realmente necesite. Semana 4: Invita a una persona a sentarse contigo.",
       ],
       prayer: [
-        "Week 1: Ten minutes each morning. Week 2: Add a written list of five names. Week 3: Pray once with another Christian. Week 4: Fast one meal and give the time to prayer.",
+        "Semana 1: Diez minutos cada mañana. Semana 2: Añade una lista escrita de cinco nombres. Semana 3: Ora una vez con otro cristiano. Semana 4: Ayuna una comida y dedica ese tiempo a la oración.",
       ],
       doctrine: [
-        "Week 1: John 1-7. Week 2: John 8-14. Week 3: John 15-21. Week 4: Romans 1-8, a chapter a day, and write your gospel summary again.",
+        "Semana 1: Juan 1-7. Semana 2: Juan 8-14. Semana 3: Juan 15-21. Semana 4: Romanos 1-8, un capítulo al día, y vuelve a escribir tu resumen del evangelio.",
       ],
       habits: [
-        "Week 1: One commandment, reviewed each night. Week 2: A set hour when the screen goes off. Week 3: A gift given weekly. Week 4: A conversation of confession with a trusted believer.",
+        "Semana 1: Un mandamiento, revisado cada noche. Semana 2: Una hora fija en la que se apaga la pantalla. Semana 3: Una ofrenda cada semana. Semana 4: Una conversación de confesión con un creyente de confianza.",
       ],
       witness: [
-        "Week 1: Write your testimony. Week 2: Pray daily for three people. Week 3: Share a Bible verse in a real conversation. Week 4: Invite someone to church or to read a Gospel with you.",
+        "Semana 1: Escribe tu testimonio. Semana 2: Ora cada día por tres personas. Semana 3: Comparte un versículo bíblico en una conversación real. Semana 4: Invita a alguien a la iglesia o a leer contigo un Evangelio.",
       ],
     };
     paragraph(month[weakest.key][0]);
     paragraph(
-      "At the end of the month, do not retake the quiz first. Ask better questions. Did I open the Bible? Did I pray? Did I gather with the church? Did I repent quickly? Did I speak of Christ? Then, if you want, walk the quiz again and compare the pattern, not your pride."
+      "Al final del mes, no vuelvas a hacer el test primero. Hazte mejores preguntas. ¿Abrí la Biblia? ¿Oré? ¿Me reuní con la iglesia? ¿Me arrepentí pronto? ¿Hablé de Cristo? Después, si quieres, vuelve a hacer el test y compara el patrón, no tu orgullo."
     );
   };
 
   const paintClosing = () => {
-    chapter("Take this with you", `A rule of life for ${firstName}`);
-    subhead("Virtues to ask for");
+    chapter("Llévate esto contigo", `Una regla de vida para ${firstName}`);
+    subhead("Virtudes que pedir");
     for (const virtue of data.virtues) {
       paragraph(`${virtue.nome}. ${virtue.descricao}`);
     }
-    subhead("Practices that fit your level");
+    subhead("Prácticas acordes a tu nivel");
     bullets(data.practices);
-    subhead("Next steps from your answers");
+    subhead("Próximos pasos según tus respuestas");
     bullets(
-      data.recommendations.map((item) => item.replace(/https?:\/\/\S+/g, "the Faith&Bible beginner's guide to reading Scripture"))
+      data.recommendations.map((item) => item.replace(/https?:\/\/\S+/g, "la guía de Fe y Biblia para principiantes sobre cómo leer la Escritura"))
     );
-    subhead("A commitment you can sign");
+    subhead("Un compromiso que puedes firmar");
     paragraph(
-      `I, ${data.userName}, believe that I am saved by grace alone, through faith alone, in Christ alone, as Scripture alone teaches, and for the glory of God alone. This month I will open the Bible, pray, gather with a church, repent quickly, and take one step of witness. When I fail, I will run to Christ rather than to excuses or despair.`
+      `Yo, ${data.userName}, creo que soy salvo solo por gracia, solo mediante la fe, solo en Cristo, como enseña solo la Escritura, y solo para la gloria de Dios. Este mes abriré la Biblia, oraré, me reuniré con una iglesia, me arrepentiré pronto y daré un paso de testimonio. Cuando falle, correré a Cristo en lugar de refugiarme en excusas o en la desesperación.`
     );
-    paragraph("Signed in the quiet of this day, trusting the Spirit to keep me.");
+    paragraph("Firmado en la quietud de este día, confiando en que el Espíritu me guardará.");
     quoteBox(
-      "\"The grace of the Lord Jesus Christ and the love of God and the fellowship of the Holy Spirit be with you all.\"",
-      "2 Corinthians 13:14"
+      "\"La gracia del Señor Jesucristo, y el amor de Dios, y la participación del Espíritu Santo sea con vosotros todos. Amén.\"",
+      "2 Corintios 13:13 (RV1909)"
     );
     paragraph(
-      `${firstName}, keep this guide where you pray. When a page grows familiar, you are ready to live it, not to collect another download. The church still needs ordinary Christians who know the gospel, open the Bible, and love actual people.`
+      `${firstName}, guarda esta guía donde oras. Cuando una página se te haga familiar, estarás listo para vivirla, no para coleccionar otra descarga. La iglesia todavía necesita cristianos comunes que conozcan el evangelio, abran la Biblia y amen a personas reales.`
     );
     paragraph(
-      "Continue on Faith&Bible. Read a chapter of Scripture, follow the verse of the day, and return to the articles on the solas, prayer, and the church."
+      "Continúa en Fe y Biblia. Lee un capítulo de la Escritura, sigue el versículo del día y vuelve a los artículos sobre las solas, la oración y la iglesia."
     );
     ensure(10);
     doc.setFont("helvetica", "bold");
@@ -750,8 +750,8 @@ export function buildProtestantGuideDoc(data: GuideData) {
     doc.setFont("helvetica", "normal");
     doc.setFontSize(8);
     setInk(MUTED);
-    doc.text("Faith&Bible", margin, pageHeight - 10);
-    const brandWidth = doc.getTextWidth("Faith&Bible");
+    doc.text("Fe y Biblia", margin, pageHeight - 10);
+    const brandWidth = doc.getTextWidth("Fe y Biblia");
     doc.setFont("helvetica", "bold");
     setInk(NAVY);
     doc.textWithLink(SITE_URL, margin + brandWidth + 4, pageHeight - 10, { url: SITE_URL });
@@ -768,8 +768,8 @@ export function buildProtestantGuideDoc(data: GuideData) {
 
 export const generateProtestantGuidePDF = (data: GuideData) => {
   const doc = buildProtestantGuideDoc(data);
-  const firstName = (data.userName.split(" ")[0] || "Friend").replace(/[^\w-]+/g, "");
-  doc.save(`Faith-and-Bible-Guide-${firstName}.pdf`);
+  const firstName = (data.userName.split(" ")[0] || "Amigo").replace(/[^\w-]+/g, "");
+  doc.save(`Guia-Fe-y-Biblia-${firstName}.pdf`);
 };
 
 /** @deprecated Use generateProtestantGuidePDF */

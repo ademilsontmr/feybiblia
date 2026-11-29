@@ -3,656 +3,656 @@ import type { ProtestantArticle } from "../articleTypes";
 /**
  * Answers to the most searched faith questions on Google
  * (suffering, God's existence, the deity of Christ, Bible reliability, what the Bible is).
- * Scripture quotations: World English Bible (public domain).
+ * Scripture quotations: Reina-Valera 1909 (public domain).
  */
 
 const WEB_SOURCE = {
-  label: "World English Bible (public domain) — eBible.org",
-  url: "https://ebible.org/web/",
+  label: "Reina-Valera 1909 (dominio público) — eBible.org",
+  url: "https://ebible.org/find/details.php?id=spaRV1909",
 };
 
 export const apologeticsQuestionArticles: ProtestantArticle[] = [
   {
-    pillar: "christian-living",
-    slug: "why-does-god-allow-suffering",
-    title: "Why Does God Allow Suffering? A Christian Answer",
+    pillar: "vida-cristiana",
+    slug: "por-que-dios-permite-el-sufrimiento",
+    title: "¿Por qué Dios permite el sufrimiento? Una respuesta cristiana",
     description:
-      "Why does God allow suffering and evil? A clear Protestant answer: free will, a fallen world, Job, lament, the cross, and the hope of a world with no more tears.",
+      "¿Por qué Dios permite el sufrimiento y el mal? Una respuesta protestante clara: el libre albedrío, un mundo caído, Job, el lamento, la cruz y la esperanza de un mundo sin lágrimas.",
     keywords:
-      "why does god allow suffering, problem of evil christianity, why does god let bad things happen, where is god in suffering",
+      "por qué Dios permite el sufrimiento, el problema del mal cristianismo, por qué Dios permite que pasen cosas malas, dónde está Dios en el sufrimiento",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide answering the most searched question about God.",
+    updateNote: "Nueva guía que responde la pregunta más buscada acerca de Dios.",
     readMinutes: 10,
     faq: [
       {
-        q: "If God is good and all-powerful, why is there suffering?",
-        a: "Christians answer that God created a world with real moral freedom, that humanity's rebellion brought evil and death into it, and that God is now working to defeat evil completely through Jesus Christ. Scripture does not explain every individual case, but it shows that suffering is not the end of the story.",
+        q: "Si Dios es bueno y todopoderoso, ¿por qué existe el sufrimiento?",
+        a: "Los cristianos responden que Dios creó un mundo con verdadera libertad moral, que la rebelión de la humanidad trajo a él el mal y la muerte, y que Dios está obrando ahora para derrotar el mal por completo por medio de Jesucristo. La Escritura no explica cada caso individual, pero muestra que el sufrimiento no es el final de la historia.",
       },
       {
-        q: "Is suffering a punishment for my sin?",
-        a: "Not necessarily. Jesus rejected the idea that a man was born blind because of his own or his parents' sin (John 9:1–3). Some suffering follows from wrong choices, but much of it is part of living in a broken world.",
+        q: "¿Es el sufrimiento un castigo por mi pecado?",
+        a: "No necesariamente. Jesús rechazó la idea de que un hombre hubiera nacido ciego por su propio pecado o el de sus padres (Juan 9:1–3). Parte del sufrimiento es consecuencia de malas decisiones, pero gran parte forma parte de vivir en un mundo quebrantado.",
       },
       {
-        q: "Does God feel our pain?",
-        a: "Yes. Jesus wept at his friend's tomb (John 11:35), and Hebrews 4:15 says he can sympathize with our weaknesses. In Christ, God entered suffering instead of watching it from a distance.",
+        q: "¿Siente Dios nuestro dolor?",
+        a: "Sí. «Y lloró Jesús» ante la tumba de su amigo (Juan 11:35), y Hebreos 4:15 dice que él se puede compadecer de nuestras flaquezas. En Cristo, Dios entró en el sufrimiento en lugar de observarlo desde lejos.",
       },
       {
-        q: "Is it wrong to be angry with God when I suffer?",
-        a: "The Bible includes many prayers of complaint, called laments, such as Psalm 13 and much of Job. God invites honest prayer. Bringing your anger to him is an act of faith, not a rejection of it.",
+        q: "¿Está mal enojarme con Dios cuando sufro?",
+        a: "La Biblia incluye muchas oraciones de queja, llamadas lamentos, como el Salmo 13 y gran parte de Job. Dios invita a orar con honestidad. Llevarle tu enojo es un acto de fe, no un rechazo de ella.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Stanford Encyclopedia of Philosophy — The Problem of Evil",
+        label: "Stanford Encyclopedia of Philosophy — El problema del mal",
         url: "https://plato.stanford.edu/entries/evil/",
       },
       {
-        label: "Heidelberg Catechism (Q&A 1, 26–28) — comfort and providence",
+        label: "Catecismo de Heidelberg (preguntas 1, 26–28) — consuelo y providencia",
         url: "https://www.crcna.org/welcome/beliefs/confessions/heidelberg-catechism",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "\"Why does God allow suffering?\" appears at or near the top of almost every list of the most searched questions about God. It is not only a philosopher's puzzle. People type it after a diagnosis, a miscarriage, a shooting on the news, or a phone call in the middle of the night. Any honest answer has to work at two levels: the head, which wants the question to make sense, and the heart, which wants to know whether God is still there. Christianity does not offer a formula that makes pain disappear, but it does offer something no other worldview offers in the same way: a God who answers suffering by entering it.",
+        text: "«¿Por qué Dios permite el sufrimiento?» aparece en el primer lugar, o muy cerca, de casi todas las listas de preguntas más buscadas acerca de Dios. No es solo un acertijo de filósofos. La gente la escribe después de un diagnóstico, de un aborto espontáneo, de un tiroteo en las noticias o de una llamada en medio de la noche. Toda respuesta honesta tiene que funcionar en dos niveles: la mente, que quiere que la pregunta tenga sentido, y el corazón, que quiere saber si Dios sigue ahí. El cristianismo no ofrece una fórmula que haga desaparecer el dolor, pero sí ofrece algo que ninguna otra cosmovisión ofrece de la misma manera: un Dios que responde al sufrimiento entrando en él.",
       },
       {
         type: "h2",
-        text: "The question stated plainly",
+        text: "La pregunta planteada con claridad",
       },
       {
         type: "p",
-        text: "Philosophers call it the problem of evil. If God is all-powerful, he could stop suffering. If God is all-good, he would want to stop it. Yet suffering exists. So, the argument goes, either God is not all-powerful, or not all-good, or not there at all. The question deserves respect. Many believers have asked it themselves, and Scripture never tells us to stop asking. In fact, entire books of the Bible, like Job and Habakkuk, are built around it.",
+        text: "Los filósofos lo llaman el problema del mal. Si Dios es todopoderoso, podría detener el sufrimiento. Si Dios es completamente bueno, querría detenerlo. Sin embargo, el sufrimiento existe. Por lo tanto, según el argumento, o Dios no es todopoderoso, o no es completamente bueno, o no existe. La pregunta merece respeto. Muchos creyentes se la han hecho, y la Escritura nunca nos dice que dejemos de preguntar. De hecho, libros enteros de la Biblia, como Job y Habacuc, giran en torno a ella.",
       },
       {
         type: "h2",
-        text: "Part of the answer: a world with real freedom",
+        text: "Parte de la respuesta: un mundo con libertad real",
       },
       {
         type: "p",
-        text: "God made human beings in his image, able to love him and one another. Love that is forced is not love, so God gave real moral freedom. Genesis 3 tells how humanity used that freedom to reject God, and Romans 5:12 explains that sin entered the world through one man and death through sin. A great deal of human misery, from war and abuse to greed and neglect, flows directly from human choices. God could prevent every evil act only by removing the freedom that makes love possible.",
+        text: "Dios hizo a los seres humanos a su imagen, capaces de amarlo a él y de amarse unos a otros. El amor forzado no es amor, así que Dios dio una verdadera libertad moral. Génesis 3 relata cómo la humanidad usó esa libertad para rechazar a Dios, y Romanos 5:12 explica que el pecado entró en el mundo por un hombre, y por el pecado la muerte. Gran parte de la miseria humana, desde la guerra y el abuso hasta la codicia y el abandono, brota directamente de decisiones humanas. Dios solo podría impedir cada acto malo quitando la libertad que hace posible el amor.",
       },
       {
         type: "p",
-        text: "The Christian philosopher Alvin Plantinga developed this into what is known as the free will defense. Its aim is modest: it shows that there is no logical contradiction between a good, all-powerful God and a world where evil exists. Many philosophers today, including some who are not Christians, consider the strictly logical version of the problem of evil to have been answered by this defense.",
+        text: "El filósofo cristiano Alvin Plantinga desarrolló esta idea en lo que se conoce como la defensa del libre albedrío. Su objetivo es modesto: muestra que no hay contradicción lógica entre un Dios bueno y todopoderoso y un mundo donde existe el mal. Hoy muchos filósofos, incluidos algunos que no son cristianos, consideran que esta defensa respondió a la versión estrictamente lógica del problema del mal.",
       },
       {
         type: "h2",
-        text: "A broken creation, not only broken people",
+        text: "Una creación quebrantada, no solo personas quebrantadas",
       },
       {
         type: "p",
-        text: "Free will does not explain cancer, earthquakes, or childhood disease. Scripture speaks to this too. When humanity fell, creation itself was affected. Romans 8:20–22 says that the whole creation was \"subjected to futility\" and \"groans and travails in pain together until now,\" waiting to be set free. The world is not the way it is supposed to be. Natural suffering is a symptom of a cosmos out of joint, not evidence that God designed pain as the goal.",
+        text: "El libre albedrío no explica el cáncer, los terremotos ni las enfermedades infantiles. La Escritura también habla de esto. Cuando la humanidad cayó, la creación misma fue afectada. Romanos 8:20–22 dice que «las criaturas sujetas fueron a vanidad» y que «todas las criaturas gimen a una, y a una están de parto hasta ahora», esperando ser libradas. El mundo no es como debería ser. El sufrimiento natural es un síntoma de un cosmos desajustado, no una prueba de que Dios haya diseñado el dolor como meta.",
       },
       {
         type: "h2",
-        text: "What the Bible does not say",
+        text: "Lo que la Biblia no dice",
       },
       {
         type: "ul",
         items: [
-          "It does not say every tragedy is a punishment for a specific sin; Jesus rejected that idea in John 9 and Luke 13.",
-          "It does not say suffering is an illusion or that strong faith makes pain go away.",
-          "It does not say we will always know why a particular event happened.",
-          "It does not say God is indifferent; the prophets and the psalms are full of his grief over evil.",
+          "No dice que toda tragedia sea un castigo por un pecado específico; Jesús rechazó esa idea en Juan 9 y Lucas 13.",
+          "No dice que el sufrimiento sea una ilusión ni que una fe fuerte haga desaparecer el dolor.",
+          "No dice que siempre sabremos por qué ocurrió un hecho en particular.",
+          "No dice que Dios sea indiferente; los profetas y los salmos están llenos de su dolor ante el mal.",
         ],
       },
       {
         type: "h2",
-        text: "Job: when the explanation is withheld",
+        text: "Job: cuando la explicación no llega",
       },
       {
         type: "p",
-        text: "Job loses his children, his wealth, and his health. His friends insist he must have sinned. Job insists he has not and demands an answer from God. When God finally speaks in chapters 38–41, he does not explain the heavenly conversation readers saw in chapter 1. Instead he shows Job the vastness of creation and asks, \"Where were you when I laid the foundations of the earth?\" Job is not crushed by this; he is comforted. He learns that God is far greater than his questions, and that a God big enough to be blamed is also big enough to be trusted. And God declares that Job's honest complaints were more right than his friends' tidy theology (Job 42:7).",
+        text: "Job pierde a sus hijos, sus riquezas y su salud. Sus amigos insisten en que debe haber pecado. Job insiste en que no y exige una respuesta de Dios. Cuando Dios por fin habla en los capítulos 38–41, no explica la conversación celestial que los lectores vieron en el capítulo 1. En cambio, le muestra a Job la inmensidad de la creación y le pregunta: «¿Dónde estabas cuando yo fundaba la tierra?». Job no queda aplastado por esto; queda consolado. Aprende que Dios es mucho más grande que sus preguntas, y que un Dios lo bastante grande para ser culpado también es lo bastante grande para que confiemos en él. Y Dios declara que las quejas honestas de Job fueron más rectas que la teología ordenadita de sus amigos (Job 42:7).",
       },
       {
         type: "h2",
-        text: "The cross: God's answer is a person",
+        text: "La cruz: la respuesta de Dios es una persona",
       },
       {
         type: "p",
-        text: "The central Christian claim is not that God explains suffering from above but that he came down into it. Jesus was born into poverty, became a refugee, was betrayed by a friend, tortured, and executed. At his friend Lazarus's tomb, \"Jesus wept\" (John 11:35), even though he was about to raise him. On the cross he prayed the words of Psalm 22: \"My God, my God, why have you forsaken me?\" Whatever suffering you face, you cannot say God does not understand it.",
+        text: "La afirmación cristiana central no es que Dios explica el sufrimiento desde arriba, sino que descendió a él. Jesús nació en la pobreza, fue refugiado, fue traicionado por un amigo, torturado y ejecutado. Ante la tumba de su amigo Lázaro, «lloró Jesús» (Juan 11:35), aunque estaba a punto de resucitarlo. En la cruz oró con las palabras del Salmo 22: «Dios mío, Dios mío, ¿por qué me has desamparado?». Cualquiera que sea el sufrimiento que enfrentes, no puedes decir que Dios no lo entiende.",
       },
       {
         type: "p",
-        text: "The cross also shows how God can bring good from the worst evil. Joseph told the brothers who sold him into slavery, \"you meant evil against me, but God meant it for good, to save many people alive\" (Genesis 50:20). At Calvary the greatest injustice in history became the means of forgiveness for the world. That does not make evil good. It shows that evil does not get the last word.",
+        text: "La cruz también muestra cómo Dios puede sacar bien del peor mal. José dijo a los hermanos que lo vendieron como esclavo: «Vosotros pensasteis mal sobre mí, mas Dios lo encaminó a bien, para hacer lo que vemos hoy, para mantener en vida a mucho pueblo» (Génesis 50:20). En el Calvario, la mayor injusticia de la historia se convirtió en el medio de perdón para el mundo. Eso no hace bueno al mal. Muestra que el mal no tiene la última palabra.",
       },
       {
         type: "h2",
-        text: "The end of the story",
+        text: "El final de la historia",
       },
       {
         type: "p",
-        text: "Christian hope looks forward. Paul, who was beaten, shipwrecked, and imprisoned, wrote that \"the sufferings of this present time are not worthy to be compared with the glory which will be revealed toward us\" (Romans 8:18). Revelation 21:4 promises a renewed creation where God \"will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more.\" The resurrection of Jesus is the guarantee that this promise is real, not wishful thinking.",
+        text: "La esperanza cristiana mira hacia adelante. Pablo, que fue azotado, naufragó y estuvo preso, escribió: «lo que en este tiempo se padece, no es de comparar con la gloria venidera que en nosotros ha de ser manifestada» (Romanos 8:18). Apocalipsis 21:4 promete una creación renovada donde «limpiará Dios toda lágrima de los ojos de ellos; y la muerte no será más; y no habrá más llanto, ni clamor, ni dolor». La resurrección de Jesús es la garantía de que esta promesa es real, no una ilusión.",
       },
       {
         type: "h2",
-        text: "Living with suffering now",
+        text: "Vivir con el sufrimiento ahora",
       },
       {
         type: "ul",
         items: [
-          "Pray honestly. The psalms of lament, like Psalm 13 (\"How long, Yahweh?\"), give words for anger and grief.",
-          "Do not suffer alone. Ask your church for practical help and prayer, and accept it.",
-          "Hold on to what is clear: Yahweh is near to those who have a broken heart (Psalm 34:18).",
-          "Get professional support when grief or trauma overwhelms you; it is a gift, not a lack of faith.",
-          "Look for ways to comfort others with the comfort you receive (2 Corinthians 1:3–4).",
+          "Ora con honestidad. Los salmos de lamento, como el Salmo 13 («¿Hasta cuándo, Jehová?»), dan palabras al enojo y al dolor.",
+          "No sufras a solas. Pide a tu iglesia ayuda práctica y oración, y acéptala.",
+          "Aférrate a lo que es claro: «Cercano está Jehová a los quebrantados de corazón» (Salmo 34:18).",
+          "Busca apoyo profesional cuando el duelo o el trauma te abrumen; es un regalo, no una falta de fe.",
+          "Busca maneras de consolar a otros con la consolación que recibes (2 Corintios 1:3–4).",
         ],
       },
       {
         type: "p",
-        text: "For Scripture to read in hard days, see our Bible verses for grief and the guide to growing faith in hard seasons.",
+        text: "Para tener Escritura que leer en los días difíciles, consulta nuestros versículos de la Biblia para el duelo y la guía para hacer crecer la fe en temporadas difíciles.",
       },
       {
         type: "h2",
-        text: "A prayer in suffering",
+        text: "Una oración en medio del sufrimiento",
       },
       {
         type: "p",
-        text: "God, I do not understand what is happening, and it hurts. You know my questions, and I bring them to you instead of hiding them. Thank you that Jesus wept, suffered, and died, so I am not alone in this. Hold me when I cannot hold on. Bring good out of what is evil, and keep my eyes on the day when you will wipe away every tear. Through Jesus Christ, risen from the dead, amen.",
+        text: "Dios, no entiendo lo que está pasando, y me duele. Tú conoces mis preguntas, y te las traigo en lugar de esconderlas. Gracias porque Jesús lloró, sufrió y murió, así que no estoy solo en esto. Sostenme cuando yo no pueda sostenerme. Saca bien de lo que es malo, y mantén mis ojos en el día en que enjugarás toda lágrima. Por Jesucristo, resucitado de entre los muertos, amén.",
       },
     ],
   },
   {
-    pillar: "bible-study",
-    slug: "does-god-exist",
-    title: "Does God Exist? Evidence and Reasons to Believe",
+    pillar: "estudio-biblico",
+    slug: "existe-dios",
+    title: "¿Existe Dios? Evidencias y razones para creer",
     description:
-      "Does God exist? The main arguments for God—the universe's beginning, fine-tuning, morality, and Jesus's resurrection—explained clearly from a Christian view.",
+      "¿Existe Dios? Los principales argumentos a favor de Dios —el comienzo del universo, el ajuste fino, la moral y la resurrección de Jesús— explicados con claridad desde una perspectiva cristiana.",
     keywords:
-      "does god exist, is god real, arguments for the existence of god, evidence for god",
+      "existe Dios, Dios es real, argumentos de la existencia de Dios, pruebas de que Dios existe",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide to the classic arguments for God's existence.",
+    updateNote: "Nueva guía sobre los argumentos clásicos de la existencia de Dios.",
     readMinutes: 10,
     faq: [
       {
-        q: "Can you prove that God exists?",
-        a: "Not in the way you prove a math equation. But Christians point to strong reasons that make belief in God more reasonable than unbelief: the existence and beginning of the universe, its fine-tuning for life, objective morality, and the historical evidence for Jesus's resurrection.",
+        q: "¿Se puede demostrar que Dios existe?",
+        a: "No de la manera en que se demuestra una ecuación matemática. Pero los cristianos señalan razones sólidas que hacen que creer en Dios sea más razonable que no creer: la existencia y el comienzo del universo, su ajuste fino para la vida, la moral objetiva y la evidencia histórica de la resurrección de Jesús.",
       },
       {
-        q: "What does the Bible say about the existence of God?",
-        a: "The Bible assumes God exists and says creation itself reveals him: \"his everlasting power and divinity\" are \"clearly seen, being perceived through the things that are made\" (Romans 1:20).",
+        q: "¿Qué dice la Biblia sobre la existencia de Dios?",
+        a: "La Biblia da por sentado que Dios existe y dice que la creación misma lo revela: «su eterna potencia y divinidad, se echan de ver desde la creación del mundo, siendo entendidas por las cosas que son hechas» (Romanos 1:20).",
       },
       {
-        q: "If God exists, who created God?",
-        a: "The arguments say that whatever begins to exist has a cause. God, by definition, is eternal and did not begin to exist, so he does not need a cause. The question only applies to things that have a beginning.",
+        q: "Si Dios existe, ¿quién creó a Dios?",
+        a: "Los argumentos dicen que todo lo que comienza a existir tiene una causa. Dios, por definición, es eterno y no comenzó a existir, así que no necesita una causa. La pregunta solo se aplica a lo que tiene un principio.",
       },
       {
-        q: "Does science disprove God?",
-        a: "No. Science studies how the natural world works. Many founders of modern science, such as Johannes Kepler, Robert Boyle, and Isaac Newton, believed God made an orderly world that could be studied.",
+        q: "¿La ciencia refuta a Dios?",
+        a: "No. La ciencia estudia cómo funciona el mundo natural. Muchos fundadores de la ciencia moderna, como Johannes Kepler, Robert Boyle e Isaac Newton, creían que Dios hizo un mundo ordenado que podía estudiarse.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Stanford Encyclopedia of Philosophy — Cosmological Argument",
+        label: "Stanford Encyclopedia of Philosophy — El argumento cosmológico",
         url: "https://plato.stanford.edu/entries/cosmological-argument/",
       },
       {
-        label: "Stanford Encyclopedia of Philosophy — Teleological Arguments for God's Existence",
+        label: "Stanford Encyclopedia of Philosophy — Argumentos teleológicos de la existencia de Dios",
         url: "https://plato.stanford.edu/entries/teleological-arguments/",
       },
       {
-        label: "Stanford Encyclopedia of Philosophy — Moral Arguments for the Existence of God",
+        label: "Stanford Encyclopedia of Philosophy — Argumentos morales de la existencia de Dios",
         url: "https://plato.stanford.edu/entries/moral-arguments-god/",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "\"Does God exist?\" and \"Is God real?\" are among the most searched questions on the internet. Some people ask because they have stopped believing. Others ask because they never did and are starting to wonder. Christians themselves ask it during long seasons when God feels silent. The question is worth taking seriously, and the Christian faith has never asked people to believe without reasons. This guide summarizes the main lines of evidence in plain language, then explains why, for Christians, the strongest answer is a person rather than an argument.",
+        text: "«¿Existe Dios?» y «¿Dios es real?» están entre las preguntas más buscadas en internet. Algunas personas preguntan porque dejaron de creer. Otras, porque nunca creyeron y empiezan a preguntarse. Los propios cristianos se lo preguntan en largas temporadas en que Dios parece guardar silencio. La pregunta merece tomarse en serio, y la fe cristiana nunca ha pedido a nadie que crea sin razones. Esta guía resume las principales líneas de evidencia en lenguaje sencillo y luego explica por qué, para los cristianos, la respuesta más fuerte es una persona y no un argumento.",
       },
       {
         type: "h2",
-        text: "What Christians mean by \"God\"",
+        text: "Qué quieren decir los cristianos con «Dios»",
       },
       {
         type: "p",
-        text: "Before weighing evidence, it helps to define the term. Christians do not mean a powerful being inside the universe, like a superhero or a figure in mythology. They mean the eternal, personal Creator who exists outside time and space, who brought everything else into being, and who is perfectly good. Hebrews 11:6 says that whoever comes to God \"must believe that he exists, and that he is a rewarder of those who seek him.\" That last phrase matters: Scripture presents God not as a hypothesis to be tested in a lab but as someone who can be sought and found.",
+        text: "Antes de sopesar la evidencia, conviene definir el término. Los cristianos no se refieren a un ser poderoso dentro del universo, como un superhéroe o una figura mitológica. Se refieren al Creador eterno y personal que existe fuera del tiempo y del espacio, que dio existencia a todo lo demás y que es perfectamente bueno. Hebreos 11:6 dice que «es menester que el que a Dios se allega, crea que le hay, y que es galardonador de los que le buscan». Esa última frase importa: la Escritura presenta a Dios no como una hipótesis que se prueba en un laboratorio, sino como alguien a quien se puede buscar y hallar.",
       },
       {
         type: "h2",
-        text: "1. Why is there something rather than nothing?",
+        text: "1. ¿Por qué existe algo en lugar de nada?",
       },
       {
         type: "p",
-        text: "The cosmological argument begins with existence itself. Everything we observe depends on something else for its existence. A chain of dependent things cannot explain itself forever; there must be something that exists necessarily, not borrowing existence from anything else. Thomas Aquinas made this case in the thirteenth century. A modern version, often called the kalam argument, adds the evidence that the universe had a beginning. Standard big bang cosmology indicates that space, time, and matter came into being a finite time ago. Whatever begins to exist has a cause, so the universe has a cause that is itself beyond space, time, and matter. That description fits remarkably well with the God of Genesis 1:1: \"In the beginning, God created the heavens and the earth.\"",
+        text: "El argumento cosmológico parte de la existencia misma. Todo lo que observamos depende de otra cosa para existir. Una cadena de cosas dependientes no puede explicarse a sí misma indefinidamente; debe haber algo que exista necesariamente, sin tomar prestada su existencia de nada más. Tomás de Aquino presentó este argumento en el siglo XIII. Una versión moderna, a menudo llamada argumento kalam, añade la evidencia de que el universo tuvo un comienzo. La cosmología estándar del big bang indica que el espacio, el tiempo y la materia comenzaron a existir hace un tiempo finito. Todo lo que comienza a existir tiene una causa, así que el universo tiene una causa que está más allá del espacio, el tiempo y la materia. Esa descripción encaja notablemente con el Dios de Génesis 1:1: «En el principio crió Dios los cielos y la tierra».",
       },
       {
         type: "h2",
-        text: "2. A universe fine-tuned for life",
+        text: "2. Un universo ajustado para la vida",
       },
       {
         type: "p",
-        text: "Physicists have found that several fundamental constants, such as the strength of gravity and the cosmological constant, fall within extremely narrow ranges that permit life. If they were slightly different, stars, planets, or chemistry itself would not exist. Some scientists respond by proposing a vast number of unobserved universes. Christians argue that a mind behind the universe is a simpler and more natural explanation. Long before modern physics, Psalm 19:1 said, \"The heavens declare the glory of God. The expanse shows his handiwork.\"",
+        text: "Los físicos han descubierto que varias constantes fundamentales, como la fuerza de la gravedad y la constante cosmológica, se encuentran dentro de rangos extremadamente estrechos que permiten la vida. Si fueran ligeramente distintas, no existirían las estrellas, los planetas ni la química misma. Algunos científicos responden proponiendo una enorme cantidad de universos no observados. Los cristianos sostienen que una mente detrás del universo es una explicación más sencilla y natural. Mucho antes de la física moderna, el Salmo 19:1 decía: «Los cielos cuentan la gloria de Dios, y la expansión denuncia la obra de sus manos».",
       },
       {
         type: "h2",
-        text: "3. The reality of right and wrong",
+        text: "3. La realidad del bien y del mal",
       },
       {
         type: "p",
-        text: "Almost everyone believes that some things are truly wrong, not just unpopular: torturing children for fun, for example. The moral argument asks where such objective moral duties come from. If humans are only the product of blind processes, morality looks like a useful instinct rather than a real obligation. If there is a perfectly good God, our sense of moral duty makes sense as a reflection of his character. C. S. Lewis made this argument famous in Mere Christianity. Paul makes a similar point in Romans 2:15, where he says people show \"the work of the law written in their hearts, their conscience testifying with them.\"",
+        text: "Casi todo el mundo cree que algunas cosas están realmente mal, no solo que son impopulares: torturar niños por diversión, por ejemplo. El argumento moral pregunta de dónde provienen esos deberes morales objetivos. Si los seres humanos son solo el producto de procesos ciegos, la moral parece un instinto útil más que una obligación real. Si existe un Dios perfectamente bueno, nuestro sentido del deber moral tiene sentido como reflejo de su carácter. C. S. Lewis hizo famoso este argumento en Mero cristianismo. Pablo dice algo parecido en Romanos 2:15, donde afirma que las personas muestran «la obra de la ley escrita en sus corazones, dando testimonio juntamente sus conciencias».",
       },
       {
         type: "h2",
-        text: "4. The longing for meaning and eternity",
+        text: "4. El anhelo de sentido y de eternidad",
       },
       {
         type: "p",
-        text: "Human beings hunger for meaning, beauty, justice, and lasting love, in ways that seem to point beyond this life. Ecclesiastes 3:11 says God has \"set eternity in their hearts.\" This is not a formal proof, but it is a clue. Augustine put it this way in his Confessions: our hearts are restless until they rest in God. John Calvin spoke of a \"sense of the divine\" built into every person. Many modern philosophers, such as Alvin Plantinga, have argued that belief in God can be rational even without first working through formal arguments, much like our trust in our memory or the existence of other minds.",
+        text: "Los seres humanos tienen hambre de sentido, belleza, justicia y amor duradero, de maneras que parecen apuntar más allá de esta vida. Eclesiastés 3:11 dice que Dios «todo lo hizo hermoso en su tiempo» y puso en el corazón del hombre un anhelo que lo sobrepasa (muchas traducciones dicen «eternidad»). No es una prueba formal, pero es una pista. Agustín lo expresó así en sus Confesiones: nuestro corazón está inquieto hasta que descansa en Dios. Juan Calvino habló de un «sentido de la divinidad» grabado en cada persona. Muchos filósofos modernos, como Alvin Plantinga, han argumentado que creer en Dios puede ser racional aun sin pasar primero por argumentos formales, de manera parecida a como confiamos en nuestra memoria o en la existencia de otras mentes.",
       },
       {
         type: "h2",
-        text: "5. Jesus of Nazareth",
+        text: "5. Jesús de Nazaret",
       },
       {
         type: "p",
-        text: "For Christians, the most decisive evidence is not abstract. It is historical. Christianity claims that God made himself known in a person who lived in first-century Palestine. Nearly all historians, believing and skeptical, accept that Jesus existed, was crucified under Pontius Pilate, and that his followers soon claimed to have seen him alive again. Paul lists those witnesses in 1 Corinthians 15:3–8, a summary scholars date to within a few years of the crucifixion. If Jesus rose from the dead, then God exists and has spoken. Our guide to whether Jesus is God looks at his claims in more detail.",
+        text: "Para los cristianos, la evidencia más decisiva no es abstracta. Es histórica. El cristianismo afirma que Dios se dio a conocer en una persona que vivió en la Palestina del siglo I. Casi todos los historiadores, creyentes y escépticos, aceptan que Jesús existió, que fue crucificado bajo Poncio Pilato y que sus seguidores pronto afirmaron haberlo visto vivo otra vez. Pablo enumera a esos testigos en 1 Corintios 15:3–8, un resumen que los eruditos fechan pocos años después de la crucifixión. Si Jesús resucitó de entre los muertos, entonces Dios existe y ha hablado. Nuestra guía sobre si Jesús es Dios examina sus afirmaciones con más detalle.",
       },
       {
         type: "h2",
-        text: "Common objections in brief",
+        text: "Objeciones comunes en breve",
       },
       {
         type: "ul",
         items: [
-          "\"Who made God?\" — Only things that begin to exist need a cause; the eternal God did not begin.",
-          "\"Science explains everything.\" — Science explains processes within nature, not why nature exists or follows laws at all.",
-          "\"There is too much suffering.\" — A serious challenge, answered in our guide to why God allows suffering.",
-          "\"Religion is just wishful thinking.\" — That cuts both ways; unbelief can also be what someone wishes were true. The question is what the evidence supports.",
+          "«¿Quién hizo a Dios?»: solo lo que comienza a existir necesita una causa; el Dios eterno no tuvo comienzo.",
+          "«La ciencia lo explica todo»: la ciencia explica procesos dentro de la naturaleza, no por qué existe la naturaleza ni por qué sigue leyes.",
+          "«Hay demasiado sufrimiento»: un desafío serio, que respondemos en nuestra guía sobre por qué Dios permite el sufrimiento.",
+          "«La religión es solo una ilusión»: eso corta en ambas direcciones; la incredulidad también puede ser lo que alguien desea que sea verdad. La pregunta es qué respalda la evidencia.",
         ],
       },
       {
         type: "h2",
-        text: "Seeking God honestly",
+        text: "Buscar a Dios con honestidad",
       },
       {
         type: "p",
-        text: "In Athens, Paul told a crowd of philosophers that God made the nations \"that they should seek the Lord, if perhaps they might reach out for him and find him, though he is not far from each one of us\" (Acts 17:27). If you are unsure, read one of the Gospels, such as the Gospel of John, from start to finish. Ask God, if he is there, to show himself to you. Talk with a Christian you trust or visit a church where the Bible is taught. Christianity invites investigation.",
+        text: "En Atenas, Pablo dijo a una multitud de filósofos que Dios hizo las naciones «para que buscasen a Dios, si en alguna manera, palpando, le hallen; aunque cierto no está lejos de cada uno de nosotros» (Hechos 17:27). Si tienes dudas, lee uno de los Evangelios, como el Evangelio de Juan, de principio a fin. Pídele a Dios, si está ahí, que se te muestre. Habla con un cristiano de confianza o visita una iglesia donde se enseñe la Biblia. El cristianismo invita a investigar.",
       },
       {
         type: "h2",
-        text: "A seeker's prayer",
+        text: "La oración de quien busca",
       },
       {
         type: "p",
-        text: "God, if you are real, I want to know you. I have questions and doubts, and I bring them honestly. Show me the truth about yourself, and give me the courage to follow it wherever it leads. If Jesus is who he said he is, help me to see him clearly. Amen.",
+        text: "Dios, si eres real, quiero conocerte. Tengo preguntas y dudas, y te las traigo con honestidad. Muéstrame la verdad acerca de ti y dame el valor de seguirla adondequiera que me lleve. Si Jesús es quien dijo ser, ayúdame a verlo con claridad. Amén.",
       },
     ],
   },
   {
-    pillar: "bible-study",
-    slug: "is-jesus-god",
-    title: "Is Jesus God? What the Bible and Church Teach",
+    pillar: "estudio-biblico",
+    slug: "es-jesus-dios",
+    title: "¿Es Jesús Dios? Lo que enseñan la Biblia y la Iglesia",
     description:
-      "Is Jesus God? What Jesus claimed, what the apostles wrote, John 1 and John 20, the Nicene Creed and Chalcedon, and why Christ's deity matters for salvation.",
+      "¿Es Jesús Dios? Lo que Jesús afirmó, lo que escribieron los apóstoles, Juan 1 y Juan 20, el Credo Niceno y Calcedonia, y por qué la deidad de Cristo importa para la salvación.",
     keywords:
-      "is jesus god, did jesus claim to be god, deity of christ, is jesus god or the son of god",
+      "Jesús es Dios, Jesús dijo que era Dios, la deidad de Cristo, Jesús es Dios o el Hijo de Dios",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide on the deity of Christ in Scripture and the historic creeds.",
+    updateNote: "Nueva guía sobre la deidad de Cristo en la Escritura y en los credos históricos.",
     readMinutes: 10,
     faq: [
       {
-        q: "Did Jesus ever say \"I am God\"?",
-        a: "Not in those exact words, but he made the same claim in ways his hearers understood: forgiving sins, accepting worship, saying \"before Abraham came into existence, I AM\" (John 8:58), and \"I and the Father are one\" (John 10:30). His opponents tried to stone him for blasphemy because they understood him to be claiming equality with God.",
+        q: "¿Dijo Jesús alguna vez «Yo soy Dios»?",
+        a: "No con esas palabras exactas, pero hizo la misma afirmación de maneras que sus oyentes entendieron: perdonando pecados, aceptando adoración, diciendo «Antes que Abraham fuese, yo soy» (Juan 8:58) y «Yo y el Padre una cosa somos» (Juan 10:30). Sus opositores intentaron apedrearlo por blasfemia porque entendieron que se declaraba igual a Dios.",
       },
       {
-        q: "If Jesus is God, who was he praying to?",
-        a: "Christians believe in one God in three persons: Father, Son, and Holy Spirit. When the Son became human, he prayed to the Father as a true man, while remaining God. Prayer shows the real relationship between distinct persons, not two different gods.",
+        q: "Si Jesús es Dios, ¿a quién oraba?",
+        a: "Los cristianos creen en un solo Dios en tres personas: Padre, Hijo y Espíritu Santo. Cuando el Hijo se hizo hombre, oró al Padre como verdadero hombre, sin dejar de ser Dios. La oración muestra la relación real entre personas distintas, no entre dos dioses diferentes.",
       },
       {
-        q: "Is Jesus God or the Son of God?",
-        a: "Both. In the Bible, \"Son of God\" describes Jesus's unique relationship with the Father and shares the Father's nature. The Nicene Creed says he is \"true God from true God, begotten, not made, of one being with the Father.\"",
+        q: "¿Jesús es Dios o el Hijo de Dios?",
+        a: "Ambas cosas. En la Biblia, «Hijo de Dios» describe la relación única de Jesús con el Padre y que comparte la naturaleza del Padre. El Credo Niceno dice que es «Dios verdadero de Dios verdadero, engendrado, no creado, de la misma naturaleza que el Padre».",
       },
       {
-        q: "Why does it matter whether Jesus is God?",
-        a: "Because only God can save. If Jesus were only a great teacher or a created being, his death could not pay for the sins of the world or bring us to God. His deity is what makes the gospel good news.",
+        q: "¿Por qué importa si Jesús es Dios?",
+        a: "Porque solo Dios puede salvar. Si Jesús fuera solo un gran maestro o un ser creado, su muerte no podría pagar por los pecados del mundo ni llevarnos a Dios. Su deidad es lo que hace del evangelio una buena noticia.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Encyclopaedia Britannica — Nicene Creed",
+        label: "Encyclopaedia Britannica — El Credo Niceno",
         url: "https://www.britannica.com/topic/Nicene-Creed",
       },
       {
-        label: "Encyclopaedia Britannica — Council of Chalcedon",
+        label: "Encyclopaedia Britannica — El Concilio de Calcedonia",
         url: "https://www.britannica.com/event/Council-of-Chalcedon",
       },
       {
-        label: "Westminster Shorter Catechism (Q&A 21–22) — the Redeemer",
+        label: "Catecismo Menor de Westminster (preguntas 21–22) — el Redentor",
         url: "https://www.opc.org/sc.html",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "\"Is Jesus God?\" is one of the most searched questions about Christianity, and for good reason. Many people respect Jesus as a moral teacher, a prophet, or a spiritual guide. Muslims honor him as a prophet; Jehovah's Witnesses call him a created god; many secular people see him as a wise rabbi whose followers later made him divine. Christianity's claim is far bolder: Jesus of Nazareth is God the Son, who became fully human without ceasing to be fully God. This guide looks at what Jesus said about himself, what his first followers wrote, and how the church summarized that teaching.",
+        text: "«¿Es Jesús Dios?» es una de las preguntas más buscadas sobre el cristianismo, y con razón. Muchas personas respetan a Jesús como maestro moral, profeta o guía espiritual. Los musulmanes lo honran como profeta; los testigos de Jehová lo llaman un dios creado; muchas personas seculares lo ven como un rabino sabio a quien sus seguidores divinizaron después. La afirmación del cristianismo es mucho más audaz: Jesús de Nazaret es Dios el Hijo, que se hizo plenamente humano sin dejar de ser plenamente Dios. Esta guía examina lo que Jesús dijo de sí mismo, lo que escribieron sus primeros seguidores y cómo la iglesia resumió esa enseñanza.",
       },
       {
         type: "h2",
-        text: "What Jesus said and did",
+        text: "Lo que Jesús dijo e hizo",
       },
       {
         type: "p",
-        text: "Jesus rarely announced his identity in a single sentence. Instead, he acted in ways that only God could act, and his Jewish audience understood exactly what he meant.",
+        text: "Jesús rara vez anunció su identidad en una sola frase. En cambio, actuó de maneras en que solo Dios podía actuar, y su audiencia judía entendió exactamente lo que quería decir.",
       },
       {
         type: "ul",
         items: [
-          "He forgave sins. When he told a paralyzed man \"your sins are forgiven,\" the scribes asked, \"Who can forgive sins but God alone?\" (Mark 2:5–7). Jesus then healed the man to prove his authority.",
-          "He used God's own name. \"Before Abraham came into existence, I AM\" (John 8:58) echoes God's self-revelation to Moses in Exodus 3:14. His listeners picked up stones to kill him.",
-          "He claimed unity with the Father. \"I and the Father are one\" (John 10:30) led to another attempt at stoning, \"because you, being a man, make yourself God\" (10:33).",
-          "He accepted worship. After the resurrection, the disciples worshiped him (Matthew 28:17), something angels and apostles in Scripture always refuse.",
-          "He claimed to be the final judge of all people (Matthew 25:31–46), a role the Old Testament gives to God alone.",
+          "Perdonó pecados. Cuando le dijo a un paralítico «tus pecados te son perdonados», los escribas se preguntaron: «¿Quién puede perdonar pecados, sino solo Dios?» (Marcos 2:5–7). Entonces Jesús sanó al hombre para demostrar su autoridad.",
+          "Usó el nombre mismo de Dios. «Antes que Abraham fuese, yo soy» (Juan 8:58) hace eco de la revelación de Dios a Moisés en Éxodo 3:14. Sus oyentes tomaron piedras para matarlo.",
+          "Afirmó su unidad con el Padre. «Yo y el Padre una cosa somos» (Juan 10:30) provocó otro intento de apedrearlo, «porque tú, siendo hombre, te haces Dios» (10:33).",
+          "Aceptó la adoración. Después de la resurrección, los discípulos lo adoraron (Mateo 28:17), algo que en la Escritura los ángeles y los apóstoles siempre rechazan.",
+          "Afirmó ser el juez final de todas las personas (Mateo 25:31–46), un papel que el Antiguo Testamento atribuye solo a Dios.",
         ],
       },
       {
         type: "h2",
-        text: "What the apostles wrote",
+        text: "Lo que escribieron los apóstoles",
       },
       {
         type: "p",
-        text: "The New Testament writers were Jews who believed in one God with all their hearts. Yet they spoke of Jesus in the same terms they used for God. John opens his Gospel: \"In the beginning was the Word, and the Word was with God, and the Word was God\" (John 1:1), and then says \"the Word became flesh, and lived among us\" (1:14). At the end of the same Gospel, the doubting disciple Thomas sees the risen Jesus and says, \"My Lord and my God!\" (John 20:28). Jesus does not correct him.",
+        text: "Los escritores del Nuevo Testamento eran judíos que creían de todo corazón en un solo Dios. Sin embargo, hablaron de Jesús en los mismos términos que usaban para Dios. Juan comienza su Evangelio: «En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios» (Juan 1:1), y luego dice: «aquel Verbo fue hecho carne, y habitó entre nosotros» (1:14). Al final del mismo Evangelio, el discípulo que dudaba, Tomás, ve a Jesús resucitado y dice: «¡Señor mío, y Dios mío!» (Juan 20:28). Jesús no lo corrige.",
       },
       {
         type: "p",
-        text: "Paul writes that \"in him all the fullness of the Deity dwells bodily\" (Colossians 2:9). In Philippians 2:6–7 he says Christ existed \"in the form of God\" and \"didn't consider equality with God a thing to be grasped, but emptied himself, taking the form of a servant.\" Titus 2:13 speaks of \"our great God and Savior, Jesus Christ.\" Hebrews 1 says the Son is the one \"through whom also he made the worlds.\" These are not late legends. Philippians 2 may quote an early Christian hymn, and Paul's letters were written within about twenty to thirty years of the crucifixion.",
+        text: "Pablo escribe que «en él habita toda la plenitud de la divinidad corporalmente» (Colosenses 2:9). En Filipenses 2:6–7 dice que Cristo, «siendo en forma de Dios, no tuvo por usurpación ser igual a Dios: sin embargo, se anonadó a sí mismo, tomando forma de siervo». Tito 2:13 habla del «gran Dios y Salvador nuestro Jesucristo». Hebreos 1 dice que el Hijo es aquel «por el cual asimismo hizo el universo». No son leyendas tardías. Filipenses 2 quizá cite un himno cristiano primitivo, y las cartas de Pablo se escribieron entre unos veinte y treinta años después de la crucifixión.",
       },
       {
         type: "h2",
-        text: "Fully God and fully human",
+        text: "Plenamente Dios y plenamente hombre",
       },
       {
         type: "p",
-        text: "The New Testament is just as clear that Jesus was truly human. He was born, grew, got tired, felt hunger, wept, and died. Hebrews 4:15 says he was \"in all points tempted like we are, yet without sin.\" Christianity does not teach that Jesus was God pretending to be a man, or a man who became a god. He is one person with two complete natures, divine and human.",
+        text: "El Nuevo Testamento es igual de claro en que Jesús fue verdaderamente humano. Nació, creció, se cansó, tuvo hambre, lloró y murió. Hebreos 4:15 dice que fue «tentado en todo según nuestra semejanza, pero sin pecado». El cristianismo no enseña que Jesús fuera Dios fingiendo ser hombre, ni un hombre que se convirtió en dios. Es una sola persona con dos naturalezas completas, divina y humana.",
       },
       {
         type: "h2",
-        text: "How the early church defended this truth",
+        text: "Cómo defendió esta verdad la iglesia primitiva",
       },
       {
         type: "p",
-        text: "In the fourth century, a priest named Arius taught that the Son was the first and greatest created being, but not eternal. The church responded at the Council of Nicaea in AD 325, and the creed finalized at Constantinople in 381 confesses Jesus as \"true God from true God, begotten, not made, of one being with the Father.\" In 451, the Council of Chalcedon described Christ as one person \"in two natures,\" without confusion, change, division, or separation. Protestant churches, from Lutherans and Anglicans to Presbyterians and Baptists, affirm these creeds because they faithfully summarize Scripture. The Reformers did not invent a new Jesus; they insisted on the biblical one.",
+        text: "En el siglo IV, un presbítero llamado Arrio enseñó que el Hijo era el primero y el mayor de los seres creados, pero no eterno. La iglesia respondió en el Concilio de Nicea del año 325, y el credo completado en Constantinopla en 381 confiesa a Jesús como «Dios verdadero de Dios verdadero, engendrado, no creado, de la misma naturaleza que el Padre». En 451, el Concilio de Calcedonia describió a Cristo como una sola persona «en dos naturalezas», sin confusión, sin cambio, sin división y sin separación. Las iglesias protestantes, desde luteranos y anglicanos hasta presbiterianos y bautistas, afirman estos credos porque resumen fielmente la Escritura. Los reformadores no inventaron un Jesús nuevo; insistieron en el Jesús bíblico.",
       },
       {
         type: "h2",
-        text: "Why it matters",
+        text: "Por qué importa",
       },
       {
         type: "ul",
         items: [
-          "Salvation: only God can save, and only a human can stand in our place. Jesus is both.",
-          "Revelation: if Jesus is God, then seeing him is seeing the Father (John 14:9).",
-          "Worship: Christians can pray to Jesus and worship him without idolatry.",
-          "Assurance: the one who died for you is the eternal Son, so his work is complete and sufficient.",
+          "Salvación: solo Dios puede salvar, y solo un ser humano puede ocupar nuestro lugar. Jesús es ambas cosas.",
+          "Revelación: si Jesús es Dios, verlo a él es ver al Padre (Juan 14:9).",
+          "Adoración: los cristianos pueden orar a Jesús y adorarlo sin caer en idolatría.",
+          "Seguridad: quien murió por ti es el Hijo eterno, así que su obra es completa y suficiente.",
         ],
       },
       {
         type: "p",
-        text: "C. S. Lewis famously argued that Jesus's claims leave three options: he was lying, he was deluded, or he was telling the truth. A merely good teacher who claimed to forgive everyone's sins and to be the judge of the world would not be a good teacher at all. For a summary of how his death and resurrection fit together, read What Is the Gospel?, and if you are still weighing the bigger question, see our guide to whether God exists.",
+        text: "C. S. Lewis argumentó en una frase célebre que las afirmaciones de Jesús dejan tres opciones: mentía, estaba trastornado o decía la verdad. Un maestro meramente bueno que afirmara perdonar los pecados de todos y ser el juez del mundo no sería en absoluto un buen maestro. Para un resumen de cómo encajan su muerte y su resurrección, lee ¿Qué es el evangelio?, y si todavía estás sopesando la pregunta mayor, consulta nuestra guía sobre si Dios existe.",
       },
       {
         type: "h2",
-        text: "A prayer of faith in Christ",
+        text: "Una oración de fe en Cristo",
       },
       {
         type: "p",
-        text: "Lord Jesus, like Thomas, I want to say: my Lord and my God. Thank you that you are the eternal Son, who became one of us, lived without sin, died for my sins, and rose again. Help me to know you, trust you, and worship you as you deserve. Amen.",
+        text: "Señor Jesús, como Tomás, quiero decir: ¡Señor mío, y Dios mío! Gracias porque eres el Hijo eterno, que se hizo uno de nosotros, vivió sin pecado, murió por mis pecados y resucitó. Ayúdame a conocerte, a confiar en ti y a adorarte como mereces. Amén.",
       },
     ],
   },
   {
-    pillar: "bible",
-    slug: "is-the-bible-reliable",
-    title: "Is the Bible Reliable? Manuscripts and History",
+    pillar: "biblia",
+    slug: "es-confiable-la-biblia",
+    title: "¿Es confiable la Biblia? Manuscritos e historia",
     description:
-      "Is the Bible reliable? Manuscript evidence, the Dead Sea Scrolls, archaeology, eyewitness testimony, and how Protestants understand the trustworthiness of Scripture.",
+      "¿Es confiable la Biblia? La evidencia de los manuscritos, los rollos del mar Muerto, la arqueología, el testimonio de testigos oculares y cómo entienden los protestantes la veracidad de la Escritura.",
     keywords:
-      "is the bible reliable, is the bible true, bible manuscript evidence, historical reliability of the bible",
+      "es confiable la Biblia, es verdad la Biblia, manuscritos de la Biblia evidencia, confiabilidad histórica de la Biblia",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New guide on manuscript, historical, and archaeological evidence for Scripture.",
+    updateNote: "Nueva guía sobre la evidencia manuscrita, histórica y arqueológica de la Escritura.",
     readMinutes: 10,
     faq: [
       {
-        q: "Hasn't the Bible been changed over the centuries?",
-        a: "The evidence says no. Scholars compare thousands of manuscripts from different times and places. Most differences are spelling or word order, and no core Christian belief depends on a disputed reading. The Dead Sea Scrolls showed the Old Testament text had been copied with remarkable care for about a thousand years.",
+        q: "¿No ha sido cambiada la Biblia con el paso de los siglos?",
+        a: "La evidencia dice que no. Los eruditos comparan miles de manuscritos de distintas épocas y lugares. La mayoría de las diferencias son de ortografía u orden de palabras, y ninguna creencia cristiana esencial depende de una lectura disputada. Los rollos del mar Muerto mostraron que el texto del Antiguo Testamento se había copiado con un cuidado notable durante unos mil años.",
       },
       {
-        q: "How many New Testament manuscripts are there?",
-        a: "More than 5,000 Greek manuscripts and fragments are catalogued, plus thousands of early translations and quotations by early church writers. No other ancient book comes close.",
+        q: "¿Cuántos manuscritos del Nuevo Testamento existen?",
+        a: "Hay catalogados más de 5.000 manuscritos y fragmentos griegos, además de miles de traducciones antiguas y de citas de escritores de la iglesia primitiva. Ningún otro libro antiguo se le acerca.",
       },
       {
-        q: "Does archaeology support the Bible?",
-        a: "Archaeology has confirmed many people, places, and customs mentioned in Scripture, such as the Pool of Siloam, Pontius Pilate, and the \"House of David\" inscription. It cannot prove spiritual claims, but it shows the Bible is rooted in real history.",
+        q: "¿La arqueología respalda la Biblia?",
+        a: "La arqueología ha confirmado muchas personas, lugares y costumbres mencionados en la Escritura, como el estanque de Siloé, Poncio Pilato y la inscripción de la «Casa de David». No puede demostrar las afirmaciones espirituales, pero muestra que la Biblia está arraigada en la historia real.",
       },
       {
-        q: "What do Protestants believe about the Bible?",
-        a: "Protestants believe Scripture is God-breathed (2 Timothy 3:16), fully truthful, and the final authority for faith and life. This conviction is called Sola Scriptura.",
+        q: "¿Qué creen los protestantes acerca de la Biblia?",
+        a: "Los protestantes creen que «toda Escritura es inspirada divinamente» (2 Timoteo 3:16), completamente veraz y la autoridad final para la fe y la vida. Esta convicción se llama Sola Scriptura.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Encyclopaedia Britannica — Dead Sea Scrolls",
+        label: "Encyclopaedia Britannica — Los rollos del mar Muerto",
         url: "https://www.britannica.com/topic/Dead-Sea-Scrolls",
       },
       {
-        label: "Institute for New Testament Textual Research (INTF), Münster — manuscript database",
+        label: "Instituto de Investigación Textual del Nuevo Testamento (INTF), Münster — base de datos de manuscritos",
         url: "https://ntvmr.uni-muenster.de/",
       },
       {
-        label: "Westminster Confession of Faith, chapter 1 — Of the Holy Scripture",
+        label: "Confesión de Fe de Westminster, capítulo 1 — De las Santas Escrituras",
         url: "https://www.opc.org/wcf.html",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "\"Is the Bible reliable?\" is one of the questions people ask most often about Christianity, and it sits underneath almost every other question. If the Bible is a collection of legends, edited and rewritten for centuries, then its claims about God and Jesus do not deserve much weight. If it is a carefully preserved record rooted in real history, its claims deserve a serious hearing. This guide looks at three kinds of evidence, the manuscripts, history and archaeology, and the eyewitness nature of the New Testament, and then explains how Protestants understand the Bible's trustworthiness.",
+        text: "«¿Es confiable la Biblia?» es una de las preguntas que más se hacen acerca del cristianismo, y está debajo de casi todas las demás. Si la Biblia es una colección de leyendas, editada y reescrita durante siglos, sus afirmaciones sobre Dios y sobre Jesús no merecen mucho peso. Si es un registro cuidadosamente preservado y arraigado en la historia real, sus afirmaciones merecen ser escuchadas con seriedad. Esta guía examina tres tipos de evidencia —los manuscritos, la historia y la arqueología, y el carácter de testimonio ocular del Nuevo Testamento— y luego explica cómo entienden los protestantes la veracidad de la Biblia.",
       },
       {
         type: "h2",
-        text: "What \"reliable\" means here",
+        text: "Qué significa aquí «confiable»",
       },
       {
         type: "p",
-        text: "Two questions are often mixed together. The first is textual: do we have what the original authors wrote, or has the text been corrupted? The second is historical: do the books accurately report real events, people, and places? Neither question can be settled by faith alone, and Christians do not need them to be. Both can be examined with the same tools historians use for any ancient writing.",
+        text: "A menudo se mezclan dos preguntas. La primera es textual: ¿tenemos lo que escribieron los autores originales, o el texto se ha corrompido? La segunda es histórica: ¿los libros relatan con exactitud hechos, personas y lugares reales? Ninguna de las dos se resuelve solo por la fe, y los cristianos no necesitan que así sea. Ambas pueden examinarse con las mismas herramientas que los historiadores usan para cualquier escrito antiguo.",
       },
       {
         type: "h2",
-        text: "1. The manuscript evidence",
+        text: "1. La evidencia de los manuscritos",
       },
       {
         type: "p",
-        text: "No original manuscript of any ancient book survives, whether Plato, Caesar, or Paul. Historians reconstruct the original text by comparing copies. The more copies, and the closer they are to the original date, the more confident the reconstruction. For most classical works, scholars have a handful to a few hundred manuscripts, often copied many centuries after the author lived. For the New Testament, the Institute for New Testament Textual Research in Münster catalogues more than 5,000 Greek manuscripts and fragments, alongside thousands of early translations into Latin, Syriac, and Coptic. Early Christian writers also quoted the New Testament so often that much of it could be reconstructed from their quotations alone.",
+        text: "No se conserva ningún manuscrito original de ningún libro antiguo, sea de Platón, de César o de Pablo. Los historiadores reconstruyen el texto original comparando copias. Cuantas más copias haya, y cuanto más cercanas estén a la fecha original, más segura es la reconstrucción. Para la mayoría de las obras clásicas, los eruditos tienen desde un puñado hasta unos pocos cientos de manuscritos, a menudo copiados muchos siglos después de la vida del autor. Para el Nuevo Testamento, el Instituto de Investigación Textual del Nuevo Testamento de Münster cataloga más de 5.000 manuscritos y fragmentos griegos, junto con miles de traducciones antiguas al latín, al siríaco y al copto. Los escritores cristianos primitivos citaron además el Nuevo Testamento con tanta frecuencia que gran parte podría reconstruirse solo con sus citas.",
       },
       {
         type: "p",
-        text: "Some manuscripts are very early. A small papyrus fragment of John 18, known as P52 and kept in Manchester, is commonly dated to the second century. Large portions of the Gospels and Paul's letters survive in papyri from around AD 200. Yes, the copies contain differences. Most are spelling variations, word order, or obvious slips. A small number are meaningful, and modern Bibles mark them in footnotes, such as the ending of Mark or the story of the woman caught in adultery in John 8. No central Christian belief depends on a disputed passage.",
+        text: "Algunos manuscritos son muy antiguos. Un pequeño fragmento de papiro de Juan 18, conocido como P52 y conservado en Mánchester, suele fecharse en el siglo II. Grandes porciones de los Evangelios y de las cartas de Pablo se conservan en papiros de alrededor del año 200 d. C. Sí, las copias contienen diferencias. La mayoría son variantes ortográficas, de orden de palabras o descuidos evidentes. Un pequeño número es significativo, y las Biblias modernas las señalan en notas al pie, como el final de Marcos o el relato de la mujer sorprendida en adulterio en Juan 8. Ninguna creencia cristiana central depende de un pasaje disputado.",
       },
       {
         type: "h2",
-        text: "2. The Dead Sea Scrolls",
+        text: "2. Los rollos del mar Muerto",
       },
       {
         type: "p",
-        text: "Before 1947, the oldest complete Hebrew manuscripts of the Old Testament dated to around AD 1000. Then a shepherd discovered scrolls in caves near Qumran by the Dead Sea. Among them was a nearly complete scroll of Isaiah, dated to roughly the second century BC, about a thousand years older. When scholars compared it with the later medieval text, they found overwhelming agreement, with differences mostly in spelling and minor wording. The discovery showed that Jewish scribes had copied the Scriptures with extraordinary care. Isaiah 40:8 had said it long before: \"the word of our God stands forever.\"",
+        text: "Antes de 1947, los manuscritos hebreos completos más antiguos del Antiguo Testamento databan de alrededor del año 1000 d. C. Entonces un pastor descubrió rollos en cuevas cerca de Qumrán, junto al mar Muerto. Entre ellos había un rollo casi completo de Isaías, fechado aproximadamente en el siglo II a. C., unos mil años más antiguo. Cuando los eruditos lo compararon con el texto medieval posterior, encontraron una concordancia abrumadora, con diferencias sobre todo de ortografía y de detalles menores de redacción. El descubrimiento mostró que los escribas judíos habían copiado las Escrituras con un cuidado extraordinario. Isaías 40:8 ya lo había dicho mucho antes: «la palabra del Dios nuestro permanece para siempre».",
       },
       {
         type: "h2",
-        text: "3. History and archaeology",
+        text: "3. Historia y arqueología",
       },
       {
         type: "p",
-        text: "The Bible is not a book of timeless myths set in an imaginary land. It names kings, cities, governors, and dates that can be checked. Archaeology cannot prove that God parted the sea or raised Jesus, but it can test whether the biblical writers knew the world they described.",
+        text: "La Biblia no es un libro de mitos atemporales ambientados en una tierra imaginaria. Nombra reyes, ciudades, gobernadores y fechas que pueden verificarse. La arqueología no puede demostrar que Dios abrió el mar o resucitó a Jesús, pero sí puede comprobar si los escritores bíblicos conocían el mundo que describían.",
       },
       {
         type: "ul",
         items: [
-          "The Tel Dan inscription, found in 1993, refers to the \"House of David,\" confirming David as a historical founder of a dynasty.",
-          "The Pilate Stone, found at Caesarea in 1961, names Pontius Pilate as prefect of Judea, matching the Gospels.",
-          "The Pool of Siloam, where Jesus healed a blind man in John 9, was uncovered in Jerusalem in 2004.",
-          "Roman historians Tacitus and Josephus mention Jesus, his execution under Pilate, and the early Christian movement.",
-          "Luke's book of Acts uses precise local titles for officials in different cities, details that have repeatedly been confirmed by inscriptions.",
+          "La inscripción de Tel Dan, hallada en 1993, menciona la «Casa de David», lo que confirma a David como fundador histórico de una dinastía.",
+          "La Piedra de Pilato, hallada en Cesarea en 1961, nombra a Poncio Pilato como prefecto de Judea, en concordancia con los Evangelios.",
+          "El estanque de Siloé, donde Jesús sanó a un ciego en Juan 9, fue descubierto en Jerusalén en 2004.",
+          "Los historiadores Tácito y Josefo mencionan a Jesús, su ejecución bajo Pilato y el movimiento cristiano primitivo.",
+          "El libro de Hechos, escrito por Lucas, usa títulos locales precisos para los funcionarios de distintas ciudades, detalles confirmados repetidamente por inscripciones.",
         ],
       },
       {
         type: "h2",
-        text: "4. Written by eyewitnesses and their associates",
+        text: "4. Escrito por testigos oculares y sus colaboradores",
       },
       {
         type: "p",
-        text: "Luke opens his Gospel by explaining his method: he gathered accounts from \"those who from the beginning were eyewitnesses and servants of the word,\" traced everything carefully, and wrote it in order \"that you might know the certainty\" of what you were taught (Luke 1:1–4). Paul's summary of the resurrection in 1 Corinthians 15:3–8 lists named witnesses and notes that most of the five hundred who saw the risen Jesus were still alive, inviting readers to check. The Gospels contain embarrassing details, such as the disciples' failures and women as the first witnesses of the empty tomb, which make little sense as invented propaganda.",
+        text: "Lucas comienza su Evangelio explicando su método: recogió lo que enseñaron «los que desde el principio lo vieron por sus ojos, y fueron ministros de la palabra», lo investigó todo «con diligencia» y lo escribió por orden «para que conozcas la verdad de las cosas en las cuales has sido enseñado» (Lucas 1:1–4). El resumen de la resurrección que hace Pablo en 1 Corintios 15:3–8 enumera testigos con nombre y señala que la mayoría de los quinientos que vieron a Jesús resucitado seguían vivos, invitando a los lectores a comprobarlo. Los Evangelios contienen detalles vergonzosos, como los fracasos de los discípulos y que las mujeres fueran las primeras testigos de la tumba vacía, que tienen poco sentido como propaganda inventada.",
       },
       {
         type: "h2",
-        text: "How Protestants understand Scripture's trustworthiness",
+        text: "Cómo entienden los protestantes la veracidad de la Escritura",
       },
       {
         type: "p",
-        text: "For Protestants, the evidence matters, but the Bible's authority does not ultimately rest on archaeology or manuscripts. It rests on God himself. Paul writes that \"every Scripture is God-breathed\" (2 Timothy 3:16), and Peter says the prophets \"spoke, being moved by the Holy Spirit\" (2 Peter 1:21). The Westminster Confession teaches that our full assurance of the Bible's truth comes from \"the inward work of the Holy Spirit\" bearing witness with the Word in our hearts. This is the root of Sola Scriptura: Scripture is the final authority because it is God's own Word. The evidence shows that this belief is not blind; the Spirit gives the confidence to rest in it.",
+        text: "Para los protestantes, la evidencia importa, pero la autoridad de la Biblia no descansa en última instancia en la arqueología ni en los manuscritos. Descansa en Dios mismo. Pablo escribe que «toda Escritura es inspirada divinamente» (2 Timoteo 3:16), y Pedro dice que «los santos hombres de Dios hablaron siendo inspirados del Espíritu Santo» (2 Pedro 1:21). La Confesión de Westminster enseña que nuestra plena seguridad de la verdad de la Biblia proviene de «la obra interna del Espíritu Santo», que da testimonio por la Palabra y con ella en nuestro corazón. Esta es la raíz de la Sola Scriptura: la Escritura es la autoridad final porque es la Palabra misma de Dios. La evidencia muestra que esta creencia no es ciega; el Espíritu da la confianza para descansar en ella.",
       },
       {
         type: "h2",
-        text: "Where to go next",
+        text: "Adónde ir después",
       },
       {
         type: "p",
-        text: "If you want to understand what the Bible is and how it was put together, read our guide to what the Bible is and the overview of the 66 books of the Bible. Better still, test it for yourself: read the Gospel of Luke in the Holy Bible reader and ask whether it reads like legend or like history.",
+        text: "Si quieres entender qué es la Biblia y cómo se reunió, lee nuestra guía sobre qué es la Biblia y el panorama de los 66 libros de la Biblia. Mejor aún, compruébalo por ti mismo: lee el Evangelio de Lucas en el lector de la Santa Biblia y pregúntate si se lee como una leyenda o como historia.",
       },
     ],
   },
   {
-    pillar: "bible",
-    slug: "what-is-the-bible",
-    title: "What Is the Bible? A Simple Guide for Everyone",
+    pillar: "biblia",
+    slug: "que-es-la-biblia",
+    title: "¿Qué es la Biblia? Una guía sencilla para todos",
     description:
-      "What is the Bible? Its 66 books, two testaments, authors and languages, its one big story from creation to new creation, and how to start reading it today.",
+      "¿Qué es la Biblia? Sus 66 libros, sus dos testamentos, sus autores e idiomas, su gran historia desde la creación hasta la nueva creación y cómo empezar a leerla hoy.",
     keywords:
-      "what is the bible, what is the bible about, the bible explained, who wrote the bible",
+      "qué es la Biblia, de qué trata la Biblia, la Biblia explicada, quién escribió la Biblia",
     published: "2026-11-24",
     updated: "2026-11-24",
-    updateNote: "New beginner guide to what the Bible is and what it is about.",
+    updateNote: "Nueva guía para principiantes sobre qué es la Biblia y de qué trata.",
     readMinutes: 9,
     faq: [
       {
-        q: "What is the Bible in simple words?",
-        a: "The Bible is a collection of 66 books, written over many centuries, that Christians believe is God's Word. It tells the story of God creating the world, humanity turning away, and God rescuing people through Jesus Christ.",
+        q: "¿Qué es la Biblia en palabras sencillas?",
+        a: "La Biblia es una colección de 66 libros, escritos a lo largo de muchos siglos, que los cristianos creen que es la Palabra de Dios. Cuenta la historia de Dios que crea el mundo, de la humanidad que se aparta de él y de Dios que rescata a las personas por medio de Jesucristo.",
       },
       {
-        q: "Who wrote the Bible?",
-        a: "About forty human authors, including kings, shepherds, prophets, fishermen, a doctor, and a tax collector, wrote over roughly 1,500 years. Christians believe the Holy Spirit guided them, so the Bible is both fully human and fully God's Word.",
+        q: "¿Quién escribió la Biblia?",
+        a: "Unos cuarenta autores humanos, entre ellos reyes, pastores, profetas, pescadores, un médico y un cobrador de impuestos, escribieron durante aproximadamente 1.500 años. Los cristianos creen que el Espíritu Santo los guio, así que la Biblia es a la vez plenamente humana y plenamente Palabra de Dios.",
       },
       {
-        q: "Why do Catholic Bibles have more books?",
-        a: "Catholic and Orthodox Bibles include additional Jewish writings, called the Apocrypha or deuterocanonical books, in the Old Testament. Protestants follow the Hebrew Bible's 39 books, which is the canon Jesus and the apostles used, and treat the Apocrypha as helpful history but not Scripture.",
+        q: "¿Por qué las Biblias católicas tienen más libros?",
+        a: "Las Biblias católicas y ortodoxas incluyen en el Antiguo Testamento escritos judíos adicionales, llamados apócrifos o libros deuterocanónicos. Los protestantes siguen los 39 libros de la Biblia hebrea, el canon que usaron Jesús y los apóstoles, y consideran los apócrifos como historia útil, pero no como Escritura.",
       },
       {
-        q: "Where should I start reading the Bible?",
-        a: "Most people find it helpful to start with one of the Gospels, such as Mark or John, which tell the story of Jesus. Then read Genesis and a few Psalms.",
+        q: "¿Por dónde debo empezar a leer la Biblia?",
+        a: "A la mayoría le resulta útil empezar por uno de los Evangelios, como Marcos o Juan, que cuentan la historia de Jesús. Después, lee Génesis y algunos Salmos.",
       },
     ],
     sources: [
       WEB_SOURCE,
       {
-        label: "Encyclopaedia Britannica — Bible",
+        label: "Encyclopaedia Britannica — La Biblia",
         url: "https://www.britannica.com/topic/Bible",
       },
       {
-        label: "Wycliffe Global Alliance — Scripture access statistics",
+        label: "Wycliffe Global Alliance — estadísticas de acceso a la Escritura",
         url: "https://www.wycliffe.net/resources/statistics/",
       },
     ],
     blocks: [
       {
         type: "p",
-        text: "\"What is the Bible?\" is one of the most searched faith questions on the internet. It sounds simple, but it opens onto something enormous. The Bible is the best-selling and most translated book in history, it has shaped laws, art, and languages across the world, and billions of people treat it as sacred. Yet many people have never read it and are not sure what it is actually about. This guide explains the basics in plain language: what the Bible is, how it is organized, who wrote it, what story it tells, and how to begin reading it.",
+        text: "«¿Qué es la Biblia?» es una de las preguntas de fe más buscadas en internet. Parece sencilla, pero abre la puerta a algo enorme. La Biblia es el libro más vendido y más traducido de la historia, ha moldeado leyes, arte e idiomas en todo el mundo, y miles de millones de personas la consideran sagrada. Sin embargo, muchas personas nunca la han leído y no están seguras de qué trata en realidad. Esta guía explica lo básico en lenguaje sencillo: qué es la Biblia, cómo está organizada, quién la escribió, qué historia cuenta y cómo empezar a leerla.",
       },
       {
         type: "h2",
-        text: "A library, not a single book",
+        text: "Una biblioteca, no un solo libro",
       },
       {
         type: "p",
-        text: "The word \"Bible\" comes from the Greek biblia, meaning \"books.\" That is a good description. The Protestant Bible contains 66 books gathered into two main parts. The Old Testament has 39 books, written mostly in Hebrew with a few chapters in Aramaic. The New Testament has 27 books, written in Greek. Inside you will find history, law, poetry, songs, proverbs, prophecy, biographies of Jesus, letters, and visions. About forty authors wrote over roughly 1,500 years, from very different backgrounds: Moses, King David, the prophet Isaiah, a fisherman named Peter, a doctor named Luke, and a former persecutor named Paul.",
+        text: "La palabra «Biblia» viene del griego biblia, que significa «libros». Es una buena descripción. La Biblia protestante contiene 66 libros reunidos en dos partes principales. El Antiguo Testamento tiene 39 libros, escritos sobre todo en hebreo, con algunos capítulos en arameo. El Nuevo Testamento tiene 27 libros, escritos en griego. En su interior encontrarás historia, ley, poesía, cantos, proverbios, profecía, biografías de Jesús, cartas y visiones. Unos cuarenta autores escribieron a lo largo de aproximadamente 1.500 años, desde contextos muy distintos: Moisés, el rey David, el profeta Isaías, un pescador llamado Pedro, un médico llamado Lucas y un antiguo perseguidor llamado Pablo.",
       },
       {
         type: "h2",
-        text: "How the Bible is organized",
+        text: "Cómo está organizada la Biblia",
       },
       {
         type: "ul",
         items: [
-          "Law (Genesis to Deuteronomy) — creation, the patriarchs, the Exodus, and God's covenant with Israel.",
-          "History (Joshua to Esther) — Israel in the promised land, the kings, exile, and return.",
-          "Wisdom and poetry (Job to Song of Songs) — prayers, songs, and practical wisdom, including the Psalms and Proverbs.",
-          "Prophets (Isaiah to Malachi) — God's messengers calling Israel back and promising a coming king.",
-          "Gospels (Matthew, Mark, Luke, John) — four accounts of the life, death, and resurrection of Jesus.",
-          "Acts — the spread of the early church from Jerusalem to Rome.",
-          "Letters (Romans to Jude) — apostles teaching churches how to believe and live.",
-          "Revelation — a vision of Christ's victory and the renewal of all things.",
+          "Ley (de Génesis a Deuteronomio): la creación, los patriarcas, el Éxodo y el pacto de Dios con Israel.",
+          "Historia (de Josué a Ester): Israel en la tierra prometida, los reyes, el exilio y el regreso.",
+          "Sabiduría y poesía (de Job a Cantares): oraciones, cantos y sabiduría práctica, incluidos los Salmos y los Proverbios.",
+          "Profetas (de Isaías a Malaquías): los mensajeros de Dios que llaman a Israel a volver y prometen un rey venidero.",
+          "Evangelios (Mateo, Marcos, Lucas, Juan): cuatro relatos de la vida, la muerte y la resurrección de Jesús.",
+          "Hechos: la expansión de la iglesia primitiva desde Jerusalén hasta Roma.",
+          "Cartas (de Romanos a Judas): apóstoles que enseñan a las iglesias cómo creer y vivir.",
+          "Apocalipsis: una visión de la victoria de Cristo y de la renovación de todas las cosas.",
         ],
       },
       {
         type: "p",
-        text: "The chapter and verse numbers were added much later, in the thirteenth and sixteenth centuries, to make it easier to find passages. A reference like John 3:16 means the book of John, chapter 3, verse 16.",
+        text: "Los números de capítulos y versículos se añadieron mucho después, en los siglos XIII y XVI, para facilitar la búsqueda de pasajes. Una referencia como Juan 3:16 significa el libro de Juan, capítulo 3, versículo 16.",
       },
       {
         type: "h2",
-        text: "One big story",
+        text: "Una gran historia",
       },
       {
         type: "p",
-        text: "For all its variety, the Bible tells one connected story. It opens with God creating a good world and making human beings in his image to know him (Genesis 1–2). Humanity turns away, and sin, suffering, and death enter (Genesis 3). God then begins a rescue plan through one family, Abraham's, promising that through them all nations will be blessed. The Old Testament follows Israel's ups and downs and looks forward to a coming king. The New Testament announces that the king has come in Jesus, who dies for sin, rises from the dead, and sends his Spirit to form a worldwide people. The story ends with God making all things new (Revelation 21–22). Hebrews 1:1–2 sums it up: God spoke \"through the prophets at many times and in various ways\" and \"at the end of these days\" has spoken \"to us by his Son.\"",
+        text: "Con toda su variedad, la Biblia cuenta una sola historia conectada. Comienza con Dios que crea un mundo bueno y hace a los seres humanos a su imagen para que lo conozcan (Génesis 1–2). La humanidad se aparta, y entran el pecado, el sufrimiento y la muerte (Génesis 3). Entonces Dios inicia un plan de rescate por medio de una familia, la de Abraham, prometiendo que en ella serían bendecidas todas las naciones. El Antiguo Testamento sigue los altibajos de Israel y mira hacia un rey venidero. El Nuevo Testamento anuncia que el rey ha llegado en Jesús, que muere por el pecado, resucita de entre los muertos y envía a su Espíritu para formar un pueblo en todo el mundo. La historia termina con Dios haciendo nuevas todas las cosas (Apocalipsis 21–22). Hebreos 1:1–2 lo resume: Dios, «habiendo hablado muchas veces y en muchas maneras en otro tiempo a los padres por los profetas, en estos postreros días nos ha hablado por el Hijo».",
       },
       {
         type: "h2",
-        text: "What Christians believe the Bible is",
+        text: "Lo que los cristianos creen que es la Biblia",
       },
       {
         type: "p",
-        text: "Christians believe the Bible is not merely a book about God but a book from God. Paul writes that \"every Scripture is God-breathed and profitable for teaching, for reproof, for correction, and for instruction in righteousness\" (2 Timothy 3:16). God did not dictate the words mechanically; he worked through the personalities, languages, and settings of the human writers, so the result is fully their words and fully his. Protestants hold that Scripture is the final authority for faith and life, a conviction known as Sola Scriptura. Our guide to whether the Bible is reliable looks at the historical and manuscript evidence behind that confidence.",
+        text: "Los cristianos creen que la Biblia no es solo un libro acerca de Dios, sino un libro que viene de Dios. Pablo escribe: «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia» (2 Timoteo 3:16). Dios no dictó las palabras de manera mecánica; obró por medio de las personalidades, los idiomas y los contextos de los escritores humanos, de modo que el resultado es plenamente palabra de ellos y plenamente Palabra suya. Los protestantes sostienen que la Escritura es la autoridad final para la fe y la vida, una convicción conocida como Sola Scriptura. Nuestra guía sobre si la Biblia es confiable examina la evidencia histórica y manuscrita que respalda esa confianza.",
       },
       {
         type: "h2",
-        text: "Protestant, Catholic, and Orthodox Bibles",
+        text: "Biblias protestantes, católicas y ortodoxas",
       },
       {
         type: "p",
-        text: "All Christian traditions share the same 27 New Testament books. The difference is in the Old Testament. Catholic and Orthodox Bibles include several additional books, such as Tobit, Judith, and 1–2 Maccabees, known as the Apocrypha or deuterocanonical books. During the Reformation, Protestants returned to the 39 books of the Hebrew Bible, the Scriptures used by Jesus and the Jewish community. For more detail, see our overview of the 66 books of the Bible.",
+        text: "Todas las tradiciones cristianas comparten los mismos 27 libros del Nuevo Testamento. La diferencia está en el Antiguo Testamento. Las Biblias católicas y ortodoxas incluyen varios libros adicionales, como Tobías, Judit y 1–2 Macabeos, conocidos como apócrifos o libros deuterocanónicos. Durante la Reforma, los protestantes volvieron a los 39 libros de la Biblia hebrea, las Escrituras que usaban Jesús y la comunidad judía. Para más detalles, consulta nuestro panorama de los 66 libros de la Biblia.",
       },
       {
         type: "h2",
-        text: "Translations",
+        text: "Traducciones",
       },
       {
         type: "p",
-        text: "Because the Bible was written in ancient languages, most people read it in translation. Some versions aim for word-for-word accuracy, like the ESV, NASB, or the King James Version, while others aim for thought-for-thought clarity, like the NIV or NLT. Faith&Bible uses the World English Bible, a modern public-domain translation that anyone can read and share freely. According to Wycliffe Global Alliance, the full Bible is now available in more than 700 languages, and portions in thousands more.",
+        text: "Como la Biblia se escribió en idiomas antiguos, la mayoría de las personas la leen traducida. Algunas versiones buscan una exactitud palabra por palabra, como la Reina-Valera o la Biblia de las Américas, mientras que otras buscan claridad pensamiento por pensamiento, como la Nueva Versión Internacional o la Nueva Traducción Viviente. Fe y Biblia usa la Reina-Valera 1909, la venerable traducción de Casiodoro de Reina revisada por Cipriano de Valera, de dominio público, que cualquiera puede leer y compartir libremente. Según Wycliffe Global Alliance, la Biblia completa está disponible hoy en más de 700 idiomas, y porciones de ella en miles más.",
       },
       {
         type: "h2",
-        text: "How to start reading",
+        text: "Cómo empezar a leer",
       },
       {
         type: "ul",
         items: [
-          "Begin with a Gospel. Mark is short and fast-moving; John explains who Jesus is.",
-          "Read a little each day rather than a lot once in a while. Ten minutes is a good start.",
-          "Ask simple questions: What does this say about God? About people? What should I do?",
-          "Use a reading plan when you are ready for more structure.",
-          "Read with others in a church or small group, where questions can be shared.",
+          "Empieza por un Evangelio. Marcos es breve y ágil; Juan explica quién es Jesús.",
+          "Lee un poco cada día en lugar de mucho de vez en cuando. Diez minutos son un buen comienzo.",
+          "Hazte preguntas sencillas: ¿Qué dice esto acerca de Dios? ¿Acerca de las personas? ¿Qué debo hacer?",
+          "Usa un plan de lectura cuando estés listo para tener más estructura.",
+          "Lee con otros en una iglesia o en un grupo pequeño, donde se puedan compartir las preguntas.",
         ],
       },
       {
         type: "p",
-        text: "You can start right now in our Holy Bible reader, or follow the step-by-step guide on how to read the Bible for beginners. When you are ready for a plan, the one-year Bible reading plan will take you through the whole story.",
+        text: "Puedes empezar ahora mismo en nuestro lector de la Santa Biblia, o seguir la guía paso a paso sobre cómo leer la Biblia para principiantes. Cuando estés listo para un plan, el plan de lectura de la Biblia en un año te llevará por toda la historia.",
       },
     ],
   },

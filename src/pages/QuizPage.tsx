@@ -73,7 +73,7 @@ const QuizPage = () => {
     }
 
     if (stored.paid && stored.answers.length >= TOTAL) {
-      navigate("/quiz-results", { replace: true });
+      navigate("/resultados-del-test", { replace: true });
       return;
     }
 
@@ -94,9 +94,9 @@ const QuizPage = () => {
       try {
         saveQuizAnswers(finalAnswers);
       } catch (err) {
-        console.error("Error saving answers:", err);
+        console.error("Error al guardar las respuestas:", err);
       }
-      navigate("/checkout", { state: checkoutState(finalAnswers) });
+      navigate("/pago", { state: checkoutState(finalAnswers) });
     },
     [navigate]
   );
@@ -119,7 +119,7 @@ const QuizPage = () => {
           try {
             saveQuizAnswers(newAnswers);
           } catch (err) {
-            console.error("Error saving answers:", err);
+            console.error("Error al guardar las respuestas:", err);
           }
 
           if (milestoneId) {
@@ -141,11 +141,11 @@ const QuizPage = () => {
   return (
     <>
       <PageSEO
-        title="Christian Faith Quiz: Scripture & Practice | Faith&Bible"
-        description="Optional Protestant faith assessment—reflect on Bible reading, prayer, church life, and Christian growth. Free on Faith&Bible."
-        path="/quiz"
+        title="Test de fe cristiana: Escrituras y práctica | Fe y Biblia"
+        description="Evaluación de fe protestante opcional: reflexiona sobre tu lectura bíblica, tu oración, tu vida en la iglesia y tu crecimiento cristiano. Gratis en Fe y Biblia."
+        path="/test"
         ogType="website"
-        keywords={getStaticPageKeywords("/quiz")}
+        keywords={getStaticPageKeywords("/test")}
       />
       <div className="min-h-screen bg-background">
         <div className="fixed inset-0 overflow-hidden pointer-events-none">
@@ -162,7 +162,7 @@ const QuizPage = () => {
               className="text-text-muted hover:text-text"
             >
               <ArrowLeft className="w-4 h-4 mr-2" />
-              Back home
+              Volver al inicio
             </Button>
           </div>
 
@@ -172,21 +172,21 @@ const QuizPage = () => {
             {showCompletedChoice ? (
               <div className="w-full max-w-md mx-auto px-4 animate-slide-up">
                 <div className="bg-surface rounded-2xl shadow-soft border border-border/50 p-8 text-center">
-                  <h2 className="font-display text-2xl text-primary mb-3">You already finished this quiz</h2>
+                  <h2 className="font-display text-2xl text-primary mb-3">Ya terminaste este test</h2>
                   <p className="text-text-muted text-sm mb-6">
-                    Continue to checkout for your full results, or start a new assessment.
+                    Continúa al pago para ver tus resultados completos, o comienza una nueva evaluación.
                   </p>
                   <div className="flex flex-col gap-3">
                     <Button
                       className="w-full h-12 bg-gradient-accent text-accent-foreground font-semibold shadow-glow"
                       onClick={() =>
-                        navigate("/checkout", { state: checkoutState(answers) })
+                        navigate("/pago", { state: checkoutState(answers) })
                       }
                     >
-                      Go to checkout
+                      Ir al pago
                     </Button>
                     <Button variant="outline" className="w-full h-12" onClick={beginFreshQuiz}>
-                      Retake quiz
+                      Repetir el test
                     </Button>
                   </div>
                 </div>

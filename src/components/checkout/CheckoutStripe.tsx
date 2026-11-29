@@ -41,15 +41,15 @@ export function CheckoutStripe({ customerData, normalizedScore }: CheckoutStripe
       try {
         data = raw ? (JSON.parse(raw) as { url?: string; error?: string }) : {};
       } catch {
-        throw new Error(raw.trim().slice(0, 180) || `Checkout failed (${res.status}).`);
+        throw new Error(raw.trim().slice(0, 180) || `No se pudo completar el pago (${res.status}).`);
       }
       if (!res.ok || !data.url) {
-        throw new Error(data.error || "Could not open Stripe checkout.");
+        throw new Error(data.error || "No se pudo abrir el pago de Stripe.");
       }
       window.location.href = data.url;
     } catch (e) {
       console.error(e);
-      const msg = e instanceof Error ? e.message : "Checkout failed.";
+      const msg = e instanceof Error ? e.message : "No se pudo completar el pago.";
       setError(msg);
       toast.error(msg);
       setLoading(false);
@@ -64,7 +64,7 @@ export function CheckoutStripe({ customerData, normalizedScore }: CheckoutStripe
     // eslint-disable-next-line react-hooks/exhaustive-deps -- run once on mount
   }, []);
 
-  const firstName = customerData.name.split(/\s+/)[0] || "friend";
+  const firstName = customerData.name.split(/\s+/)[0] || "amigo";
 
   return (
     <div className="w-full max-w-5xl mx-auto px-4 animate-slide-up">
@@ -76,23 +76,23 @@ export function CheckoutStripe({ customerData, normalizedScore }: CheckoutStripe
             <CreditCard className="w-8 h-8 text-button-text" />
           </div>
           <h2 className="font-display text-2xl text-primary mb-2">
-            Almost there, {firstName}
+            Ya casi, {firstName}
           </h2>
           <p className="text-text-muted text-sm mb-6 leading-relaxed">
-            You&apos;re one secure Stripe payment away from your full Protestant faith profile, PDF guide, and
-            7-day growth plan.
+            Estás a un pago seguro con Stripe de tu perfil de fe protestante completo, tu guía en PDF y tu
+            plan de crecimiento de 7 días.
           </p>
 
           <div className="bg-gradient-accent text-accent-foreground rounded-xl p-5 mb-6">
-            <span className="text-sm font-medium opacity-90">One-time · no subscription</span>
-            <p className="text-4xl font-bold mt-1">US$ {STRIPE_FAITH_QUIZ.amountUsd.toFixed(2)}</p>
+            <span className="text-sm font-medium opacity-90">Pago único · sin suscripción</span>
+            <p className="text-4xl font-bold mt-1">US${STRIPE_FAITH_QUIZ.amountUsd.toFixed(2).replace(".", ",")}</p>
           </div>
 
           {loading && (
             <div className="py-4">
               <Loader2 className="w-10 h-10 animate-spin text-primary mx-auto mb-3" />
-              <p className="text-text-muted font-medium">Opening secure checkout…</p>
-              <p className="text-xs text-text-muted mt-2">If nothing opens, use the button below.</p>
+              <p className="text-text-muted font-medium">Abriendo el pago seguro…</p>
+              <p className="text-xs text-text-muted mt-2">Si no se abre nada, usa el botón de abajo.</p>
             </div>
           )}
 
@@ -101,7 +101,7 @@ export function CheckoutStripe({ customerData, normalizedScore }: CheckoutStripe
               onClick={startCheckout}
               className="w-full h-12 bg-gradient-accent text-accent-foreground font-semibold shadow-glow"
             >
-              Continue to Stripe
+              Continuar a Stripe
             </Button>
           )}
 
@@ -109,21 +109,21 @@ export function CheckoutStripe({ customerData, normalizedScore }: CheckoutStripe
             <div className="mt-4 space-y-3">
               <p className="text-error text-sm">{error}</p>
               <Button onClick={startCheckout} variant="outline" className="w-full">
-                Try again
+                Intentar de nuevo
               </Button>
             </div>
           )}
 
           <p className="mt-6 text-xs text-text-muted leading-relaxed">
-            After payment you should return to Faith&amp;Bible automatically. If Stripe only shows a thank-you
-            page, open{" "}
+            Después del pago deberías volver a Fe y Biblia automáticamente. Si Stripe solo muestra una página
+            de agradecimiento, abre{" "}
             <a
               href={absoluteUrl(STRIPE_POST_PAYMENT_PATH)}
               className="text-primary underline underline-offset-2 font-medium"
             >
-              your results unlock page
+              la página para desbloquear tus resultados
             </a>{" "}
-            in this same browser (do not clear site data).
+            en este mismo navegador (no borres los datos del sitio).
           </p>
 
           <p className="mt-4 inline-flex items-center justify-center gap-2 text-xs text-text-muted">

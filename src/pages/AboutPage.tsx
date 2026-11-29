@@ -10,27 +10,28 @@ export default function AboutPage() {
   return (
     <>
       <PageSEO
-        title="About Faith&Bible | Protestant Scripture Resources"
-        description="Faith&Bible helps English-speaking Protestants read Scripture, pray, study, and live as disciples—with free guides and tools."
-        path="/about"
-        keywords={getStaticPageKeywords("/about")}
+        title="Acerca de Fe y Biblia | Recursos bíblicos protestantes"
+        description="Fe y Biblia ayuda a los protestantes de habla hispana a leer las Escrituras, orar, estudiar y vivir como discípulos, con guías y herramientas gratuitas."
+        path="/acerca-de"
+        keywords={getStaticPageKeywords("/acerca-de")}
       />
       <div className="min-h-screen bg-background">
         <Navbar />
         <main className="mx-auto max-w-3xl px-4 py-12 md:py-16">
-          <p className="text-xs font-semibold uppercase tracking-widest text-primary">About us</p>
-          <h1 className="font-display mt-2 text-3xl font-bold text-text md:text-4xl">About Faith&amp;Bible</h1>
+          <p className="text-xs font-semibold uppercase tracking-widest text-primary">Quiénes somos</p>
+          <h1 className="font-display mt-2 text-3xl font-bold text-text md:text-4xl">Acerca de Fe y Biblia</h1>
           <p className="mt-6 text-lg leading-relaxed text-text-muted">
-            Faith&amp;Bible exists to help Protestants live their faith more deeply and consciously. We publish
-            Scripture-first guides—Bible overviews, prayer, devotionals, study tools, Reformation teaching, and
-            everyday discipleship—in clear English for search and for the church.
+            Fe y Biblia existe para ayudar a los creyentes protestantes a vivir su fe con más profundidad y
+            convicción. Publicamos guías centradas en las Escrituras —panoramas de la Biblia, oración, devocionales,
+            herramientas de estudio, enseñanza de la Reforma y discipulado diario— en un español claro, para quien
+            busca respuestas y para la iglesia.
           </p>
           <p className="mt-4 leading-relaxed text-text-muted">
-            We hold to the authority of the 66 books of the Protestant canon, salvation by grace alone through
-            faith alone in Christ alone, and the priority of local church fellowship. Our editors review content
-            for biblical alignment before it goes live.
+            Sostenemos la autoridad de los 66 libros del canon protestante, la salvación solo por gracia, solo
+            por medio de la fe, solo en Cristo, y la importancia de la comunión en la iglesia local. Nuestros
+            editores revisan cada contenido para asegurar su fidelidad bíblica antes de publicarlo.
           </p>
-          <h2 className="font-display mt-10 text-2xl font-bold text-primary">What you&apos;ll find</h2>
+          <h2 className="font-display mt-10 text-2xl font-bold text-primary">Lo que encontrarás</h2>
           <ul className="mt-4 list-disc space-y-2 pl-5 text-text-muted">
             {PILLARS.map((p) => (
               <li key={p.id}>
@@ -42,13 +43,13 @@ export default function AboutPage() {
             ))}
           </ul>
           <p className="mt-8 text-sm text-text-muted">
-            Questions?{" "}
-            <Link to="/contact/" className="text-accent hover:underline">
-              Contact us
+            ¿Tienes preguntas?{" "}
+            <Link to="/contacto/" className="text-accent hover:underline">
+              Contáctanos
             </Link>
-            . Want to support hosting?{" "}
-            <Link to="/donate/" className="text-accent hover:underline">
-              Donate
+            . ¿Quieres apoyar el sitio?{" "}
+            <Link to="/donar/" className="text-accent hover:underline">
+              Dona
             </Link>
             .
           </p>

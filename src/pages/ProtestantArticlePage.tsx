@@ -36,7 +36,7 @@ import {
 
 export default function ProtestantArticlePage() {
   const { slug: slugParam, book: bookParam } = useParams<{ slug?: string; book?: string }>();
-  /** Bible pillar articles use `/bible/:book`; other pillars use `/:pillar/:slug`. */
+  /** Bible pillar articles use `/biblia/:book`; other pillars use `/:pillar/:slug`. */
   const slug = slugParam ?? bookParam;
   const { pathname } = useLocation();
 
@@ -57,7 +57,7 @@ export default function ProtestantArticlePage() {
   const breadcrumbs = articleBreadcrumbs(pillarMeta, article.title);
   const readMinutes = article.readMinutes;
 
-  const isDenominationsHub = pillar === "protestantism" && slug === PROTESTANT_DENOMINATIONS_HUB_SLUG;
+  const isDenominationsHub = pillar === "protestantismo" && slug === PROTESTANT_DENOMINATIONS_HUB_SLUG;
 
   const jsonLd = [
     articleJsonLd({
@@ -76,7 +76,7 @@ export default function ProtestantArticlePage() {
             name: article.title,
             description: article.description,
             url: absoluteUrl(path),
-            inLanguage: "en-US",
+            inLanguage: "es",
           },
           protestantDenominationsHubItemListJsonLd(),
         ]
@@ -86,7 +86,7 @@ export default function ProtestantArticlePage() {
   return (
     <>
       <PageSEO
-        title={`${article.title} | Faith&Bible`}
+        title={`${article.title} | Fe y Biblia`}
         description={article.description}
         keywords={article.keywords}
         path={path}
@@ -103,13 +103,13 @@ export default function ProtestantArticlePage() {
               <span className="rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent">
                 {pillarMeta.navLabel}
               </span>
-              <span className="flex items-center gap-1" title={`Published ${article.published}`}>
+              <span className="flex items-center gap-1" title={`Publicado ${article.published}`}>
                 <Calendar className="h-4 w-4" />
-                Updated {formatArticleDate(updated)}
+                Actualizado {formatArticleDate(updated)}
               </span>
               <span className="flex items-center gap-1">
                 <Clock className="h-4 w-4" />
-                {readMinutes} min read
+                {readMinutes} min de lectura
               </span>
             </div>
             <h1 className="font-display text-3xl font-bold text-text md:text-4xl mb-4">{article.title}</h1>
@@ -128,14 +128,14 @@ export default function ProtestantArticlePage() {
                 </>
               ) : body.isError ? (
                 <p className="my-10 text-text-muted">
-                  This article could not be loaded.{" "}
+                  No se pudo cargar este artículo.{" "}
                   <a href={path} className="text-primary underline">
-                    Reload the page
+                    Recarga la página
                   </a>
                   .
                 </p>
               ) : (
-                <div className="my-10 space-y-4" aria-busy="true" aria-label="Loading article">
+                <div className="my-10 space-y-4" aria-busy="true" aria-label="Cargando artículo">
                   {Array.from({ length: 8 }, (_, i) => (
                     <div key={i} className="h-4 animate-pulse rounded bg-muted" style={{ width: `${90 - (i % 3) * 12}%` }} />
                   ))}
@@ -147,7 +147,7 @@ export default function ProtestantArticlePage() {
                   {related.length > 0 && (
                     <section aria-labelledby="related-articles-heading">
                       <h2 id="related-articles-heading" className="font-display text-2xl font-bold text-primary mb-6">
-                        Related articles
+                        Artículos relacionados
                       </h2>
                       <ul className="space-y-4">
                         {related.map((r) => (
@@ -167,10 +167,10 @@ export default function ProtestantArticlePage() {
                   {crossPillar && (
                     <div className="rounded-xl border border-primary/20 bg-primary/5 p-5">
                       <p className="text-xs font-semibold uppercase tracking-wide text-primary mb-2">
-                        Continue across Faith&amp;Bible
+                        Sigue explorando Fe y Biblia
                       </p>
                       <p className="text-sm text-text-muted mb-3">
-                        From{" "}
+                        De{" "}
                         <Link to={crossPillar.pillarPath} className="text-primary hover:underline">
                           {crossPillar.pillarLabel}
                         </Link>

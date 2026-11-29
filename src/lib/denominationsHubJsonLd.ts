@@ -8,7 +8,7 @@ export function protestantDenominationsHubItemListJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Protestant denomination and movement guides",
+    name: "Guías de denominaciones y movimientos protestantes",
     numberOfItems: PROTESTANT_DENOMINATION_FAMILIES.length,
     itemListElement: PROTESTANT_DENOMINATION_FAMILIES.map((family, index) => ({
       "@type": "ListItem",

@@ -31,7 +31,7 @@ const report = {
   duplicates: dupes.slice(0, 10),
   sample: {
     articles: PROTESTANT_ARTICLES.length,
-    bibleChapters: entries.filter((e) => e.path.match(/^\/bible\/[^/]+\/\d+$/)).length,
+    bibleChapters: entries.filter((e) => e.path.match(/^\/biblia\/[^/]+\/\d+$/)).length,
   },
 };
 

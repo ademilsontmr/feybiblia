@@ -12,12 +12,12 @@ import NotFound from "@/pages/NotFound";
 import { absoluteUrl, linkTo } from "@/lib/site";
 
 const ICONS: Record<PillarId, typeof BookOpen> = {
-  bible: BookOpen,
-  prayers: BookOpen,
-  devotionals: BookOpen,
-  "bible-study": BookOpen,
-  protestantism: BookOpen,
-  "christian-living": BookOpen,
+  biblia: BookOpen,
+  oraciones: BookOpen,
+  devocionales: BookOpen,
+  "estudio-biblico": BookOpen,
+  protestantismo: BookOpen,
+  "vida-cristiana": BookOpen,
 };
 
 export default function PillarHubPage() {
@@ -33,7 +33,7 @@ export default function PillarHubPage() {
   const itemListJsonLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: `${pillar.h1} guides`,
+    name: `Guías de ${pillar.h1}`,
     numberOfItems: articles.length,
     itemListElement: articles.map((article, index) => ({
       "@type": "ListItem",
@@ -57,7 +57,7 @@ export default function PillarHubPage() {
             name: pillar.h1,
             description: pillar.seoDescription,
             url: absoluteUrl(pillar.path),
-            inLanguage: "en-US",
+            inLanguage: "es",
             keywords: pillar.keywords,
           },
           itemListJsonLd,
@@ -106,7 +106,7 @@ export default function PillarHubPage() {
                     className="rounded-2xl border border-border bg-surface p-6 shadow-sm transition hover:shadow-soft"
                   >
                     <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-accent">
-                      {article.readMinutes} min read
+                      {article.readMinutes} min de lectura
                     </p>
                     <h3 className="font-display mb-2 text-xl font-semibold text-primary">
                       <Link to={articlePath(article)} className="hover:underline">
@@ -118,7 +118,7 @@ export default function PillarHubPage() {
                       to={articlePath(article)}
                       className="inline-flex items-center gap-1 text-sm font-semibold text-accent hover:underline"
                     >
-                      Read guide
+                      Leer la guía
                       <ChevronRight className="h-4 w-4" />
                     </Link>
                   </article>
@@ -136,7 +136,7 @@ export default function PillarHubPage() {
 
         <section className="border-t border-border bg-background-muted/40 py-12">
           <div className="container mx-auto px-4 max-w-4xl">
-            <h2 className="font-display text-lg font-semibold text-primary mb-4">Explore all pillars</h2>
+            <h2 className="font-display text-lg font-semibold text-primary mb-4">Explora todos los pilares</h2>
             <ul className="flex flex-wrap gap-2">
               {PILLARS.filter((p) => p.id !== pillar.id).map((p) => (
                 <li key={p.id}>

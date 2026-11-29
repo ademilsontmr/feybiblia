@@ -7,7 +7,7 @@ export function SiteHead() {
 
   return (
     <Helmet>
-      <html lang="en" />
+      <html lang="es" />
       <meta name="author" content={SITE_NAME} />
       <meta name="publisher" content={SITE_NAME} />
       <meta
@@ -16,12 +16,12 @@ export function SiteHead() {
       />
       <meta property="og:site_name" content={SITE_NAME} />
       <meta property="article:publisher" content={SITE_URL} />
-      <meta property="og:locale" content="en_US" />
+      <meta property="og:locale" content="es_LA" />
       <meta property="og:type" content="website" />
       <meta property="og:image" content={socialImageUrl} />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
-      <meta property="og:image:alt" content={`${SITE_NAME} — Protestant Bible guides, verses & prayers`} />
+      <meta property="og:image:alt" content={`${SITE_NAME} — guías bíblicas protestantes, versículos y oraciones`} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:image" content={socialImageUrl} />
       <link rel="icon" type="image/svg+xml" href="/favicon.svg" />

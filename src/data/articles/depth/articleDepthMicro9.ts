@@ -1,28 +1,28 @@
 import type { ContentBlock } from "../../articleTypes";
 
 export const ARTICLE_DEPTH_MICRO9: Record<string, ContentBlock[]> = {
-  "weekly-biblical-messages-for-life": [
+  "mensajes-biblicos-semanales-para-la-vida": [
     {
       type: "p",
-      text: "Record ten-minute audio each theme for members without literacy confidence; listening honors dignity while Scripture still governs content.",
+      text: "Graba un audio de diez minutos por cada tema para los miembros que no se sienten seguros leyendo; escuchar honra su dignidad, y la Escritura sigue gobernando el contenido.",
     },
   ],
-  "90-day-new-testament-devotional": [
+  "devocional-nuevo-testamento-90-dias": [
     {
       type: "p",
-      text: "Print certificate on day ninety for refrigerator pride; visible milestone invites church to applaud perseverance, not perfection.",
+      text: "Imprime un certificado el día noventa para pegarlo con orgullo en el refrigerador; un logro visible invita a la iglesia a aplaudir la perseverancia, no la perfección.",
     },
   ],
-  "daily-bible-verse-habit": [
+  "habito-de-versiculo-diario": [
     {
       type: "p",
-      text: "Church website sidebar rotates daily verse API-free using this discipline article as pastoral curation source.",
+      text: "La barra lateral del sitio web de la iglesia puede rotar el versículo del día sin depender de una API, usando este artículo sobre la disciplina como fuente de selección pastoral.",
     },
   ],
-  "evening-devotional-reflection": [
+  "devocional-de-la-noche": [
     {
       type: "p",
-      text: "Dim lights while praying; biology and symbolism together tell body that day belongs to Lord who never sleeps.",
+      text: "Baja las luces mientras oras; la biología y el simbolismo juntos le dicen al cuerpo que el día pertenece al Señor, que nunca duerme.",
     },
   ],
 };

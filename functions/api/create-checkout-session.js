@@ -1,4 +1,4 @@
-const SITE = "https://faithandbible.com";
+const SITE = "https://feybiblia.com";
 const DEFAULT_PRODUCT_ID = "prod_VblEn14tSrZoWi";
 const DEFAULT_PRICE_ID = "price_1Ua5e8QVTLesvEF7QS0hyY6x";
 
@@ -13,7 +13,7 @@ export async function onRequestPost(context) {
   try {
     const secret = context.env && context.env.STRIPE_SECRET_KEY;
     if (!secret) {
-      return json({ error: "STRIPE_SECRET_KEY is not configured for this deployment." }, 500);
+      return json({ error: "El pago no está disponible en este momento (falta configurar STRIPE_SECRET_KEY)." }, 500);
     }
 
     const body = await context.request.json().catch(() => ({}));
@@ -28,9 +28,10 @@ export async function onRequestPost(context) {
 
     const params = new URLSearchParams();
     params.set("mode", "payment");
+    params.set("locale", "es");
     params.set("line_items[0][quantity]", "1");
     params.set("line_items[0][price]", priceId);
-    params.set("cancel_url", `${SITE}/checkout`);
+    params.set("cancel_url", `${SITE}/pago/`);
     params.set("metadata[site]", SITE);
     params.set("metadata[product_id]", productId);
 
@@ -41,7 +42,7 @@ export async function onRequestPost(context) {
       params.set("client_reference_id", String(body.quizSessionId).slice(0, 200));
     }
 
-    const successUrl = `${SITE}/payment-success?session_id={CHECKOUT_SESSION_ID}`;
+    const successUrl = `${SITE}/pago-exitoso/?session_id={CHECKOUT_SESSION_ID}`;
     const encoded =
       params.toString() +
       `&success_url=${encodeURIComponent(successUrl).replace("%7BCHECKOUT_SESSION_ID%7D", "{CHECKOUT_SESSION_ID}")}`;
@@ -57,13 +58,13 @@ export async function onRequestPost(context) {
 
     const data = await stripeRes.json();
     if (!stripeRes.ok || !data.url) {
-      const message = (data.error && data.error.message) || "Could not start Stripe checkout.";
+      const message = (data.error && data.error.message) || "No se pudo iniciar el pago con Stripe.";
       return json({ error: message }, 502);
     }
 
     return json({ url: data.url });
   } catch (error) {
-    const message = error instanceof Error ? error.message : "Checkout function failed.";
+    const message = error instanceof Error ? error.message : "No se pudo procesar el pago. Inténtalo de nuevo.";
     return json({ error: message }, 500);
   }
 }

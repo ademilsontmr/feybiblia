@@ -14,16 +14,16 @@ export {
 import { HOME_PAGE_KEYWORDS, BLOG_PAGE_KEYWORDS, STATIC_PAGE_KEYWORDS } from "@/lib/staticPageKeywords";
 
 export function bibleIndexPageKeywords(): string {
-  return "Holy Bible online WEB, 66 books Protestant reader, chapter navigation Scripture, read Bible free English";
+  return "Santa Biblia en línea Reina-Valera 1909, 66 libros Biblia protestante, leer la Biblia por capítulos, Biblia gratis en español";
 }
 
 export function bibleBookPageKeywords(book: BibleBookMeta): string {
   const testament = testamentLabel(book.testament);
-  return `${book.name} Bible book chapters, read ${book.name} online WEB, ${book.slug} ${testament} Protestant, ${book.name} all chapters`;
+  return `libro de ${book.name} Biblia capítulos, leer ${book.name} en línea Reina-Valera 1909, ${book.slug} ${testament} protestante, ${book.name} todos los capítulos`;
 }
 
 export function bibleChapterPageKeywords(book: BibleBookMeta, chapter: number): string {
-  return `${book.name} ${chapter} WEB, read ${book.name} chapter ${chapter}, ${book.slug} ch ${chapter} Protestant Bible, ${book.name} ${chapter} online`;
+  return `${book.name} ${chapter} RV1909, leer ${book.name} capítulo ${chapter}, ${book.slug} cap ${chapter} Biblia protestante, ${book.name} ${chapter} en línea`;
 }
 
 export type PageKeywordEntry = { path: string; keywords: string };
@@ -33,19 +33,19 @@ export function collectAllPageKeywordEntries(): PageKeywordEntry[] {
   const entries: PageKeywordEntry[] = [
     { path: "/", keywords: HOME_PAGE_KEYWORDS },
     { path: "/blog", keywords: BLOG_PAGE_KEYWORDS },
-    { path: "/bible", keywords: bibleIndexPageKeywords() },
+    { path: "/biblia", keywords: bibleIndexPageKeywords() },
   ];
 
   for (const pillar of PILLARS) {
-    if (pillar.id === "bible") continue;
+    if (pillar.id === "biblia") continue;
     entries.push({ path: pillar.path, keywords: pillar.keywords });
   }
 
   for (const book of listBibleBooks()) {
-    entries.push({ path: `/bible/${book.slug}`, keywords: bibleBookPageKeywords(book) });
+    entries.push({ path: `/biblia/${book.slug}`, keywords: bibleBookPageKeywords(book) });
     for (let chapter = 1; chapter <= book.chapters; chapter++) {
       entries.push({
-        path: `/bible/${book.slug}/${chapter}`,
+        path: `/biblia/${book.slug}/${chapter}`,
         keywords: bibleChapterPageKeywords(book, chapter),
       });
     }
