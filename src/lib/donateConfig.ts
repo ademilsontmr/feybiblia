@@ -10,4 +10,4 @@ export const DONATE_STRIPE_URL: string = import.meta.env.VITE_DONATE_STRIPE_URL 
 
 export const DONATE_PAYPAL_URL =
   import.meta.env.VITE_DONATE_PAYPAL_URL ??
-  "https://www.paypal.com/ncp/payment/WKM8C2CX639Y6";
+  "https://www.paypal.com/ncp/payment/29KTJSEMZQ4VW";
