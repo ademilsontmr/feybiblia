@@ -172,7 +172,7 @@ export function LeadForm({ onSubmit, isSubmitting = false, normalizedScore }: Le
           <Button
             type="submit"
             disabled={isSubmitting}
-            className="w-full h-14 bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold text-lg shadow-glow transition-all duration-300 disabled:opacity-50"
+            className="w-full h-auto min-h-14 whitespace-normal px-4 py-3 text-center leading-snug bg-gradient-accent hover:opacity-90 text-accent-foreground font-semibold text-base sm:text-lg shadow-glow transition-all duration-300 disabled:opacity-50"
           >
             {isSubmitting ? (
               <>
@@ -181,8 +181,8 @@ export function LeadForm({ onSubmit, isSubmitting = false, normalizedScore }: Le
               </>
             ) : (
               <>
-                Desbloquear mis resultados completos — US${STRIPE_FAITH_QUIZ.amountUsd.toFixed(2).replace(".", ",")}
-                <ArrowRight className="w-5 h-5 ml-2" />
+                Desbloquear mis resultados — US${STRIPE_FAITH_QUIZ.amountUsd.toFixed(2).replace(".", ",")}
+                <ArrowRight className="w-5 h-5 ml-1 shrink-0" />
               </>
             )}
           </Button>
