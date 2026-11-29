@@ -119,8 +119,10 @@ const GLOBAL_FAQ: ArticleFaqItem[] = [
   },
 ];
 
-export function getArticleUpdated(article: Pick<ProtestantArticle, "updated">): string {
-  return article.updated ?? DEFAULT_CONTENT_REVIEWED;
+/** Last review date; never earlier than the publication date (new articles default to their own date). */
+export function getArticleUpdated(article: Pick<ProtestantArticle, "updated"> & { published?: string }): string {
+  const reviewed = article.updated ?? DEFAULT_CONTENT_REVIEWED;
+  return article.published && article.published > reviewed ? article.published : reviewed;
 }
 
 export function getArticleUpdateNote(article: Pick<ProtestantArticle, "updateNote">): string {
