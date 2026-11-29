@@ -28,6 +28,17 @@ export default function DonatePage() {
   async function donateWithStripe() {
     setStripeError(null);
     setStripeLoading(true);
+    // Open the tab synchronously inside the click so Safari/Chrome popup blockers allow it,
+    // then point it at the Checkout URL once the session is created.
+    const tab = window.open("", "_blank");
+    const openCheckout = (url: string) => {
+      if (tab && !tab.closed) {
+        tab.location.href = url;
+        setStripeLoading(false);
+      } else {
+        window.location.assign(url);
+      }
+    };
     try {
       const res = await fetch(DONATE_STRIPE_SESSION_ENDPOINT, {
         method: "POST",
@@ -36,15 +47,16 @@ export default function DonatePage() {
       });
       const data = (await res.json().catch(() => ({}))) as { url?: string; error?: string };
       if (res.ok && data.url) {
-        window.location.assign(data.url);
+        openCheckout(data.url);
         return;
       }
       throw new Error(data.error || "No se pudo abrir el pago de Stripe.");
     } catch (error) {
       if (DONATE_STRIPE_URL) {
-        window.location.assign(DONATE_STRIPE_URL);
+        openCheckout(DONATE_STRIPE_URL);
         return;
       }
+      tab?.close();
       setStripeError(
         error instanceof Error && error.message
           ? `${error.message} Inténtalo de nuevo o dona con PayPal.`
