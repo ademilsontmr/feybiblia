@@ -1,6 +1,6 @@
 const SITE = "https://feybiblia.com";
-const DEFAULT_PRODUCT_ID = "prod_VblEn14tSrZoWi";
-const DEFAULT_PRICE_ID = "price_1Ua5e8QVTLesvEF7QS0hyY6x";
+const DEFAULT_PRODUCT_ID = "prod_VieEriwPViG8Rg";
+const DEFAULT_PRICE_ID = "price_1UhCvZQVTLesvEF74dXwF4nb";
 
 function json(data, status = 200) {
   return new Response(JSON.stringify(data), {
