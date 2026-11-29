@@ -211,7 +211,7 @@ export function buildProtestantGuideDoc(data: GuideData) {
     doc.setFontSize(10);
     setInk(MUTED);
     const desc: string[] = doc.splitTextToSize(data.levelDescription, contentWidth - 28);
-    doc.text(desc.slice(0, 2), margin + 12, 144);
+    doc.text(desc.slice(0, 3), margin + 12, 144);
 
     setInk([255, 255, 255]);
     doc.setFont("helvetica", "bold");
@@ -700,7 +700,7 @@ export function buildProtestantGuideDoc(data: GuideData) {
     bullets(data.practices);
     subhead("Próximos pasos según tus respuestas");
     bullets(
-      data.recommendations.map((item) => item.replace(/https?:\/\/\S+/g, "la guía de Fe y Biblia para principiantes sobre cómo leer la Escritura"))
+      data.recommendations.map((item) => item.replace(/:?\s*https?:\/\/\S+/g, " en feybiblia.com."))
     );
     subhead("Un compromiso que puedes firmar");
     paragraph(
@@ -714,10 +714,14 @@ export function buildProtestantGuideDoc(data: GuideData) {
     paragraph(
       `${firstName}, guarda esta guía donde oras. Cuando una página se te haga familiar, estarás listo para vivirla, no para coleccionar otra descarga. La iglesia todavía necesita cristianos comunes que conozcan el evangelio, abran la Biblia y amen a personas reales.`
     );
-    paragraph(
-      "Continúa en Fe y Biblia. Lee un capítulo de la Escritura, sigue el versículo del día y vuelve a los artículos sobre las solas, la oración y la iglesia."
-    );
-    ensure(10);
+    // Keep the closing paragraph and the site link on the same page (no orphan link page).
+    const closing =
+      "Continúa en Fe y Biblia. Lee un capítulo de la Escritura, sigue el versículo del día y vuelve a los artículos sobre las solas, la oración y la iglesia.";
+    doc.setFont("helvetica", "normal");
+    doc.setFontSize(11);
+    ensure((doc.splitTextToSize(closing, contentWidth) as string[]).length * 5.15 + 3.2 + 6);
+    paragraph(closing);
+    ensure(6);
     doc.setFont("helvetica", "bold");
     doc.setFontSize(12);
     setInk(NAVY);
