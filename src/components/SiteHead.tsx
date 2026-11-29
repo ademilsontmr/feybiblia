@@ -24,9 +24,9 @@ export function SiteHead() {
       <meta property="og:image:alt" content={`${SITE_NAME} — guías bíblicas protestantes, versículos y oraciones`} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:image" content={socialImageUrl} />
-      <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-      <link rel="icon" href="/favicon.ico" sizes="any" />
-      <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+      <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
+      <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
+      <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
       <link rel="sitemap" type="application/xml" title="Sitemap" href={`${SITE_URL}/sitemap.xml`} />
       <script type="application/ld+json">{JSON.stringify(organizationJsonLd())}</script>
     </Helmet>
