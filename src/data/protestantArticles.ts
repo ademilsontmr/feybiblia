@@ -33,6 +33,12 @@ import { occasionVerseArticles } from "./articles/occasionVerses";
 import { gospelPassageArticles } from "./articles/gospelPassages";
 import { topicalVerseArticles4 } from "./articles/topicalVerses4";
 import { protestantsAbroadArticles } from "./articles/protestantsAbroad";
+import { reformaHispanaArticles } from "./articles/reformaHispana";
+import { doctrinaConfesionesArticles } from "./articles/doctrinaConfesiones";
+import { iglesiaLocalArticles } from "./articles/iglesiaLocal";
+import { denominacionesCalendarioArticles } from "./articles/denominacionesCalendario";
+import { dialogoCatolicoArticles } from "./articles/dialogoCatolico";
+import { evangelicosPorPaisArticles } from "./articles/evangelicosPorPais";
 import { assertNoDuplicateBodies } from "../lib/assertUniqueArticleBodies";
 import { assertUniqueArticleKeywords } from "../lib/assertUniqueArticleKeywords";
 
@@ -106,6 +112,12 @@ const BASE_ARTICLES: ProtestantArticle[] = [
   ...gospelPassageArticles,
   ...topicalVerseArticles4,
   ...protestantsAbroadArticles,
+  ...reformaHispanaArticles,
+  ...doctrinaConfesionesArticles,
+  ...iglesiaLocalArticles,
+  ...denominacionesCalendarioArticles,
+  ...dialogoCatolicoArticles,
+  ...evangelicosPorPaisArticles,
 ];
 
 export const PROTESTANT_ARTICLES: ProtestantArticle[] = attachArticleDepth(

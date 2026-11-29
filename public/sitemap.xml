@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://feybiblia.com/biblia/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
@@ -2101,6 +2101,12 @@
     <priority>0.75</priority>
   </url>
   <url>
+    <loc>https://feybiblia.com/biblia/dia-de-la-biblia-y-mes-de-la-biblia/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://feybiblia.com/biblia/eclesiastes/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -3611,6 +3617,12 @@
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/biblia/historia-de-la-biblia-reina-valera/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://feybiblia.com/biblia/isaias/</loc>
@@ -5327,6 +5339,12 @@
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/biblia/libros-deuterocanonicos-por-que-66-libros/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://feybiblia.com/biblia/lucas/</loc>
@@ -7862,9 +7880,15 @@
   </url>
   <url>
     <loc>https://feybiblia.com/devocionales/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/devocionales/culto-de-fin-de-ano-y-vigilia/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://feybiblia.com/devocionales/devocional-de-la-noche/</loc>
@@ -7921,6 +7945,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://feybiblia.com/devocionales/semana-santa-evangelica/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://feybiblia.com/devocionales/versiculo-aleatorio-vs-versiculo-diario/</loc>
     <lastmod>2026-11-10</lastmod>
     <changefreq>monthly</changefreq>
@@ -7946,13 +7976,19 @@
   </url>
   <url>
     <loc>https://feybiblia.com/estudio-biblico/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://feybiblia.com/estudio-biblico/armadura-de-dios-efesios-6/</loc>
     <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/estudio-biblico/bosquejos-biblicos-para-predicar/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7965,6 +8001,18 @@
   <url>
     <loc>https://feybiblia.com/estudio-biblico/como-estudiar-un-pasaje-biblico/</loc>
     <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/estudio-biblico/como-preparar-un-bosquejo-de-sermon/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/estudio-biblico/dones-del-espiritu-santo/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7993,6 +8041,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://feybiblia.com/estudio-biblico/estudios-biblicos-para-celulas/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://feybiblia.com/estudio-biblico/existe-dios/</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
@@ -8011,6 +8065,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://feybiblia.com/estudio-biblico/hablar-en-lenguas-que-dice-la-biblia/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://feybiblia.com/estudio-biblico/la-gran-comision/</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
@@ -8019,6 +8079,12 @@
   <url>
     <loc>https://feybiblia.com/estudio-biblico/las-bienaventuranzas/</loc>
     <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/estudio-biblico/lecciones-de-escuela-dominical-para-ninos/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8035,6 +8101,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://feybiblia.com/estudio-biblico/perseverancia-de-los-santos/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://feybiblia.com/estudio-biblico/que-es-sola-scriptura/</loc>
     <lastmod>2026-11-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -8043,6 +8115,12 @@
   <url>
     <loc>https://feybiblia.com/estudio-biblico/salmo-23-significado/</loc>
     <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/estudio-biblico/segunda-venida-y-el-milenio/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8149,8 +8227,74 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://feybiblia.com/protestantismo/alianza-cristiana-y-misionera-explicada/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/asambleas-de-dios-explicadas/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://feybiblia.com/protestantismo/calvinismo-vs-arminianismo/</loc>
     <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/casiodoro-de-reina-biografia/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/catecismo-de-heidelberg-explicado/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/cesacionismo-vs-continuismo/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/cipriano-de-valera-biografia/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/colportores-biblicos-en-america-latina/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/confesion-bautista-de-1689-explicada/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/confesion-belga-explicada/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/confesion-de-fe-de-westminster-explicada/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/constantino-ponce-de-la-fuente/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8163,6 +8307,24 @@
   <url>
     <loc>https://feybiblia.com/protestantismo/cuaqueros-sociedad-de-los-amigos/</loc>
     <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/dia-de-la-reforma-31-de-octubre/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/diaconos-y-ancianos-en-la-iglesia/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/diego-thomson-y-las-sociedades-biblicas/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8203,6 +8365,78 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://feybiblia.com/protestantismo/evangelicos-en-argentina-historia/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/evangelicos-en-chile-historia/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/evangelicos-en-colombia-historia/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/evangelicos-en-cuba-historia/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/evangelicos-en-el-salvador-historia/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/evangelicos-en-guatemala-historia/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/evangelicos-en-honduras-historia/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/evangelicos-en-mexico-historia/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/evangelicos-en-peru-historia/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/evangelicos-en-puerto-rico-historia/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/francisco-de-enzinas-nuevo-testamento/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/himnos-protestantes-clasicos-en-espanol/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://feybiblia.com/protestantismo/historia-de-la-reforma-protestante/</loc>
     <lastmod>2026-11-10</lastmod>
     <changefreq>monthly</changefreq>
@@ -8233,8 +8467,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://feybiblia.com/protestantismo/iglesia-cuadrangular-explicada/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/iglesia-de-dios-cleveland-explicada/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://feybiblia.com/protestantismo/iglesia-luterana-explicada/</loc>
     <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/iglesia-metodista-pentecostal-de-chile/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8269,6 +8521,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://feybiblia.com/protestantismo/juan-de-valdes-reformador/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://feybiblia.com/protestantismo/las-cinco-solas/</loc>
     <lastmod>2026-11-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -8277,6 +8535,12 @@
   <url>
     <loc>https://feybiblia.com/protestantismo/lideres-de-la-reforma-ademas-de-lutero/</loc>
     <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/maria-en-la-biblia-vision-protestante/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8313,6 +8577,12 @@
   <url>
     <loc>https://feybiblia.com/protestantismo/pietismo-y-protestantismo-evangelico/</loc>
     <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/por-que-los-protestantes-no-oran-a-los-santos/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8359,6 +8629,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://feybiblia.com/protestantismo/que-es-la-santa-cena/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://feybiblia.com/protestantismo/que-es-la-trinidad/</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
@@ -8373,6 +8649,12 @@
   <url>
     <loc>https://feybiblia.com/protestantismo/quien-fundo-el-protestantismo/</loc>
     <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/protestantismo/reformistas-de-sevilla-y-valladolid/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8429,6 +8711,24 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/vida-cristiana/como-elegir-una-iglesia-biblica/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/vida-cristiana/como-hablar-de-tu-fe-con-tu-familia-catolica/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/vida-cristiana/como-prepararse-para-el-bautismo/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://feybiblia.com/vida-cristiana/crecer-en-la-fe-en-tiempos-dificiles/</loc>
@@ -8491,6 +8791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://feybiblia.com/vida-cristiana/que-pasa-en-un-culto-evangelico/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://feybiblia.com/vida-cristiana/sabiduria-biblica-para-las-relaciones/</loc>
     <lastmod>2026-11-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -8498,6 +8804,12 @@
   </url>
   <url>
     <loc>https://feybiblia.com/vida-cristiana/ser-protestante-en-paises-desarrollados/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/vida-cristiana/teologia-de-la-prosperidad-que-dice-la-biblia/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
