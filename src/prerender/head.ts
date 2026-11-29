@@ -1,4 +1,5 @@
 import { absoluteUrl } from "@/lib/site";
+import { ogImageFor } from "@/lib/ogImage";
 import { escapeAttr, escapeHtml } from "./escape";
 
 export type PrerenderHead = {
@@ -9,6 +10,8 @@ export type PrerenderHead = {
   ogType?: string;
   /** article:published_time / modified_time / section (Open Graph article). */
   article?: { publishedTime?: string; modifiedTime?: string; section?: string };
+  /** What the share card shows, if not the page title (chapters show their book's card). */
+  imageTitle?: string;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 };
 
@@ -38,6 +41,15 @@ export function buildHeadInjection(head: PrerenderHead): string {
     lines.push(`<meta property="article:modified_time" content="${escapeAttr(head.article.modifiedTime)}" ${rh} />`);
   if (head.article?.section)
     lines.push(`<meta property="article:section" content="${escapeAttr(head.article.section)}" ${rh} />`);
+  const image = ogImageFor(head.path, head.imageTitle ?? head.title);
+  lines.push(`<meta property="og:image" content="${escapeAttr(image.url)}" ${rh} />`);
+  lines.push(`<meta property="og:image:secure_url" content="${escapeAttr(image.url)}" ${rh} />`);
+  lines.push(`<meta property="og:image:type" content="${image.type}" ${rh} />`);
+  lines.push(`<meta property="og:image:width" content="${image.width}" ${rh} />`);
+  lines.push(`<meta property="og:image:height" content="${image.height}" ${rh} />`);
+  lines.push(`<meta property="og:image:alt" content="${escapeAttr(image.alt)}" ${rh} />`);
+  lines.push(`<meta name="twitter:image" content="${escapeAttr(image.url)}" ${rh} />`);
+  lines.push(`<meta name="twitter:image:alt" content="${escapeAttr(image.alt)}" ${rh} />`);
   lines.push(`<meta name="twitter:title" content="${escapeAttr(head.title)}" ${rh} />`);
   lines.push(`<meta name="twitter:description" content="${escapeAttr(head.description)}" ${rh} />`);
 
@@ -58,7 +70,8 @@ export function buildHeadInjection(head: PrerenderHead): string {
 const TEMPLATE_META_REPLACED = [
   /<meta\s+name="robots"\s+content="[^"]*"(?:\s+data-rh="true")?\s*\/?>\s*/g,
   /<meta\s+property="og:(?:title|description|url|type)"\s+content="[^"]*"(?:\s+data-rh="true")?\s*\/?>\s*/g,
-  /<meta\s+name="twitter:(?:title|description)"\s+content="[^"]*"(?:\s+data-rh="true")?\s*\/?>\s*/g,
+  /<meta\s+name="twitter:(?:title|description|image|image:alt)"\s+content="[^"]*"(?:\s+data-rh="true")?\s*\/?>\s*/g,
+  /<meta\s+property="og:image(?::[a-z_]+)?"\s+content="[^"]*"(?:\s+data-rh="true")?\s*\/?>\s*/g,
 ];
 
 function escapeRegExp(s: string): string {

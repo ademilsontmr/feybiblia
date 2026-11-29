@@ -1,6 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import { SITE_NAME, absoluteUrl } from "@/lib/site";
 import { webPageJsonLd } from "@/lib/structuredData";
+import { ogImageFor } from "@/lib/ogImage";
 
 export { organizationJsonLd, articleJsonLd, faqPageJsonLd, breadcrumbJsonLd } from "@/lib/structuredData";
 
@@ -13,6 +14,8 @@ type PageSEOProps = {
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
   ogType?: string;
   article?: { publishedTime?: string; modifiedTime?: string; section?: string };
+  /** What the share card shows, if not the page title (chapters show their book's card). */
+  imageTitle?: string;
 };
 
 export function PageSEO({
@@ -24,7 +27,9 @@ export function PageSEO({
   jsonLd,
   ogType = "website",
   article,
+  imageTitle,
 }: PageSEOProps) {
+  const image = ogImageFor(path, imageTitle ?? title);
   const url = absoluteUrl(path);
   const schema = jsonLd ?? (noindex ? undefined : webPageJsonLd({ title, description, path }));
 
@@ -53,7 +58,15 @@ export function PageSEO({
       {article?.publishedTime && <meta property="article:published_time" content={article.publishedTime} />}
       {article?.modifiedTime && <meta property="article:modified_time" content={article.modifiedTime} />}
       {article?.section && <meta property="article:section" content={article.section} />}
+      <meta property="og:image" content={image.url} />
+      <meta property="og:image:secure_url" content={image.url} />
+      <meta property="og:image:type" content={image.type} />
+      <meta property="og:image:width" content={String(image.width)} />
+      <meta property="og:image:height" content={String(image.height)} />
+      <meta property="og:image:alt" content={image.alt} />
       <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:image" content={image.url} />
+      <meta name="twitter:image:alt" content={image.alt} />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
       {schema &&

@@ -270,6 +270,8 @@ ${chapterNav}
       title: `${book.name} ${chapter} — Reina-Valera 1909 | Fe y Biblia`,
       description,
       path,
+      ogType: "article",
+      imageTitle: `${book.name} — Reina-Valera 1909`,
       jsonLd: [
         bibleChapterJsonLd(book, chapter, {
           path,

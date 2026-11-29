@@ -42,6 +42,7 @@ export default function BibleChapterPage() {
         path={path}
         keywords={bibleChapterPageKeywords(book, chapterNumber)}
         ogType="article"
+        imageTitle={`${book.name} — Reina-Valera 1909`}
         jsonLd={[
           bibleChapterJsonLd(book, chapterNumber, {
             path,

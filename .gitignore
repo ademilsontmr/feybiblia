@@ -30,3 +30,4 @@ data/rv1909-bible-chapters.json
 *.njsproj
 *.sln
 *.sw?
+public/og/

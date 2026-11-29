@@ -1,4 +1,5 @@
 import { SITE_EMAIL, SITE_NAME, absoluteUrl, linkTo } from "@/lib/site";
+import { ogImageFor } from "@/lib/ogImage";
 
 export function organizationJsonLd() {
   const logo = absoluteUrl("/logo-512.png");
@@ -37,6 +38,12 @@ export function organizationJsonLd() {
 
 const ORG_ID = () => `${absoluteUrl("/")}#organization`;
 const WEBSITE_ID = () => `${absoluteUrl("/")}#website`;
+
+/** The page's generated card (public/og/**) as a schema.org ImageObject. */
+export function pageImageObject(path: string, title: string) {
+  const img = ogImageFor(path, title);
+  return { "@type": "ImageObject", url: img.url, width: img.width, height: img.height, caption: img.alt };
+}
 
 /** Default social/schema image (1200×630). */
 export function defaultImageObject() {
@@ -84,7 +91,7 @@ export function articleJsonLd({
     description,
     url,
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
-    image: defaultImageObject(),
+    image: pageImageObject(path, headline),
     ...(datePublished && { datePublished }),
     ...((dateModified || datePublished) && { dateModified: dateModified || datePublished }),
     author: {
@@ -124,6 +131,7 @@ export function bibleBookJsonLd(book: BookLike, chapterPath: (n: number) => stri
     url,
     inLanguage: "es",
     genre: book.testament === "old" ? "Antiguo Testamento" : "Nuevo Testamento",
+    image: pageImageObject(bookPath, book.name),
     isPartOf: RV1909_BIBLE,
     publisher: { "@id": ORG_ID() },
     hasPart: Array.from({ length: book.chapters }, (_, i) => ({
@@ -152,7 +160,7 @@ export function bibleChapterJsonLd(
     url,
     position: chapter,
     inLanguage: "es",
-    image: defaultImageObject(),
+    image: pageImageObject(opts.path, `${book.name} — Reina-Valera 1909`),
     isAccessibleForFree: true,
     ...(opts.verseCount && { pagination: `1-${opts.verseCount}` }),
     isPartOf: { "@type": "Book", "@id": `${absoluteUrl(opts.bookPath)}#book`, name: book.name, isPartOf: RV1909_BIBLE },
@@ -220,6 +228,8 @@ export function webPageJsonLd({ title, description, path }: { title: string; des
     name: title,
     description,
     inLanguage: "es",
+    image: pageImageObject(clean, title),
+    primaryImageOfPage: pageImageObject(clean, title),
     isPartOf: { "@id": `${absoluteUrl("/")}#website` },
     publisher: { "@id": `${absoluteUrl("/")}#organization` },
   };
