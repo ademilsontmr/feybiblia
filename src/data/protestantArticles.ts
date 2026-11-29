@@ -39,6 +39,8 @@ import { iglesiaLocalArticles } from "./articles/iglesiaLocal";
 import { denominacionesCalendarioArticles } from "./articles/denominacionesCalendario";
 import { dialogoCatolicoArticles } from "./articles/dialogoCatolico";
 import { evangelicosPorPaisArticles } from "./articles/evangelicosPorPais";
+import { evangelicosPorPais2Articles } from "./articles/evangelicosPorPais2";
+import { evangelicosPorPais3Articles } from "./articles/evangelicosPorPais3";
 import { assertNoDuplicateBodies } from "../lib/assertUniqueArticleBodies";
 import { assertUniqueArticleKeywords } from "../lib/assertUniqueArticleKeywords";
 
@@ -118,6 +120,8 @@ const BASE_ARTICLES: ProtestantArticle[] = [
   ...denominacionesCalendarioArticles,
   ...dialogoCatolicoArticles,
   ...evangelicosPorPaisArticles,
+  ...evangelicosPorPais2Articles,
+  ...evangelicosPorPais3Articles,
 ];
 
 export const PROTESTANT_ARTICLES: ProtestantArticle[] = attachArticleDepth(
