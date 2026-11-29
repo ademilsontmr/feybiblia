@@ -142,7 +142,8 @@ export function buildProtestantGuideDoc(data: GuideData) {
     doc.setFontSize(9);
     setInk(GOLD);
     doc.text(cite, margin + 6, y);
-    y += 10;
+    // Box bottom sits 9mm below the cite baseline; leave room for the next line's ascenders.
+    y += 16;
     setInk(INK);
   };
 
@@ -190,7 +191,7 @@ export function buildProtestantGuideDoc(data: GuideData) {
     doc.setFontSize(28);
     const nameLines: string[] = doc.splitTextToSize(data.userName, contentWidth - 6);
     doc.text(nameLines, margin + 6, 68);
-    let nameBottom = 68 + (nameLines.length - 1) * 11;
+    const nameBottom = 68 + (nameLines.length - 1) * 11;
 
     doc.setFont("helvetica", "normal");
     doc.setFontSize(12);
@@ -332,7 +333,7 @@ export function buildProtestantGuideDoc(data: GuideData) {
       "La manera favorita de Pablo para describir al cristiano es \"en Cristo\". Morimos con Él y resucitamos con Él (Romanos 6). Su historial cuenta a nuestro favor. Su Espíritu habita en nosotros. Por eso la piedad protestante no es una escalera de méritos. Es una vida vivida dentro de un regalo consumado. Cuando fallas, no vuelves a subir al favor de Dios acumulando penitencias. Confiesas, recuerdas la cruz y sigues adelante como alguien que ya ha sido adoptado."
     );
     paragraph(
-      `Tu nivel, ${data.levelTitle}, describe la forma de tus hábitos actuales. No te da un nombre nuevo. Si confías en Cristo, tu nombre delante del Padre es \"hijo\" o \"hija\", no \"${data.score} por ciento\". Deja que ese veredicto te libere para trabajar en ${AREA_PHRASE[weakest.key]} sin temor a que el amor de Dios dependa del próximo test.`
+      `Tu nivel, ${data.levelTitle}, describe la forma de tus hábitos actuales. No te da un nombre nuevo. Si confías en Cristo, tu nombre delante del Padre es "hijo" o "hija", no "${data.score} por ciento". Deja que ese veredicto te libere para trabajar en ${AREA_PHRASE[weakest.key]} sin temor a que el amor de Dios dependa del próximo test.`
     );
   };
 
