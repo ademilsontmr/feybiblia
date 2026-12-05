@@ -3,7 +3,7 @@ import type { ProtestantArticle } from "../articleTypes";
 export const bibleVersesAboutLoveArticle: ProtestantArticle = {
   pillar: "biblia",
   slug: "versiculos-biblicos-sobre-el-amor",
-  title: "Versículos de la Biblia sobre el amor: el amor de Dios y el nuestro",
+  title: "Versículos bíblicos sobre el amor de Dios y el nuestro",
   description:
     "Versículos bíblicos sobre el amor: Juan 3:16, 1 Juan 4, Romanos 8 y el amor al prójimo y al enemigo, en Reina-Valera 1909 con contexto sencillo.",
   keywords:

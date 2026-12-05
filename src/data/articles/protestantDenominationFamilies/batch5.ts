@@ -58,7 +58,7 @@ export const DENOM_BATCH_5: FamilySpec[] = [
   },
   {
     slug: "iglesias-protestantes-afroamericanas",
-    title: "Las iglesias protestantes históricamente afroamericanas de EE. UU.",
+    title: "Iglesias protestantes afroamericanas en EE. UU.",
     description:
       "Iglesias protestantes afroamericanas: la AME, la AME Sion, la CME, las convenciones bautistas nacionales y la COGIC, con raíces metodistas y pentecostales.",
     keywords: "iglesias protestantes afroamericanas, Iglesia Metodista Episcopal Africana, Convención Bautista Nacional, Iglesia de Dios en Cristo COGIC",

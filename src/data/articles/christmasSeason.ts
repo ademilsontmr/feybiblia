@@ -15,7 +15,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
   {
     pillar: "biblia",
     slug: "versiculos-biblicos-de-navidad",
-    title: "Versículos bíblicos de Navidad: la historia del nacimiento de Jesús",
+    title: "Versículos bíblicos de Navidad: el nacimiento de Jesús",
     description:
       "Versículos bíblicos de Navidad (Isaías 9:6, Miqueas 5:2, Lucas 2, Mateo 1) en Reina-Valera 1909, con notas breves para tarjetas y devocionales.",
     keywords:

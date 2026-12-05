@@ -17,7 +17,8 @@ import { blocksToHtml } from "./blocksToHtml";
 import type { PrerenderHead } from "./head";
 import { richTextToHtml } from "./richText";
 import { escapeHtml } from "./escape";
-import { computeReadMinutes } from "@/lib/readMinutes";
+import { computeReadMinutes, countWordsInBlocks } from "@/lib/readMinutes";
+import { citedChapters } from "@/lib/chapterArticleRefs";
 import {
   BIBLE_VERSES_HUB_FAQS,
   DAILY_VERSE_PAGE_FAQS,
@@ -33,6 +34,7 @@ import { bibleBookPath } from "@/lib/bibleReferenceLink";
 import { BIBLE_VERSES_NAV_GROUPS } from "@/lib/bibleVersesNav";
 import type { PhraseLinkContext } from "./richText";
 import { breadcrumbJsonLd, breadcrumbsHtml } from "./siteChrome";
+import { chapterLabel, getChapterExtras, pickQuotedVerse, verseAnchorId } from "@/lib/chapterRefsData";
 
 const PHRASE_LINKS = getArticlePhraseLinks();
 
@@ -90,6 +92,9 @@ export function prerenderArticle(article: ProtestantArticle): { head: PrerenderH
       section: pillar?.navLabel,
       keywords: article.keywords,
       person: article.person,
+      wordCount: countWordsInBlocks(article.blocks),
+      readMinutes: computeReadMinutes(article.blocks),
+      citedChapters: citedChapters(article),
     }),
     faqPageJsonLd(faq),
   ];
@@ -218,7 +223,11 @@ export function prerenderBibleChapter(
   data: BibleChapterResponse
 ): { head: PrerenderHead; bodyHtml: string } {
   const path = bibleChapterPath(book.slug, chapter);
-  const description = bibleChapterDescription(book.name, chapter, data.verses[0]?.text, data.verses.length);
+  const extras = getChapterExtras(book.slug, chapter);
+  const label = chapterLabel(book, chapter);
+  const quoted = pickQuotedVerse(data.verses, extras);
+  const description = bibleChapterDescription(label, quoted, data.verses.length);
+  const citingArticles = extras.articles.flatMap((a) => getArticle(a.pillar, a.slug) ?? []);
   const books = listBibleBooks();
   const bookIndex = books.findIndex((b) => b.slug === book.slug);
   const prev =
@@ -248,27 +257,57 @@ export function prerenderBibleChapter(
     next ? `<li><a href="${escapeHtml(next.path)}" rel="next">Siguiente: ${escapeHtml(next.label)}</a></li>` : ""
   }</ul></nav>`;
   const verses = data.verses
-    .map((v) => `<p><sup>${v.verse}</sup> ${escapeHtml(v.text).replace(/\n/g, "<br>")}</p>`)
+    .map(
+      (v) =>
+        `<p id="${verseAnchorId(v.verse)}"><sup>${v.verse}</sup> ${escapeHtml(v.text).replace(/\n/g, "<br>")}</p>`
+    )
     .join("\n");
+  const summaryHtml = extras.summary
+    ? `<section aria-labelledby="chapter-summary-heading">
+<h2 id="chapter-summary-heading">Resumen de ${escapeHtml(label)}</h2>
+<p>${escapeHtml(extras.summary)}</p>
+</section>`
+    : "";
+  const featuredHtml = quoted?.featured
+    ? `<aside aria-labelledby="featured-verse-heading">
+<h2 id="featured-verse-heading">Versículo destacado</h2>
+<blockquote><p>«${escapeHtml(quoted.text.replace(/\s+/g, " ").trim())}»</p>
+<footer><a href="#${verseAnchorId(quoted.verse)}">${escapeHtml(label)}:${quoted.verse}</a> (RV1909)</footer></blockquote>
+</aside>`
+    : "";
+  const citingHtml = citingArticles.length
+    ? `<section aria-labelledby="chapter-articles-heading">
+<h2 id="chapter-articles-heading">Artículos que citan ${escapeHtml(label)}</h2>
+<ul>${citingArticles
+        .map(
+          (a) =>
+            `<li><a href="${escapeHtml(articlePath(a))}">${escapeHtml(a.title)}</a><p>${escapeHtml(a.description)}</p></li>`
+        )
+        .join("")}</ul>
+</section>`
+    : "";
 
   const bodyHtml = `<main id="contenido" class="prerender-main" data-prerender-route="${path}">
 ${breadcrumbsHtml(crumbs)}
 <article>
 <header>
-<h1>${escapeHtml(book.name)} — Capítulo ${chapter}</h1>
+<h1>${escapeHtml(label)}</h1>
 <p>${escapeHtml(testamentLabel(book.testament))} · ${data.verses.length} versículos · ${escapeHtml(data.translation)}</p>
 </header>
+${summaryHtml}
+${featuredHtml}
 <div class="scripture-text">
 <h2 class="sr-only">Texto bíblico (RV1909)</h2>
 ${verses}
 </div>
+${citingHtml}
 ${chapterNav}
 </article>
 </main>`;
 
   return {
     head: {
-      title: `${book.name} ${chapter} — Reina-Valera 1909 | Fe y Biblia`,
+      title: `${label} — Reina-Valera 1909 | Fe y Biblia`,
       description,
       path,
       ogType: "article",
@@ -279,6 +318,8 @@ ${chapterNav}
           bookPath: bibleBookPath(book.slug),
           description,
           verseCount: data.verses.length,
+          label,
+          abstract: extras.summary,
         }),
         breadcrumbJsonLd(crumbs),
       ],

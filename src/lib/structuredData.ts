@@ -75,6 +75,9 @@ export function articleJsonLd({
   section,
   keywords,
   person,
+  wordCount,
+  readMinutes,
+  citedChapters,
 }: {
   headline: string;
   description: string;
@@ -84,6 +87,10 @@ export function articleJsonLd({
   section?: string;
   keywords?: string;
   person?: ArticlePerson;
+  wordCount?: number;
+  readMinutes?: number;
+  /** Bible chapters the article quotes, emitted as `mentions` (linked chapter pages). */
+  citedChapters?: { name: string; path: string }[];
 }) {
   const url = absoluteUrl(path);
   return {
@@ -103,6 +110,16 @@ export function articleJsonLd({
     ...(section && { articleSection: section }),
     ...(keywords && { keywords }),
     ...(person && { about: personJsonLd(person) }),
+    ...(wordCount && { wordCount }),
+    ...(readMinutes && { timeRequired: `PT${readMinutes}M` }),
+    ...(citedChapters?.length && {
+      mentions: citedChapters.slice(0, 12).map((c) => ({
+        "@type": "Chapter",
+        "@id": `${absoluteUrl(c.path)}#chapter`,
+        name: c.name,
+        url: absoluteUrl(c.path),
+      })),
+    }),
     inLanguage: "es",
     isAccessibleForFree: true,
   };
@@ -121,19 +138,28 @@ const RV1909_BIBLE = {
 type BookLike = { slug: string; name: string; chapters: number; testament: "old" | "new" };
 
 /** Book page (e.g. /biblia/genesis/): the book as part of the RV1909 Bible, with its chapters. */
-export function bibleBookJsonLd(book: BookLike, chapterPath: (n: number) => string, bookPath: string) {
+export function bibleBookJsonLd(
+  book: BookLike,
+  chapterPath: (n: number) => string,
+  bookPath: string,
+  extra?: { description?: string; abstract?: string }
+) {
   const url = absoluteUrl(bookPath);
   return {
     "@context": "https://schema.org",
     "@type": "Book",
     "@id": `${url}#book`,
     name: book.name,
+    ...(extra?.description && { description: extra.description }),
+    ...(extra?.abstract && { abstract: extra.abstract }),
     url,
+    mainEntityOfPage: { "@type": "WebPage", "@id": url },
     inLanguage: "es",
+    isAccessibleForFree: true,
     genre: book.testament === "old" ? "Antiguo Testamento" : "Nuevo Testamento",
     image: pageImageObject(bookPath, book.name),
     isPartOf: RV1909_BIBLE,
-    publisher: { "@id": ORG_ID() },
+    publisher: publisherRef(),
     hasPart: Array.from({ length: book.chapters }, (_, i) => ({
       "@type": "Chapter",
       name: `${book.name} ${i + 1}`,
@@ -147,41 +173,60 @@ export function bibleBookJsonLd(book: BookLike, chapterPath: (n: number) => stri
 export function bibleChapterJsonLd(
   book: BookLike,
   chapter: number,
-  opts: { path: string; bookPath: string; description: string; verseCount?: number }
+  opts: {
+    path: string;
+    bookPath: string;
+    description: string;
+    verseCount?: number;
+    /** "Salmo 23" / "Juan 3". */
+    label: string;
+    /** Editorial chapter summary, when there is one. */
+    abstract?: string;
+  }
 ) {
   const url = absoluteUrl(opts.path);
   return {
     "@context": "https://schema.org",
     "@type": "Chapter",
     "@id": `${url}#chapter`,
-    name: `${book.name} ${chapter} — Reina-Valera 1909`,
-    headline: `${book.name} ${chapter}`,
+    name: `${opts.label} — Reina-Valera 1909`,
+    headline: opts.label,
     description: opts.description,
+    ...(opts.abstract && { abstract: opts.abstract }),
     url,
+    mainEntityOfPage: { "@type": "WebPage", "@id": url },
     position: chapter,
     inLanguage: "es",
     image: pageImageObject(opts.path, `${book.name} — Reina-Valera 1909`),
     isAccessibleForFree: true,
     ...(opts.verseCount && { pagination: `1-${opts.verseCount}` }),
     isPartOf: { "@type": "Book", "@id": `${absoluteUrl(opts.bookPath)}#book`, name: book.name, isPartOf: RV1909_BIBLE },
-    publisher: { "@id": ORG_ID() },
+    publisher: publisherRef(),
   };
 }
 
-/** Meta description for a chapter, led by its first verse when the text is available. */
-export function bibleChapterDescription(bookName: string, chapter: number, firstVerse?: string, verseCount?: number) {
+/**
+ * Meta description for a chapter page. Quotes the chapter's featured verse (the one articles cite most)
+ * when there is one, otherwise verse 1.
+ */
+export function bibleChapterDescription(
+  chapterLabel: string,
+  quoted?: { verse: number; text: string },
+  verseCount?: number
+) {
   const tail = verseCount
-    ? ` Lee los ${verseCount} versículos de ${bookName} ${chapter} en la Reina-Valera 1909.`
-    : ` Lee ${bookName} ${chapter} completo en la Reina-Valera 1909.`;
-  if (!firstVerse) return `${bookName} capítulo ${chapter} en línea.${tail}`;
-  const room = 158 - tail.length - `${bookName} ${chapter}:1: «».`.length;
-  const clean = firstVerse.replace(/\s+/g, " ").trim().replace(/[.,;:]+$/, "");
+    ? ` Lee los ${verseCount} versículos de ${chapterLabel} en la Reina-Valera 1909.`
+    : ` Lee ${chapterLabel} completo en la Reina-Valera 1909.`;
+  if (!quoted?.text) return `${chapterLabel} en línea.${tail}`;
+  const label = `${chapterLabel}:${quoted.verse}`;
+  const room = 158 - tail.length - `${label}: «».`.length;
+  const clean = quoted.text.replace(/\s+/g, " ").trim().replace(/[.,;:]+$/, "");
   let quote = clean;
   if (quote.length > room) {
     quote = quote.slice(0, room);
     quote = quote.slice(0, Math.max(quote.lastIndexOf(" "), 20)).replace(/[,;:.\s]+$/, "") + "…";
   }
-  return `${bookName} ${chapter}:1: «${quote}».${tail}`;
+  return `${label}: «${quote}».${tail}`;
 }
 
 export function faqPageJsonLd(items: { question: string; answer: string }[]) {

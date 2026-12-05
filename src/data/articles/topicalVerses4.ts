@@ -617,7 +617,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
   {
     pillar: "biblia",
     slug: "versiculos-biblicos-para-mujeres",
-    title: "Versículos bíblicos para mujeres: identidad, fortaleza y esperanza",
+    title: "Versículos bíblicos para mujeres: fortaleza y esperanza",
     description:
       "Versículos de la Biblia para mujeres sobre identidad en Cristo, valor, sabiduría y servicio, a partir de Ana, Rut, Ester y María, en Reina-Valera 1909.",
     keywords:

@@ -11,6 +11,9 @@ import { getBibleBook, testamentLabel } from "@/lib/bibleBooks";
 import { bibleChapterPageKeywords } from "@/lib/sitePageKeywords";
 import { bibleBookPath, bibleChapterPath } from "@/lib/bibleReferenceLink";
 import { SITE_ROUTES } from "@/lib/siteNav";
+import { chapterLabel, getChapterExtras, pickQuotedVerse, verseAnchorId } from "@/lib/chapterRefsData";
+import { getArticleMeta } from "@/data/articleCatalog";
+import { articlePath } from "@/data/articleTypes";
 import NotFound from "@/pages/NotFound";
 import type { BibleChapterResponse } from "@/lib/bibleApi";
 
@@ -51,12 +54,17 @@ export default function BibleChapterPage() {
   const hasNext = chapterNumber < book.chapters;
   const testament = testamentLabel(book.testament);
   const path = bibleChapterPath(book.slug, chapterNumber);
-  const description = bibleChapterDescription(book.name, chapterNumber, data?.verses[0]?.text, data?.verses.length);
+  const extras = getChapterExtras(book.slug, chapterNumber);
+  const label = chapterLabel(book, chapterNumber);
+  const quoted = pickQuotedVerse(data?.verses, extras);
+  const featured = quoted?.featured ? quoted : undefined;
+  const citingArticles = extras.articles.flatMap((a) => getArticleMeta(a.pillar, a.slug) ?? []);
+  const description = bibleChapterDescription(label, quoted, data?.verses.length);
 
   return (
     <>
       <PageSEO
-        title={`${book.name} ${chapterNumber} — Reina-Valera 1909 | Fe y Biblia`}
+        title={`${label} — Reina-Valera 1909 | Fe y Biblia`}
         description={description}
         path={path}
         keywords={bibleChapterPageKeywords(book, chapterNumber)}
@@ -68,6 +76,8 @@ export default function BibleChapterPage() {
             bookPath: bibleBookPath(book.slug),
             description,
             verseCount: data?.verses.length,
+            label,
+            abstract: extras.summary,
           }),
           breadcrumbJsonLd([
             { name: "Inicio", path: "/" },
@@ -89,7 +99,7 @@ export default function BibleChapterPage() {
 
         <header className="mb-8 text-center">
           <h1 className="font-display text-2xl font-bold text-primary md:text-3xl">
-            {book.name} — Capítulo {chapterNumber}
+            {label}
           </h1>
           <p className="mt-2 text-sm text-text-muted">
             {testament}
@@ -113,16 +123,63 @@ export default function BibleChapterPage() {
           </div>
         )}
 
+        {extras.summary && (
+          <section aria-labelledby="chapter-summary-heading" className="mb-8">
+            <h2 id="chapter-summary-heading" className="font-display text-xl font-bold text-primary">
+              Resumen de {label}
+            </h2>
+            <p className="mt-3 text-base leading-relaxed text-text">{extras.summary}</p>
+          </section>
+        )}
+
+        {featured && (
+          <aside aria-labelledby="featured-verse-heading" className="mb-8 rounded-2xl border border-primary/20 bg-primary/5 p-6">
+            <h2 id="featured-verse-heading" className="text-xs font-semibold uppercase tracking-widest text-primary">
+              Versículo destacado
+            </h2>
+            <blockquote className="mt-3">
+              <p className="font-display text-lg leading-relaxed text-text md:text-xl">&ldquo;{featured.text}&rdquo;</p>
+              <footer className="mt-3 text-sm font-semibold text-accent">
+                <a href={`#${verseAnchorId(featured.verse)}`} className="hover:underline">
+                  {label}:{featured.verse}
+                </a>{" "}
+                (RV1909)
+              </footer>
+            </blockquote>
+          </aside>
+        )}
+
         {data && (
           <article className="rounded-2xl border border-border bg-surface p-6 md:p-8 shadow-soft">
             <h2 className="sr-only">Texto bíblico (RV1909)</h2>
             {data.verses.map((v) => (
-              <p key={v.verse} className="mb-4 whitespace-pre-line text-base leading-relaxed text-text">
+              <p key={v.verse} id={verseAnchorId(v.verse)} className="mb-4 scroll-mt-24 whitespace-pre-line text-base leading-relaxed text-text">
                 <sup className="mr-1.5 font-bold text-accent">{v.verse}</sup>
                 {v.text}
               </p>
             ))}
           </article>
+        )}
+
+        {citingArticles.length > 0 && (
+          <section aria-labelledby="chapter-articles-heading" className="mt-12">
+            <h2 id="chapter-articles-heading" className="font-display text-2xl font-bold text-primary mb-6">
+              Artículos que citan {label}
+            </h2>
+            <ul className="space-y-4">
+              {citingArticles.map((a) => (
+                <li key={`${a.pillar}/${a.slug}`}>
+                  <Link
+                    to={articlePath(a)}
+                    className="block rounded-xl border border-border bg-surface/80 p-5 transition hover:border-primary/40"
+                  >
+                    <h3 className="font-display text-lg font-semibold text-primary">{a.title}</h3>
+                    <p className="mt-2 text-sm leading-relaxed text-text-muted">{a.description}</p>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
         )}
 
         <nav

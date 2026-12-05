@@ -29,6 +29,8 @@ import {
 import NotFound from "@/pages/NotFound";
 import { absoluteUrl, withBrand } from "@/lib/site";
 import { PROTESTANT_DENOMINATIONS_HUB_SLUG } from "@/lib/protestantDenominationsNav";
+import { countWordsInBlocks } from "@/lib/readMinutes";
+import { citedChapters } from "@/lib/chapterArticleRefs";
 import {
   ProtestantDenominationsHub,
   protestantDenominationsHubItemListJsonLd,
@@ -69,6 +71,8 @@ export default function ProtestantArticlePage() {
       section: pillarMeta.navLabel,
       keywords: article.keywords,
       person: full?.person,
+      readMinutes,
+      ...(full && { wordCount: countWordsInBlocks(full.blocks), citedChapters: citedChapters(full) }),
     }),
     breadcrumbJsonLd([
       { name: "Inicio", path: "/" },

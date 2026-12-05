@@ -353,7 +353,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
   {
     pillar: "biblia",
     slug: "versiculos-biblicos-sobre-la-esperanza",
-    title: "Versículos bíblicos sobre la esperanza cuando la vida parece sin salida",
+    title: "Versículos bíblicos sobre la esperanza en tiempos difíciles",
     description:
       "Escrituras para temporadas de depresión, pérdida de empleo y sequía espiritual: la esperanza del evangelio frente al simple deseo. Léelo gratis en Fe y Biblia.",
     keywords: "versículos bíblicos sobre la esperanza, citas bíblicas de esperanza, la esperanza cristiana en la biblia",
@@ -813,7 +813,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
   {
     pillar: "oraciones",
     slug: "oracion-por-las-finanzas",
-    title: "Oración cristiana por las finanzas y las preocupaciones económicas",
+    title: "Oración por las finanzas y los problemas económicos",
     description:
       "Oración bíblica por las deudas, la pérdida del empleo y la mayordomía, sin promesas del evangelio de la prosperidad. Para familias. Léela gratis en Fe y Biblia.",
     keywords: "oración por las finanzas, oración por problemas económicos, oración de mayordomía bíblica",

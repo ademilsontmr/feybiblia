@@ -335,7 +335,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
   {
     pillar: "biblia",
     slug: "hebreos-11-1-significado",
-    title: "Hebreos 11:1 significado: la fe es la sustancia de lo que se espera",
+    title: "Hebreos 11:1 significado: qué es la fe según la Biblia",
     description:
       "Hebreos 11:1 explicado: la fe como sustancia y demostración, la puerta a la galería de la fe y por qué la fe bíblica es confianza en Dios, no un deseo.",
     keywords:
