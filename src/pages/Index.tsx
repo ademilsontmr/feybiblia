@@ -10,16 +10,25 @@ import { TestimonialsSection } from "@/components/landing/TestimonialsSection";
 import { FinalCTASection } from "@/components/landing/FinalCTASection";
 import { Footer } from "@/components/landing/Footer";
 import { HOME_PAGE_KEYWORDS } from "@/lib/staticPageKeywords";
+import { PILLARS } from "@/lib/pillars";
+
+const HOME_TITLE = "Fe y Biblia | Biblia, oraciones, devocionales y estudio bíblico";
+const HOME_DESCRIPTION =
+  "Recursos protestantes en español: la Santa Biblia (66 libros), oraciones cristianas, devocionales diarios, estudio bíblico, enseñanza de la Reforma y vida cristiana.";
 
 const Index = () => {
   return (
     <>
       <PageSEO
-        title="Fe y Biblia | Biblia, oraciones, devocionales y estudio bíblico"
-        description="Recursos protestantes en español: la Santa Biblia (66 libros), oraciones cristianas, devocionales diarios, estudio bíblico, enseñanza de la Reforma y vida cristiana."
+        title={HOME_TITLE}
+        description={HOME_DESCRIPTION}
         keywords={HOME_PAGE_KEYWORDS}
         path="/"
-        jsonLd={organizationJsonLd()}
+        jsonLd={organizationJsonLd({
+          title: HOME_TITLE,
+          description: HOME_DESCRIPTION,
+          links: [...PILLARS.map((p) => p.path), "/versiculo-del-dia", "/versiculos-biblicos"],
+        })}
       />
       <div className="min-h-screen bg-background">
         <Navbar />

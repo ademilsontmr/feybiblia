@@ -354,7 +354,7 @@ export function ResultScreen({ score, level, userName, answers, onRestart }: Res
           Explora estudios bíblicos, oraciones y devocionales en Fe y Biblia.
         </p>
         <Button asChild variant="secondary" className="bg-accent text-accent-foreground hover:bg-accent/90">
-          <Link to="/biblia">Explorar la Santa Biblia</Link>
+          <Link to="/biblia/">Explorar la Santa Biblia</Link>
         </Button>
       </div>
     </div>

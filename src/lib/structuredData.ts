@@ -1,8 +1,9 @@
 import type { ArticlePerson } from "@/data/articleTypes";
-import { SITE_EMAIL, SITE_NAME, absoluteUrl, linkTo } from "@/lib/site";
+import { SITE_EMAIL, SITE_NAME, absoluteUrl, isoDateTime, linkTo } from "@/lib/site";
 import { ogImageFor } from "@/lib/ogImage";
 
-export function organizationJsonLd() {
+/** Organization + WebSite graph; on the home page, `page` adds its WebPage node. */
+export function organizationJsonLd(page?: { title: string; description: string; links?: string[] }) {
   const logo = absoluteUrl("/logo-512.png");
   return {
     "@context": "https://schema.org",
@@ -33,6 +34,24 @@ export function organizationJsonLd() {
         publisher: { "@id": `${absoluteUrl("/")}#organization` },
         inLanguage: "es",
       },
+      ...(page
+        ? [
+            {
+              "@type": "WebPage",
+              "@id": `${absoluteUrl("/")}#webpage`,
+              url: absoluteUrl("/"),
+              name: page.title,
+              description: page.description,
+              inLanguage: "es",
+              isPartOf: { "@id": `${absoluteUrl("/")}#website` },
+              about: { "@id": `${absoluteUrl("/")}#organization` },
+              publisher: { "@id": `${absoluteUrl("/")}#organization` },
+              image: pageImageObject("/", page.title),
+              primaryImageOfPage: pageImageObject("/", page.title),
+              ...(page.links?.length && { significantLink: page.links.map((l) => absoluteUrl(linkTo(l))) }),
+            },
+          ]
+        : []),
     ],
   };
 }
@@ -102,8 +121,8 @@ export function articleJsonLd({
     url,
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     image: pageImageObject(path, headline),
-    ...(datePublished && { datePublished }),
-    ...((dateModified || datePublished) && { dateModified: dateModified || datePublished }),
+    ...(datePublished && { datePublished: isoDateTime(datePublished) }),
+    ...((dateModified || datePublished) && { dateModified: isoDateTime((dateModified || datePublished)!) }),
     author: editorialTeamRef(),
     publisher: publisherRef(),
     isPartOf: { "@id": WEBSITE_ID() },
@@ -229,25 +248,38 @@ export function bibleChapterDescription(
   return `${label}: «${quote}».${tail}`;
 }
 
-export function faqPageJsonLd(items: { question: string; answer: string }[]) {
+/** Rich-text markers (`[text](/path)`, `**bold**`) are for the page; schema.org text must be plain. */
+export function plainText(text: string): string {
+  return text
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/\*\*([^*]+)\*\*/g, "$1")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+export function faqPageJsonLd(items: { question: string; answer: string }[], path?: string) {
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
+    ...(path && { "@id": `${absoluteUrl(linkTo(path))}#faq` }),
+    inLanguage: "es",
     mainEntity: items.map((item) => ({
       "@type": "Question",
-      name: item.question,
+      name: plainText(item.question),
       acceptedAnswer: {
         "@type": "Answer",
-        text: item.answer,
+        text: plainText(item.answer),
       },
     })),
   };
 }
 
 export function breadcrumbJsonLd(crumbs: { name: string; path: string }[]) {
+  const last = crumbs[crumbs.length - 1];
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
+    ...(last && { "@id": `${absoluteUrl(linkTo(last.path))}#breadcrumb` }),
     itemListElement: crumbs.map((c, i) => ({
       "@type": "ListItem",
       position: i + 1,
@@ -257,14 +289,23 @@ export function breadcrumbJsonLd(crumbs: { name: string; path: string }[]) {
   };
 }
 
+/**
+ * Google's structured-data parser rejects full dates before the Gregorian calendar (1583): a reformer born
+ * "1484-01-01" fails as an invalid Date. Those keep only the year, which it accepts.
+ */
+function schemaDate(date: string): string {
+  const year = Number(date.slice(0, 4));
+  return date.length > 4 && year < 1583 ? String(year) : date;
+}
+
 /** schema.org Person for the subject of a biography. */
 export function personJsonLd(p: ArticlePerson) {
   return {
     "@type": "Person",
     name: p.name,
     ...(p.alternateName?.length && { alternateName: p.alternateName }),
-    ...(p.birthDate && { birthDate: p.birthDate }),
-    ...(p.deathDate && { deathDate: p.deathDate }),
+    ...(p.birthDate && { birthDate: schemaDate(p.birthDate) }),
+    ...(p.deathDate && { deathDate: schemaDate(p.deathDate) }),
     ...(p.birthPlace && { birthPlace: { "@type": "Place", name: p.birthPlace } }),
     ...(p.deathPlace && { deathPlace: { "@type": "Place", name: p.deathPlace } }),
     ...(p.nationality && { nationality: p.nationality }),
@@ -301,7 +342,7 @@ export function editorialTeamJsonLd({ title, description, path }: { title: strin
       ...editorialTeamRef(),
       description:
         "Equipo de creyentes protestantes que escribe y revisa las guías bíblicas, oraciones y devocionales de Fe y Biblia.",
-      parentOrganization: { "@id": `${absoluteUrl("/")}#organization` },
+      parentOrganization: { "@type": "Organization", "@id": `${absoluteUrl("/")}#organization`, name: SITE_NAME, url: absoluteUrl("/") },
       knowsLanguage: "es",
       knowsAbout: ["Biblia", "Reina-Valera 1909", "Protestantismo", "Reforma protestante", "Oración", "Vida cristiana"],
     },
@@ -314,7 +355,18 @@ const PAGE_TYPES: Record<string, string> = {
 };
 
 /** Default WebPage node for pages without their own schema (about, contact, legal, donate, quiz). */
-export function webPageJsonLd({ title, description, path }: { title: string; description: string; path: string }) {
+export function webPageJsonLd({
+  title,
+  description,
+  path,
+  hasBreadcrumb,
+}: {
+  title: string;
+  description: string;
+  path: string;
+  /** The page also emits breadcrumbJsonLd: link to it. */
+  hasBreadcrumb?: boolean;
+}) {
   const clean = path.replace(/\/$/, "") || "/";
   return {
     "@context": "https://schema.org",
@@ -328,5 +380,57 @@ export function webPageJsonLd({ title, description, path }: { title: string; des
     primaryImageOfPage: pageImageObject(clean, title),
     isPartOf: { "@id": `${absoluteUrl("/")}#website` },
     publisher: { "@id": `${absoluteUrl("/")}#organization` },
+    ...(hasBreadcrumb && { breadcrumb: { "@id": `${absoluteUrl(linkTo(clean))}#breadcrumb` } }),
+  };
+}
+
+/**
+ * Hub / listing page: CollectionPage whose mainEntity is the ItemList of what it links to, tied to the
+ * site graph and its breadcrumb. One builder for the React page and the static prerender.
+ */
+export function collectionPageJsonLd({
+  title,
+  description,
+  path,
+  keywords,
+  items,
+  listName,
+  crumbs,
+}: {
+  title: string;
+  description: string;
+  path: string;
+  keywords?: string;
+  items: { name: string; path: string }[];
+  listName?: string;
+  crumbs?: { name: string; path: string }[];
+}) {
+  const url = absoluteUrl(linkTo(path));
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": `${url}#webpage`,
+    url,
+    name: title,
+    description,
+    inLanguage: "es",
+    ...(keywords && { keywords }),
+    image: pageImageObject(path, title),
+    primaryImageOfPage: pageImageObject(path, title),
+    isPartOf: { "@id": WEBSITE_ID() },
+    publisher: { "@id": ORG_ID() },
+    ...(crumbs?.length && { breadcrumb: { "@id": `${url}#breadcrumb` } }),
+    mainEntity: {
+      "@type": "ItemList",
+      "@id": `${url}#itemlist`,
+      ...(listName && { name: listName }),
+      numberOfItems: items.length,
+      itemListElement: items.map((item, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: item.name,
+        url: absoluteUrl(linkTo(item.path)),
+      })),
+    },
   };
 }

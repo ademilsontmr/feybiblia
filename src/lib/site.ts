@@ -53,3 +53,11 @@ export function withBrand(title: string, max = 65): string {
   const branded = `${title} | ${SITE_NAME}`;
   return branded.length <= max ? branded : title;
 }
+
+/**
+ * schema.org / Open Graph datetime: a bare "YYYY-MM-DD" becomes a full ISO 8601 datetime with a timezone
+ * (Google flags dates without one). Noon UTC keeps the same calendar day in every American timezone.
+ */
+export function isoDateTime(date: string): string {
+  return /^\d{4}-\d{2}-\d{2}$/.test(date) ? `${date}T12:00:00+00:00` : date;
+}

@@ -2,14 +2,16 @@ import { Link, useLocation } from "react-router-dom";
 import { BookOpen, ChevronRight } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
-import { PageSEO } from "@/components/seo/PageSEO";
+import { PageSEO, breadcrumbJsonLd, faqPageJsonLd } from "@/components/seo/PageSEO";
+import { collectionPageJsonLd } from "@/lib/structuredData";
+import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
 import { PILLARS, getPillarByPath, type PillarId } from "@/lib/pillars";
 import { getArticleMetasByPillar as getArticlesByPillar, getArticleMeta as getArticle, PILLAR_HUB_FAQ } from "@/data/articleCatalog";
 import { articlePath } from "@/data/articleTypes";
 import { PILLAR_TOPICS } from "@/data/pillarTopics";
 import { ArticleFaqSection } from "@/components/content/ArticleEeat";
 import NotFound from "@/pages/NotFound";
-import { absoluteUrl, linkTo } from "@/lib/site";
+import { linkTo } from "@/lib/site";
 
 const ICONS: Record<PillarId, typeof BookOpen> = {
   biblia: BookOpen,
@@ -30,18 +32,10 @@ export default function PillarHubPage() {
   const Icon = ICONS[pillar.id];
   const hubFaq = PILLAR_HUB_FAQ[pillar.id] ?? [];
 
-  const itemListJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    name: `Guías de ${pillar.h1}`,
-    numberOfItems: articles.length,
-    itemListElement: articles.map((article, index) => ({
-      "@type": "ListItem",
-      position: index + 1,
-      name: article.title,
-      url: absoluteUrl(articlePath(article)),
-    })),
-  };
+  const crumbs = [
+    { name: "Inicio", path: "/" },
+    { name: pillar.navLabel, path: pillar.path },
+  ];
 
   return (
     <>
@@ -51,16 +45,17 @@ export default function PillarHubPage() {
         keywords={pillar.keywords}
         path={pillar.path}
         jsonLd={[
-          {
-            "@context": "https://schema.org",
-            "@type": "CollectionPage",
-            name: pillar.h1,
+          collectionPageJsonLd({
+            title: pillar.seoTitle,
             description: pillar.seoDescription,
-            url: absoluteUrl(pillar.path),
-            inLanguage: "es",
+            path: pillar.path,
             keywords: pillar.keywords,
-          },
-          itemListJsonLd,
+            listName: `Guías de ${pillar.h1}`,
+            items: articles.map((a) => ({ name: a.title, path: articlePath(a) })),
+            crumbs,
+          }),
+          breadcrumbJsonLd(crumbs),
+          ...(hubFaq.length ? [faqPageJsonLd(hubFaq.slice(0, 4), pillar.path)] : []),
         ]}
       />
       <div className="min-h-screen bg-background">
@@ -68,6 +63,7 @@ export default function PillarHubPage() {
         <main id="contenido">
         <section className="bg-gradient-to-b from-accent/10 to-background py-16">
           <div className="container mx-auto px-4 max-w-3xl text-center">
+            <BibleBreadcrumbs items={[{ label: "Inicio", to: "/" }, { label: pillar.navLabel }]} />
             {pillar.badge && (
               <span className="inline-block mb-4 rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
                 {pillar.badge}

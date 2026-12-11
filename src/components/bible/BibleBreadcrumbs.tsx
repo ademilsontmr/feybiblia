@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { linkTo } from "@/lib/site";
 
 type Crumb = { label: string; to?: string };
 
@@ -10,7 +11,7 @@ export function BibleBreadcrumbs({ items }: { items: Crumb[] }) {
           <li key={`${item.label}-${i}`} className="inline-flex items-center gap-2">
             {i > 0 && <span aria-hidden className="text-border">/</span>}
             {item.to ? (
-              <Link to={item.to} className="text-primary hover:underline">
+              <Link to={linkTo(item.to)} className="text-primary hover:underline">
                 {item.label}
               </Link>
             ) : (

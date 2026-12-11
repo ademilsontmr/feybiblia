@@ -1,5 +1,5 @@
 import { Helmet } from "react-helmet-async";
-import { SITE_NAME, absoluteUrl } from "@/lib/site";
+import { SITE_NAME, absoluteUrl, isoDateTime } from "@/lib/site";
 import { webPageJsonLd } from "@/lib/structuredData";
 import { ogImageFor } from "@/lib/ogImage";
 
@@ -55,8 +55,8 @@ export function PageSEO({
       <meta property="og:description" content={description} />
       <meta property="og:url" content={url} />
       <meta property="og:type" content={ogType} />
-      {article?.publishedTime && <meta property="article:published_time" content={article.publishedTime} />}
-      {article?.modifiedTime && <meta property="article:modified_time" content={article.modifiedTime} />}
+      {article?.publishedTime && <meta property="article:published_time" content={isoDateTime(article.publishedTime)} />}
+      {article?.modifiedTime && <meta property="article:modified_time" content={isoDateTime(article.modifiedTime)} />}
       {article?.section && <meta property="article:section" content={article.section} />}
       <meta property="og:image" content={image.url} />
       <meta property="og:image:secure_url" content={image.url} />

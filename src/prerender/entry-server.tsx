@@ -1,5 +1,6 @@
 /**
- * SSR entry for build-time prerender of React-only pages (home, static pages, Bible book indexes).
+ * SSR entry for build-time prerender of React pages (home, pillar hubs, /biblia, verse tools, static pages,
+ * Bible book indexes): the static HTML is the page the reader gets, with the same head and JSON-LD.
  * Bundled by vite.ssr.config.ts so CJS-only deps (react-helmet-async) load under Node.
  */
 import type { ReactElement } from "react";
@@ -19,6 +20,12 @@ import DonatePage from "@/pages/DonatePage";
 import QuizPage from "@/pages/QuizPage";
 import BlogPage from "@/pages/BlogPage";
 import BibleBookPage from "@/pages/bible/BibleBookPage";
+import BibleIndexPage from "@/pages/bible/BibleIndexPage";
+import PillarHubPage from "@/pages/PillarHubPage";
+import DailyVersePage from "@/pages/DailyVersePage";
+import RandomBibleVersePage from "@/pages/RandomBibleVersePage";
+import BibleVersesHubPage from "@/pages/BibleVersesHubPage";
+import { PILLARS } from "@/lib/pillars";
 import { listBibleBooks } from "@/lib/bibleBooks";
 import { bibleBookPath } from "@/lib/bibleReferenceLink";
 import { SITE_ROUTES } from "@/lib/siteNav";
@@ -41,6 +48,11 @@ function staticRoutes(): [string, ReactElement][] {
     [SITE_ROUTES.donate, <DonatePage />],
     [SITE_ROUTES.quiz, <QuizPage />],
     [SITE_ROUTES.blog, <BlogPage />],
+    [SITE_ROUTES.bible, <BibleIndexPage />],
+    [SITE_ROUTES.dailyVerse, <DailyVersePage />],
+    [SITE_ROUTES.randomVerse, <RandomBibleVersePage />],
+    ["/versiculos-biblicos", <BibleVersesHubPage />],
+    ...PILLARS.filter((p) => p.id !== "biblia").map((p): [string, ReactElement] => [p.path, <PillarHubPage />]),
   ];
 }
 

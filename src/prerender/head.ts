@@ -1,4 +1,4 @@
-import { absoluteUrl } from "@/lib/site";
+import { absoluteUrl, isoDateTime } from "@/lib/site";
 import { ogImageFor } from "@/lib/ogImage";
 import { escapeAttr, escapeHtml } from "./escape";
 
@@ -36,9 +36,9 @@ export function buildHeadInjection(head: PrerenderHead): string {
   lines.push(`<meta property="og:url" content="${escapeAttr(url)}" ${rh} />`);
   lines.push(`<meta property="og:type" content="${escapeAttr(head.ogType ?? "website")}" ${rh} />`);
   if (head.article?.publishedTime)
-    lines.push(`<meta property="article:published_time" content="${escapeAttr(head.article.publishedTime)}" ${rh} />`);
+    lines.push(`<meta property="article:published_time" content="${escapeAttr(isoDateTime(head.article.publishedTime))}" ${rh} />`);
   if (head.article?.modifiedTime)
-    lines.push(`<meta property="article:modified_time" content="${escapeAttr(head.article.modifiedTime)}" ${rh} />`);
+    lines.push(`<meta property="article:modified_time" content="${escapeAttr(isoDateTime(head.article.modifiedTime))}" ${rh} />`);
   if (head.article?.section)
     lines.push(`<meta property="article:section" content="${escapeAttr(head.article.section)}" ${rh} />`);
   const image = ogImageFor(head.path, head.imageTitle ?? head.title);

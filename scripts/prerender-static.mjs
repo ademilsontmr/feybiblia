@@ -8,14 +8,11 @@ import path from "path";
 import zlib from "zlib";
 import { PROTESTANT_ARTICLES } from "../src/data/protestantArticles.ts";
 import { listBibleBooks } from "../src/lib/bibleBooks.ts";
-import { PILLARS } from "../src/lib/pillars.ts";
 import { applyHeadToTemplate, applyHelmetHeadToTemplate } from "../src/prerender/head.ts";
 import { siteFooterHtml, siteHeaderHtml } from "../src/prerender/siteChrome.ts";
 import {
   prerenderArticle,
   prerenderBibleChapter,
-  prerenderBibleVerseDiscoveryPages,
-  prerenderPillarHub,
 } from "../src/prerender/pages.ts";
 
 const root = process.cwd();
@@ -165,17 +162,6 @@ for (const article of PROTESTANT_ARTICLES) {
   written++;
 }
 
-for (const page of prerenderBibleVerseDiscoveryPages()) {
-  writePrerendered(page.head.path, page.head, page.bodyHtml);
-  written++;
-}
-
-for (const pillar of PILLARS) {
-  const { head, bodyHtml } = prerenderPillarHub(pillar);
-  writePrerendered(head.path, head, bodyHtml);
-  written++;
-}
-
 if (!fs.existsSync(ssrEntryPath)) {
   console.error(`Missing ${ssrEntryPath} — run: vite build --config vite.ssr.config.ts`);
   process.exit(1);
@@ -190,7 +176,7 @@ for (const page of ssr.pages) {
   writeHtml(page.path, applyHelmetHeadToTemplate(template, page.headHtml), page.bodyHtml);
   written++;
 }
-console.log(`SSR prerendered ${ssr.pages.length} React pages (home, static pages, Bible books).`);
+console.log(`SSR prerendered ${ssr.pages.length} React pages (home, hubs, verse tools, static pages, Bible books).`);
 
 const chapterJobs = [];
 for (const book of listBibleBooks()) {

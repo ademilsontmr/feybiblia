@@ -1,7 +1,10 @@
 import { Link } from "react-router-dom";
 import { BookOpen } from "lucide-react";
 import { SiteShell } from "@/components/layout/SiteShell";
-import { PageSEO } from "@/components/seo/PageSEO";
+import { PageSEO, breadcrumbJsonLd } from "@/components/seo/PageSEO";
+import { collectionPageJsonLd } from "@/lib/structuredData";
+import { getPillar } from "@/lib/pillars";
+import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
 import { Button } from "@/components/ui/button";
 import { listBibleBooks, totalBibleChapters } from "@/lib/bibleBooks";
 import { BIBLE_TRANSLATION_LABEL } from "@/data/bibleIndex";
@@ -16,16 +19,34 @@ export default function BibleIndexPage() {
   const oldTestament = books.filter((b) => b.testament === "old");
   const newTestament = books.filter((b) => b.testament === "new");
   const guides = getArticlesByPillar("biblia");
+  const pillar = getPillar("biblia")!;
+  const crumbs = [
+    { name: "Inicio", path: "/" },
+    { name: pillar.navLabel, path: SITE_ROUTES.bible },
+  ];
 
   return (
     <>
       <PageSEO
-        title="Santa Biblia en línea — 66 libros (RV1909) | Fe y Biblia"
-        description={`Lee la Biblia protestante completa en línea: ${books.length} libros, navegación capítulo por capítulo y el texto de la Reina-Valera 1909 (${BIBLE_TRANSLATION_LABEL}) para tu lectura bíblica diaria.`}
+        title={pillar.seoTitle}
+        description={pillar.seoDescription}
         path={SITE_ROUTES.bible}
         keywords={bibleIndexPageKeywords()}
+        jsonLd={[
+          collectionPageJsonLd({
+            title: pillar.seoTitle,
+            description: pillar.seoDescription,
+            path: SITE_ROUTES.bible,
+            keywords: pillar.keywords,
+            listName: "Los 66 libros de la Biblia (Reina-Valera 1909)",
+            items: books.map((b) => ({ name: b.name, path: bibleBookPath(b.slug) })),
+            crumbs,
+          }),
+          breadcrumbJsonLd(crumbs),
+        ]}
       />
       <SiteShell mainClassName="mx-auto w-full max-w-6xl px-4 py-10 md:py-14">
+        <BibleBreadcrumbs items={[{ label: "Inicio", to: "/" }, { label: pillar.navLabel }]} />
         <div className="mb-12 rounded-2xl border border-border bg-gradient-to-br from-primary/5 via-accent/5 to-background p-8 text-center shadow-soft">
           <ScriptureEyebrow />
           <h1 className="font-display text-3xl font-bold text-primary md:text-4xl">Santa Biblia completa</h1>
@@ -69,7 +90,7 @@ export default function BibleIndexPage() {
           <h2 className="font-display text-2xl font-bold text-primary">Comienza a leer hoy</h2>
           <p className="mt-2 text-text-muted">Elige un libro o empieza por el principio de las Escrituras.</p>
           <Button asChild className="mt-6 rounded-full">
-            <Link to="/biblia/genesis">Comienza con Génesis</Link>
+            <Link to="/biblia/genesis/">Comienza con Génesis</Link>
           </Button>
         </div>
       </SiteShell>

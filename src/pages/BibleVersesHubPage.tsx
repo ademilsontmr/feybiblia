@@ -1,43 +1,54 @@
 import { Link } from "react-router-dom";
 import { Calendar, RefreshCw, Sparkles } from "lucide-react";
 import { SiteShell } from "@/components/layout/SiteShell";
-import { PageSEO, faqPageJsonLd } from "@/components/seo/PageSEO";
+import { PageSEO, faqPageJsonLd, breadcrumbJsonLd } from "@/components/seo/PageSEO";
+import { collectionPageJsonLd } from "@/lib/structuredData";
+import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
+import { VERSES_HUB_PAGE as PAGE } from "@/data/verseToolPages";
 import { ArticleFaqSection } from "@/components/content/ArticleEeat";
 import { BIBLE_VERSES_HUB_FAQS } from "@/data/bibleVersePageFaqs";
 import { Button } from "@/components/ui/button";
 import {
-  BIBLE_VERSES_HUB_PATH,
+  BIBLE_VERSES_NAV_GROUPS,
   BIBLE_VERSES_TOPIC_LINKS,
   BIBLE_VERSES_PSALM_LINKS,
 } from "@/lib/bibleVersesNav";
 import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 import { SITE_ROUTES } from "@/lib/siteNav";
-import { absoluteUrl } from "@/lib/site";
+
+const crumbs = [
+  { name: "Inicio", path: "/" },
+  { name: PAGE.crumb, path: PAGE.path },
+];
 
 export default function BibleVersesHubPage() {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    name: "Versículos de la Biblia",
-    description:
-      "Versículo del día, versículo bíblico aleatorio y guías de versículos de la Biblia por tema: esperanza, fortaleza, ansiedad, sanidad y más.",
-    url: absoluteUrl(BIBLE_VERSES_HUB_PATH),
-    inLanguage: "es",
-  };
+  const items = BIBLE_VERSES_NAV_GROUPS.flatMap((g) => g.links.map((l) => ({ name: l.label, path: l.to })));
 
   return (
   <>
     <PageSEO
-      title="Versículos bíblicos: del día, aleatorio y por tema | Fe y Biblia"
-      description="Versículo del día, generador de versículos bíblicos aleatorios y guías protestantes seleccionadas: esperanza, fortaleza, ansiedad, sanidad, promesas y Salmos."
-      path={BIBLE_VERSES_HUB_PATH}
-      keywords={getStaticPageKeywords(BIBLE_VERSES_HUB_PATH)}
-      jsonLd={[jsonLd, faqPageJsonLd(BIBLE_VERSES_HUB_FAQS)]}
+      title={PAGE.title}
+      description={PAGE.description}
+      path={PAGE.path}
+      keywords={getStaticPageKeywords(PAGE.path)}
+      jsonLd={[
+        collectionPageJsonLd({
+          title: PAGE.title,
+          description: PAGE.description,
+          path: PAGE.path,
+          items,
+          listName: "Versículos bíblicos por herramienta, tema y pasaje",
+          crumbs,
+        }),
+        breadcrumbJsonLd(crumbs),
+        faqPageJsonLd(BIBLE_VERSES_HUB_FAQS, PAGE.path),
+      ]}
     />
     <SiteShell mainClassName="mx-auto w-full max-w-5xl px-4 py-10 md:py-14">
+      <BibleBreadcrumbs items={crumbs.map((c, i) => ({ label: c.name, to: i < crumbs.length - 1 ? c.path : undefined }))} />
       <header className="mb-10 text-center">
         <p className="text-xs font-semibold uppercase tracking-widest text-accent">Descubre las Escrituras</p>
-        <h1 className="font-display mt-2 text-3xl font-bold text-primary md:text-4xl">Versículos de la Biblia</h1>
+        <h1 className="font-display mt-2 text-3xl font-bold text-primary md:text-4xl">{PAGE.h1}</h1>
         <p className="mx-auto mt-3 max-w-2xl text-text-muted leading-relaxed">
           Comienza con el pasaje de hoy o con un versículo aleatorio sorpresa, y luego explora guías por tema
           basadas en la Biblia Reina-Valera 1909 (RV1909).
@@ -84,10 +95,10 @@ export default function BibleVersesHubPage() {
         </p>
         <ul className="grid gap-2 sm:grid-cols-2">
           {[
-            { to: "/devocionales/guia-del-versiculo-diario", label: "Versículo del día: guía completa" },
-            { to: "/devocionales/versiculo-biblico-del-dia", label: "Versículo bíblico del día: ora y medita" },
-            { to: "/devocionales/versiculo-aleatorio-vs-versiculo-diario", label: "Versículo aleatorio vs. versículo del día" },
-            { to: "/devocionales/habito-de-versiculo-diario", label: "Crea el hábito del versículo diario" },
+            { to: "/devocionales/guia-del-versiculo-diario/", label: "Versículo del día: guía completa" },
+            { to: "/devocionales/versiculo-biblico-del-dia/", label: "Versículo bíblico del día: ora y medita" },
+            { to: "/devocionales/versiculo-aleatorio-vs-versiculo-diario/", label: "Versículo aleatorio vs. versículo del día" },
+            { to: "/devocionales/habito-de-versiculo-diario/", label: "Crea el hábito del versículo diario" },
           ].map((item) => (
             <li key={item.to}>
               <Link
