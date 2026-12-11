@@ -1694,9 +1694,9 @@ export const seoUsaArticles: ProtestantArticle[] = [
   {
     pillar: "protestantismo",
     slug: "diferencias-entre-bautistas-metodistas-y-luteranos",
-    title: "Bautistas, metodistas y luteranos: comparación",
+    title: "Diferencias entre bautistas, metodistas y luteranos",
     description:
-      "Tres grandes familias protestantes comparadas con justicia: bautismo, gobierno de la iglesia, salvación y adoración. Léelo gratis en Fe y Biblia.",
+      "¿En qué se diferencian bautistas, metodistas y luteranos? Bautismo, salvación, Santa Cena, gobierno y culto comparados lado a lado, sin estereotipos.",
     keywords: "diferencias entre bautistas y metodistas, luteranos vs bautistas, denominaciones protestantes explicadas",
     published: "2026-11-08",
     readMinutes: 22,
