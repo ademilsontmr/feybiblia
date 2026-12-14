@@ -6,6 +6,7 @@ import { PageSEO, breadcrumbJsonLd } from "@/components/seo/PageSEO";
 import { bibleChapterDescription, bibleChapterJsonLd } from "@/lib/structuredData";
 import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
 import { Button } from "@/components/ui/button";
+import { ShareButtons, SharePanel } from "@/components/content/ShareButtons";
 import { fetchBibleChapter } from "@/lib/bibleApi";
 import { getBibleBook, testamentLabel } from "@/lib/bibleBooks";
 import { bibleChapterPageKeywords } from "@/lib/sitePageKeywords";
@@ -69,7 +70,7 @@ export default function BibleChapterPage() {
         path={path}
         keywords={bibleChapterPageKeywords(book, chapterNumber)}
         ogType="article"
-        imageTitle={`${book.name} — Reina-Valera 1909`}
+        imageTitle={`${label} — Reina-Valera 1909`}
         jsonLd={[
           bibleChapterJsonLd(book, chapterNumber, {
             path,
@@ -105,6 +106,12 @@ export default function BibleChapterPage() {
             {testament}
             {data ? ` · ${data.verses.length} versículos · ${data.translation}` : ""}
           </p>
+          <ShareButtons
+            path={bibleChapterPath(book.slug, chapterNumber)}
+            text={`${label} — Biblia Reina-Valera 1909`}
+            label={`Compartir ${label}`}
+            className="mt-3 justify-center"
+          />
         </header>
 
         {isLoading && (
@@ -135,7 +142,7 @@ export default function BibleChapterPage() {
         {featured && (
           <aside aria-labelledby="featured-verse-heading" className="mb-8 rounded-2xl border border-primary/20 bg-primary/5 p-6">
             <h2 id="featured-verse-heading" className="text-xs font-semibold uppercase tracking-widest text-primary">
-              Versículo destacado
+              Versículo destacado de {label}
             </h2>
             <blockquote className="mt-3">
               <p className="font-display text-lg leading-relaxed text-text md:text-xl">&ldquo;{featured.text}&rdquo;</p>
@@ -146,12 +153,19 @@ export default function BibleChapterPage() {
                 (RV1909)
               </footer>
             </blockquote>
+            <ShareButtons
+              path={bibleChapterPath(book.slug, chapterNumber)}
+              text={`“${featured.text}” — ${label}:${featured.verse} (RV1909)`}
+              subject={`${label}:${featured.verse}`}
+              label="Compartir este versículo"
+              className="-ml-1.5 mt-3"
+            />
           </aside>
         )}
 
         {data && (
           <article className="rounded-2xl border border-border bg-surface p-6 md:p-8 shadow-soft">
-            <h2 className="sr-only">Texto bíblico (RV1909)</h2>
+            <h2 className="sr-only">Texto de {label} (Reina-Valera 1909)</h2>
             {data.verses.map((v) => (
               <p key={v.verse} id={verseAnchorId(v.verse)} className="mb-4 scroll-mt-24 whitespace-pre-line text-base leading-relaxed text-text">
                 <sup className="mr-1.5 font-bold text-accent">{v.verse}</sup>
@@ -159,6 +173,15 @@ export default function BibleChapterPage() {
               </p>
             ))}
           </article>
+        )}
+
+        {data && (
+          <SharePanel
+            heading={`Comparte ${label} con alguien que necesite leerlo hoy.`}
+            path={bibleChapterPath(book.slug, chapterNumber)}
+            text={`${label} — Biblia Reina-Valera 1909`}
+            label={`Compartir ${label}`}
+          />
         )}
 
         {citingArticles.length > 0 && (
@@ -173,7 +196,7 @@ export default function BibleChapterPage() {
                     to={articlePath(a)}
                     className="block rounded-xl border border-border bg-surface/80 p-5 transition hover:border-primary/40"
                   >
-                    <h3 className="font-display text-lg font-semibold text-primary">{a.title}</h3>
+                    <p className="font-display text-lg font-semibold text-primary">{a.title}</p>
                     <p className="mt-2 text-sm leading-relaxed text-text-muted">{a.description}</p>
                   </Link>
                 </li>

@@ -10,6 +10,7 @@ import { getRelatedArticles } from "@/lib/articleRelated";
 import { getCrossPillarSuggestion } from "@/lib/articleCrossPillar";
 import { articlePath } from "@/data/articleTypes";
 import { ArticleBody } from "@/components/content/ArticleBody";
+import { ShareButtons, SharePanel } from "@/components/content/ShareButtons";
 import {
   ArticleBreadcrumbs,
   ArticleEditorialBox,
@@ -125,6 +126,7 @@ export default function ProtestantArticlePage() {
                 <Clock className="h-4 w-4" />
                 {readMinutes} min de lectura
               </span>
+              <ShareButtons path={path} text={article.title} label="Compartir este artículo" className="-ml-1.5 sm:ml-auto" />
             </div>
             <h1 className="font-display text-3xl font-bold text-text md:text-4xl mb-4">{article.title}</h1>
             <p className="text-xl leading-relaxed text-text-muted">{article.description}</p>
@@ -139,6 +141,12 @@ export default function ProtestantArticlePage() {
                   <ArticleBody blocks={withCatholicContext(full.blocks, full)} />
                   <ArticleFaqSection items={faq} />
                   <ArticleSourcesSection sources={sources} />
+                  <SharePanel
+                    heading="¿Te fue útil? Compártelo con alguien que lo aprecie."
+                    path={path}
+                    text={article.title}
+                    label="Compartir este artículo"
+                  />
                 </>
               ) : body.isError ? (
                 <p className="my-10 text-text-muted">
@@ -170,7 +178,7 @@ export default function ProtestantArticlePage() {
                               to={articlePath(r)}
                               className="block rounded-xl border border-border bg-surface/80 p-5 transition hover:border-primary/40"
                             >
-                              <h3 className="font-display text-lg font-semibold text-primary">{r.title}</h3>
+                              <p className="font-display text-lg font-semibold text-primary">{r.title}</p>
                               <p className="mt-2 text-sm leading-relaxed text-text-muted">{r.description}</p>
                             </Link>
                           </li>

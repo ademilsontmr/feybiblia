@@ -11,6 +11,7 @@ import { DAILY_VERSE_PAGE_FAQS } from "@/data/bibleVersePageFaqs";
 import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 import { getDailyVerse } from "@/data/scriptureVerses";
 import { Button } from "@/components/ui/button";
+import { ShareButtons, SharePanel } from "@/components/content/ShareButtons";
 import { ReadScriptureChapterLink } from "@/components/scripture/ReadScriptureChapterLink";
 import { parseScriptureReference } from "@/lib/bibleReferenceLink";
 
@@ -72,6 +73,14 @@ export default function DailyVersePage() {
             </div>
           </blockquote>
 
+          <ShareButtons
+            path={PAGE.path}
+            text={`“${verse.text}” — ${verse.reference} (${verse.translation})`}
+            subject="Versículo del día"
+            label="Compartir el versículo de hoy"
+            className="mt-4 justify-center"
+          />
+
           <MotionLinkRow />
 
           <section className="mt-14 text-left" aria-labelledby="daily-verse-reflection">
@@ -112,6 +121,18 @@ export default function DailyVersePage() {
                 {" — cuándo usar cada herramienta."}
               </li>
               <li>
+                <Link to="/devocionales/plan-de-lectura-biblica-2027/" className="text-accent hover:underline">
+                  Plan de lectura bíblica 2027
+                </Link>
+                {" — toda la Biblia en un año, con enero día a día."}
+              </li>
+              <li>
+                <Link to="/biblia/versiculos-biblicos-de-navidad/" className="text-accent hover:underline">
+                  Textos bíblicos de Navidad
+                </Link>
+                {" — los versículos del nacimiento de Jesús, de Isaías a Lucas 2."}
+              </li>
+              <li>
                 <Link to="/versiculos-biblicos/" className="text-accent hover:underline">
                   Centro de versículos bíblicos
                 </Link>
@@ -119,6 +140,14 @@ export default function DailyVersePage() {
               </li>
             </ul>
           </section>
+
+          <SharePanel
+            heading="Comparte el versículo de hoy con alguien que lo necesite."
+            path={PAGE.path}
+            text={`“${verse.text}” — ${verse.reference} (${verse.translation})`}
+            subject="Versículo del día"
+            label="Compartir el versículo de hoy"
+          />
 
           <div className="mt-14 text-left">
             <ArticleFaqSection items={DAILY_VERSE_PAGE_FAQS} />

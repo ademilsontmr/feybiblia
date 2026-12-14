@@ -17,7 +17,7 @@ export function QuizCTA({
     <div className="my-12 p-8 bg-gradient-to-br from-accent/15 via-accent/5 to-primary/10 rounded-2xl border border-accent/20 shadow-sm relative overflow-hidden group">
       <SparkleDeco />
       <div className="relative z-10">
-        <h3 className="font-display text-2xl font-bold text-text mb-3">{title}</h3>
+        <p className="font-display text-2xl font-bold text-text mb-3">{title}</p>
         <p className="text-text-muted mb-6 max-w-2xl">{description}</p>
         <Link to="/test/">
           <Button

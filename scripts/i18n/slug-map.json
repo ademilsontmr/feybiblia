@@ -10,7 +10,7 @@
   "routes": {
     "/random-bible-verse": "/versiculo-aleatorio",
     "/bible-verses": "/versiculos-biblicos",
-    "/daily-verse": "/versiculo-del-dia",
+    "/daily-verse": "/versiculo-biblico-del-dia",
     "/quiz-results": "/resultados-del-test",
     "/payment-success": "/pago-exitoso",
     "/checkout": "/pago",

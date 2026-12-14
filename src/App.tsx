@@ -53,7 +53,7 @@ const STATIC_ROUTE_LOADERS: Record<string, keyof typeof loaders> = {
   "/donar": "donate",
   "/acerca-de": "about",
   "/equipo-editorial": "editorialTeam",
-  "/versiculo-del-dia": "dailyVerse",
+  "/versiculo-biblico-del-dia": "dailyVerse",
   "/versiculo-aleatorio": "randomVerse",
   "/versiculos-biblicos": "versesHub",
 };
@@ -166,7 +166,7 @@ const App = () => (
             <Route path="/donar" element={<DonatePage />} />
             <Route path="/acerca-de" element={<AboutPage />} />
             <Route path="/equipo-editorial" element={<EditorialTeamPage />} />
-            <Route path="/versiculo-del-dia" element={<DailyVersePage />} />
+            <Route path="/versiculo-biblico-del-dia" element={<DailyVersePage />} />
             <Route path="/versiculo-aleatorio" element={<RandomBibleVersePage />} />
             <Route path="/versiculos-biblicos" element={<BibleVersesHubPage />} />
 

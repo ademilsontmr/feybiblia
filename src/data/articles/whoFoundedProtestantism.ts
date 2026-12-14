@@ -205,7 +205,7 @@ export const whoFoundedProtestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Los fundadores arriesgaron el exilio para que hoy puedas abrir Romanos en tu teléfono. La piedad protestante no es un recorrido de museo: es un encuentro diario con la Palabra de Dios. Usa el [Versículo del día](/versiculo-del-dia) como ancla de un minuto, las [guías del versículo diario](/devocionales/guia-del-versiculo-diario) para formar hábitos y [Cómo leer la Biblia para principiantes](/biblia/como-leer-la-biblia-para-principiantes) cuando quieras ir más allá de los datos curiosos.",
+        text: "Los fundadores arriesgaron el exilio para que hoy puedas abrir Romanos en tu teléfono. La piedad protestante no es un recorrido de museo: es un encuentro diario con la Palabra de Dios. Usa el [Versículo del día](/versiculo-biblico-del-dia) como ancla de un minuto, las [guías del versículo diario](/devocionales/guia-del-versiculo-diario) para formar hábitos y [Cómo leer la Biblia para principiantes](/biblia/como-leer-la-biblia-para-principiantes) cuando quieras ir más allá de los datos curiosos.",
       },
       {
         type: "h2",

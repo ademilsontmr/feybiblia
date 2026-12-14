@@ -15,14 +15,14 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
   {
     pillar: "biblia",
     slug: "versiculos-biblicos-de-navidad",
-    title: "Versículos bíblicos de Navidad: el nacimiento de Jesús",
+    title: "Textos bíblicos de Navidad: versículos del nacimiento de Jesús",
     description:
-      "Versículos bíblicos de Navidad (Isaías 9:6, Miqueas 5:2, Lucas 2, Mateo 1) en Reina-Valera 1909, con notas breves para tarjetas y devocionales.",
+      "Textos y versículos bíblicos de Navidad sobre el nacimiento de Jesús en Reina-Valera 1909: profecías, Lucas 2, Mateo 1–2 y citas cortas para tarjetas.",
     keywords:
-      "versículos de navidad, versículos bíblicos sobre el nacimiento de jesús, textos bíblicos de navidad, citas bíblicas para tarjetas de navidad, versículos del nacimiento de cristo",
+      "textos bíblicos de navidad, versículos de navidad, versículos del nacimiento de jesús, citas bíblicas de navidad, versículos cortos de navidad para tarjetas",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Nueva guía de temporada sobre las profecías y los relatos de los Evangelios acerca del nacimiento de Cristo.",
+    updated: "2026-12-14",
+    updateNote: "Ampliada con un mapa de los pasajes del nacimiento de Jesús, más textos de Lucas 2 y Mateo 2, y nuevas preguntas frecuentes.",
     readMinutes: 9,
     faq: [
       {
@@ -36,6 +36,14 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       {
         q: "¿Qué versículos del Antiguo Testamento anuncian el nacimiento de Jesús?",
         a: "Entre las profecías clave están Isaías 7:14 (la virgen concebirá), Isaías 9:6 (un niño nos es nacido, hijo nos es dado) y Miqueas 5:2 (un gobernante que saldrá de Belén). Mateo cita directamente Isaías 7:14 y Miqueas 5:2.",
+      },
+      {
+        q: "¿Qué dice la Biblia sobre el nacimiento de Jesús?",
+        a: "Que Jesús fue concebido por el Espíritu Santo en la virgen María (Mateo 1:18; Lucas 1:35), que nació en Belén, la ciudad de David, en días del rey Herodes (Lucas 2:4–7; Mateo 2:1), y que su nacimiento cumplió promesas como Isaías 7:14 y Miqueas 5:2. Los ángeles lo anunciaron como Salvador, Cristo y Señor (Lucas 2:11).",
+      },
+      {
+        q: "¿La Biblia dice que Jesús nació el 25 de diciembre?",
+        a: "No. Ningún texto bíblico da la fecha del nacimiento de Jesús. La iglesia comenzó a celebrarlo el 25 de diciembre hacia el siglo IV. Lo que la Biblia sí afirma es el hecho: «venido el cumplimiento del tiempo, Dios envió su Hijo, hecho de mujer» (Gálatas 4:4).",
       },
       {
         q: "¿Qué versículo corto de Navidad es bueno para una tarjeta?",
@@ -56,7 +64,26 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Cada diciembre aumentan la lectura de la Biblia y las búsquedas bíblicas, porque muchas personas buscan las palabras que están detrás de los villancicos, las tarjetas y los cultos a la luz de las velas. Los datos navideños de YouVersion muestran que los mismos pasajes de Lucas y Mateo vuelven al primer lugar año tras año. Esta guía reúne los versículos bíblicos de Navidad más queridos, citados de la Reina-Valera 1909, de dominio público, y los ordena según se desarrolla la historia: desde las promesas antiguas, pasando por el anuncio del ángel y el pesebre, hasta el significado de todo. Úsalos en devocionales familiares, diapositivas de la iglesia, publicaciones en redes o dentro de una tarjeta.",
+        text: "Cada diciembre aumentan la lectura de la Biblia y las búsquedas bíblicas, porque muchas personas buscan las palabras que están detrás de los villancicos, las tarjetas y los cultos a la luz de las velas. Los datos navideños de YouVersion muestran que los mismos pasajes de Lucas y Mateo vuelven al primer lugar año tras año. Esta guía reúne los textos bíblicos de Navidad más queridos, citados de la Reina-Valera 1909, de dominio público, y los ordena según se desarrolla la historia: desde las promesas antiguas, pasando por el anuncio del ángel y el pesebre, hasta el significado de todo. Úsalos en devocionales familiares, diapositivas de la iglesia, publicaciones en redes o dentro de una tarjeta.",
+      },
+      {
+        type: "h2",
+        text: "Dónde está el nacimiento de Jesús en la Biblia",
+      },
+      {
+        type: "p",
+        text: "Si buscas el relato completo y no solo un versículo suelto, estos son los pasajes que conviene leer enteros:",
+      },
+      {
+        type: "ul",
+        items: [
+          "[Mateo 1](/biblia/mateo/1) — la genealogía de Jesús y el sueño de José (Mateo 1:18–25).",
+          "[Mateo 2](/biblia/mateo/2) — los magos, la estrella y la huida a Egipto.",
+          "[Lucas 1](/biblia/lucas/1) — los anuncios a Zacarías y a María, y el Magníficat.",
+          "[Lucas 2](/biblia/lucas/2) — el pesebre, los pastores, los ángeles y Simeón en el templo.",
+          "[Juan 1](/biblia/juan/1) — el Verbo hecho carne: el significado de la Navidad.",
+          "[Isaías 9](/biblia/isaias/9) y [Miqueas 5](/biblia/miqueas/5) — las profecías del niño rey y de Belén.",
+        ],
       },
       {
         type: "h2",
@@ -73,6 +100,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
           "Isaías 9:2 — «El pueblo que andaba en tinieblas vio gran luz: los que moraban en tierra de sombra de muerte, luz resplandeció sobre ellos».",
           "Isaías 7:14 — «Por tanto el mismo Señor os dará señal: He aquí que la virgen concebirá, y parirá hijo, y llamará su nombre Emmanuel».",
           "Miqueas 5:2 — «Mas tú, Beth-lehem Ephrata, pequeña para ser en los millares de Judá, de ti me saldrá el que será Señor en Israel; y sus salidas son desde el principio, desde los días del siglo».",
+          "Isaías 11:1 — «Y saldrá una vara del tronco de Isaí, y un vástago retoñará de sus raíces».",
           "Isaías 60:1 — «Levántate, resplandece; que ha venido tu lumbre, y la gloria de Jehová ha nacido sobre ti».",
         ],
       },
@@ -109,11 +137,15 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
+          "Mateo 1:18 — «Y el nacimiento de Jesucristo fue así: Que siendo María su madre desposada con José, antes que se juntasen, se halló haber concebido del Espíritu Santo».",
+          "Lucas 2:4 — «Y subió José de Galilea, de la ciudad de Nazaret, a Judea, a la ciudad de David, que se llama Bethlehem, por cuanto era de la casa y familia de David».",
           "Lucas 2:7 — «Y parió a su hijo primogénito, y le envolvió en pañales, y acostóle en un pesebre, porque no había lugar para ellos en el mesón».",
           "Lucas 2:10–11 — «No temáis; porque he aquí os doy nuevas de gran gozo, que será para todo el pueblo: que os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor».",
           "Lucas 2:12 — «Y esto os será por señal: hallaréis al niño envuelto en pañales, echado en un pesebre».",
           "Lucas 2:14 — «Gloria en las alturas a Dios, y en la tierra paz, buena voluntad para con los hombres».",
+          "Lucas 2:16 — «Y vinieron apriesa, y hallaron a María, y a José, y al niño acostado en el pesebre».",
           "Lucas 2:19 — «Mas María guardaba todas estas cosas, confiriéndolas en su corazón».",
+          "Lucas 2:20 — «Y se volvieron los pastores glorificando y alabando a Dios de todas las cosas que habían oído y visto, como les había sido dicho».",
         ],
       },
       {
@@ -129,8 +161,23 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
         text: "Los magos",
       },
       {
+        type: "ul",
+        items: [
+          "Mateo 2:1 — «Y como fue nacido Jesús en Bethlehem de Judea en días del rey Herodes, he aquí unos magos vinieron del oriente a Jerusalem».",
+          "Mateo 2:2 — «¿Dónde está el Rey de los Judíos, que ha nacido? porque su estrella hemos visto en el oriente, y venimos a adorarle».",
+        ],
+      },
+      {
         type: "p",
         text: "Mateo 2 cuenta de unos magos del oriente que siguieron una estrella hasta Jerusalén y luego hasta Belén. «Y vista la estrella, se regocijaron con muy grande gozo. Y entrando en la casa, vieron al niño con su madre María, y postrándose, le adoraron» (Mateo 2:10–11). Sus regalos de oro, incienso y mirra a menudo se han interpretado como señales del reinado de Jesús, de su divinidad y de su muerte venidera. Su visita, que se recuerda en la Epifanía el 6 de enero —el Día de Reyes en muchos países hispanos—, muestra que el niño nacido en Israel vino también para las naciones.",
+      },
+      {
+        type: "h2",
+        text: "Simeón: luz para todas las naciones",
+      },
+      {
+        type: "p",
+        text: "Cuarenta días después del nacimiento, María y José presentaron al niño en el templo. Allí el anciano Simeón lo tomó en brazos y bendijo a Dios: «Porque han visto mis ojos tu salvación, la cual has aparejado en presencia de todos los pueblos; luz para ser revelada a los Gentiles, y la gloria de tu pueblo Israel» (Lucas 2:30–32). Es uno de los textos de Navidad menos citados y uno de los más hondos: el bebé de Belén ya es presentado como la salvación de Dios para el mundo entero.",
       },
       {
         type: "h2",
@@ -167,7 +214,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Como estas citas provienen de la Reina-Valera 1909, que es de dominio público, puedes imprimirlas y compartirlas libremente. Para tener un ritmo diario hasta el 25 de diciembre, sigue nuestro plan de lectura bíblica de Adviento y lee los capítulos completos de [Lucas 2](/biblia/lucas/2) y [Mateo 1](/biblia/mateo/1) en el lector de la Santa Biblia.",
+        text: "Como estas citas provienen de la Reina-Valera 1909, que es de dominio público, puedes imprimirlas y compartirlas libremente. Para tener un ritmo diario hasta el 25 de diciembre, sigue nuestro [plan de lectura bíblica de Adviento](/devocionales/plan-de-lectura-de-adviento) y lee los capítulos completos de [Lucas 2](/biblia/lucas/2) y [Mateo 1](/biblia/mateo/1) en el lector de la Santa Biblia.",
       },
       {
         type: "h2",
@@ -348,14 +395,14 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
   {
     pillar: "devocionales",
     slug: "plan-de-lectura-biblica-2027",
-    title: "Plan de lectura bíblica 2027: calendario mes a mes",
+    title: "Plan de lectura bíblica 2027: calendario día a día y mes a mes",
     description:
-      "Plan de lectura bíblica 2027 gratis: lee toda la Biblia del 1 de enero al 31 de diciembre con un calendario sencillo, mes a mes, del AT y el NT.",
+      "Plan de lectura bíblica 2027 gratis: toda la Biblia del 1 de enero al 31 de diciembre, con enero día a día, calendario mensual y las fechas bíblicas del año.",
     keywords:
-      "plan de lectura bíblica 2027, calendario de lectura de la biblia 2027, leer la biblia en 2027, plan mensual de lectura bíblica, toda la biblia en un año 2027",
+      "plan de lectura bíblica 2027, plan de lectura bíblica 2027 día a día, calendario de lectura de la biblia 2027, toda la biblia en un año 2027, fechas bíblicas 2027",
     published: "2026-11-24",
-    updated: "2026-11-24",
-    updateNote: "Nuevo calendario 2027 con porciones mensuales equilibradas del Antiguo y del Nuevo Testamento.",
+    updated: "2026-12-14",
+    updateNote: "Añadidas las lecturas de enero día a día y las fechas bíblicas de 2027: Semana Santa, Mes de la Biblia, Día de la Reforma y Adviento.",
     readMinutes: 8,
     faq: [
       {
@@ -365,6 +412,14 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       {
         q: "¿Cuándo debo empezar el plan de lectura bíblica 2027?",
         a: "El 1 de enero de 2027, que cae en viernes, es el inicio natural. Si empiezas más tarde, comienza con las lecturas del mes actual y añade algunos capítulos extra los fines de semana, o simplemente termina a principios de 2028.",
+      },
+      {
+        q: "¿Hay un plan de lectura bíblica 2027 día a día?",
+        a: "Sí. Esta página incluye las lecturas de enero de 2027 día por día, del viernes 1 de enero (Génesis 1–2 y Mateo 1) al domingo 31 de enero (Éxodo 25–27). Para los demás meses, divide la porción mensual del calendario entre los días del mes: son unos tres capítulos diarios.",
+      },
+      {
+        q: "¿Cuándo es el Mes de la Biblia y el Día de la Biblia en 2027?",
+        a: "En muchos países de habla hispana septiembre es el Mes de la Biblia. En 2027 el último domingo de septiembre cae el 26, fecha en que muchas iglesias evangélicas recuerdan la Biblia del Oso de 1569. En la República Dominicana el Día Nacional de la Biblia es el 27 de septiembre, que en 2027 es lunes.",
       },
       {
         q: "¿Es un plan cronológico o canónico?",
@@ -432,11 +487,74 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
+        text: "Enero 2027 día a día",
+      },
+      {
+        type: "p",
+        text: "Para que el comienzo sea fácil, aquí está el primer mes dividido por días: unos dos o tres capítulos de Génesis y Éxodo y, casi todos los días, un capítulo de [Mateo](/biblia/mateo). Si un día no puedes leer, no te preocupes: los días sin lectura del Nuevo Testamento sirven para recuperarte.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Vie. 1 de enero — Génesis 1–2 · Mateo 1",
+          "Sáb. 2 de enero — Génesis 3–4 · Mateo 2",
+          "Dom. 3 de enero — Génesis 5–7 · Mateo 3",
+          "Lun. 4 de enero — Génesis 8–9",
+          "Mar. 5 de enero — Génesis 10–12 · Mateo 4",
+          "Mié. 6 de enero — Génesis 13–14 · Mateo 5",
+          "Jue. 7 de enero — Génesis 15–17",
+          "Vie. 8 de enero — Génesis 18–19 · Mateo 6",
+          "Sáb. 9 de enero — Génesis 20–22 · Mateo 7",
+          "Dom. 10 de enero — Génesis 23–24 · Mateo 8",
+          "Lun. 11 de enero — Génesis 25–27",
+          "Mar. 12 de enero — Génesis 28–29 · Mateo 9",
+          "Mié. 13 de enero — Génesis 30–32 · Mateo 10",
+          "Jue. 14 de enero — Génesis 33–34",
+          "Vie. 15 de enero — Génesis 35–37 · Mateo 11",
+          "Sáb. 16 de enero — Génesis 38–39 · Mateo 12",
+          "Dom. 17 de enero — Génesis 40–42 · Mateo 13",
+          "Lun. 18 de enero — Génesis 43–44",
+          "Mar. 19 de enero — Génesis 45–47 · Mateo 14",
+          "Mié. 20 de enero — Génesis 48–49 · Mateo 15",
+          "Jue. 21 de enero — Génesis 50 a Éxodo 2",
+          "Vie. 22 de enero — Éxodo 3–4 · Mateo 16",
+          "Sáb. 23 de enero — Éxodo 5–7 · Mateo 17",
+          "Dom. 24 de enero — Éxodo 8–9 · Mateo 18",
+          "Lun. 25 de enero — Éxodo 10–12",
+          "Mar. 26 de enero — Éxodo 13–14 · Mateo 19",
+          "Mié. 27 de enero — Éxodo 15–17 · Mateo 20",
+          "Jue. 28 de enero — Éxodo 18–19",
+          "Vie. 29 de enero — Éxodo 20–22 · Mateo 21",
+          "Sáb. 30 de enero — Éxodo 23–24 · Mateo 22",
+          "Dom. 31 de enero — Éxodo 25–27",
+        ],
+      },
+      {
+        type: "h2",
         text: "Lo que leerás en cada temporada",
       },
       {
         type: "p",
         text: "Los primeros meses te llevan por los comienzos: la creación, los patriarcas, el Éxodo y la ley, junto con los relatos de Mateo y Marcos sobre Jesús. Después vienen la historia de Israel en la tierra y los Evangelios de Lucas y Juan, con la Pascua de Resurrección el 28 de marzo de 2027, cerca de tu lectura de los últimos capítulos de Marcos y del comienzo del relato de la pasión en Lucas. A mitad de año avanzas por el final de los reyes, Job y los Salmos, mientras la sección del Nuevo Testamento sigue los viajes misioneros de Pablo y su carta a los Romanos. Los meses siguientes traen a los grandes profetas Isaías y Jeremías y las cartas más breves, y diciembre cierra el año con Daniel, los profetas menores y Apocalipsis, terminando con la promesa de una nueva creación justo cuando comienza la temporada navideña.",
+      },
+      {
+        type: "h2",
+        text: "Fechas bíblicas de 2027 para tu calendario",
+      },
+      {
+        type: "p",
+        text: "Algunas fechas del año cristiano caen en medio del plan. Anótalas desde ahora para unir la lectura diaria con la vida de tu iglesia:",
+      },
+      {
+        type: "ul",
+        items: [
+          "21 al 28 de marzo — Semana Santa: el Domingo de Resurrección es el 28 de marzo. Tenemos un [plan de lectura de Semana Santa](/devocionales/semana-santa-evangelica) para cada día de esa semana.",
+          "16 de mayo — Pentecostés, cincuenta días después de la Resurrección: buen día para leer Hechos 2.",
+          "Septiembre — Mes de la Biblia en muchos países hispanos; el domingo 26 de septiembre muchas iglesias recuerdan la Biblia del Oso de 1569. Ve [Día de la Biblia y Mes de la Biblia](/biblia/dia-de-la-biblia-y-mes-de-la-biblia).",
+          "31 de octubre (domingo) — [Día de la Reforma](/protestantismo/dia-de-la-reforma-31-de-octubre), cuando recordamos las 95 tesis de Lutero.",
+          "28 de noviembre — primer domingo de Adviento; la Navidad de 2027 cae en sábado.",
+          "31 de diciembre — último día del plan y, en muchas iglesias, [culto de fin de año](/devocionales/culto-de-fin-de-ano-y-vigilia).",
+        ],
       },
       {
         type: "h2",

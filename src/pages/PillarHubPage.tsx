@@ -29,6 +29,8 @@ export default function PillarHubPage() {
 
   const articles = getArticlesByPillar(pillar.id);
   const topics = PILLAR_TOPICS[pillar.id] ?? [];
+  /** Guides that already have an h3 card title on this page (a guide can sit under several topics). */
+  const headedSlugs = new Set<string>();
   const Icon = ICONS[pillar.id];
   const hubFaq = PILLAR_HUB_FAQ[pillar.id] ?? [];
 
@@ -97,7 +99,10 @@ export default function PillarHubPage() {
                 <p className="mt-2 text-text-muted leading-relaxed">{topic.description}</p>
               </header>
               <div className="grid gap-5 sm:grid-cols-2">
-                {topicArticles.map((article) => (
+                {topicArticles.map((article) => {
+                  const TitleTag = headedSlugs.has(article.slug) ? "p" : "h3";
+                  headedSlugs.add(article.slug);
+                  return (
                   <article
                     key={article.slug}
                     className="rounded-2xl border border-border bg-surface p-6 shadow-sm transition hover:shadow-soft"
@@ -105,11 +110,11 @@ export default function PillarHubPage() {
                     <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-accent">
                       {article.readMinutes} min de lectura
                     </p>
-                    <h3 className="font-display mb-2 text-xl font-semibold text-primary">
+                    <TitleTag className="font-display mb-2 text-xl font-semibold text-primary">
                       <Link to={articlePath(article)} className="hover:underline">
                         {article.title}
                       </Link>
-                    </h3>
+                    </TitleTag>
                     <p className="mb-4 line-clamp-3 text-sm text-text-muted">{article.description}</p>
                     <Link
                       to={articlePath(article)}
@@ -119,7 +124,8 @@ export default function PillarHubPage() {
                       <ChevronRight className="h-4 w-4" />
                     </Link>
                   </article>
-                ))}
+                  );
+                })}
               </div>
             </section>
           );

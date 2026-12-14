@@ -91,7 +91,7 @@ export const BIBLE_VERSES_HUB_FAQS: ArticleFaqItem[] = [
   {
     question: "¿Qué es la sección de versículos de la Biblia?",
     answer:
-      "Es la puerta de entrada de Fe y Biblia para descubrir la Escritura: el [versículo del día](/versiculo-del-dia), un [versículo bíblico aleatorio](/versiculo-aleatorio), guías de versículos por tema y breves estudios de salmos. Cada camino lleva de vuelta al canon protestante en lugar de a citas sueltas.",
+      "Es la puerta de entrada de Fe y Biblia para descubrir la Escritura: el [versículo del día](/versiculo-biblico-del-dia), un [versículo bíblico aleatorio](/versiculo-aleatorio), guías de versículos por tema y breves estudios de salmos. Cada camino lleva de vuelta al canon protestante en lugar de a citas sueltas.",
   },
   {
     question: "¿Qué temas tienen su propia guía de versículos?",

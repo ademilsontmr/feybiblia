@@ -568,4 +568,280 @@ export const gospelPassageArticles: ProtestantArticle[] = [
       },
     ],
   },
+  {
+    pillar: "biblia",
+    slug: "salmo-51-significado",
+    title: "Salmo 51 significado: «Crea en mí, oh Dios, un corazón limpio»",
+    description:
+      "El Salmo 51 explicado: la confesión de David tras su pecado con Betsabé, el perdón por pura gracia y el corazón contrito que Dios no desprecia.",
+    keywords:
+      "Salmo 51 significado, Salmo 51 explicación, crea en mí oh Dios un corazón limpio, Salmo 51 Reina Valera, salmo de arrepentimiento de David",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    updateNote: "Nueva guía del Salmo 51 versículo por versículo, con enfoque protestante.",
+    readMinutes: 9,
+    faq: [
+      {
+        q: "¿Qué dice el Salmo 51:10?",
+        a: "En la Reina-Valera 1909: «Crea en mí, oh Dios, un corazón limpio; y renueva un espíritu recto dentro de mí». David no pide ayuda para mejorar por su cuenta: pide que Dios cree algo nuevo en él, la misma promesa de corazón nuevo que Dios hace en Ezequiel 36:26.",
+      },
+      {
+        q: "¿Por qué escribió David el Salmo 51?",
+        a: "El encabezado dice que lo escribió «cuando después que entró a Bathsebah, vino a él Nathán el profeta». David había cometido adulterio con Betsabé y ordenado la muerte de Urías, su esposo. El profeta Natán lo confrontó (2 Samuel 12), y David respondió: «Pequé contra Jehová».",
+      },
+      {
+        q: "¿Qué significa «a ti, a ti solo he pecado»?",
+        a: "David había dañado gravemente a Betsabé y a Urías, pero reconoce que todo pecado es, ante todo, una ofensa contra Dios, cuya ley fue quebrantada. Pablo cita este versículo en Romanos 3:4 para afirmar que Dios siempre es justo cuando juzga.",
+      },
+      {
+        q: "¿Se puede orar el Salmo 51 hoy?",
+        a: "Sí. Es la oración de arrepentimiento más usada en la historia de la iglesia. El cristiano la ora sabiendo que el perdón que David pidió fue pagado plenamente en la cruz: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone» (1 Juan 1:9).",
+      },
+    ],
+    sources: [
+      WEB_SOURCE,
+      {
+        label: "Bible Gateway — Salmo 51 en la Reina-Valera Antigua (1909)",
+        url: "https://www.biblegateway.com/passage/?search=Salmos+51&version=RVA",
+      },
+      {
+        label: "Bible Gateway — 2 Samuel 12 en la Reina-Valera Antigua (1909)",
+        url: "https://www.biblegateway.com/passage/?search=2+Samuel+12&version=RVA",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "El Salmo 51 es la oración de un hombre que no tiene excusas. David, el rey ungido y «varón conforme al corazón de Dios», cometió adulterio con Betsabé y luego planeó la muerte de su esposo Urías para ocultarlo. Durante meses calló. Entonces el profeta Natán le contó la parábola de la oveja robada y terminó con cuatro palabras: «Tú eres aquel varón». El Salmo 51 es lo que David oró después. Por eso, desde hace siglos, es el salmo al que vuelven los creyentes cuando el pecado los alcanza: no enseña a disimular la culpa, sino a llevarla a Dios.",
+      },
+      {
+        type: "p",
+        text: "Es el más conocido de los llamados salmos penitenciales y uno de los textos que más marcaron a la Reforma. Martín Lutero dio lecciones sobre él en 1532 y vio en sus versos el corazón del evangelio: el conocimiento de Dios, que justifica al pecador, y el conocimiento del hombre, que no puede salvarse a sí mismo. Puedes leer el poema completo en el [Salmo 51](/biblia/salmos/51) y el relato que lo explica en [2 Samuel 12](/biblia/2-samuel/12).",
+      },
+      {
+        type: "h2",
+        text: "Versículos 1–2: misericordia antes que méritos",
+      },
+      {
+        type: "p",
+        text: "«Ten piedad de mí, oh Dios, conforme a tu misericordia: conforme a la multitud de tus piedades borra mis rebeliones». Observa sobre qué base pide David el perdón. No menciona sus victorias, sus salmos ni sus años de servicio. Apela solo al carácter de Dios: su misericordia, su amor fiel, la multitud de sus piedades. Es la misma lógica del publicano en el templo, que solo pudo decir: «Dios, sé propicio a mí pecador» (Lucas 18:13). El perdón no se gana; se recibe.",
+      },
+      {
+        type: "p",
+        text: "David usa tres palabras para su falta y tres verbos para lo que necesita. Sus «rebeliones» son una ruptura deliberada con Dios; su «maldad», una torcedura de lo recto; su «pecado», un errar el blanco. Por eso pide que Dios las borre como se borra una deuda escrita, que lo lave como se lava una ropa manchada y que lo limpie como se purificaba a un leproso. El pecado es más profundo que un error: mancha, debe y separa. Y solo Dios puede tratarlo en toda su profundidad.",
+      },
+      {
+        type: "h2",
+        text: "Versículos 3–6: confesar sin excusas",
+      },
+      {
+        type: "p",
+        text: "«Porque yo reconozco mis rebeliones; y mi pecado está siempre delante de mí. A ti, a ti solo he pecado, y he hecho lo malo delante de tus ojos». David había herido a muchas personas, pero entiende que el pecado es, ante todo, una ofensa contra el Dios santo cuya ley fue quebrantada. Esa visión no minimiza el daño a los demás: lo pone en su verdadera escala. Pablo cita este versículo en Romanos 3:4 para afirmar que Dios siempre es justo cuando juzga.",
+      },
+      {
+        type: "p",
+        text: "El versículo 5 va aún más hondo: «He aquí, en maldad he sido formado, y en pecado me concibió mi madre». David no culpa a su madre ni dice que el acto de concebir sea pecado. Confiesa que su problema no empezó en el palacio con Betsabé: viene de un corazón inclinado al mal desde el principio. Es lo que la teología protestante llama pecado original, la condición que Pablo resume en Romanos 5:12: el pecado entró en el mundo por un hombre, «pues que todos pecaron». Una confesión verdadera no dice «fallé esta vez», sino «así soy sin la gracia de Dios».",
+      },
+      {
+        type: "h2",
+        text: "Versículos 7–12: lávame, crea en mí, vuélveme el gozo",
+      },
+      {
+        type: "p",
+        text: "«Purifícame con hisopo, y seré limpio: lávame, y seré emblanquecido más que la nieve». El hisopo era la planta con la que Israel untó la sangre del cordero pascual en los postes de sus casas (Éxodo 12:22) y con la que se rociaba a los impuros. David pide ser limpiado por la sangre de un sacrificio. Los cristianos leemos aquí una sombra de la cruz: la sangre de los animales no podía quitar los pecados (Hebreos 10:4), pero la de Cristo sí. Isaías usa la misma imagen: «si vuestros pecados fueren como la grana, como la nieve serán emblanquecidos» (Isaías 1:18).",
+      },
+      {
+        type: "p",
+        text: "El versículo 10 es el centro del salmo: «Crea en mí, oh Dios, un corazón limpio; y renueva un espíritu recto dentro de mí». El verbo «crear» es el mismo de Génesis 1, una obra que solo Dios puede hacer. David no pide fuerza de voluntad para portarse mejor, sino un corazón nuevo. Es la promesa del nuevo pacto: «Y os daré corazón nuevo, y pondré espíritu nuevo dentro de vosotros» (Ezequiel 36:26). La santificación empieza por dentro y es obra de la gracia.",
+      },
+      {
+        type: "p",
+        text: "«No me eches de delante de ti; y no quites de mí tu santo espíritu. Vuélveme el gozo de tu salud». David había visto cómo el Espíritu se apartó del rey Saúl, y teme lo mismo. Fíjate en que no pide que le devuelvan la salvación, sino el gozo de la salvación. El pecado no confesado roba la alegría, la paz y la libertad para orar. El cristiano que está en Cristo tiene una seguridad que David anhelaba —«ninguna condenación hay para los que están en Cristo Jesús» (Romanos 8:1)—, pero también puede perder el gozo cuando calla su pecado. La confesión lo devuelve.",
+      },
+      {
+        type: "h2",
+        text: "Versículos 13–17: el sacrificio que Dios no desprecia",
+      },
+      {
+        type: "p",
+        text: "Un pecador perdonado se convierte en testigo: «Enseñaré a los prevaricadores tus caminos; y los pecadores se convertirán a ti». David pide «líbrame de homicidios», nombrando sin rodeos la sangre de Urías, y promete cantar la justicia de Dios. Luego llega una de las frases más asombrosas del Antiguo Testamento: «Porque no quieres tú sacrificio, que yo daría; no quieres holocausto. Los sacrificios de Dios son el espíritu quebrantado: al corazón contrito y humillado no despreciarás tú, oh Dios».",
+      },
+      {
+        type: "p",
+        text: "David no rechaza los sacrificios que Dios mismo había ordenado; dice que no hay ofrenda que pueda comprar el perdón de un adulterio y un homicidio. Lo único que puede traer es un corazón quebrantado. Esta es una enseñanza central para la fe protestante: el arrepentimiento no es una penitencia que paga la deuda, sino la actitud de quien deja de defenderse y se refugia en la misericordia de Dios. Quien paga es Dios mismo, en Cristo. Por eso el perdón es seguro: Natán le dijo a David «también Jehová ha remitido tu pecado» (2 Samuel 12:13).",
+      },
+      {
+        type: "h2",
+        text: "Versículos 18–19: de la culpa personal a la comunidad",
+      },
+      {
+        type: "p",
+        text: "El salmo termina pidiendo por Sión y por los muros de Jerusalén. El pecado del rey había puesto en peligro a todo el pueblo, y su restauración trae bendición a la comunidad. Entonces, dice, Dios recibirá con agrado los «sacrificios de justicia»: la adoración vuelve a tener sentido cuando nace de un corazón perdonado. Para la iglesia, el arrepentimiento nunca es solo un asunto privado; un creyente restaurado fortalece a sus hermanos.",
+      },
+      {
+        type: "h2",
+        text: "Cómo orar el Salmo 51 hoy",
+      },
+      {
+        type: "ul",
+        items: [
+          "Léelo despacio en voz alta, poniendo tu nombre y tu pecado concreto donde David dice «mis rebeliones».",
+          "No negocies con Dios ni prometas compensar: apóyate, como el versículo 1, solo en su misericordia.",
+          "Si alguien sufrió por tu pecado, el salmo no sustituye la reconciliación; Mateo 5:23–24 te llama a buscarla.",
+          "Ora el versículo 10 cada mañana durante una semana como una petición de cambio profundo.",
+          "Termina con 1 Juan 1:9 y recibe el perdón como un hecho, no como un sentimiento que debes producir.",
+        ],
+      },
+      {
+        type: "p",
+        text: "El Salmo 51 se entiende mejor junto al [Salmo 32](/biblia/salmos/32), donde David describe la alegría de quien ya fue perdonado, y junto a la parábola del hijo pródigo en [Lucas 15](/biblia/lucas/15). Si quieres profundizar en cómo Dios declara justo al pecador solo por gracia y solo por la fe, lee nuestra guía sobre [las cinco solas](/protestantismo/las-cinco-solas).",
+      },
+      {
+        type: "h2",
+        text: "Una oración desde el Salmo 51",
+      },
+      {
+        type: "p",
+        text: "Dios santo, ten piedad de mí conforme a tu misericordia. No vengo con excusas ni con méritos: reconozco mi pecado, y sé que he pecado contra ti. Lávame en la sangre de Jesucristo, tu Hijo, y seré más blanco que la nieve. Crea en mí un corazón limpio y renueva un espíritu recto dentro de mí. Vuélveme el gozo de tu salvación, y usa mi historia para que otros se vuelvan a ti. Recibe mi corazón quebrantado, porque sé que no lo desprecias. En el nombre de Jesús, amén.",
+      },
+    ],
+  },
+  {
+    pillar: "biblia",
+    slug: "salmo-35-significado",
+    title: "Salmo 35 significado: oración cuando te atacan sin causa",
+    description:
+      "El Salmo 35 explicado: la oración de David contra enemigos injustos, qué es un salmo imprecatorio y por qué no es una fórmula contra la brujería.",
+    keywords:
+      "Salmo 35 significado, Salmo 35 completo explicación, Salmo 35 Reina Valera, disputa oh Jehová con los que contra mí contienden, salmo 35 contra brujería",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    updateNote: "Nueva guía del Salmo 35 versículo por versículo, con enfoque protestante.",
+    readMinutes: 9,
+    faq: [
+      {
+        q: "¿Qué dice el Salmo 35:1?",
+        a: "En la Reina-Valera 1909: «Disputa, oh Jehová, con los que contra mí contienden; pelea con los que me combaten». David, acusado y perseguido sin causa, le pide a Dios que actúe como su abogado defensor y como su guerrero.",
+      },
+      {
+        q: "¿Sirve el Salmo 35 contra la brujería o el mal de ojo?",
+        a: "La Biblia no presenta ningún salmo como un conjuro: repetir sus palabras no tiene poder en sí mismo, y Deuteronomio 18:10–11 prohíbe toda práctica mágica. El Salmo 35 es una oración a Dios. Quien está en Cristo no necesita fórmulas de protección, porque «mayor es el que está en vosotros que el que está en el mundo» (1 Juan 4:4).",
+      },
+      {
+        q: "¿Qué es un salmo imprecatorio?",
+        a: "Es un salmo que pide a Dios que juzgue a los malvados, como los Salmos 35, 69 y 109. No son expresiones de odio personal, sino de confianza en la justicia de Dios: el salmista entrega su causa al Juez en lugar de vengarse por sí mismo, lo mismo que manda Romanos 12:19.",
+      },
+      {
+        q: "¿Puede un cristiano orar el Salmo 35?",
+        a: "Sí, con la mirada de Cristo. El creyente puede pedir justicia y protección, y también orar por sus enemigos como enseñó Jesús (Mateo 5:44). Ambas cosas caben en la misma oración: entregar la causa a Dios y desear que el enemigo se arrepienta.",
+      },
+    ],
+    sources: [
+      WEB_SOURCE,
+      {
+        label: "Bible Gateway — Salmo 35 en la Reina-Valera Antigua (1909)",
+        url: "https://www.biblegateway.com/passage/?search=Salmos+35&version=RVA",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "El Salmo 35 es la oración de alguien a quien le devolvieron mal por bien. David había orado y ayunado por personas que, cuando él cayó en desgracia, se burlaron, inventaron acusaciones y buscaron destruirlo. El salmo no esconde su dolor ni su enojo. Pide a Dios que intervenga como abogado y como guerrero. Por eso es uno de los salmos más buscados: muchas personas lo encuentran cuando se sienten atacadas, calumniadas o perseguidas, y necesitan palabras para llevar esa injusticia a Dios.",
+      },
+      {
+        type: "p",
+        text: "También es un salmo que con frecuencia se usa mal. En internet circula como «salmo contra la brujería», para «devolver el mal» o como rezo de protección que funcionaría por repetición. Esta guía lo lee como lo que es: una oración inspirada que enseña a confiar en el Juez justo en lugar de vengarse o de buscar poderes ocultos. Puedes leer el texto completo en el [Salmo 35](/biblia/salmos/35).",
+      },
+      {
+        type: "h2",
+        text: "Versículos 1–3: Dios como abogado y como guerrero",
+      },
+      {
+        type: "p",
+        text: "«Disputa, oh Jehová, con los que contra mí contienden; pelea con los que me combaten». La palabra «disputa» pertenece al lenguaje de los tribunales: David pide a Dios que lleve su caso. «Pelea» pertenece al campo de batalla. Luego le pide que tome el escudo, el pavés y la lanza. Son imágenes de un Dios que no es indiferente ante la injusticia. Pero la petición más profunda está al final del versículo 3: «di a mi alma: Yo soy tu salud». Antes que la derrota de sus enemigos, David necesita oír de Dios que él es su salvación.",
+      },
+      {
+        type: "h2",
+        text: "Versículos 4–10: que el mal vuelva sobre quien lo planeó",
+      },
+      {
+        type: "p",
+        text: "«Avergüéncense y confúndanse los que buscan mi alma… Sean como el tamo delante del viento; y el ángel de Jehová los acose». Aquí empieza la parte imprecatoria. David pide que los planes de sus enemigos fracasen y que caigan en la misma red que escondieron para él. Es una petición de justicia, no de crueldad gratuita: «sin causa escondieron para mí su red en un hoyo». Lo que pide es que el mal que otros planearon no prospere.",
+      },
+      {
+        type: "p",
+        text: "El ángel de Jehová que persigue a los malvados es el mismo que en el Salmo 34:7 «acampa en derredor de los que le temen, y los defiende». La protección viene de Dios, no de las palabras del salmo. Y la meta no es la venganza, sino la alabanza: «Y gócese mi alma en Jehová… Todos mis huesos dirán: Jehová, ¿quién como tú, que libras al afligido del más fuerte que él?». El Dios de la Biblia se pone del lado del débil frente al poderoso.",
+      },
+      {
+        type: "h2",
+        text: "Versículos 11–18: mal por bien",
+      },
+      {
+        type: "p",
+        text: "«Levantáronse testigos falsos; demandáronme lo que no sabía; volviéronme mal por bien». La sección central es la más dolorosa. Cuando sus acusadores estaban enfermos, David se vistió de saco, ayunó y lloró por ellos «como por mi compañero, como por mi hermano». Pero cuando él tropezó, ellos se juntaron para burlarse y crujir los dientes contra él. La herida más profunda no viene de los extraños, sino de quienes uno amó y sirvió.",
+      },
+      {
+        type: "p",
+        text: "Jesús conoció esa misma herida. En el aposento alto dijo que el odio del mundo contra él cumplía lo escrito: «Que sin causa me aborrecieron» (Juan 15:25), palabras que resuenan con el Salmo 35:19 y el 69:4. Fue acusado por testigos falsos y abandonado por sus amigos. Por eso el creyente que ora este salmo no ora solo: lo ora junto a Cristo, que sufrió la injusticia perfecta. Aun así, David no se queda en la queja: «Te confesaré en grande congregación; te alabaré entre numeroso pueblo».",
+      },
+      {
+        type: "h2",
+        text: "Versículos 19–28: no calles, Señor",
+      },
+      {
+        type: "p",
+        text: "«Tú lo has visto, oh Jehová; no calles: Señor, de mí no te alejes». Los enemigos dicen «¡nuestros ojos lo han visto!», como si tuvieran la última palabra. David responde que Dios también ha visto, y que su mirada es la que importa. Le pide que despierte para juzgar «conforme a tu justicia». No pide un favor injusto, sino que la verdad salga a la luz. El salmo termina con una comunidad que canta: «Sea ensalzado Jehová, que ama la paz de su siervo», y con una lengua que habla de la justicia de Dios «todo el día».",
+      },
+      {
+        type: "h2",
+        text: "¿Cómo puede un cristiano orar un salmo imprecatorio?",
+      },
+      {
+        type: "p",
+        text: "Muchos lectores se incomodan con frases como «sea su camino oscuridad y resbaladeros». ¿No mandó Jesús amar a los enemigos? Sí, y por eso es importante entender lo que hace el Salmo 35. David no toma la espada; pone la venganza en manos de Dios. Es exactamente lo que enseña el Nuevo Testamento: «No os venguéis vosotros mismos, amados míos; antes dad lugar a la ira; porque escrito está: Mía es la venganza: yo pagaré, dice el Señor» (Romanos 12:19). Pedro describe a Jesús de la misma forma: cuando sufría, «remitía la causa al que juzga justamente» (1 Pedro 2:23).",
+      },
+      {
+        type: "p",
+        text: "Al mismo tiempo, Jesús añadió algo: «Amad a vuestros enemigos… y orad por los que os ultrajan y os persiguen» (Mateo 5:44), y desde la cruz oró «Padre, perdónalos». El cristiano puede orar el Salmo 35 pidiendo que Dios detenga el mal, haga justicia y defienda al inocente, mientras desea que sus enemigos se arrepientan y sean salvos. Pedir justicia y desear la salvación del enemigo no se contradicen: las dos cosas confían en que Dios es el Juez.",
+      },
+      {
+        type: "h2",
+        text: "¿Es el Salmo 35 un salmo contra la brujería?",
+      },
+      {
+        type: "p",
+        text: "No en el sentido en que suele buscarse. La Escritura condena la hechicería, los encantamientos y toda práctica que intente manipular poderes espirituales (Deuteronomio 18:10–11; Gálatas 5:20). Usar un salmo como si fuera un conjuro, leerlo un número de veces, con velas o para «regresar» un daño, convierte la Palabra de Dios en lo mismo que ella prohíbe. Las palabras del salmo no tienen poder mágico; el poder está en el Dios a quien se dirigen.",
+      },
+      {
+        type: "p",
+        text: "Si temes un ataque espiritual, la respuesta bíblica no es una fórmula, sino Cristo. Él ya despojó a los principados y potestades y triunfó sobre ellos en la cruz (Colosenses 2:15). El creyente pelea revestido de la armadura de Dios, con la verdad, la fe, la Palabra y la oración (Efesios 6:10–18), y descansa en esta promesa: «Hijitos, vosotros sois de Dios, y los habéis vencido; porque el que en vosotros está, es mayor que el que está en el mundo» (1 Juan 4:4). Puedes orar el Salmo 35 con confianza, no como amuleto, sino como un hijo que pide a su Padre que lo defienda.",
+      },
+      {
+        type: "h2",
+        text: "Orar el Salmo 35 hoy",
+      },
+      {
+        type: "ul",
+        items: [
+          "Si te acusan injustamente, lee los versículos 1–3 y entrega tu caso a Dios antes de defenderte por tu cuenta.",
+          "Nombra con honestidad el dolor de haber recibido mal por bien (versículos 11–16); Dios no necesita que lo disimules.",
+          "Renuncia a la venganza en voz alta con Romanos 12:19 y pide a Dios que haga justicia a su manera y a su tiempo.",
+          "Ora por la persona que te dañó, como Jesús en Mateo 5:44, aunque al principio solo puedas pedir: «Señor, ayúdame a quererlo».",
+          "Termina con los versículos 27–28 y alaba a Dios, que ama la paz de sus siervos.",
+        ],
+      },
+      {
+        type: "p",
+        text: "El Salmo 35 se lee bien junto al [Salmo 91](/biblia/salmo-91-significado), que habla de refugiarse bajo la sombra del Omnipotente, y al [Salmo 27](/biblia/salmo-27-significado), que enseña a esperar a Dios cuando se levantan testigos falsos. Si buscas palabras para pedir protección, nuestra [oración de protección y seguridad](/oraciones/oracion-de-proteccion) está basada en la Escritura.",
+      },
+      {
+        type: "h2",
+        text: "Una oración desde el Salmo 35",
+      },
+      {
+        type: "p",
+        text: "Señor, tú ves lo que otros dicen y hacen contra mí. Defiende mi causa, porque yo no puedo defenderme solo, y di a mi alma: «Yo soy tu salvación». Detén los planes que buscan mi mal y saca a la luz la verdad. Guárdame de la amargura y de la venganza: la pongo en tus manos, porque tú juzgas con justicia. Ayúdame a orar por quienes me han herido, como Jesús oró por los que lo crucificaron. No confío en palabras mágicas ni en rituales, sino en ti, que venciste en la cruz. Que mi lengua hable de tu justicia todo el día. En el nombre de Jesús, amén.",
+      },
+    ],
+  },
 ];

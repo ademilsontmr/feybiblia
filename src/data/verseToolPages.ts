@@ -13,11 +13,11 @@ export type VerseToolPage = {
 };
 
 export const DAILY_VERSE_PAGE: VerseToolPage = {
-  path: "/versiculo-del-dia",
+  path: "/versiculo-biblico-del-dia",
   title: "Versículo del día de hoy: corto y con reflexión | Fe y Biblia",
   description:
     "El versículo bíblico de hoy, corto y en la Reina-Valera 1909, con una reflexión guiada para orar y meditar. Cambia cada día y enlaza al capítulo completo.",
-  h1: "El versículo bíblico de hoy",
+  h1: "Versículo bíblico del día de hoy",
   lead: "Un pasaje corto de las Escrituras para la fecha de hoy, citado en la Reina-Valera 1909, con una reflexión en tres pasos y el capítulo completo a un clic.",
   crumb: "Versículo del día",
 };

@@ -21,6 +21,8 @@ const EXPLICIT: Partial<Record<string, CrossRef>> = {
   "estudio-biblico/existe-dios": { pillar: "vida-cristiana", slug: "por-que-dios-permite-el-sufrimiento" },
   "estudio-biblico/es-jesus-dios": { pillar: "protestantismo", slug: "que-es-el-evangelio" },
   "vida-cristiana/por-que-dios-permite-el-sufrimiento": { pillar: "biblia", slug: "versiculos-biblicos-sobre-la-esperanza" },
+  "biblia/salmo-51-significado": { pillar: "vida-cristiana", slug: "versiculos-biblicos-sobre-el-perdon" },
+  "biblia/salmo-35-significado": { pillar: "oraciones", slug: "oracion-de-proteccion" },
   "biblia/versiculos-biblicos-de-navidad": { pillar: "devocionales", slug: "plan-de-lectura-de-adviento" },
   "devocionales/plan-de-lectura-de-adviento": { pillar: "biblia", slug: "versiculos-biblicos-de-navidad" },
   "devocionales/plan-de-lectura-biblica-2027": { pillar: "biblia", slug: "como-leer-la-biblia-para-principiantes" },

@@ -19,9 +19,9 @@ function FooterLinkColumn({
 }) {
   return (
     <div className={cn("flex h-full min-w-[9.5rem] flex-col", className)}>
-      <h2 className="mb-4 min-h-[1.75rem] text-center font-display text-lg font-semibold leading-tight md:text-left">
+      <p className="mb-4 min-h-[1.75rem] text-center font-display text-lg font-semibold leading-tight md:text-left">
         {title}
-      </h2>
+      </p>
       <ul className="space-y-2.5 text-left text-sm text-button-text/70">{children}</ul>
     </div>
   );

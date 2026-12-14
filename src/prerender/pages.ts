@@ -184,7 +184,7 @@ export function prerenderBibleChapter(
     : "";
   const featuredHtml = quoted?.featured
     ? `<aside aria-labelledby="featured-verse-heading">
-<h2 id="featured-verse-heading">Versículo destacado</h2>
+<h2 id="featured-verse-heading">Versículo destacado de ${escapeHtml(label)}</h2>
 <blockquote><p>«${escapeHtml(quoted.text.replace(/\s+/g, " ").trim())}»</p>
 <footer><a href="#${verseAnchorId(quoted.verse)}">${escapeHtml(label)}:${quoted.verse}</a> (RV1909)</footer></blockquote>
 </aside>`
@@ -211,7 +211,7 @@ ${breadcrumbsHtml(crumbs)}
 ${summaryHtml}
 ${featuredHtml}
 <div class="scripture-text">
-<h2 class="sr-only">Texto bíblico (RV1909)</h2>
+<h2 class="sr-only">Texto de ${escapeHtml(label)} (Reina-Valera 1909)</h2>
 ${verses}
 </div>
 ${citingHtml}
@@ -225,7 +225,7 @@ ${chapterNav}
       description,
       path,
       ogType: "article",
-      imageTitle: `${book.name} — Reina-Valera 1909`,
+      imageTitle: `${label} — Reina-Valera 1909`,
       jsonLd: [
         bibleChapterJsonLd(book, chapter, {
           path,

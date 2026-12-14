@@ -24,7 +24,7 @@ const staticRoutes = [
   "/donar",
   "/acerca-de",
   "/equipo-editorial",
-  "/versiculo-del-dia",
+  "/versiculo-biblico-del-dia",
   "/versiculo-aleatorio",
   "/versiculos-biblicos",
 ];
@@ -90,7 +90,7 @@ const priority = (routePath) => {
       "/donar",
       "/acerca-de",
       "/equipo-editorial",
-      "/versiculo-del-dia",
+      "/versiculo-biblico-del-dia",
       "/versiculo-aleatorio",
       "/versiculos-biblicos",
       "/blog",
@@ -116,7 +116,7 @@ const lastmodForRoute = (routePath) => {
   if (routePath.startsWith("/biblia/")) return BIBLE_TEXT_LASTMOD;
   const pillar = routePath.slice(1);
   if (newestByPillar.has(pillar)) return newestByPillar.get(pillar);
-  if (["/versiculo-del-dia", "/versiculo-aleatorio"].includes(routePath)) return VERSE_TOOLS_LASTMOD;
+  if (["/versiculo-biblico-del-dia", "/versiculo-aleatorio"].includes(routePath)) return VERSE_TOOLS_LASTMOD;
   return STATIC_PAGES_LASTMOD;
 };
 

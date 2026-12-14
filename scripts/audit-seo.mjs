@@ -40,7 +40,7 @@ const staticExpect = [
   "/donar",
   "/acerca-de",
   "/equipo-editorial",
-  "/versiculo-del-dia",
+  "/versiculo-biblico-del-dia",
   "/versiculo-aleatorio",
   "/versiculos-biblicos",
 ];

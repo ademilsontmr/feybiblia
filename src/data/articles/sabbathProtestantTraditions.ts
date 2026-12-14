@@ -220,7 +220,7 @@ export const sabbathProtestantTraditionsArticle: ProtestantArticle = {
         "[La religión del corazón de moravos y pietistas](/protestantismo/iglesia-morava-unitas-fratrum): himnos dominicales que todavía valoran el descanso",
         "[Diferencias clave entre protestantes y católicos](/protestantismo/diferencias-entre-protestantes-y-catolicos): autoridad y calendarios de culto",
         "[Qué es el evangelio](/protestantismo/que-es-el-evangelio): el centro que ambos lados defienden",
-        "[Hábitos con el versículo del día](/versiculo-del-dia): la Escritura los siete días de la semana, sea cual sea el día de reunión de tu congregación",
+        "[Hábitos con el versículo del día](/versiculo-biblico-del-dia): la Escritura los siete días de la semana, sea cual sea el día de reunión de tu congregación",
       ],
     },
     {

@@ -27,7 +27,7 @@ const Index = () => {
         jsonLd={organizationJsonLd({
           title: HOME_TITLE,
           description: HOME_DESCRIPTION,
-          links: [...PILLARS.map((p) => p.path), "/versiculo-del-dia", "/versiculos-biblicos"],
+          links: [...PILLARS.map((p) => p.path), "/versiculo-biblico-del-dia", "/versiculos-biblicos"],
         })}
       />
       <div className="min-h-screen bg-background">

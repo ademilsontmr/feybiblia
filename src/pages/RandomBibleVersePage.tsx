@@ -18,6 +18,7 @@ import { RANDOM_VERSE_PAGE_FAQS } from "@/data/bibleVersePageFaqs";
 import { getStaticPageKeywords } from "@/lib/sitePageKeywords";
 import { getRandomVerse } from "@/data/scriptureVerses";
 import { Button } from "@/components/ui/button";
+import { ShareButtons } from "@/components/content/ShareButtons";
 import { ReadScriptureChapterLink } from "@/components/scripture/ReadScriptureChapterLink";
 import { parseScriptureReference } from "@/lib/bibleReferenceLink";
 import { SITE_ROUTES } from "@/lib/siteNav";
@@ -67,6 +68,14 @@ export default function RandomBibleVersePage() {
               <ReadScriptureChapterLink reference={verse.reference} variant="button" />
             </div>
           </blockquote>
+
+          <ShareButtons
+            path={PAGE.path}
+            text={`“${verse.text}” — ${verse.reference} (${verse.translation})`}
+            subject="Un versículo de la Biblia"
+            label="Compartir este versículo"
+            className="mt-4 justify-center"
+          />
 
           <Button type="button" onClick={pickNew} className="mt-8 rounded-full">
             <RefreshCw className="mr-2 h-4 w-4" />

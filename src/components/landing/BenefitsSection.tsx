@@ -30,7 +30,7 @@ const benefits = [
   },
   {
     icon: Sparkles,
-    title: "Vida cristiana",
+    title: "Fe para la vida diaria",
     description: "Matrimonio, crianza, trabajo y salud mental a la luz de la enseñanza bíblica.",
   },
 ];

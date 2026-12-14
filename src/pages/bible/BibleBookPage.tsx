@@ -4,6 +4,7 @@ import { PageSEO, breadcrumbJsonLd } from "@/components/seo/PageSEO";
 import { bibleBookJsonLd } from "@/lib/structuredData";
 import { BibleBreadcrumbs } from "@/components/bible/BibleBreadcrumbs";
 import { Button } from "@/components/ui/button";
+import { ShareButtons } from "@/components/content/ShareButtons";
 import { getBibleBook, testamentLabel } from "@/lib/bibleBooks";
 import { bibleBookPageKeywords } from "@/lib/sitePageKeywords";
 import { bibleBookPath, bibleChapterPath } from "@/lib/bibleReferenceLink";
@@ -66,6 +67,12 @@ export default function BibleBookPage() {
           <p className="mt-2 text-text-muted">
             {testament} · {countLabel} · Reina-Valera 1909
           </p>
+          <ShareButtons
+            path={bibleBookPath(book.slug)}
+            text={`${book.name} — Biblia Reina-Valera 1909`}
+            label={`Compartir el libro de ${book.name}`}
+            className="mt-3 justify-center"
+          />
         </header>
 
         {intro && (
@@ -149,7 +156,7 @@ export default function BibleBookPage() {
                     to={articlePath(a)}
                     className="block rounded-xl border border-border bg-surface/80 p-5 transition hover:border-primary/40"
                   >
-                    <h3 className="font-display text-lg font-semibold text-primary">{a.title}</h3>
+                    <p className="font-display text-lg font-semibold text-primary">{a.title}</p>
                     <p className="mt-2 text-sm leading-relaxed text-text-muted">{a.description}</p>
                   </Link>
                 </li>

@@ -65,6 +65,8 @@ export const BIBLE_VERSES_PSALM_LINKS: BibleVersesNavLink[] = [
   { label: "Salmo 91 — protección", to: linkTo("/biblia/salmo-91-significado") },
   { label: "Salmo 121 — viaje y socorro", to: linkTo("/biblia/salmo-121-significado") },
   { label: "Salmo 23 — guía de estudio", to: linkTo("/estudio-biblico/salmo-23-significado") },
+  { label: "Salmo 51 — arrepentimiento", to: linkTo("/biblia/salmo-51-significado") },
+  { label: "Salmo 35 — justicia y defensa", to: linkTo("/biblia/salmo-35-significado") },
   { label: "Juan 3:16 — de tal manera amó Dios", to: linkTo("/biblia/juan-3-16-significado") },
   { label: "Jeremías 29:11 — esperanza y futuro", to: linkTo("/biblia/jeremias-29-11-significado") },
   { label: "Isaías 41:10 — no temas", to: linkTo("/biblia/isaias-41-10-significado") },

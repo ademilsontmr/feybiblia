@@ -69,7 +69,7 @@ const samples = [
   articlePath(PROTESTANT_ARTICLES.find((a) => a.slug === "iglesia-adventista-del-septimo-dia")),
   articlePath(PROTESTANT_ARTICLES.find((a) => a.slug === "principales-denominaciones-protestantes")),
   ...PILLARS.map((p) => p.path),
-  "/versiculo-del-dia",
+  "/versiculo-biblico-del-dia",
   "/versiculo-aleatorio",
   "/versiculos-biblicos",
   "/",

@@ -116,6 +116,18 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "salmo-23-significado",
     "versiculos-biblicos-sobre-la-fortaleza",
   ],
+  "biblia/salmo-51-significado": [
+    "salmo-139-significado",
+    "isaias-53-significado",
+    "salmo-27-significado",
+    "romanos-8-28-significado",
+  ],
+  "biblia/salmo-35-significado": [
+    "salmo-91-significado",
+    "salmo-27-significado",
+    "salmo-121-significado",
+    "isaias-41-10-significado",
+  ],
   "biblia/versiculos-biblicos-de-navidad": [
     "juan-3-16-significado",
     "isaias-41-10-significado",
@@ -165,6 +177,7 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "sabiduria-biblica-para-las-relaciones",
   ],
   "biblia/juan-3-16-significado": [
+    "versiculos-biblicos-de-navidad",
     "versiculos-biblicos-sobre-el-amor",
     "juan-10-10-significado",
     "versiculos-biblicos-sobre-las-promesas-de-dios",
@@ -219,6 +232,7 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "padre-nuestro-significado",
   ],
   "devocionales/plan-de-lectura-biblica-en-un-ano": [
+    "plan-de-lectura-biblica-2027",
     "habito-de-versiculo-diario",
     "guia-del-versiculo-diario",
     "devocional-nuevo-testamento-90-dias",
@@ -244,6 +258,7 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "plan-de-lectura-biblica-en-un-ano",
   ],
   "devocionales/habito-de-versiculo-diario": [
+    "plan-de-lectura-biblica-2027",
     "guia-del-versiculo-diario",
     "versiculo-biblico-del-dia",
     "versiculo-aleatorio-vs-versiculo-diario",

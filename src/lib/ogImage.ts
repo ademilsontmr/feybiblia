@@ -16,16 +16,14 @@ function cleanPath(pathname: string): string {
 }
 
 /**
- * Site path of the generated card for a page. Chapters share their book's card
- * (/biblia/juan/3 → /og/biblia/juan.png); unknown or non-indexed pages use the default image.
+ * Site path of the generated card for a page: every indexable page has its own card
+ * (/biblia/juan/3 → /og/biblia/juan/3.jpg); non-indexed pages use the default PNG image.
  */
 export function ogImagePathFor(pathname: string): string {
   const p = cleanPath(pathname);
   if (NO_CARD.has(p)) return OG_DEFAULT_PATH;
-  if (p === "/") return "/og/inicio.png";
-  const chapter = p.match(/^\/biblia\/([a-z0-9-]+)\/\d+$/);
-  if (chapter) return `/og/biblia/${chapter[1]}.png`;
-  return `/og${p}.png`;
+  if (p === "/") return "/og/inicio.jpg";
+  return `/og${p}.jpg`;
 }
 
 /** File the generator writes for a route (relative to public/). */
@@ -49,5 +47,6 @@ export function ogImageFor(pathname: string, pageTitle: string): OgImage {
       : title.includes(SITE_NAME)
         ? title
         : `${title} — ${SITE_NAME}`;
-  return { url: absoluteUrl(path), alt, width: OG_WIDTH, height: OG_HEIGHT, type: "image/png" };
+  const type = path.endsWith(".png") ? "image/png" : "image/jpeg";
+  return { url: absoluteUrl(path), alt, width: OG_WIDTH, height: OG_HEIGHT, type };
 }

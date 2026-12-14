@@ -38,7 +38,7 @@ export const DEVOTIONALS_DEPTH: Record<string, ContentBlock[]> = {
     },
     {
       type: "p",
-      text: "Usa el [versículo del día](/versiculo-del-dia) como recordatorio y luego abre el capítulo completo en la [Santa Biblia](/biblia). Lee la [guía del versículo diario](/devocionales/guia-del-versiculo-diario) cuando enseñes a recién llegados, y pasa al [plan de lectura bíblica en un año](/devocionales/plan-de-lectura-biblica-en-un-ano) cuando los fragmentos ya no te basten.",
+      text: "Usa el [versículo del día](/versiculo-biblico-del-dia) como recordatorio y luego abre el capítulo completo en la [Santa Biblia](/biblia). Lee la [guía del versículo diario](/devocionales/guia-del-versiculo-diario) cuando enseñes a recién llegados, y pasa al [plan de lectura bíblica en un año](/devocionales/plan-de-lectura-biblica-en-un-ano) cuando los fragmentos ya no te basten.",
     },
   ],
   "devocional-nuevo-testamento-90-dias": [
@@ -73,7 +73,7 @@ export const DEVOTIONALS_DEPTH: Record<string, ContentBlock[]> = {
     },
     {
       type: "h2",
-      text: "Después del día noventa",
+      text: "El siguiente paso al terminar los noventa días",
     },
     {
       type: "p",
@@ -242,7 +242,7 @@ export const DEVOTIONALS_DEPTH: Record<string, ContentBlock[]> = {
     },
     {
       type: "p",
-      text: "Después de un mes con el [versículo del día](/versiculo-del-dia), elige un libro (Marcos, Filipenses, Salmos) y léelo en orden en la [Santa Biblia](/biblia). Usa los sábados las preguntas del [estudio bíblico capítulo por capítulo](/estudio-biblico/metodo-de-estudio-biblico-capitulo-por-capitulo).",
+      text: "Después de un mes con el [versículo del día](/versiculo-biblico-del-dia), elige un libro (Marcos, Filipenses, Salmos) y léelo en orden en la [Santa Biblia](/biblia). Usa los sábados las preguntas del [estudio bíblico capítulo por capítulo](/estudio-biblico/metodo-de-estudio-biblico-capitulo-por-capitulo).",
     },
   ],
   "versiculo-biblico-del-dia": [
@@ -266,7 +266,7 @@ export const DEVOTIONALS_DEPTH: Record<string, ContentBlock[]> = {
     },
     {
       type: "p",
-      text: "Abre un chat grupal cada mañana con el enlace al [versículo del día](/versiculo-del-dia); un miembro lo parafrasea, otro ora y un tercero nombra una aplicación. Dirige a los recién llegados a la sección de [versículos bíblicos](/versiculos-biblicos) cuando busquen pasajes sobre la esperanza o la ansiedad.",
+      text: "Abre un chat grupal cada mañana con el enlace al [versículo del día](/versiculo-biblico-del-dia); un miembro lo parafrasea, otro ora y un tercero nombra una aplicación. Dirige a los recién llegados a la sección de [versículos bíblicos](/versiculos-biblicos) cuando busquen pasajes sobre la esperanza o la ansiedad.",
     },
   ],
   "versiculo-aleatorio-vs-versiculo-diario": [
@@ -284,7 +284,7 @@ export const DEVOTIONALS_DEPTH: Record<string, ContentBlock[]> = {
     },
     {
       type: "p",
-      text: "Memoriza de lunes a viernes las líneas del [versículo del día](/versiculo-del-dia); repasa el sábado y recítalas en familia el domingo. Añade cada mes el [Salmo 91](/biblia/salmo-91-significado) o el [Salmo 121](/biblia/salmo-121-significado) para variar.",
+      text: "Memoriza de lunes a viernes las líneas del [versículo del día](/versiculo-biblico-del-dia); repasa el sábado y recítalas en familia el domingo. Añade cada mes el [Salmo 91](/biblia/salmo-91-significado) o el [Salmo 121](/biblia/salmo-121-significado) para variar.",
     },
   ],
 };

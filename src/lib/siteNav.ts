@@ -13,7 +13,7 @@ export const SITE_ROUTES = {
   about: linkTo("/acerca-de"),
   editorialTeam: linkTo("/equipo-editorial"),
   contact: linkTo("/contacto"),
-  dailyVerse: linkTo("/versiculo-del-dia"),
+  dailyVerse: linkTo("/versiculo-biblico-del-dia"),
   randomVerse: linkTo("/versiculo-aleatorio"),
   bibleVerses: linkTo("/versiculos-biblicos"),
   donate: linkTo("/donar"),

@@ -25,7 +25,7 @@ export const STATIC_PAGE_KEYWORDS: Record<string, string> = {
     "confirmación de pago Fe y Biblia, recibo de compra del test",
   "/resultados-del-test":
     "resultados del test de fe protestante, puntuación completa Fe y Biblia",
-  "/versiculo-del-dia":
+  "/versiculo-biblico-del-dia":
     "versículo del día, versículo bíblico de hoy, versículo diario Reina-Valera 1909, meditación en las Escrituras",
   "/versiculo-aleatorio":
     "versículo bíblico aleatorio, generador de versículos, Escritura sorpresa canon protestante",

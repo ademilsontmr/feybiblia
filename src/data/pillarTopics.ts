@@ -55,13 +55,15 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
     {
       id: "great-chapters",
       title: "Grandes capítulos de la Biblia",
-      description: "El capítulo del amor, la mujer de Proverbios 31, todo tiene su tiempo, el Salmo 139, el Salmo 27 e Isaías 53.",
+      description: "El capítulo del amor, la mujer de Proverbios 31, todo tiene su tiempo, los Salmos 139, 27, 51 y 35, e Isaías 53.",
       articleSlugs: [
         "1-corintios-13-significado",
         "la-mujer-de-proverbios-31",
         "eclesiastes-3-significado",
         "salmo-139-significado",
         "salmo-27-significado",
+        "salmo-51-significado",
+        "salmo-35-significado",
         "isaias-53-significado",
       ],
     },

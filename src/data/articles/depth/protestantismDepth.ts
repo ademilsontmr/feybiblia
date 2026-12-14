@@ -118,7 +118,7 @@ export const PROTESTANTISM_DEPTH: Record<string, ContentBlock[]> = {
     { type: "h2", text: "Puente hacia la Escritura diaria" },
     {
       type: "p",
-      text: "Los fundadores querían que el muchacho que ara conociera [Romanos](/biblia/romanos). Tu [versículo del día](/versiculo-del-dia) continúa esa causa. No separes la historia del hábito.",
+      text: "Los fundadores querían que el muchacho que ara conociera [Romanos](/biblia/romanos). Tu [versículo del día](/versiculo-biblico-del-dia) continúa esa causa. No separes la historia del hábito.",
     },
   ],
   "martin-lutero-cronologia-de-la-reforma": [
@@ -144,7 +144,7 @@ export const PROTESTANTISM_DEPTH: Record<string, ContentBlock[]> = {
     },
   ],
   "principales-denominaciones-protestantes": [
-    { type: "h2", text: "La mayoría está en el Sur Global" },
+    { type: "h2", text: "Por qué las categorías estadounidenses no son universales" },
     {
       type: "p",
       text: "Anglicanos africanos, presbiterianos coreanos y pentecostales brasileños definen hoy las estadísticas de los libros de texto: las categorías estadounidenses no son universales.",

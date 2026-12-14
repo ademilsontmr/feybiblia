@@ -1,6 +1,6 @@
 import type { ProtestantArticle } from "../articleTypes";
 
-/** SEO cluster around “daily bible verse” — links to /versiculo-del-dia, hub, and habits. */
+/** SEO cluster around “daily bible verse” — links to /versiculo-biblico-del-dia, hub, and habits. */
 export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
   {
     pillar: "devocionales",
@@ -69,7 +69,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Fe y Biblia tiene una página dedicada al [versículo del día](/versiculo-del-dia) que se renueva a la medianoche según tu calendario local: un pasaje protestante en español claro (Reina-Valera 1909), la fecha marcada en la página y un solo clic para abrir el capítulo completo. Guárdala en la pantalla de inicio de tu teléfono como lo harías con cualquier aplicación de versículo diario, sin pagos ni registros obligatorios.",
+        text: "Fe y Biblia tiene una página dedicada al [versículo del día](/versiculo-biblico-del-dia) que se renueva a la medianoche según tu calendario local: un pasaje protestante en español claro (Reina-Valera 1909), la fecha marcada en la página y un solo clic para abrir el capítulo completo. Guárdala en la pantalla de inicio de tu teléfono como lo harías con cualquier aplicación de versículo diario, sin pagos ni registros obligatorios.",
       },
       {
         type: "h2",
@@ -120,7 +120,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "Fija el [versículo diario de hoy](/versiculo-del-dia).",
+          "Fija el [versículo diario de hoy](/versiculo-biblico-del-dia).",
           "Lee [Versículo bíblico del día: guía de oración](/devocionales/versiculo-biblico-del-dia).",
           "Compara el [versículo aleatorio con el versículo diario](/devocionales/versiculo-aleatorio-vs-versiculo-diario) cuando te estanques.",
           "Explora el menú completo de [versículos de la Biblia](/versiculos-biblicos).",
@@ -157,7 +157,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "La moda del versículo bíblico del día llenó internet de tipografías hermosas y, a veces, de una espiritualidad vacía. Un fondo de pantalla con un versículo, sin oración, se convierte en decoración. La meditación protestante siempre ha estado llena de la Palabra: los puritanos hablaban de “meditar” en un texto hasta que se convirtiera en afecto y acción. Esta guía te muestra cómo tomar el [versículo del día](/versiculo-del-dia) de Fe y Biblia y convertirlo en una conversación repetible con Dios que puedes terminar antes de tu segundo café.",
+        text: "La moda del versículo bíblico del día llenó internet de tipografías hermosas y, a veces, de una espiritualidad vacía. Un fondo de pantalla con un versículo, sin oración, se convierte en decoración. La meditación protestante siempre ha estado llena de la Palabra: los puritanos hablaban de “meditar” en un texto hasta que se convirtiera en afecto y acción. Esta guía te muestra cómo tomar el [versículo del día](/versiculo-biblico-del-dia) de Fe y Biblia y convertirlo en una conversación repetible con Dios que puedes terminar antes de tu segundo café.",
       },
       {
         type: "h2",
@@ -177,7 +177,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       },
       {
         type: "p",
-        text: "Abre el [versículo de hoy](/versiculo-del-dia). Léelo una vez en silencio y otra en voz alta. Toca la referencia para leer todo el capítulo: nunca medites en una frase que no hayas conocido en su contexto.",
+        text: "Abre el [versículo de hoy](/versiculo-biblico-del-dia). Léelo una vez en silencio y otra en voz alta. Toca la referencia para leer todo el capítulo: nunca medites en una frase que no hayas conocido en su contexto.",
       },
       {
         type: "h3",
@@ -264,7 +264,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "[Versículo del día](/versiculo-del-dia): el texto de hoy.",
+          "[Versículo del día](/versiculo-biblico-del-dia): el texto de hoy.",
           "[Sección de versículos de la Biblia](/versiculos-biblicos): temas y salmos.",
           "[Hábito del versículo diario](/devocionales/habito-de-versiculo-diario): construye constancia.",
           "[Estudio del Salmo 23](/estudio-biblico/salmo-23-significado): cuando anhelas un salmo del pastor.",
@@ -301,7 +301,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
     blocks: [
       {
         type: "p",
-        text: "Las búsquedas en internet juntan “versículo bíblico aleatorio” y “versículo diario de la Biblia” porque ambos prometen encuentros rápidos con Dios. No son rivales; son teclas distintas del mismo piano. Fe y Biblia ofrece un [versículo del día](/versiculo-del-dia) de calendario y un [versículo bíblico aleatorio](/versiculo-aleatorio) protestante tomados de la misma selección de la sección de [versículos de la Biblia](/versiculos-biblicos). Elegir con sabiduría evita que tu corazón trate la Escritura como un horóscopo.",
+        text: "Las búsquedas en internet juntan “versículo bíblico aleatorio” y “versículo diario de la Biblia” porque ambos prometen encuentros rápidos con Dios. No son rivales; son teclas distintas del mismo piano. Fe y Biblia ofrece un [versículo del día](/versiculo-biblico-del-dia) de calendario y un [versículo bíblico aleatorio](/versiculo-aleatorio) protestante tomados de la misma selección de la sección de [versículos de la Biblia](/versiculos-biblicos). Elegir con sabiduría evita que tu corazón trate la Escritura como un horóscopo.",
       },
       {
         type: "h2",
@@ -348,7 +348,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       {
         type: "ul",
         items: [
-          "De lunes a viernes: el [versículo del día](/versiculo-del-dia) en el desayuno.",
+          "De lunes a viernes: el [versículo del día](/versiculo-biblico-del-dia) en el desayuno.",
           "Grupo pequeño del miércoles: un [versículo aleatorio](/versiculo-aleatorio) para conversar.",
           "Sábado: un artículo temático como [versículos bíblicos sobre la esperanza](/biblia/versiculos-biblicos-sobre-la-esperanza) o sobre el duelo.",
           "Domingo: escucha la Palabra predicada y anota una frase para llevarla al lunes.",
