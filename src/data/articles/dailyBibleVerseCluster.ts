@@ -321,7 +321,7 @@ export const dailyBibleVerseClusterArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Comparación lado a lado",
+        text: "Versículo aleatorio y versículo diario lado a lado",
       },
       {
         type: "ul",

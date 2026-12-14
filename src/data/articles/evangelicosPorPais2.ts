@@ -79,7 +79,7 @@ export const evangelicosPorPais2Articles: ProtestantArticle[] = [
         type: "p",
         text: "El terremoto que destruyó Managua en diciembre de 1972 marcó a las iglesias. El médico bautista Gustavo Parajón convocó a las denominaciones para formar CEPAD, un comité evangélico de ayuda y desarrollo que en cuatro días ya repartía auxilio y se convirtió en un modelo de cooperación entre iglesias. Durante la revolución sandinista y la guerra de los años ochenta, las iglesias evangélicas quedaron divididas entre quienes apoyaban al gobierno y quienes lo criticaban; CEPAD trabajó en desarrollo rural y en 1987 Parajón fue nombrado miembro de la comisión nacional de paz creada para poner fin al conflicto.",
       },
-      { type: "h2", text: "Lo que dicen las cifras" },
+      { type: "h2", text: "Los evangélicos en Nicaragua en cifras" },
       {
         type: "ul",
         items: [
@@ -349,7 +349,7 @@ export const evangelicosPorPais2Articles: ProtestantArticle[] = [
         type: "p",
         text: "Entre las organizaciones que representan a las iglesias destacan la Confraternidad Evangélica Dominicana y el Consejo Dominicano de Unidad Evangélica (CODUE), que en 2025 reeligió a su presidente en su XXXII asamblea ordinaria. Ambas se pronuncian con frecuencia sobre temas de familia, educación y ética pública, lo que les da visibilidad y también las expone a críticas.",
       },
-      { type: "h2", text: "Lo que dicen las cifras" },
+      { type: "h2", text: "Los evangélicos en República Dominicana en cifras" },
       {
         type: "ul",
         items: [
@@ -483,7 +483,7 @@ export const evangelicosPorPais2Articles: ProtestantArticle[] = [
         type: "p",
         text: "Las diferencias entre encuestas son grandes y dependen del método y de cómo se formula la pregunta, así que conviene no tomar ninguna cifra como definitiva. Todas, sin embargo, muestran un crecimiento evangélico sostenido desde los años ochenta, sobre todo en los barrios urbanos.",
       },
-      { type: "h2", text: "Libertad religiosa y vida pública" },
+      { type: "h2", text: "Libertad religiosa y vida pública en Panamá" },
       {
         type: "p",
         text: "La Constitución panameña garantiza la libertad de cultos y reconoce el catolicismo como religión de la mayoría, sin declararlo oficial. Las iglesias obtienen personería jurídica a través del Ministerio de Gobierno. Según el informe de 2023 del Departamento de Estado, algunos grupos no católicos consideran ambiguo que la enseñanza religiosa en las escuelas públicas sea católica, aunque los padres pueden eximir a sus hijos. La Alianza Evangélica de Panamá actúa como voz de muchas iglesias en temas de familia y ética pública, y su participación en debates nacionales ha crecido junto con el número de evangélicos.",

@@ -72,7 +72,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Frase por frase",
+        text: "2 Timoteo 1:7 frase por frase",
       },
       {
         type: "h3",
@@ -116,7 +116,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Malas interpretaciones comunes que debes evitar",
+        text: "Malas interpretaciones de 2 Timoteo 1:7 que debes evitar",
       },
       {
         type: "ul",
@@ -230,7 +230,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Frase por frase",
+        text: "Mateo 11:28–30 frase por frase",
       },
       {
         type: "h3",
@@ -282,7 +282,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Malas interpretaciones comunes que debes evitar",
+        text: "Malas interpretaciones de Mateo 11:28–30 que debes evitar",
       },
       {
         type: "ul",
@@ -392,7 +392,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Frase por frase",
+        text: "Hebreos 11:1 frase por frase",
       },
       {
         type: "h3",
@@ -440,7 +440,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Malas interpretaciones comunes que debes evitar",
+        text: "Malas interpretaciones de Hebreos 11:1 que debes evitar",
       },
       {
         type: "ul",
@@ -550,7 +550,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Frase por frase",
+        text: "Romanos 12:2 frase por frase",
       },
       {
         type: "h3",
@@ -590,7 +590,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Malas interpretaciones comunes que debes evitar",
+        text: "Malas interpretaciones de Romanos 12:2 que debes evitar",
       },
       {
         type: "ul",
@@ -700,7 +700,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Frase por frase",
+        text: "Filipenses 4:19 frase por frase",
       },
       {
         type: "h3",
@@ -748,7 +748,7 @@ export const famousVerseArticles3: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Malas interpretaciones comunes que debes evitar",
+        text: "Malas interpretaciones de Filipenses 4:19 que debes evitar",
       },
       {
         type: "ul",

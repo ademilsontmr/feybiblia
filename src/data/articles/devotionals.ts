@@ -98,7 +98,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Evita errores comunes",
+        text: "Errores comunes en las reflexiones diarias",
       },
       {
         type: "ul",
@@ -443,7 +443,7 @@ export const devotionalsArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Ritmo semanal",
+        text: "Ritmo semanal para leer la Biblia en un año",
       },
       {
         type: "ul",

@@ -58,7 +58,7 @@ export const protestantsAbroadArticles: ProtestantArticle[] = [
         type: "p",
         text: "Esa historia importa porque desmonta una idea común: que el evangélico hispano es una copia de la iglesia anglosajona. En realidad, muchas congregaciones latinas nacieron de la iniciativa de laicos, mujeres de oración y obreros que leían la Biblia en casa. La [Reforma protestante](/protestantismo/historia-de-la-reforma-protestante) puso la Escritura en manos del pueblo; los hispanos en EE. UU. tomaron esa herencia y la hicieron propia.",
       },
-      { type: "h2", text: "Lo que dicen las cifras" },
+      { type: "h2", text: "Los protestantes hispanos de Estados Unidos en cifras" },
       {
         type: "p",
         text: "Según la encuesta de Pew Research publicada en 2023 con datos de 2022, el 43 % de los latinos adultos se identificaba como católico, frente al 67 % de 2010. Alrededor del 15 % se declaraba protestante evangélico, una proporción bastante estable en la última década, y cerca del 30 % decía no tener afiliación religiosa. El Estudio del Panorama Religioso de Pew de 2023-2024 confirma la tendencia: el porcentaje de hispanos católicos bajó a un 42 %.",

@@ -241,7 +241,7 @@ export const evangelicosPorPaisArticles: ProtestantArticle[] = [
         type: "p",
         text: "Guatemala fue el primer país latinoamericano gobernado por presidentes evangélicos. El general Efraín Ríos Montt, miembro de una iglesia neopentecostal, encabezó el gobierno militar de 1982-1983, en la etapa más violenta del conflicto; la Alianza Evangélica tomó distancia de él, y años después fue juzgado por genocidio en un proceso cuya sentencia de 2013 fue anulada. Jorge Serrano Elías, también evangélico, ganó las elecciones de 1990-1991 y dejó el cargo en 1993, tras intentar disolver el Congreso. Estas experiencias dejaron una lección que muchos pastores guatemaltecos repiten: la fe de un gobernante no garantiza un buen gobierno, y la iglesia pierde voz profética cuando se identifica con un partido.",
       },
-      { type: "h2", text: "El panorama actual" },
+      { type: "h2", text: "El panorama evangélico actual en Guatemala" },
       {
         type: "p",
         text: "El mundo evangélico guatemalteco es muy diverso. Conviven iglesias históricas (presbiterianas, metodistas primitivas, nazarenas, cuáqueras, bautistas), grandes denominaciones pentecostales (Asambleas de Dios, Iglesia de Dios, Príncipe de Paz, fundada en 1956 por José María Muñoz), megaiglesias neopentecostales en la capital y miles de congregaciones independientes. Una parte importante de las iglesias rurales predica en idiomas mayas, gracias a décadas de traducción bíblica.",
@@ -510,7 +510,7 @@ export const evangelicosPorPaisArticles: ProtestantArticle[] = [
         type: "p",
         text: "El mundo evangélico argentino se organiza en varias federaciones. La Alianza Cristiana de Iglesias Evangélicas de la República Argentina (ACIERA) nació en 1982 y reúne a iglesias conservadoras y pentecostales; según la propia ACIERA, citada por La Nación en 2024, hay más de 25.000 iglesias evangélicas en el país. La Federación Argentina de Iglesias Evangélicas (FAIE) agrupa a iglesias históricas, y la FECEP reúne a congregaciones pentecostales. En 2024 la Ley 27.741 estableció el 31 de octubre como Día de las Iglesias Evangélicas y Protestantes (ver [Día de la Reforma](/protestantismo/dia-de-la-reforma-31-de-octubre)).",
       },
-      { type: "h2", text: "Lo que dicen las cifras" },
+      { type: "h2", text: "Los evangélicos en Argentina en cifras" },
       {
         type: "ul",
         items: [
@@ -631,7 +631,7 @@ export const evangelicosPorPaisArticles: ProtestantArticle[] = [
         type: "p",
         text: "Durante casi todo el siglo XX, las iglesias evangélicas solo podían organizarse como corporaciones de derecho privado, mientras la Iglesia católica conservaba un estatuto de derecho público. La Ley 19.638, publicada el 14 de octubre de 1999 y conocida como ley de culto, estableció normas sobre la constitución jurídica de iglesias y organizaciones religiosas y les permitió inscribirse con personalidad jurídica de derecho público. En 2008, la Ley 20.299 declaró feriado el 31 de octubre, Día Nacional de las Iglesias Evangélicas y Protestantes (ver [Día de la Reforma](/protestantismo/dia-de-la-reforma-31-de-octubre)).",
       },
-      { type: "h2", text: "Lo que dicen las cifras" },
+      { type: "h2", text: "Los evangélicos en Chile en cifras" },
       {
         type: "ul",
         items: [
@@ -760,7 +760,7 @@ export const evangelicosPorPaisArticles: ProtestantArticle[] = [
         type: "p",
         text: "La gran migración puertorriqueña del siglo XX llevó estas iglesias a Nueva York, Chicago, Filadelfia y Florida. Muchas de las primeras congregaciones pentecostales hispanas de la costa este de Estados Unidos fueron fundadas por boricuas, y todavía hoy pastores puertorriqueños lideran redes de iglesias en el continente. Esa historia se cuenta en [protestantes hispanos en EE. UU.](/protestantismo/protestantes-hispanos-en-estados-unidos).",
       },
-      { type: "h2", text: "El panorama actual" },
+      { type: "h2", text: "El panorama evangélico actual en Puerto Rico" },
       {
         type: "ul",
         items: [
@@ -895,7 +895,7 @@ export const evangelicosPorPaisArticles: ProtestantArticle[] = [
         type: "p",
         text: "La Ley 29635 de Libertad Religiosa, publicada el 21 de diciembre de 2010, reconoce la libertad de religión y establece un registro de entidades religiosas. Las iglesias evangélicas valoraron el avance, aunque han pedido igualdad plena de trato con la Iglesia católica, que mantiene un acuerdo con el Estado desde 1980.",
       },
-      { type: "h2", text: "Lo que dicen las cifras" },
+      { type: "h2", text: "Los evangélicos en Perú en cifras" },
       {
         type: "ul",
         items: [
@@ -1009,7 +1009,7 @@ export const evangelicosPorPaisArticles: ProtestantArticle[] = [
         type: "p",
         text: "En las últimas décadas, la violencia de las pandillas marcó la vida de muchas comunidades. Investigadores como el sociólogo Robert Brenneman han documentado que la conversión y el compromiso con una iglesia evangélica fueron, para algunos jóvenes, una de las pocas salidas aceptadas por las propias pandillas. Muchas congregaciones sostienen ministerios en cárceles y barrios difíciles. En la vida pública hay evangélicos con posiciones políticas muy distintas; la tarea de la iglesia es acompañar a las víctimas, decir la verdad y orar por las autoridades, sin convertirse en vocera de ningún gobierno ni de su oposición.",
       },
-      { type: "h2", text: "Lo que dicen las cifras" },
+      { type: "h2", text: "Los evangélicos en El Salvador en cifras" },
       {
         type: "ul",
         items: [
@@ -1130,7 +1130,7 @@ export const evangelicosPorPaisArticles: ProtestantArticle[] = [
         type: "p",
         text: "La Confraternidad Evangélica de Honduras, fundada en 1987 según la prensa hondureña, agrupa a buena parte de las iglesias y representa a sus miembros ante las autoridades. Con el crecimiento, las iglesias evangélicas ganaron voz pública: participan en debates sobre la familia, la educación y la seguridad, y han sido convocadas en momentos de crisis política. Esa visibilidad es una oportunidad y un riesgo. El profeta Miqueas recuerda lo que Dios pide: «solamente hacer juicio, y amar misericordia, y humillarte para andar con tu Dios» (Miqueas 6:8, RV1909). La credibilidad de la iglesia depende más de esa justicia y humildad que de su cercanía al poder de turno.",
       },
-      { type: "h2", text: "Lo que dicen las cifras" },
+      { type: "h2", text: "Los evangélicos en Honduras en cifras" },
       {
         type: "ul",
         items: [

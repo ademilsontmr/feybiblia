@@ -211,7 +211,7 @@ export const sabbathProtestantTraditionsArticle: ProtestantArticle = {
     },
     {
       type: "h2",
-      text: "Más lecturas en Fe y Biblia",
+      text: "Más lecturas sobre el día de reposo",
     },
     {
       type: "ul",

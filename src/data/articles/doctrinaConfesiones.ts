@@ -200,7 +200,7 @@ export const doctrinaConfesionesArticles: ProtestantArticle[] = [
         type: "p",
         text: "Una advertencia útil para el lector moderno: la Confesión no pretende decirlo todo ni sustituir la predicación. Sus autores querían ofrecer una norma pública para la enseñanza de los pastores y un punto de referencia común para las congregaciones. Por eso su lenguaje es sobrio y técnico. Detrás de esa sobriedad hay, sin embargo, una profunda devoción: muchos capítulos terminan llevando al lector a la adoración, la humildad o el consuelo, y no a la mera discusión.",
       },
-      { type: "h2", text: "Enseñanzas principales" },
+      { type: "h2", text: "Enseñanzas principales de la Confesión de Westminster" },
       { type: "h3", text: "La Escritura como regla suprema" },
       {
         type: "p",
@@ -316,7 +316,7 @@ export const doctrinaConfesionesArticles: ProtestantArticle[] = [
         type: "p",
         text: "Un detalle revela su intención: los autores añadieron un capítulo propio sobre el evangelio y su alcance, y omitieron los capítulos de Westminster sobre los concilios eclesiásticos y la disciplina como competencia de cuerpos superiores, porque cada congregación se gobierna a sí misma bajo Cristo.",
       },
-      { type: "h2", text: "Enseñanzas principales" },
+      { type: "h2", text: "Enseñanzas principales de la Confesión Bautista de 1689" },
       { type: "h3", text: "Lo que comparte con la tradición reformada" },
       {
         type: "p",
@@ -436,7 +436,7 @@ export const doctrinaConfesionesArticles: ProtestantArticle[] = [
           "Artículos 36–37: el gobierno civil y el juicio final.",
         ],
       },
-      { type: "h2", text: "Enseñanzas principales" },
+      { type: "h2", text: "Enseñanzas principales de la Confesión Belga" },
       { type: "h3", text: "Dios se da a conocer por dos medios" },
       {
         type: "p",

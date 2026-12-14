@@ -76,7 +76,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Frase por frase",
+        text: "Proverbios 3:5–6 frase por frase",
       },
       {
         type: "h3",
@@ -112,7 +112,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Malas interpretaciones comunes que debes evitar",
+        text: "Malas interpretaciones de Proverbios 3:5–6 que debes evitar",
       },
       {
         type: "ul",
@@ -133,7 +133,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Versículos relacionados",
+        text: "Versículos relacionados con Proverbios 3:5–6",
       },
       {
         type: "ul",
@@ -247,7 +247,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Frase por frase",
+        text: "Josué 1:9 frase por frase",
       },
       {
         type: "h3",
@@ -283,7 +283,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Malas interpretaciones comunes que debes evitar",
+        text: "Malas interpretaciones de Josué 1:9 que debes evitar",
       },
       {
         type: "ul",
@@ -394,7 +394,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Frase por frase",
+        text: "Romanos 8:28 frase por frase",
       },
       {
         type: "h3",
@@ -430,7 +430,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Malas interpretaciones comunes que debes evitar",
+        text: "Malas interpretaciones de Romanos 8:28 que debes evitar",
       },
       {
         type: "ul",
@@ -451,7 +451,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Versículos relacionados",
+        text: "Versículos relacionados con Romanos 8:28",
       },
       {
         type: "ul",
@@ -557,7 +557,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Frase por frase",
+        text: "Isaías 40:31 frase por frase",
       },
       {
         type: "h3",
@@ -593,7 +593,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Malas interpretaciones comunes que debes evitar",
+        text: "Malas interpretaciones de Isaías 40:31 que debes evitar",
       },
       {
         type: "ul",
@@ -606,7 +606,7 @@ export const famousVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Versículos relacionados",
+        text: "Versículos relacionados con Isaías 40:31",
       },
       {
         type: "ul",

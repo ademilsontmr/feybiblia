@@ -76,7 +76,7 @@ export const famousVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Frase por frase",
+        text: "Juan 3:16 frase por frase",
       },
       {
         type: "h3",
@@ -128,7 +128,7 @@ export const famousVerseArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Malas interpretaciones comunes que debes evitar",
+        text: "Malas interpretaciones de Juan 3:16 que debes evitar",
       },
       {
         type: "ul",

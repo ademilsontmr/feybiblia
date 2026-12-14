@@ -789,7 +789,7 @@ export const topicalVerseArticles4: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Cómo usar estos versículos esta semana",
+        text: "Cómo usar los versículos para mujeres esta semana",
       },
       {
         type: "ul",

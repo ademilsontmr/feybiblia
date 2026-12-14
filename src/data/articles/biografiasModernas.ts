@@ -137,7 +137,7 @@ export const biografiasModernasArticles: ProtestantArticle[] = [
         type: "p",
         text: "También se ha señalado que su método de campaña, con el llamado a una decisión inmediata, podía favorecer conversiones superficiales si no había seguimiento en una iglesia local. Algunos teólogos reformados de su época le reprocharon un mensaje demasiado simple. Sus defensores responden que Moody insistía en las salas de consulta y en el discipulado, y que sus escuelas nacieron precisamente para dar profundidad a los convertidos.",
       },
-      { type: "h2", text: "Su legado en el mundo hispano" },
+      { type: "h2", text: "El legado de D. L. Moody en el mundo hispano" },
       {
         type: "p",
         text: "La huella de Moody en América Latina es indirecta, pero real. Los himnos que popularizó con Sankey, de estrofa breve y coro repetido, se tradujeron al español y marcaron el estilo de los himnarios evangélicos del siglo XX (ver [himnos protestantes clásicos en español](/protestantismo/himnos-protestantes-clasicos-en-espanol)). El Movimiento de Estudiantes Voluntarios nacido en Northfield envió misioneros a México, Centroamérica y Sudamérica. Y el modelo de instituto bíblico para laicos, que Moody impulsó en Chicago, se multiplicó en toda la región: muchos pastores latinoamericanos se formaron en institutos bíblicos de denominaciones y misiones de fe que copiaron ese formato práctico.",
@@ -146,7 +146,7 @@ export const biografiasModernasArticles: ProtestantArticle[] = [
         type: "p",
         text: "También el «libro sin palabras», el pequeño libro de colores para explicar el evangelio a los niños, lleva su sello: Moody le añadió la página dorada en 1875, y hoy se sigue usando en escuelas dominicales y clubes bíblicos de habla hispana.",
       },
-      { type: "h2", text: "Qué podemos aprender hoy" },
+      { type: "h2", text: "Qué podemos aprender hoy de D. L. Moody" },
       {
         type: "ul",
         items: [
@@ -293,7 +293,7 @@ export const biografiasModernasArticles: ProtestantArticle[] = [
         type: "p",
         text: "La propia sociedad de Carey, hoy BMS World Mission, envió en 1953 a sus primeros misioneros a Brasil, donde trabajaron con las convenciones bautistas brasileñas hasta que la obra pasó por completo a la iglesia nacional. Y la gran novedad de las últimas décadas habría alegrado a Carey: América Latina ya no es solo campo misionero, sino fuerza misionera que envía obreros a otros continentes.",
       },
-      { type: "h2", text: "Qué podemos aprender hoy" },
+      { type: "h2", text: "Qué podemos aprender hoy de William Carey" },
       {
         type: "ul",
         items: [
@@ -450,7 +450,7 @@ export const biografiasModernasArticles: ProtestantArticle[] = [
         type: "p",
         text: "Su modelo de misión de fe inspiró a muchas agencias interdenominacionales que trabajaron en América Latina en el siglo XX, y sus biografías, como la que escribieron su hijo Howard y su nuera Geraldine (publicada en español como El secreto espiritual de Hudson Taylor), circulan desde hace décadas en iglesias de habla hispana. Hoy, cuando América Latina envía misioneros a Asia y al mundo musulmán, la vida de Taylor es lectura obligada en muchos centros de formación misionera latinoamericanos. Para el panorama bíblico de esa tarea, lee [la Gran Comisión](/estudio-biblico/la-gran-comision).",
       },
-      { type: "h2", text: "Qué podemos aprender hoy" },
+      { type: "h2", text: "Qué podemos aprender hoy de Hudson Taylor" },
       {
         type: "ul",
         items: [
@@ -575,7 +575,7 @@ export const biografiasModernasArticles: ProtestantArticle[] = [
           "Frases falsas: circulan citas que no están en sus escritos, como la del silencio ante el mal. Antes de citarlo, verifica la fuente.",
         ],
       },
-      { type: "h2", text: "Su legado en el mundo hispano" },
+      { type: "h2", text: "El legado de Dietrich Bonhoeffer en el mundo hispano" },
       {
         type: "p",
         text: "Sus obras principales están traducidas al español desde hace décadas y se leen en seminarios evangélicos y católicos de España y América Latina. En una región marcada en el siglo XX por dictaduras, desapariciones y violencia, su ejemplo planteó a muchas iglesias latinoamericanas la pregunta de cuándo la obediencia a Cristo exige decir no al poder. Su insistencia en el discipulado costoso resuena también frente a la [teología de la prosperidad](/vida-cristiana/teologia-de-la-prosperidad-que-dice-la-biblia), que promete bendiciones sin cruz. Varias iglesias, entre ellas la anglicana y la luterana, lo recuerdan el 9 de abril.",
@@ -584,7 +584,7 @@ export const biografiasModernasArticles: ProtestantArticle[] = [
         type: "p",
         text: "Para entender su tradición, lee [la Iglesia luterana explicada](/protestantismo/iglesia-luterana-explicada) y la [cronología de Martín Lutero y la Reforma](/protestantismo/martin-lutero-cronologia-de-la-reforma). Bonhoeffer se veía a sí mismo como heredero de Lutero, aunque criticó con dureza a una iglesia luterana que había convertido la gracia en excusa.",
       },
-      { type: "h2", text: "Qué podemos aprender hoy" },
+      { type: "h2", text: "Qué podemos aprender hoy de Dietrich Bonhoeffer" },
       {
         type: "ul",
         items: [
@@ -718,12 +718,12 @@ export const biografiasModernasArticles: ProtestantArticle[] = [
         type: "p",
         text: "Para entender su iglesia, lee [la Iglesia anglicana y episcopal](/protestantismo/iglesia-anglicana-episcopal). Lewis compartía con los evangélicos lo esencial: la Trinidad, la encarnación, la resurrección corporal de Cristo, la necesidad de la conversión y una vida de santidad.",
       },
-      { type: "h2", text: "Su legado en el mundo hispano" },
+      { type: "h2", text: "El legado de C. S. Lewis en el mundo hispano" },
       {
         type: "p",
         text: "Prácticamente toda la obra cristiana de Lewis está traducida al español, y sus títulos se venden tanto en librerías evangélicas como católicas y seculares de España y América Latina. Las películas de Narnia estrenadas desde 2005 multiplicaron sus lectores jóvenes. En la apologética evangélica latinoamericana, sus argumentos aparecen en sermones, grupos universitarios y cursos de formación, y Mero cristianismo es, para muchos, el primer libro que leyeron después de la Biblia al acercarse a la fe.",
       },
-      { type: "h2", text: "Qué podemos aprender hoy" },
+      { type: "h2", text: "Qué podemos aprender hoy de C. S. Lewis" },
       {
         type: "ul",
         items: [
@@ -869,7 +869,7 @@ export const biografiasModernasArticles: ProtestantArticle[] = [
         type: "p",
         text: "Su legado en América Latina es múltiple: dio visibilidad a iglesias evangélicas que eran minoría, formó y apoyó a evangelistas latinos, y a través de Lausana abrió espacio a teólogos de la región. Su libro Paz con Dios se ha leído en español durante décadas. Y su estilo de campaña unida de iglesias, heredero de [D. L. Moody](/protestantismo/dwight-l-moody-biografia), fue imitado por evangelistas de todo el continente (ver [evangélicos en México](/protestantismo/evangelicos-en-mexico-historia) y [evangélicos en Argentina](/protestantismo/evangelicos-en-argentina-historia)).",
       },
-      { type: "h2", text: "Qué podemos aprender hoy" },
+      { type: "h2", text: "Qué podemos aprender hoy de Billy Graham" },
       {
         type: "ul",
         items: [

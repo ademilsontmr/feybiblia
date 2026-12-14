@@ -60,7 +60,7 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "La pregunta planteada con claridad",
+        text: "La pregunta sobre el sufrimiento, planteada con claridad",
       },
       {
         type: "p",
@@ -88,7 +88,7 @@ export const apologeticsQuestionArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Lo que la Biblia no dice",
+        text: "Lo que la Biblia no dice sobre el sufrimiento",
       },
       {
         type: "ul",

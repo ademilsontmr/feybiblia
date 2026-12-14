@@ -257,7 +257,7 @@ export const calvinismVsArminianismArticle: ProtestantArticle = {
     },
     {
       type: "h2",
-      text: "Más lecturas en Fe y Biblia",
+      text: "Más lecturas sobre calvinismo y arminianismo",
     },
     {
       type: "ul",

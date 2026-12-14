@@ -93,7 +93,7 @@ export const evangelicosPorPais3Articles: ProtestantArticle[] = [
         type: "p",
         text: "En abril de 2019 se promulgó la Ley 1161 de Libertad Religiosa, Organizaciones Religiosas y de Creencias Espirituales. Según Christianity Today, ANDEB la celebró porque facilitaba el reconocimiento legal de las iglesias evangélicas y ponía a todas las confesiones en pie de igualdad, aunque otras asociaciones criticaron que no distinguiera bien entre iglesias y organizaciones no gubernamentales. El registro depende del Ministerio de Relaciones Exteriores.",
       },
-      { type: "h2", text: "Lo que dicen las cifras" },
+      { type: "h2", text: "Los evangélicos en Bolivia en cifras" },
       {
         type: "ul",
         items: [
@@ -221,7 +221,7 @@ export const evangelicosPorPais3Articles: ProtestantArticle[] = [
         type: "p",
         text: "En 1959 se fundaron el Consejo Evangélico de Venezuela (CEV), el Consejo Luterano y la Convención Nacional Bautista. En 1964 el Estado firmó un convenio con la Santa Sede que regula su relación con la Iglesia católica. En un clima político muy polarizado, el CEV declaró en 2018 que no participa en actividades partidistas y que ninguna persona ni partido representa electoralmente a los evangélicos, una postura que busca proteger la unidad de congregaciones donde conviven creyentes de opiniones muy distintas.",
       },
-      { type: "h2", text: "Lo que dicen las cifras" },
+      { type: "h2", text: "Los evangélicos en Venezuela en cifras" },
       {
         type: "ul",
         items: [
@@ -349,7 +349,7 @@ export const evangelicosPorPais3Articles: ProtestantArticle[] = [
         type: "p",
         text: "Al mismo tiempo crecieron las iglesias pentecostales: la [Iglesia Cuadrangular](/protestantismo/iglesia-cuadrangular-explicada) llegó en 1956, las [Asambleas de Dios](/protestantismo/asambleas-de-dios-explicadas) en 1962, y desde los años sesenta y setenta surgieron numerosas denominaciones pentecostales nacionales en Guayaquil, Quito y la costa.",
       },
-      { type: "h2", text: "Lo que dicen las cifras" },
+      { type: "h2", text: "Los evangélicos en Ecuador en cifras" },
       {
         type: "ul",
         items: [
@@ -467,7 +467,7 @@ export const evangelicosPorPais3Articles: ProtestantArticle[] = [
         type: "p",
         text: "El pentecostalismo llegó con inmigrantes europeos. En 1938 creyentes noruegos y suecos establecieron misiones vinculadas a la Iglesia Filadelfia de Noruega y a la Misión Libre Sueca. En 1945 las [Asambleas de Dios](/protestantismo/asambleas-de-dios-explicadas) de Estados Unidos empezaron a sostener a la familia Stawinski, de origen polaco y ruso, que trabajaba entre inmigrantes eslavos. Ese mismo año comenzó la misión de los bautistas del sur de Estados Unidos; hoy la principal denominación de esa familia es la Convención Evangélica Bautista del Paraguay. Sobre esa familia de iglesias puedes leer [la Iglesia bautista explicada](/protestantismo/iglesia-bautista-explicada). En las últimas décadas se han multiplicado las congregaciones pentecostales y neopentecostales, sobre todo en las zonas urbanas.",
       },
-      { type: "h2", text: "Libertad religiosa y vida pública" },
+      { type: "h2", text: "Libertad religiosa y vida pública en Paraguay" },
       {
         type: "p",
         text: "PROLADES fecha en 1967 la consagración constitucional de la libertad religiosa. La Constitución de 1992, aprobada tras el fin de la dictadura de Alfredo Stroessner, reconoce en su artículo 24 la libertad religiosa, de culto e ideológica, y establece que ninguna confesión tendrá carácter oficial, aunque su artículo 82 reconoce el papel de la Iglesia católica en la formación histórica y cultural de la nación. En 1988 se formó una asociación de pastores, y hoy la Asociación de Pastores Evangélicos del Paraguay (APEP) y la Asociación de Iglesias Evangélicas del Paraguay (ASIEP) son interlocutores habituales del Estado.",
@@ -476,7 +476,7 @@ export const evangelicosPorPais3Articles: ProtestantArticle[] = [
         type: "p",
         text: "La Ley 7726/2026, promulgada el 26 de octubre de 2026, declara el último domingo de octubre como Día Nacional de la Iglesia Evangélica, con el fin de dar a conocer sus aportes históricos, culturales, sociales, educativos, humanitarios y espirituales. La fecha coincide con la cercanía del [Día de la Reforma, el 31 de octubre](/protestantismo/dia-de-la-reforma-31-de-octubre).",
       },
-      { type: "h2", text: "Lo que dicen las cifras" },
+      { type: "h2", text: "Los evangélicos en Paraguay en cifras" },
       {
         type: "ul",
         items: [
@@ -598,7 +598,7 @@ export const evangelicosPorPais3Articles: ProtestantArticle[] = [
         type: "p",
         text: "En 1956 se fundó la Federación de Iglesias Evangélicas del Uruguay (FIEU), y en 1988 la Alianza de Iglesias Cristianas Evangélicas de la República del Uruguay (ACIERU), que agrupa a numerosas congregaciones evangélicas.",
       },
-      { type: "h2", text: "Lo que dicen las cifras" },
+      { type: "h2", text: "Los evangélicos en Uruguay en cifras" },
       {
         type: "ul",
         items: [

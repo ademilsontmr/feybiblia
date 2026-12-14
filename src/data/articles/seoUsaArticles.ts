@@ -845,7 +845,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Anclas en la Escritura",
+        text: "Anclas en la Escritura para orar por las finanzas",
       },
       {
         type: "ul",
@@ -1760,7 +1760,7 @@ export const seoUsaArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Comparación lado a lado",
+        text: "Bautistas, metodistas y luteranos lado a lado",
       },
       {
         type: "ul",

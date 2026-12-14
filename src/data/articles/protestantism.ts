@@ -351,7 +351,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Los medios de gracia",
+        text: "Los medios de gracia en la doctrina protestante",
       },
       {
         type: "p",
@@ -394,7 +394,7 @@ export const protestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Autoridad: la Escritura y las confesiones",
+        text: "Autoridad: la Escritura y las confesiones protestantes",
       },
       {
         type: "p",

@@ -90,7 +90,7 @@ export const DENOMINATION_FAMILY_DEPTH: Record<string, ContentBlock[]> = {
       type: "p",
       text: "La Escritura es la norma de la ética metodista, pero la tradición, la razón y la experiencia la interpretan pastoralmente. El Libro de Disciplina de la Iglesia Metodista Unida se rige por los votos de las conferencias; los metodistas globales se organizaron cuando las disputas sobre sexualidad rompieron el conexionalismo histórico. En pocas décadas, los miembros bajo obispos africanos podrían superar a los estadounidenses.",
     },
-    { type: "h2", text: "Los medios de gracia" },
+    { type: "h2", text: "Los medios de gracia en la tradición wesleyana" },
     {
       type: "ul",
       items: [

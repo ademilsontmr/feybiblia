@@ -56,7 +56,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "La pregunta en palabras sencillas",
+        text: "La pregunta sobre los tatuajes en palabras sencillas",
       },
       {
         type: "p",
@@ -100,7 +100,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Lo que la Biblia no dice",
+        text: "Lo que la Biblia no dice sobre los tatuajes",
       },
       {
         type: "ul",
@@ -204,7 +204,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "La pregunta planteada con claridad",
+        text: "La pregunta sobre el divorcio, planteada con claridad",
       },
       {
         type: "p",
@@ -272,7 +272,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Lo que la Biblia no dice",
+        text: "Lo que la Biblia no dice sobre el divorcio",
       },
       {
         type: "ul",
@@ -358,7 +358,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "La pregunta planteada con claridad",
+        text: "La pregunta sobre el alcohol, planteada con claridad",
       },
       {
         type: "p",
@@ -414,7 +414,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Lo que la Biblia no dice",
+        text: "Lo que la Biblia no dice sobre el alcohol",
       },
       {
         type: "ul",
@@ -497,7 +497,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "La pregunta en palabras sencillas",
+        text: "La pregunta sobre el diezmo en palabras sencillas",
       },
       {
         type: "p",
@@ -565,7 +565,7 @@ export const whatTheBibleSaysArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Lo que la Biblia no dice",
+        text: "Lo que la Biblia no dice sobre el diezmo",
       },
       {
         type: "ul",

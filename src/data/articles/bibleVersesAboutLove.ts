@@ -206,7 +206,7 @@ export const bibleVersesAboutLoveArticle: ProtestantArticle = {
     },
     {
       type: "h2",
-      text: "Cómo usar estos versículos esta semana",
+      text: "Cómo usar los versículos sobre el amor esta semana",
     },
     {
       type: "ul",

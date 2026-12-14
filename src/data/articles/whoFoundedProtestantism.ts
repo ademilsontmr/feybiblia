@@ -239,7 +239,7 @@ export const whoFoundedProtestantismArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Más lecturas en Fe y Biblia",
+        text: "Más lecturas sobre los orígenes del protestantismo",
       },
       {
         type: "ul",

@@ -93,7 +93,7 @@ export const denominacionesCalendarioArticles: ProtestantArticle[] = [
         type: "p",
         text: "El culto suele ser participativo: alabanza congregacional prolongada, oración en voz alta, lectura bíblica, predicación expositiva o temática, llamado al altar y oración por los enfermos. En muchas iglesias hay momentos de manifestación de [los dones del Espíritu](/estudio-biblico/dones-del-espiritu-santo), como lenguas con interpretación o profecía, que la denominación pide ejercer con orden, siguiendo 1 Corintios 14. Las reuniones de oración, los cultos de jóvenes y las escuelas dominicales forman parte central de la vida semanal. Si nunca has asistido a uno, la guía [¿qué pasa en un culto evangélico?](/vida-cristiana/que-pasa-en-un-culto-evangelico) te servirá de orientación.",
       },
-      { type: "h2", text: "Presencia en el mundo hispano" },
+      { type: "h2", text: "Las Asambleas de Dios en el mundo hispano" },
       {
         type: "p",
         text: "La obra hispana empezó muy pronto. En la frontera entre Texas y México, misioneros como Henry C. Ball y predicadores mexicanos y mexicoamericanos abrieron congregaciones en español en la década de 1910, y en 1918 se organizó la primera convención de iglesias hispanas de las Asambleas de Dios en Estados Unidos. Hoy la denominación cuenta con más de una docena de distritos hispanos en ese país, y según sus propios datos alrededor del 23 % de sus adherentes estadounidenses son hispanos. Para el contexto más amplio de esa comunidad, ve [protestantes hispanos en EE. UU.](/protestantismo/protestantes-hispanos-en-estados-unidos).",
@@ -177,7 +177,7 @@ export const denominacionesCalendarioArticles: ProtestantArticle[] = [
         type: "p",
         text: "El liderazgo de Tomlinson concentró mucha autoridad. En 1923, tras conflictos sobre finanzas y gobierno, fue apartado del cargo. Él y quienes lo siguieron continuaron por separado; de ese grupo procede la actual Iglesia de Dios de la Profecía. Por eso hoy existen en Cleveland dos sedes de denominaciones con la misma raíz. Conviene recordarlo cuando se busca información, porque los nombres se confunden con facilidad.",
       },
-      { type: "h2", text: "Qué cree: la Declaración de Fe" },
+      { type: "h2", text: "Qué cree la Iglesia de Dios: su Declaración de Fe" },
       {
         type: "p",
         text: "La Iglesia de Dios resume su doctrina en una Declaración de Fe breve. Comparte con todo el protestantismo evangélico la inspiración de la Escritura, la Trinidad, la deidad de Cristo y la justificación por la fe. Lo característico es su herencia de santidad, que la distingue de otras iglesias pentecostales.",
@@ -298,7 +298,7 @@ export const denominacionesCalendarioArticles: ProtestantArticle[] = [
         type: "p",
         text: "Curiosamente, una fórmula muy parecida, con Cristo como Salvador, Santificador, Sanador y Rey que viene, la había usado antes A. B. Simpson, fundador de la [Alianza Cristiana y Misionera](/protestantismo/alianza-cristiana-y-misionera-explicada). La diferencia es reveladora: donde Simpson hablaba de santificación, McPherson habló de bautismo en el Espíritu, en línea con el pentecostalismo.",
       },
-      { type: "h2", text: "Qué cree: la Declaración de Fe" },
+      { type: "h2", text: "Qué cree la Iglesia Cuadrangular: su Declaración de Fe" },
       {
         type: "p",
         text: "McPherson redactó una Declaración de Fe que la iglesia mantiene como base doctrinal. Afirma la inspiración de la Escritura, la Trinidad, la deidad y la obra expiatoria de Cristo, la salvación por gracia mediante la fe, el bautismo de creyentes en agua, la Santa Cena, el bautismo en el Espíritu Santo como experiencia posterior a la conversión, la sanidad divina y la segunda venida de Cristo. La iglesia la presenta hoy en veintidós artículos.",
@@ -435,7 +435,7 @@ export const denominacionesCalendarioArticles: ProtestantArticle[] = [
         type: "p",
         text: "El culto de una iglesia de la Alianza suele ser evangélico y sobrio a la vez: alabanza congregacional, oración, lectura bíblica y una predicación central, a menudo expositiva. Practica el bautismo de creyentes, en general por inmersión, y la Santa Cena. Los cultos de oración por sanidad, las conferencias misioneras anuales y la ofrenda para misiones son marcas de identidad. Si quieres conocer el desarrollo general de un culto, ve [¿qué pasa en un culto evangélico?](/vida-cristiana/que-pasa-en-un-culto-evangelico).",
       },
-      { type: "h2", text: "Presencia en el mundo hispano" },
+      { type: "h2", text: "La Alianza Cristiana y Misionera en el mundo hispano" },
       {
         type: "p",
         text: "América Latina forma parte de la historia de la Alianza casi desde el principio. En 1897 llegaron los primeros obreros aliancistas a Ecuador, donde la obra pasó a manos de líderes ecuatorianos en la década de 1940. En Chile la iglesia celebró su primera conferencia anual en 1901, y el propio Simpson visitó el país en 1910. En Perú, la primera congregación se fundó en 1925 en la región central, y con el tiempo la Alianza creció con fuerza en Lima, donde se encuentran algunas de las congregaciones aliancistas más grandes del mundo. También hay iglesias nacionales en Argentina, Colombia y otros países, además de congregaciones hispanas en Estados Unidos.",
@@ -645,7 +645,7 @@ export const denominacionesCalendarioArticles: ProtestantArticle[] = [
         type: "p",
         text: "En Argentina, la Ley 27.741, sancionada en abril de 2024, instituyó el 31 de octubre como Día de las Iglesias Evangélicas y Protestantes, y ese año se celebró por primera vez. En otros países hispanohablantes no hay una fecha oficial, pero muchas iglesias organizan cultos especiales, ferias del libro cristiano o eventos unidos entre denominaciones.",
       },
-      { type: "h2", text: "Ideas para iglesias" },
+      { type: "h2", text: "Ideas para celebrar el Día de la Reforma en la iglesia" },
       {
         type: "ul",
         items: [
@@ -657,7 +657,7 @@ export const denominacionesCalendarioArticles: ProtestantArticle[] = [
           "Regalar Biblias o porciones bíblicas a vecinos y visitantes.",
         ],
       },
-      { type: "h2", text: "Ideas para familias" },
+      { type: "h2", text: "Ideas para celebrar el Día de la Reforma en familia" },
       {
         type: "p",
         text: "Con niños, lo mejor es contar una historia, no dar una clase. Puedes leer con ellos Efesios 2:8-9 y preguntarles qué significa que la salvación sea un regalo. Una actividad sencilla es escribir en hojas de papel «tesis» familiares, verdades bíblicas que quieren recordar, y pegarlas en la puerta de la casa. Los adolescentes pueden investigar a un reformador y presentarlo en la cena. Otras ideas para la formación en casa están en [enseñar la Biblia a los niños en casa](/vida-cristiana/ensenar-la-biblia-a-los-ninos-en-casa).",
@@ -741,7 +741,7 @@ export const denominacionesCalendarioArticles: ProtestantArticle[] = [
           "Domingo de Resurrección: 28 de marzo.",
         ],
       },
-      { type: "h2", text: "Cómo usar este plan" },
+      { type: "h2", text: "Cómo usar el plan de Semana Santa" },
       {
         type: "p",
         text: "Dedica entre quince y treinta minutos cada día. Lee el pasaje con calma, si puedes en voz alta. Luego lee la meditación, quédate en silencio un momento y termina con la oración, adaptándola a tus palabras. Puedes hacerlo solo, en pareja o con toda la familia; con niños, basta leer una parte del pasaje y hacer una sola pregunta. Si eres nuevo en la lectura bíblica, te ayudará [cómo leer la Biblia para principiantes](/biblia/como-leer-la-biblia-para-principiantes).",
@@ -1018,7 +1018,7 @@ export const denominacionesCalendarioArticles: ProtestantArticle[] = [
         type: "p",
         text: "También es una buena ocasión para preguntarse con honestidad cómo está nuestra relación con la Escritura. Muchas familias evangélicas tienen varias Biblias en casa, pero pocas veces las abren fuera del culto del domingo. El Mes de la Biblia puede servir para cambiar eso con pasos pequeños y constantes: diez minutos de lectura diaria, una pregunta para conversar en la cena, un cuaderno donde anotar lo que Dios enseña. Celebrar la Biblia sin leerla sería como celebrar una carta de amor sin abrir el sobre.",
       },
-      { type: "h2", text: "Ideas para iglesias" },
+      { type: "h2", text: "Ideas para el Día de la Biblia en la iglesia" },
       {
         type: "ul",
         items: [
@@ -1030,7 +1030,7 @@ export const denominacionesCalendarioArticles: ProtestantArticle[] = [
           "Reconocimiento a los hermanos mayores que han leído la Biblia completa muchas veces, para animar a los jóvenes.",
         ],
       },
-      { type: "h2", text: "Ideas para familias" },
+      { type: "h2", text: "Ideas para el Día de la Biblia en familia" },
       {
         type: "p",
         text: "En casa no hacen falta grandes eventos. Elige un libro breve, como Marcos, Rut o Filipenses, y léelo con tu familia durante septiembre. Memoriza con ellos un versículo por semana y escríbelo en la nevera. Cuenta a los niños la historia del oso y la miel, y pregúntales por qué la Palabra de Dios es «dulce» (Salmo 119:103). Regala una Biblia a un vecino o a un compañero de trabajo con una nota personal. Encontrarás más ideas en [enseñar la Biblia a los niños en casa](/vida-cristiana/ensenar-la-biblia-a-los-ninos-en-casa) y textos sencillos en [versículos bíblicos para niños](/biblia/versiculos-biblicos-para-ninos).",

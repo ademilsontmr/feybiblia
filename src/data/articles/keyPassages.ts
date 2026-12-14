@@ -77,7 +77,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Frase por frase",
+        text: "Mateo 6:33 frase por frase",
       },
       {
         type: "h3",
@@ -113,7 +113,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Malas interpretaciones comunes que debes evitar",
+        text: "Malas interpretaciones de Mateo 6:33 que debes evitar",
       },
       {
         type: "ul",
@@ -246,7 +246,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Malas interpretaciones comunes que debes evitar",
+        text: "Malas interpretaciones de Salmo 46:10 que debes evitar",
       },
       {
         type: "ul",
@@ -395,7 +395,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Malas interpretaciones comunes que debes evitar",
+        text: "Malas interpretaciones de Juan 14:6 que debes evitar",
       },
       {
         type: "ul",
@@ -583,7 +583,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Malas interpretaciones comunes que debes evitar",
+        text: "Malas interpretaciones de los Diez Mandamientos que debes evitar",
       },
       {
         type: "ul",
@@ -770,7 +770,7 @@ export const keyPassageArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Malas interpretaciones comunes que debes evitar",
+        text: "Malas interpretaciones de las Bienaventuranzas que debes evitar",
       },
       {
         type: "ul",

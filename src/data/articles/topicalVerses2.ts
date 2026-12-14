@@ -157,7 +157,7 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Cómo usar estos versículos esta semana",
+        text: "Cómo usar los versículos de ánimo esta semana",
       },
       {
         type: "ul",
@@ -347,7 +347,7 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Cómo usar estos versículos esta semana",
+        text: "Cómo usar los versículos sobre la paz esta semana",
       },
       {
         type: "ul",
@@ -534,7 +534,7 @@ export const topicalVerseArticles2: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Cómo usar estos versículos esta semana",
+        text: "Cómo usar los versículos sobre la fe esta semana",
       },
       {
         type: "ul",

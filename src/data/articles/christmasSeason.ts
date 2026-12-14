@@ -274,7 +274,7 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Cómo usar este plan",
+        text: "Cómo usar el plan de lectura de Adviento",
       },
       {
         type: "p",

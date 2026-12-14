@@ -106,7 +106,7 @@ export const BIBLE_STUDY_DEPTH: Record<string, ContentBlock[]> = {
     },
     {
       type: "h2",
-      text: "Evita errores comunes",
+      text: "Errores comunes al estudiar la Biblia por temas",
     },
     {
       type: "p",

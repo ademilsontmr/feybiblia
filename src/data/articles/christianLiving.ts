@@ -909,7 +909,7 @@ export const christianLivingArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Ritmo semanal",
+        text: "Ritmo semanal para enseñar la Biblia en casa",
       },
       {
         type: "p",

@@ -16,7 +16,7 @@ export const DENOM_BATCH_1: FamilySpec[] = [
     blocks: [
       { type: "h2", text: "Orígenes en Wittenberg" },
       { type: "p", text: "El luteranismo nace de la recuperación que hizo Martín Lutero de la doctrina de la justificación y de la Escritura en la lengua del pueblo. La Confesión de Augsburgo de 1530 presentó la doctrina evangélica al emperador Carlos V; los príncipes que la firmaron se convirtieron en territorios luteranos. Escandinavia y Alemania siguen siendo su corazón histórico, y hoy millones adoran en iglesias luteranas de África y América." },
-      { type: "h2", text: "Autoridad: la Escritura y las confesiones" },
+      { type: "h2", text: "Autoridad luterana: la Escritura y el Libro de Concordia" },
       { type: "p", text: "Las iglesias luteranas son iglesias confesionales: el Libro de Concordia (1580) fija la doctrina en las iglesias que suscriben sus fórmulas. Los pastores prometen que la Escritura es la norma de la fe; las confesiones interpretan la Biblia, no la reemplazan. Consulta [Sola Scriptura](/estudio-biblico/que-es-sola-scriptura) y [las Cinco Solas](/protestantismo/las-cinco-solas)." },
       { type: "h2", text: "Justificación y sacramentos" },
       { type: "p", text: "Los luteranos enseñan la justificación forense: Dios declara justos a los pecadores por causa de Cristo, mediante la fe. El bautismo y la Santa Cena son medios de gracia en los que Dios nos da a Cristo; los luteranos usan el lenguaje de la presencia real («en, con y bajo» el pan y el vino), distinto del memorialismo de Zuinglio." },

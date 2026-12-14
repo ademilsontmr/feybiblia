@@ -120,7 +120,7 @@ export const biografiasReformaArticles: ProtestantArticle[] = [
           "La predicación de la Palabra es más importante que las peregrinaciones, las indulgencias y el culto a las reliquias.",
         ],
       },
-      { type: "h2", text: "Controversias y límites" },
+      { type: "h2", text: "Controversias y límites de Juan Wycliffe" },
       {
         type: "p",
         text: "Wycliffe no fue un protestante antes de tiempo. Nunca enseñó con claridad la justificación solo por la fe tal como la entendería Lutero; su teología seguía siendo medieval en muchos puntos. Su idea del dominio por la gracia, llevada al extremo, podía justificar que cualquiera desobedeciera a una autoridad que juzgara pecadora, y por eso sus enemigos lo acusaron de alentar la rebelión. También fue un polemista áspero, con un lenguaje duro contra los frailes que hoy no imitaríamos.",
@@ -138,7 +138,7 @@ export const biografiasReformaArticles: ProtestantArticle[] = [
         type: "p",
         text: "En el mundo de habla hispana su nombre es conocido sobre todo por la organización Wycliffe Bible Translators. Su fundador, William Cameron Townsend, llegó a Guatemala en 1917 para vender Biblias en castellano y descubrió que muchos indígenas cakchiqueles no hablaban español. Dedicó más de una década a traducir el Nuevo Testamento a su lengua, y de esa experiencia nacieron en 1942 Wycliffe y el Instituto Lingüístico de Verano, que trabajaron en México, Perú y muchos otros países. Es la misma pasión que movió a los traductores españoles del siglo XVI, como [Francisco de Enzinas](/protestantismo/francisco-de-enzinas-nuevo-testamento) y [Casiodoro de Reina](/protestantismo/casiodoro-de-reina-biografia), cuya historia cuenta la [Biblia Reina-Valera](/biblia/historia-de-la-biblia-reina-valera).",
       },
-      { type: "h2", text: "Qué podemos aprender hoy" },
+      { type: "h2", text: "Qué podemos aprender hoy de Juan Wycliffe" },
       {
         type: "p",
         text: "Wycliffe te recuerda que la Biblia en tu idioma no es un detalle menor: es un regalo que costó persecución, exilio y hogueras. También muestra que la reforma de la Iglesia empieza por volver a la Escritura con humildad, aunque eso incomode a los poderosos. Como escribió Pablo, «toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia» (2 Timoteo 3:16, RV1909).",
@@ -267,7 +267,7 @@ export const biografiasReformaArticles: ProtestantArticle[] = [
         type: "p",
         text: "Hus no rechazó la misa ni los siete sacramentos, y siguió creyendo en la transubstanciación, a diferencia de Wycliffe. Tampoco formuló la justificación por la fe sola como lo haría Lutero. Era un reformador moral y eclesial dentro de la Iglesia medieval, no el fundador de una nueva denominación.",
       },
-      { type: "h2", text: "Controversias y límites" },
+      { type: "h2", text: "Controversias y límites de Jan Hus" },
       {
         type: "p",
         text: "Su muerte desató en Bohemia una reacción que acabó en guerra. Entre 1419 y 1434 los husitas derrotaron varias cruzadas enviadas contra ellos, pero también cometieron violencias y se dividieron entre moderados y radicales taboritas. Sería injusto cargar a Hus con lo que otros hicieron en su nombre, pero conviene recordar que la defensa de la verdad nunca justifica la espada. Por otra parte, el trato que recibió en Constanza, con un salvoconducto incumplido, sigue siendo una herida. En 1999 Juan Pablo II expresó su profundo pesar por la cruel muerte de Hus, un gesto que muchos protestantes valoraron.",
@@ -281,7 +281,7 @@ export const biografiasReformaArticles: ProtestantArticle[] = [
         type: "p",
         text: "Los herederos de Hus fundaron en 1457 la Unidad de los Hermanos, perseguida durante siglos y renovada en el siglo XVIII en Herrnhut como [Iglesia Morava](/protestantismo/iglesia-morava-unitas-fratrum). Aquellos moravos fueron pioneros de las misiones protestantes y en 1849 llegaron a la costa caribe de Nicaragua, donde hoy su iglesia es parte de la identidad de los pueblos miskitos y creoles; lo cuenta la historia de los [evangélicos en Nicaragua](/protestantismo/evangelicos-en-nicaragua-historia). En la República Checa, el 6 de julio es fiesta nacional y una gran estatua de Hus preside la plaza de la Ciudad Vieja de Praga.",
       },
-      { type: "h2", text: "Qué podemos aprender hoy" },
+      { type: "h2", text: "Qué podemos aprender hoy de Jan Hus" },
       {
         type: "p",
         text: "Hus te enseña que la fidelidad a la verdad puede costar caro y que vale la pena. No era un héroe sin miedo: en sus cartas se nota la angustia, pero también la confianza en Cristo. Su vida invita a examinar tu propia fe a la luz de la Escritura, a predicar el evangelio con claridad y a no confundir la lealtad a una institución con la lealtad a Jesús. «Y conoceréis la verdad, y la verdad os libertará» (Juan 8:32, RV1909).",
@@ -391,7 +391,7 @@ export const biografiasReformaArticles: ProtestantArticle[] = [
         type: "p",
         text: "Poco después la situación cambió. En 1535 ya había aparecido la Biblia de Coverdale, muy dependiente de Tyndale, y en 1537 la Biblia de Mateo, que recogía su trabajo, se vendió con licencia real. En 1539 la Gran Biblia se colocó por orden real en las parroquias inglesas.",
       },
-      { type: "h2", text: "Su teología en palabras sencillas" },
+      { type: "h2", text: "La teología de William Tyndale en palabras sencillas" },
       {
         type: "ul",
         items: [
@@ -402,7 +402,7 @@ export const biografiasReformaArticles: ProtestantArticle[] = [
           "La traducción debe ser clara, breve y cercana al habla popular, sin dejar de ser fiel al original.",
         ],
       },
-      { type: "h2", text: "Controversias y límites" },
+      { type: "h2", text: "Controversias y límites de William Tyndale" },
       {
         type: "p",
         text: "Tyndale no fue perfecto. Sus notas y prólogos atacaban con dureza al papado y a los obispos, con un tono que hoy resultaría ofensivo. Además, en La obediencia del cristiano exaltó tanto la autoridad del rey que Enrique VIII llegó a usar ese libro a su favor, aunque luego Tyndale se opuso abiertamente a su divorcio, lo que lo dejó sin protección. Sus ideas sobre la Santa Cena se acercaban a las de [Ulrico Zwinglio](/protestantismo/ulrico-zwinglio-biografia), lo que le valió críticas también desde el lado luterano. Fue, en suma, un hombre de convicciones fuertes en una época sin tolerancia.",
@@ -416,7 +416,7 @@ export const biografiasReformaArticles: ProtestantArticle[] = [
         type: "p",
         text: "Si lees la Biblia en castellano, tienes tu propio Tyndale. Pocos años después, el burgalés [Francisco de Enzinas](/protestantismo/francisco-de-enzinas-nuevo-testamento) publicó en Amberes, en 1543, su Nuevo Testamento traducido del griego y acabó en la cárcel de Bruselas, a pocos kilómetros de donde había muerto Tyndale. [Casiodoro de Reina](/protestantismo/casiodoro-de-reina-biografia) huyó de Sevilla y publicó en 1569 la primera Biblia completa en castellano, revisada luego por [Cipriano de Valera](/protestantismo/cipriano-de-valera-biografia). Toda esa historia se cuenta en la [historia de la Biblia Reina-Valera](/biblia/historia-de-la-biblia-reina-valera). Como Tyndale, ellos tradujeron en el exilio, perseguidos, para que el pueblo pudiera leer.",
       },
-      { type: "h2", text: "Qué podemos aprender hoy" },
+      { type: "h2", text: "Qué podemos aprender hoy de William Tyndale" },
       {
         type: "p",
         text: "Tyndale te desafía a valorar la Biblia que tienes en la mesa. Él dio la vida para que gente común pudiera leerla; tú puedes abrirla cada día sin miedo. También muestra que la traducción bíblica es una forma de amor al prójimo: poner la Palabra en palabras que entiendan los demás. Si quieres empezar, la guía [cómo leer la Biblia para principiantes](/biblia/como-leer-la-biblia-para-principiantes) es un buen primer paso, y [¿Es confiable la Biblia?](/biblia/es-confiable-la-biblia) explica cómo llegaron hasta nosotros los textos griegos y hebreos que él tradujo.",
@@ -514,7 +514,7 @@ export const biografiasReformaArticles: ProtestantArticle[] = [
         type: "p",
         text: "En 1541 Ginebra le pidió que volviera. Redactó las Ordenanzas eclesiásticas, que establecían cuatro ministerios: pastores, doctores o maestros, ancianos y diáconos. Creó el Consistorio, un tribunal de pastores y ancianos que vigilaba la disciplina moral de la ciudad. Predicaba varias veces por semana, libro por libro, y escribió comentarios a casi toda la Biblia. En 1559 fundó la Academia de Ginebra, de la que salieron pastores para Francia, Escocia, los Países Bajos y Hungría.",
       },
-      { type: "h2", text: "Su teología en palabras sencillas" },
+      { type: "h2", text: "La teología de Juan Calvino en palabras sencillas" },
       {
         type: "ul",
         items: [
@@ -544,7 +544,7 @@ export const biografiasReformaArticles: ProtestantArticle[] = [
         type: "p",
         text: "El mundo hispano también tiene su capítulo. En Ginebra hubo una congregación de refugiados españoles y allí Juan Pérez de Pineda imprimió su Nuevo Testamento en 1556. [Cipriano de Valera](/protestantismo/cipriano-de-valera-biografia) tradujo la Institución al castellano y la publicó en Londres en 1597; en 1952 se publicó en Buenos Aires un facsímil de esa edición. Siglos después, las misiones presbiterianas y reformadas fundaron iglesias en México, Guatemala, Colombia, Brasil y otros países, y hoy en América Latina crecen redes de iglesias reformadas, también entre bautistas que se identifican con la teología de la gracia. Puedes conocer esta familia en [la Iglesia presbiteriana explicada](/protestantismo/iglesia-presbiteriana-explicada).",
       },
-      { type: "h2", text: "Qué podemos aprender hoy" },
+      { type: "h2", text: "Qué podemos aprender hoy de Juan Calvino" },
       {
         type: "p",
         text: "Calvino te invita a tomar en serio la grandeza de Dios y a leer la Biblia de forma ordenada, completa y paciente. Su vida muestra que la buena teología se hace en el púlpito y al lado de los enfermos, no solo en el escritorio: soportó enfermedades crónicas, la muerte de su esposa y de su hijo y la oposición constante. Pero el caso Servet también te advierte que tener razón en doctrina no autoriza a imponerla por la fuerza. Ama la verdad, defiéndela con la Escritura y deja la conciencia ajena en manos de Dios.",
@@ -656,7 +656,7 @@ export const biografiasReformaArticles: ProtestantArticle[] = [
         type: "p",
         text: "El desacuerdo llegó con la Cena. Lutero insistía en el sentido literal de «esto es mi cuerpo» y se cuenta que escribió esas palabras con tiza sobre la mesa. Zwinglio respondía que «es» significa «representa», como cuando Jesús dice «yo soy la puerta», y apoyaba su lectura en Juan 6:63, donde la carne «nada aprovecha». Para él, la Cena es un memorial y una confesión pública de la fe: «Porque todas las veces que comiereis este pan, y bebiereis esta copa, la muerte del Señor anunciáis hasta que venga» (1 Corintios 11:26, RV1909). Se separaron sin unidad de comunión, aunque prometieron tratarse con caridad. Las posturas luterana, reformada y memorial se comparan en [¿Qué es la Santa Cena?](/protestantismo/que-es-la-santa-cena).",
       },
-      { type: "h2", text: "Su teología en palabras sencillas" },
+      { type: "h2", text: "La teología de Ulrico Zwinglio en palabras sencillas" },
       {
         type: "ul",
         items: [
@@ -671,7 +671,7 @@ export const biografiasReformaArticles: ProtestantArticle[] = [
         type: "p",
         text: "Uno de sus versículos favoritos era la invitación de Jesús: «Venid a mí todos los que estáis trabajados y cargados, que yo os haré descansar» (Mateo 11:28, RV1909). En latín apareció en las portadas de sus obras.",
       },
-      { type: "h2", text: "Controversias y límites" },
+      { type: "h2", text: "Controversias y límites de Ulrico Zwinglio" },
       {
         type: "p",
         text: "La sombra más oscura de Zwinglio es la persecución de los anabaptistas. Algunos de sus discípulos, como Conrado Grebel y Félix Manz, querían una iglesia de creyentes bautizados por confesión de fe y separada del poder civil. En enero de 1525 comenzaron a bautizar adultos. Zúrich respondió con multas, cárceles y, finalmente, con la pena de muerte: el 5 de enero de 1527 Félix Manz fue ahogado en el río Limmat con la aprobación de Zwinglio. Los bautistas y menonitas de hoy recuerdan esa historia, que se explica en [la tradición anabaptista y menonita](/protestantismo/tradicion-anabaptista-menonita).",
@@ -689,7 +689,7 @@ export const biografiasReformaArticles: ProtestantArticle[] = [
         type: "p",
         text: "Quizá su influencia más visible en las iglesias de habla hispana es práctica: la predicación expositiva libro por libro, el culto sencillo sin imágenes y la comprensión de la Cena como memorial que comparten muchas congregaciones bautistas, pentecostales e independientes. Si te interesa ver cómo se diferencian estas familias, lee [las principales denominaciones protestantes](/protestantismo/principales-denominaciones-protestantes) y la guía sobre [líderes de la Reforma además de Lutero](/protestantismo/lideres-de-la-reforma-ademas-de-lutero).",
       },
-      { type: "h2", text: "Qué podemos aprender hoy" },
+      { type: "h2", text: "Qué podemos aprender hoy de Ulrico Zwinglio" },
       {
         type: "p",
         text: "Zwinglio te enseña el valor de predicar y leer la Biblia de forma continua, capítulo tras capítulo, dejando que el texto marque la agenda. Su debate con Lutero muestra que creyentes sinceros pueden coincidir en lo esencial y discrepar en temas importantes, y que conviene hacerlo con honestidad y caridad. Y su trato a los anabaptistas te recuerda que nunca debemos usar el poder para callar la conciencia de otros. Empieza por un libro, como el Evangelio de Mateo, y léelo entero: así comenzó la Reforma en Zúrich.",

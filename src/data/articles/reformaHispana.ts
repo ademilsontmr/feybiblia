@@ -379,7 +379,7 @@ export const reformaHispanaArticles: ProtestantArticle[] = [
         type: "p",
         text: "Su trabajo también enseña algo sobre la traducción bíblica en general. Ninguna versión es perfecta ni definitiva; las lenguas cambian y los estudios del texto avanzan. Revisar una traducción no es traicionarla, sino cuidarla para que siga hablando con claridad a nuevas generaciones. Esa es la lógica que han seguido todas las revisiones de la familia Reina-Valera desde 1602 hasta hoy.",
       },
-      { type: "h2", text: "Su teología" },
+      { type: "h2", text: "La teología de Cipriano de Valera" },
       {
         type: "p",
         text: "Si Reina tenía un temperamento conciliador entre luteranos y reformados, Valera era un reformado convencido, discípulo de Calvino. Defendía la autoridad suprema de la Escritura, la justificación solo por la fe, la soberanía de la gracia y una Iglesia gobernada por la Palabra. Sus traducciones de Calvino ponían en manos españolas la exposición más sistemática de la fe reformada. Para profundizar, puedes leer sobre la [tradición reformada o calvinista](/protestantismo/tradicion-reformada-calvinista).",
@@ -512,7 +512,7 @@ export const reformaHispanaArticles: ProtestantArticle[] = [
         type: "p",
         text: "También era un humanista: amaba a los clásicos y quería que sus compatriotas tuvieran acceso a la mejor literatura en su idioma. En él se unían la erudición del Renacimiento y la fe de la Reforma.",
       },
-      { type: "h2", text: "Por qué importa hoy" },
+      { type: "h2", text: "Por qué el Nuevo Testamento de Enzinas importa hoy" },
       {
         type: "p",
         text: "El Nuevo Testamento de Enzinas fue un eslabón decisivo en la cadena que llevó a la Biblia Reina-Valera. Reina reconoció haber usado su traducción, y algunas de sus soluciones pasaron a las ediciones que hoy leemos. Para la historia completa, consulta [la historia de la Biblia Reina-Valera](/biblia/historia-de-la-biblia-reina-valera) y la biografía de [Casiodoro de Reina](/protestantismo/casiodoro-de-reina-biografia).",
@@ -650,7 +650,7 @@ export const reformaHispanaArticles: ProtestantArticle[] = [
         type: "p",
         text: "El criterio protestante para leerlo es el mismo que para cualquier autor: todo se examina a la luz de la Escritura, como explica [qué es Sola Scriptura](/estudio-biblico/que-es-sola-scriptura). Lo que coincide con la Palabra se recibe con gratitud; lo que no, se deja a un lado con caridad.",
       },
-      { type: "h2", text: "Su legado para los evangélicos hispanos" },
+      { type: "h2", text: "El legado de Juan de Valdés para los evangélicos hispanos" },
       {
         type: "p",
         text: "Valdés es una figura puente. Muestra que la recuperación del evangelio de la gracia tuvo voces españolas desde muy temprano, incluso antes de que existieran iglesias protestantes en España. En el siglo XIX, el erudito Luis de Usoz y Río y el cuáquero inglés Benjamin Wiffen reeditaron sus obras junto con las de otros reformistas españoles, y así llegaron a nuevas generaciones de lectores.",
@@ -748,7 +748,7 @@ export const reformaHispanaArticles: ProtestantArticle[] = [
         type: "p",
         text: "Sus libros tuvieron un éxito notable. En 1548 obtuvo licencia para imprimir sus obras durante diez años, y algunas se reeditaron fuera de Sevilla, incluida una edición de su Doctrina cristiana impresa en Amberes en 1554. Muchos lectores católicos piadosos los usaron sin sospechar nada. Solo cuando la Inquisición examinó con lupa sus escritos, después de su arresto, aparecieron en ellos los acentos que hoy reconocemos como evangélicos.",
       },
-      { type: "h2", text: "Su teología" },
+      { type: "h2", text: "La teología de Constantino Ponce de la Fuente" },
       {
         type: "p",
         text: "En sus libros publicados, Constantino fue prudente: escribía bajo vigilancia y evitaba ataques abiertos a la doctrina oficial. Pero el acento era inconfundible. Hablaba de la fe como confianza en Cristo, de la gracia como regalo inmerecido y de la Escritura como alimento del creyente. Tras su arresto, los inquisidores encontraron en casa de Isabel Martínez de Alvo, una de sus amigas, escritos suyos escondidos en los que defendía con claridad la justificación por la fe y criticaba el purgatorio y otras doctrinas.",
@@ -775,7 +775,7 @@ export const reformaHispanaArticles: ProtestantArticle[] = [
         type: "p",
         text: "Murió en la cárcel a finales de 1559 o comienzos de 1560, sin haber sido sentenciado. El 22 de diciembre de 1560, en un auto de fe en Sevilla, su efigie fue quemada junto con sus restos exhumados y los de su amigo Juan Gil. Sus libros fueron prohibidos y otro predicador ocupó su canonjía.",
       },
-      { type: "h2", text: "Su legado para los evangélicos hispanos" },
+      { type: "h2", text: "El legado de Constantino para los evangélicos hispanos" },
       {
         type: "p",
         text: "Constantino fue un pastor antes que un polemista. Su vida muestra a un hombre que quiso renovar la iglesia desde dentro, con la Biblia en la mano y en el idioma del pueblo. Sus libros se recuperaron en el siglo XIX gracias a la colección de reformistas españoles impulsada por Luis de Usoz y Río y Benjamin Wiffen. Hoy nos dejan varias lecciones:",
@@ -911,7 +911,7 @@ export const reformaHispanaArticles: ProtestantArticle[] = [
         type: "p",
         text: "Desde una perspectiva evangélica, Thomson merece gratitud por su amor a la Escritura y a la educación de los pobres. Conviene también reconocer sus límites: su optimismo sobre el poder de la instrucción a veces subestimó la necesidad de iglesias locales que discipularan a los nuevos lectores, y su trabajo dependió mucho del favor de los gobiernos. Las iglesias protestantes de habla hispana crecerían después por otros caminos, como se cuenta en [protestantes hispanos en EE. UU.](/protestantismo/protestantes-hispanos-en-estados-unidos) y en las historias de cada país.",
       },
-      { type: "h2", text: "Por qué importa hoy" },
+      { type: "h2", text: "Por qué la obra de Diego Thomson importa hoy" },
       {
         type: "p",
         text: "La historia de Diego Thomson recuerda que el evangelio y la educación han ido juntos desde el principio en América Latina. Muchas iglesias evangélicas mantienen esa herencia con escuelas, programas de alfabetización y clases bíblicas. Algunas lecciones prácticas:",

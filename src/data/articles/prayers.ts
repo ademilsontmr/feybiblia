@@ -174,7 +174,7 @@ export const prayersArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Modelo de oración",
+        text: "Modelo de oración de protección",
       },
       {
         type: "p",
@@ -312,7 +312,7 @@ export const prayersArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Ritmo semanal",
+        text: "Ritmo semanal de oración en familia",
       },
       {
         type: "ul",
@@ -483,7 +483,7 @@ export const prayersArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Modelo de oración",
+        text: "Modelo de oración para fortalecer la fe",
       },
       {
         type: "p",
@@ -692,7 +692,7 @@ export const prayersArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Modelo de oración",
+        text: "Modelo de oración para la ansiedad",
       },
       {
         type: "p",
@@ -827,7 +827,7 @@ export const prayersArticles: ProtestantArticle[] = [
       },
       {
         type: "h2",
-        text: "Anclas en la Escritura",
+        text: "Anclas en la Escritura para orar por la mañana",
       },
       {
         type: "ul",

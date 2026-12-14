@@ -137,7 +137,7 @@ export const biografiasAvivamientoArticles: ProtestantArticle[] = [
         type: "p",
         text: "Del modelo escocés y de sus herederos en Estados Unidos nacieron las misiones presbiterianas que llegaron a México desde 1872 y a Guatemala en 1882, origen de algunas de las iglesias reformadas más antiguas de habla hispana. Puedes seguir esa historia en [evangélicos en México](/protestantismo/evangelicos-en-mexico-historia) y [evangélicos en Guatemala](/protestantismo/evangelicos-en-guatemala-historia). Para ubicar a Knox entre sus contemporáneos, consulta también [líderes de la Reforma además de Lutero](/protestantismo/lideres-de-la-reforma-ademas-de-lutero).",
       },
-      { type: "h2", text: "Qué podemos aprender hoy" },
+      { type: "h2", text: "Qué podemos aprender hoy de John Knox" },
       {
         type: "ul",
         items: [
@@ -273,17 +273,17 @@ export const biografiasAvivamientoArticles: ProtestantArticle[] = [
         type: "p",
         text: "Su postura arminiana lo enfrentó con amigos calvinistas como Whitefield. Si quieres entender ese debate con equilibrio, lee [calvinismo vs. arminianismo](/protestantismo/calvinismo-vs-arminianismo). Para la vida de las iglesias que nacieron de él, ve a [la tradición metodista y wesleyana](/protestantismo/tradicion-metodista-wesleyana).",
       },
-      { type: "h2", text: "Controversias y límites" },
+      { type: "h2", text: "Controversias y límites de John Wesley" },
       {
         type: "p",
         text: "Wesley fue autoritario con sus predicadores y su matrimonio con la viuda Mary Vazeille, en 1751, fue muy infeliz; terminaron viviendo separados. En política se opuso a la independencia estadounidense. En cambio, en la cuestión de la esclavitud fue claro y temprano: en 1774 publicó Pensamientos sobre la esclavitud, una condena directa del comercio de personas, y pocos días antes de morir escribió a William Wilberforce para animarlo en su campaña abolicionista. Sus doctrinas de la perfección cristiana también generaron malentendidos que él mismo tuvo que aclarar muchas veces.",
       },
-      { type: "h2", text: "Su legado en el mundo hispano" },
+      { type: "h2", text: "El legado de John Wesley en el mundo hispano" },
       {
         type: "p",
         text: "El metodismo llegó a América Latina en el siglo XIX con misioneros británicos y estadounidenses, y de su seno salieron movimientos propios. En Chile, el avivamiento de 1909 en la Iglesia Metodista Episcopal de Valparaíso dio origen a la [Iglesia Metodista Pentecostal de Chile](/protestantismo/iglesia-metodista-pentecostal-de-chile). La enseñanza de Wesley sobre la santificación alimentó el [movimiento de santidad y la Iglesia del Nazareno](/protestantismo/movimiento-de-santidad-nazareno), que a su vez preparó el terreno del pentecostalismo. En español existen las Obras de Wesley, una colección de varios tomos dirigida por el historiador cubano Justo L. González y publicada desde 1996 por la Wesley Heritage Foundation.",
       },
-      { type: "h2", text: "Qué podemos aprender hoy" },
+      { type: "h2", text: "Qué podemos aprender hoy de John Wesley" },
       {
         type: "ul",
         items: [
@@ -433,7 +433,7 @@ export const biografiasAvivamientoArticles: ProtestantArticle[] = [
         type: "p",
         text: "Su modelo de evangelista itinerante, que predica fuera de los templos y llama a la conversión inmediata, se repite en los grandes evangelistas posteriores y en las campañas al aire libre que muchas iglesias latinoamericanas conocen bien. Puedes comparar su estilo con el de [Charles Spurgeon](/protestantismo/charles-spurgeon-biografia), que admiraba profundamente a Whitefield, y conocer al anglicanismo del que nunca salió en [la Iglesia anglicana y episcopal](/protestantismo/iglesia-anglicana-episcopal).",
       },
-      { type: "h2", text: "Qué podemos aprender hoy" },
+      { type: "h2", text: "Qué podemos aprender hoy de George Whitefield" },
       {
         type: "ul",
         items: [
@@ -571,7 +571,7 @@ export const biografiasAvivamientoArticles: ProtestantArticle[] = [
         type: "p",
         text: "Su Vida de David Brainerd, el diario de un joven misionero entre los indígenas, inspiró a generaciones de misioneros, entre ellos [William Carey](/protestantismo/william-carey-biografia), y su llamado a la oración unida influyó en el nacimiento del movimiento misionero moderno. En el mundo hispano, editoriales reformadas han traducido Los afectos religiosos y varios de sus sermones, y muchos pastores latinoamericanos lo leen hoy como guía para discernir los avivamientos y el auge [carismático](/protestantismo/movimiento-carismatico-protestante) de sus países.",
       },
-      { type: "h2", text: "Qué podemos aprender hoy" },
+      { type: "h2", text: "Qué podemos aprender hoy de Jonathan Edwards" },
       {
         type: "ul",
         items: [
@@ -712,12 +712,12 @@ export const biografiasAvivamientoArticles: ProtestantArticle[] = [
         type: "p",
         text: "Spurgeon tampoco esquivó la cuestión de la esclavitud: la condenó con claridad y se negó a tener comunión con esclavistas, lo que le costó lectores, ventas y amenazas en el sur de Estados Unidos. Sus críticos, por su parte, le reprochaban un tono a veces áspero y el humor en el púlpito, y él mismo reconocía que algunas polémicas le hicieron daño.",
       },
-      { type: "h2", text: "Su legado en el mundo hispano" },
+      { type: "h2", text: "El legado de Charles Spurgeon en el mundo hispano" },
       {
         type: "p",
         text: "Pocos predicadores han sido tan traducidos al español. Sus sermones circulan en colecciones impresas y digitales, como las editadas por Allan Román, y obras como Discursos a mis estudiantes y El tesoro de David son lectura habitual en seminarios bautistas y evangélicos de América Latina y España. Muchos predicadores hispanos aprendieron a preparar sermones leyendo a Spurgeon; si es tu caso, revisa [cómo preparar un bosquejo de sermón](/estudio-biblico/como-preparar-un-bosquejo-de-sermon).",
       },
-      { type: "h2", text: "Qué podemos aprender hoy" },
+      { type: "h2", text: "Qué podemos aprender hoy de Charles Spurgeon" },
       {
         type: "ul",
         items: [
