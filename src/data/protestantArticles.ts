@@ -20,6 +20,7 @@ import { protestantDenominationFamilyArticles } from "./articles/protestantDenom
 import { calvinismVsArminianismArticle } from "./articles/calvinismVsArminianism";
 import { apologeticsQuestionArticles } from "./articles/apologeticsQuestions";
 import { christmasSeasonArticles } from "./articles/christmasSeason";
+import { newYear2027Articles } from "./articles/newYear2027";
 import { famousVerseArticles2 } from "./articles/famousVerseGuides2";
 import { keyPassageArticles } from "./articles/keyPassages";
 import { topicalVerseArticles2 } from "./articles/topicalVerses2";
@@ -104,6 +105,7 @@ const BASE_ARTICLES: ProtestantArticle[] = [
   ...seoUsaRemaining15,
   ...apologeticsQuestionArticles,
   ...christmasSeasonArticles,
+  ...newYear2027Articles,
   ...famousVerseArticles2,
   ...keyPassageArticles,
   ...topicalVerseArticles2,

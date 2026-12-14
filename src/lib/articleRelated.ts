@@ -128,6 +128,30 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "salmo-121-significado",
     "isaias-41-10-significado",
   ],
+  "vida-cristiana/ayuno-de-daniel": [
+    "discipulado-en-la-vida-diaria",
+    "crecer-en-la-fe-en-tiempos-dificiles",
+    "teologia-de-la-prosperidad-que-dice-la-biblia",
+    "vida-familiar-cristiana",
+  ],
+  "biblia/versiculos-de-ano-nuevo": [
+    "jeremias-29-11-significado",
+    "proverbios-3-5-6-significado",
+    "versiculos-biblicos-sobre-las-promesas-de-dios",
+    "versiculos-biblicos-de-navidad",
+  ],
+  "oraciones/oracion-de-ano-nuevo": [
+    "oracion-de-gratitud-y-accion-de-gracias",
+    "oracion-de-la-manana-para-empezar-el-dia",
+    "oracion-por-la-unidad-familiar",
+    "oracion-por-las-finanzas",
+  ],
+  "devocionales/devocional-diario-2027": [
+    "plan-de-lectura-biblica-2027",
+    "culto-de-fin-de-ano-y-vigilia",
+    "guia-del-versiculo-diario",
+    "devocional-nuevo-testamento-90-dias",
+  ],
   "biblia/versiculos-biblicos-de-navidad": [
     "juan-3-16-significado",
     "isaias-41-10-significado",
@@ -141,9 +165,15 @@ const RELATED_SLUGS: Partial<Record<string, string[]>> = {
     "devocional-de-la-noche",
   ],
   "devocionales/plan-de-lectura-biblica-2027": [
+    "devocional-diario-2027",
     "plan-de-lectura-biblica-en-un-ano",
     "devocional-nuevo-testamento-90-dias",
     "habito-de-versiculo-diario",
+  ],
+  "devocionales/culto-de-fin-de-ano-y-vigilia": [
+    "devocional-diario-2027",
+    "plan-de-lectura-biblica-2027",
+    "semana-santa-evangelica",
     "plan-de-lectura-de-adviento",
   ],
   "biblia/que-es-la-biblia": [

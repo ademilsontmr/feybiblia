@@ -7736,7 +7736,7 @@
   </url>
   <url>
     <loc>https://feybiblia.com/biblia/versiculos-biblicos-sobre-el-amor/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7785,6 +7785,12 @@
   <url>
     <loc>https://feybiblia.com/biblia/versiculos-biblicos-sobre-las-promesas-de-dios/</loc>
     <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/biblia/versiculos-de-ano-nuevo/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7909,6 +7915,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://feybiblia.com/devocionales/devocional-diario-2027/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://feybiblia.com/devocionales/devocional-nuevo-testamento-90-dias/</loc>
     <lastmod>2026-11-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -7940,7 +7952,7 @@
   </url>
   <url>
     <loc>https://feybiblia.com/devocionales/plan-de-lectura-biblica-en-un-ano/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7988,7 +8000,7 @@
   </url>
   <url>
     <loc>https://feybiblia.com/estudio-biblico/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -8036,7 +8048,7 @@
   </url>
   <url>
     <loc>https://feybiblia.com/estudio-biblico/estudio-biblico-por-temas/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8138,7 +8150,7 @@
   </url>
   <url>
     <loc>https://feybiblia.com/oraciones/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -8151,6 +8163,12 @@
   <url>
     <loc>https://feybiblia.com/oraciones/oracion-antes-de-dormir/</loc>
     <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/oraciones/oracion-de-ano-nuevo/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8198,7 +8216,7 @@
   </url>
   <url>
     <loc>https://feybiblia.com/oraciones/oracion-por-la-unidad-familiar/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8870,9 +8888,15 @@
   </url>
   <url>
     <loc>https://feybiblia.com/vida-cristiana/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://feybiblia.com/vida-cristiana/ayuno-de-daniel/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://feybiblia.com/vida-cristiana/como-elegir-una-iglesia-biblica/</loc>

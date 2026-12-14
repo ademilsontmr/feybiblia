@@ -7,10 +7,10 @@ export const bibleVersesAboutLoveArticle: ProtestantArticle = {
   description:
     "Versículos bíblicos sobre el amor: Juan 3:16, 1 Juan 4, Romanos 8 y el amor al prójimo y al enemigo, en Reina-Valera 1909 con contexto sencillo.",
   keywords:
-    "versículos de la Biblia sobre el amor, citas bíblicas de amor, versículos sobre el amor de Dios, amaos unos a otros versículos, versículos para amar al prójimo",
+    "versículos de la Biblia sobre el amor, citas bíblicas de amor, versículos sobre el amor de Dios, amaos unos a otros versículos, versículos para amar al prójimo, versículos para el día del amor y la amistad",
   published: "2026-11-16",
-  updated: "2026-11-16",
-  updateNote: "Nueva guía: el amor de Dios, los mandamientos de Cristo sobre el amor y el amor a los enemigos, citados de la Reina-Valera 1909, de dominio público.",
+  updated: "2026-12-14",
+  updateNote: "Añadidos versículos de amor para el 14 de febrero, Día del amor y la amistad.",
   readMinutes: 11,
   faq: [
     {
@@ -223,6 +223,18 @@ export const bibleVersesAboutLoveArticle: ProtestantArticle = {
       type: "p",
       text: "En la Escritura, el amor nunca es solo sentimiento. Es la decisión de Dios de salvar, la disposición de Cristo a morir y la obra del Espíritu que transforma a personas comunes en prójimos pacientes, bondadosos y perdonadores. Si no estás seguro de haber recibido alguna vez este amor, empieza con Romanos 5:8 y Juan 3:16, y habla hoy honestamente con Dios al respecto. Luego lee nuestra explicación de qué es el evangelio y busca una iglesia local donde estos versículos se prediquen y se practiquen.",
     },
+    { type: "h2", text: "Versículos de amor para el 14 de febrero" },
+    {
+      type: "ul",
+      items: [
+        "«Las muchas aguas no podrán apagar el amor, ni lo ahogarán los ríos». — Cantares 8:7",
+        "«Nosotros le amamos a él, porque él nos amó primero». — 1 Juan 4:19",
+        "«Y sobre todas estas cosas vestíos de caridad, la cual es el vínculo de la perfección». — Colosenses 3:14",
+        "«Antes sed los unos con los otros benignos, misericordiosos, perdonándoos los unos a los otros». — Efesios 4:32",
+        "«Mas Dios encarece su caridad para con nosotros, porque siendo aún pecadores, Cristo murió por nosotros». — Romanos 5:8",
+      ],
+    },
+    { type: "p", text: "El Día del amor y la amistad es una buena ocasión para escribir una tarjeta con un versículo a tu cónyuge, a un amigo o a alguien que está solo. Cantares celebra el amor entre esposos; las cartas de Pablo y de Juan muestran que todo amor verdadero nace del amor de Dios en Cristo. Para el matrimonio, la guía de [1 Corintios 13](/biblia/1-corintios-13-significado) explica qué significa que el amor sea sufrido y benigno." },
     {
       type: "h2",
       text: "Una oración basada en los versículos de la Biblia sobre el amor",

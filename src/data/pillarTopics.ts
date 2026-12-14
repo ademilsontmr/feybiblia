@@ -98,9 +98,9 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
     },
     {
       id: "christmas",
-      title: "Navidad y Adviento",
-      description: "Las profecías y los relatos de los Evangelios sobre el nacimiento de Cristo, con un plan de lectura diario para el Adviento.",
-      articleSlugs: ["versiculos-biblicos-de-navidad", "juan-3-16-significado", "isaias-41-10-significado"],
+      title: "Navidad, Adviento y año nuevo",
+      description: "Las profecías y los relatos del nacimiento de Cristo, y las promesas bíblicas para despedir el año y empezar 2027.",
+      articleSlugs: ["versiculos-biblicos-de-navidad", "versiculos-de-ano-nuevo", "juan-3-16-significado", "isaias-41-10-significado"],
     },
   ],
   oraciones: [
@@ -169,6 +169,7 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
       description: "Oraciones de acción de gracias que combaten el sentido de derecho y profundizan el gozo en Cristo.",
       articleSlugs: [
         "oracion-de-gratitud-y-accion-de-gracias",
+        "oracion-de-ano-nuevo",
         "padre-nuestro-significado",
         "oracion-de-la-manana-para-empezar-el-dia",
         "oracion-por-la-unidad-familiar",
@@ -208,6 +209,7 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
       articleSlugs: [
         "plan-de-lectura-de-adviento",
         "plan-de-lectura-biblica-2027",
+        "devocional-diario-2027",
         "plan-de-lectura-biblica-en-un-ano",
         "devocional-nuevo-testamento-90-dias",
         "habito-de-versiculo-diario",
@@ -371,7 +373,7 @@ export const PILLAR_TOPICS: Record<PillarId, PillarTopic[]> = {
       id: "faith",
       title: "Crecer en la fe",
       description: "Dudas, temporadas de sequía espiritual y hábitos que te mantienen cerca de los medios de gracia.",
-      articleSlugs: ["crecer-en-la-fe-en-tiempos-dificiles", "fe-y-salud-mental", "por-que-dios-permite-el-sufrimiento"],
+      articleSlugs: ["crecer-en-la-fe-en-tiempos-dificiles", "ayuno-de-daniel", "fe-y-salud-mental", "por-que-dios-permite-el-sufrimiento"],
     },
     {
       id: "relationships",

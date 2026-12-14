@@ -427,7 +427,8 @@ export const bibleStudyArticles: ProtestantArticle[] = [
       "Sigue con disciplina la oración, la justicia, el dinero, la santidad y el Espíritu a lo largo del canon protestante. Lee gratis en Fe y Biblia.",
     keywords: "estudio bíblico temático, lista de temas bíblicos, estudio de la Escritura por temas",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-12-14",
+    updateNote: "Añadido un estudio bíblico temático de cuatro semanas para enero.",
     readMinutes: 18,
     faq: [
       {
@@ -486,6 +487,18 @@ export const bibleStudyArticles: ProtestantArticle[] = [
         type: "p",
         text: "Resume cada texto en una línea y luego escribe dos páginas sobre lo que dice toda la Biblia. Compártelo con tu anciano o tu grupo pequeño para recibir comentarios.",
       },
+      { type: "h2", text: "Un estudio bíblico para enero: Dios hace nuevas todas las cosas" },
+      { type: "p", text: "El comienzo del año es ideal para estudiar un tema que recorre toda la Biblia: la novedad que Dios crea. No es la novedad de un propósito de año nuevo, sino la de su obra de salvación, que empieza con promesas a Israel y culmina en Cristo. Este estudio de cuatro semanas sirve para un grupo pequeño o para el estudio personal." },
+      {
+        type: "ul",
+        items: [
+          "Semana 1 — Isaías 43:14–21: el nuevo éxodo prometido a un pueblo en el exilio.",
+          "Semana 2 — Lamentaciones 3:19–33: misericordias nuevas en medio de la ruina.",
+          "Semana 3 — 2 Corintios 5:14–21: en Cristo somos nueva creación y embajadores de reconciliación.",
+          "Semana 4 — Apocalipsis 21:1–7: «He aquí, yo hago nuevas todas las cosas».",
+        ],
+      },
+      { type: "p", text: "En cada semana, pregunta qué era lo viejo, qué hace Dios de nuevo, cómo se cumple en Cristo y qué cambia hoy en tu vida. Así el tema conserva su contexto y termina en el evangelio, no en una lista de buenos deseos." },
       {
         type: "h2",
         text: "Ejemplo: el tema de la justicia",

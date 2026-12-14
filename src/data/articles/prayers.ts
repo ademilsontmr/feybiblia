@@ -227,7 +227,8 @@ export const prayersArticles: ProtestantArticle[] = [
       "Intercesiones por el matrimonio, la crianza, los padres ancianos y la reconciliación tras las peleas: Cristo como paz en el hogar. Léelo gratis en Fe y Biblia.",
     keywords: "oración por la familia, oración cristiana familiar, oración por la paz en el matrimonio, unidad en el hogar según la Biblia",
     published: "2026-11-08",
-    updated: "2026-11-09",
+    updated: "2026-12-14",
+    updateNote: "Añadida una oración por la familia para el comienzo del año.",
     readMinutes: 17,
     faq: [
       {
@@ -286,6 +287,9 @@ export const prayersArticles: ProtestantArticle[] = [
         type: "p",
         text: "Señor, Tú nos das el pan de cada día. Bendice estos alimentos, nuestra conversación y nuestra obediencia a Ti hoy. Amén.",
       },
+      { type: "h2", text: "Oración por la familia al comenzar el año" },
+      { type: "p", text: "Señor, al empezar este año ponemos nuestra casa en tus manos, porque si tú no edificas la casa, en vano trabajan los que la edifican. Que tus palabras estén sobre nuestro corazón y que las repitamos a nuestros hijos en la mesa, en el camino, al acostarnos y al levantarnos. Enséñanos a ser benignos y misericordiosos unos con otros, a perdonarnos como tú nos perdonaste en Cristo. Sana las heridas que arrastramos del año pasado y danos tiempo para orar y leer tu Palabra juntos. Que en esta casa, este año y siempre, sirvamos a Jehová. Amén." },
+      { type: "p", text: "Esta oración se basa en el Salmo 127:1, Deuteronomio 6:6–7, Efesios 4:32 y Josué 24:15. Puede orarse en la primera comida del año o el primer domingo de enero, y es un buen momento para acordar en familia un día fijo de oración semanal." },
       {
         type: "h2",
         text: "Cuando la unidad se ha roto",

@@ -19,10 +19,10 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
     description:
       "Textos y versículos bíblicos de Navidad sobre el nacimiento de Jesús en Reina-Valera 1909: profecías, Lucas 2, Mateo 1–2 y citas cortas para tarjetas.",
     keywords:
-      "textos bíblicos de navidad, versículos de navidad, versículos del nacimiento de jesús, citas bíblicas de navidad, versículos cortos de navidad para tarjetas",
+      "textos bíblicos de navidad, versículos de navidad, versículos del nacimiento de jesús, citas bíblicas de navidad, versículos cortos de navidad para tarjetas, reflexión de navidad para la familia",
     published: "2026-11-24",
     updated: "2026-12-14",
-    updateNote: "Ampliada con un mapa de los pasajes del nacimiento de Jesús, más textos de Lucas 2 y Mateo 2, y nuevas preguntas frecuentes.",
+    updateNote: "Ampliada con un mapa de los pasajes del nacimiento de Jesús, más textos de Lucas 2 y Mateo 2, una reflexión de Navidad para la familia y nuevas preguntas frecuentes.",
     readMinutes: 9,
     faq: [
       {
@@ -215,6 +215,19 @@ export const christmasSeasonArticles: ProtestantArticle[] = [
       {
         type: "p",
         text: "Como estas citas provienen de la Reina-Valera 1909, que es de dominio público, puedes imprimirlas y compartirlas libremente. Para tener un ritmo diario hasta el 25 de diciembre, sigue nuestro [plan de lectura bíblica de Adviento](/devocionales/plan-de-lectura-de-adviento) y lee los capítulos completos de [Lucas 2](/biblia/lucas/2) y [Mateo 1](/biblia/mateo/1) en el lector de la Santa Biblia.",
+      },
+      { type: "h2", text: "Reflexión de Navidad para la familia" },
+      { type: "p", text: "Antes de abrir los regalos, vale la pena detenerse en el regalo mayor. Juan lo resume en una frase: «aquel Verbo fue hecho carne, y habitó entre nosotros» (Juan 1:14). El Hijo eterno no envió un mensaje desde lejos; vino en persona, «venido el cumplimiento del tiempo» (Gálatas 4:4), a una familia sencilla de Nazaret. Y vino con una misión clara, anunciada en su nombre: «llamarás su nombre JESUS, porque él salvará a su pueblo de sus pecados» (Mateo 1:21). La Navidad no celebra solo un nacimiento tierno, sino el comienzo de nuestra salvación." },
+      { type: "p", text: "Esta reflexión puede leerse en voz alta en la cena del 24 de diciembre. Después, cada miembro de la familia puede responder una de estas preguntas, y los más pequeños pueden dibujar su respuesta." },
+      {
+        type: "ul",
+        items: [
+          "¿Qué nos dice de Dios que Jesús naciera en un pesebre y no en un palacio?",
+          "¿Por qué los ángeles dijeron a los pastores «No temáis»? ¿Qué temores tenemos este año?",
+          "¿Por qué el nombre «Jesús» explica para qué vino?",
+          "¿A quién podemos mostrar el amor de Cristo estas fiestas?",
+          "¿Por qué cosa de este año queremos dar gracias a Dios esta noche?",
+        ],
       },
       {
         type: "h2",

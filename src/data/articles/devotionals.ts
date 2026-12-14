@@ -410,9 +410,10 @@ export const devotionalsArticles: ProtestantArticle[] = [
     title: "Plan de lectura bíblica en un año (protestante)",
     description:
       "Un plan equilibrado de 365 días por el Antiguo y el Nuevo Testamento, con Salmos y Proverbios entretejidos cada semana. Lee gratis en Fe y Biblia.",
-    keywords: "plan de lectura bíblica en un año, leer la Biblia en un año, plan bíblico protestante",
+    keywords: "plan de lectura bíblica en un año, leer la Biblia en un año, plan bíblico protestante, cómo leer la Biblia en un año",
     published: "2026-02-08",
-    updated: "2026-11-09",
+    updated: "2026-12-14",
+    updateNote: "Añadidos consejos para leer la Biblia en un año sin abandonar en febrero y enlace al plan 2027.",
     readMinutes: 16,
     faq: [
       {
@@ -471,6 +472,20 @@ export const devotionalsArticles: ProtestantArticle[] = [
         type: "p",
         text: "Levítico y Crónicas recompensan a los lectores que preguntan cómo apuntan a Cristo. Usa las notas de estudio con moderación en los días difíciles.",
       },
+      { type: "h2", text: "Cómo leer la Biblia en un año sin abandonar en febrero" },
+      { type: "p", text: "La mayoría de los planes anuales se abandonan entre finales de enero y Levítico. No suele ser falta de fe, sino de preparación. Estos hábitos sencillos ayudan a llegar a diciembre." },
+      {
+        type: "ul",
+        items: [
+          "Lee siempre a la misma hora y en el mismo lugar; el hábito pesa más que la motivación.",
+          "Calcula unos 15 a 20 minutos al día: son unos tres o cuatro capítulos.",
+          "Ten a mano un plan impreso o guardado, como el plan de lectura bíblica 2027, y marca cada día leído.",
+          "Cuando llegues a Levítico o a las genealogías, busca a Cristo en los sacrificios y en las promesas (Lucas 24:27).",
+          "Lee con alguien: un amigo, tu cónyuge o un grupo de la iglesia que comparta una frase por semana.",
+          "Si te atrasas, no intentes recuperar todo de golpe; sigue en la fecha de hoy y repasa lo que faltó los domingos.",
+        ],
+      },
+      { type: "p", text: "Para empezar el 1 de enero con un calendario listo, usa el [plan de lectura bíblica 2027](/devocionales/plan-de-lectura-biblica-2027), que incluye las lecturas de enero día a día." },
       {
         type: "h2",
         text: "Registra tu progreso de forma sencilla",
