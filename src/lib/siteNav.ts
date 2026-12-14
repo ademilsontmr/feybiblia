@@ -43,6 +43,12 @@ export const BLOG_NAV_LINK = {
   to: SITE_ROUTES.blog,
 } as const;
 
+/** Most-searched verse page (GSC): linked directly in the header. */
+export const DAILY_VERSE_NAV_LINK = {
+  label: "Versículo del día",
+  to: SITE_ROUTES.dailyVerse,
+} as const;
+
 export const DONATE_NAV_LINK = {
   label: "Donar",
   to: SITE_ROUTES.donate,

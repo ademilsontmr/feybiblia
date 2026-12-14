@@ -2,8 +2,7 @@ import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { BrandLogo } from "@/components/BrandLogo";
-import { BibleVersesNavMenuDesktop, BibleVersesNavMobile } from "@/components/nav/BibleVersesNavMenu";
-import { BLOG_NAV_LINK, DONATE_NAV_LINK, MAIN_NAV_LINKS, QUIZ_CTA } from "@/lib/siteNav";
+import { BLOG_NAV_LINK, DAILY_VERSE_NAV_LINK, DONATE_NAV_LINK, MAIN_NAV_LINKS, QUIZ_CTA } from "@/lib/siteNav";
 import { cn } from "@/lib/utils";
 
 export function Navbar() {
@@ -43,8 +42,17 @@ export function Navbar() {
                 </li>
               );
             })}
-            <li className="list-none">
-              <BibleVersesNavMenuDesktop />
+            <li>
+              <Link
+                to={DAILY_VERSE_NAV_LINK.to}
+                aria-current={pathname.startsWith(DAILY_VERSE_NAV_LINK.to) ? "page" : undefined}
+                className={cn(
+                  "block whitespace-nowrap rounded-md px-2.5 py-2 transition-colors hover:bg-primary/5 hover:text-primary",
+                  pathname.startsWith(DAILY_VERSE_NAV_LINK.to) ? "text-primary" : "text-foreground/80"
+                )}
+              >
+                {DAILY_VERSE_NAV_LINK.label}
+              </Link>
             </li>
             <li>
               <Link
@@ -115,7 +123,15 @@ export function Navbar() {
                 {BLOG_NAV_LINK.label}
               </Link>
             </li>
-            <BibleVersesNavMobile onNavigate={() => setIsOpen(false)} />
+            <li>
+              <Link
+                to={DAILY_VERSE_NAV_LINK.to}
+                className="block py-2.5 text-center text-foreground/80 transition-colors hover:text-primary"
+                onClick={() => setIsOpen(false)}
+              >
+                {DAILY_VERSE_NAV_LINK.label}
+              </Link>
+            </li>
           </ul>
         </nav>
       )}
